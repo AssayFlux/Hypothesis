@@ -22,7 +22,6 @@ If \(R\) is piecewise \(C^1\), its lift is piecewise \(C^1\). At a point/segment
 
 This is a standard path-lifting result, not a new SABNAM theorem. It does not supply a numerical path-ordered integrator for a general time-varying angular velocity. The active \`compose_lifts\` helper composes supplied finite SU(2) increments in chronological left-product order; it is not itself a continuous hybrid trajectory integrator.
 
-**Source map:** frozen \`research/HYBRID_CONTINUOUS_SPINOR_LIFT_AUDIT.md\`, lines 8–23 and 42–54, blob \`d2301635ceac0f0161018d3766dd9781109a205d\`. **Implementation boundary:** active \`src/sabnam/transport.py\`, lines 13–49, blob \`76130c3e18db85c4e61ace2ce5f8efd6c775ec28\`; chronological composition/central-sign tests are in \`tests/test_algebra_transport.py\`, blob \`a45321d8959ad25649ff79f82143aab8ff328e3d\`. No active general continuous-path lift integrator is claimed.
 
 ## 2. LIFT-002 — topology of the unrestricted fixed-plane contact-pose manifold
 
@@ -46,7 +45,6 @@ The adjoint observable \(X\mapsto UXU^\dagger\) identifies the two sheets becaus
 \]
 Therefore the spinor sign is retained by a spinorial lift but discarded by the present adjoint-only matrix observable.
 
-**Source map:** frozen \`research/HYBRID_CONTINUOUS_SPINOR_LIFT_AUDIT.md\`, lines 64–90, blob \`d2301635ceac0f0161018d3766dd9781109a205d\`; frozen \`research/HYBRID_SPINOR_PATH_CLASS_AUDIT.md\`, lines 78–108 and 138–161, blob \`5dc4781bf3512ce18bacc511ca1f6fa2d90ca47b\`.
 
 ## 3. Do not extend LIFT-002 to the no-slip admissible path space
 
