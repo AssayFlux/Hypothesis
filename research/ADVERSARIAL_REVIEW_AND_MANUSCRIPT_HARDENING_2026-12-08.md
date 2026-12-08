@@ -1,0 +1,112 @@
+# Adversarial proof review and manuscript-hardening record — Stage 4
+
+**Date:** 2026-12-08  
+**Repository:** `AssayFlux/Hypothesis`, canonical branch `Alpha`  
+**Author:** Md Safarujjaman  
+**Review type:** internal hostile-reader audit and source-level hardening. This is not an external referee report, peer review, or a claim that the author has independently verified every proof.
+
+## 1. Executive disposition
+
+The current Theorem III proof was re-read as a hostile reader against its exact statement, Appendix A, independent proof audit, theorem series, claim register, equation ledger, foundations and path-space definition.
+
+**No decisive counterexample or fatal contradiction was found in the checked winding-1/winding-3 construction.** The proof is internally coherent under its stated hypotheses, but its most delicate steps remain high-risk and should receive an independent specialist review before submission.
+
+Stage 4 is **PARTIALLY COMPLETED — internal audit and source-level hardening recorded; external specialist review and final typeset-PDF inspection remain outstanding**. It would be misleading to mark the full stage complete because its PDF and independent-review exit criteria have not been met.
+
+## 2. Hostile-reader checklist
+
+| Audit item | Result | Evidence / limitation |
+|---|---|---|
+| Exact theorem scope and endpoints | PASS | Theorem III is only the specified winding-1/winding-3 pair, with fixed complete SE(3) endpoints. |
+| Initial support mode and contact pose | PASS | At q0=e1, Δ=-1; b1=(-1,-1/2,0), R0 b1=(0,1/2,-1), p0=n gives zero contact gap for unit radius. |
+| Integer-loop translation closure | PASS | The explicit velocity integrates to zero over each integer turn; both loops return to the same complete pose. |
+| SU(2) lift parity | PASS | The fixed initial lift ends at (-1)^k I; k=1 and k=3 have the same terminal lift. This is standard covering theory, not novelty. |
+| Based orientation homotopy | PASS, algebraically checked | Quaternion stereographic formula has unit norm and exact s/t boundary values; product with Z_n(2πt) gives the exact boundary loops. |
+| Relative transversality | CONDITIONAL STANDARD STEP | A relative perturbation can be made transverse while fixing a strict boundary collar. The proof must retain this hypothesis; arbitrary unperturbed homotopies are not covered. |
+| Tie hypersurface regularity | PASS under model identities | On Δ=0, ∇_{S²}Δ=-d and ||d||=√3, so the lifted tie set in SO(3) is a regular hypersurface. |
+| Morse tie-zero classification | PASS under genericity | A Morse projection of the compact 1-manifold preimage yields only simple crossings and nondegenerate folds for fixed homotopy parameter. |
+| Singular-density integrability | PASS with stated local normal forms | Exponents 1/4 and 1/2 are locally integrable. The uniform fold-neighborhood estimate is the key continuity estimate. |
+| Inverse time-change regularity | PASS, but delicate | Simple zeros give inverse order 4/3; folds give order 2. The derivative extends continuously by zero for each fixed parameter. Joint continuity of this derivative in (s,t) is not claimed or needed for the stated uniform C0 family topology. |
+| Boundary collars | PASS if chosen as stated | The cutoff must be identically one on the entire s-projection of the tie preimage and transition only inside tie-free collars. |
+| Point-mode translation lift | PASS under bounded smooth orientation family | Active support points are bounded; pointwise convergence away from finitely many limiting tie times plus dominated convergence gives L1 convergence of velocities and uniform convergence of integrated translations. |
+| Contact preservation | PASS | Differentiating the support gap on strict modes gives zero; continuity carries the equality across isolated ties. |
+| C1 regularity at isolated ties | PASS under Lipschitz lift | The time-change derivative vanishes at the actual tie preimage; bounded one-sided translation velocity then gives zero derivative and continuous zero-twist matching. |
+| Exact rectangle holonomy | PASS, symbolic identity check | The one-form decomposition and determinant identity were independently simplified. The exact displacement is α(-sinδ, cosδ-1). |
+| Two-direction span | PASS for 0<δ≤0.04 | Determinant is 2 sinδ(1-cosδ)>0. |
+| Shrinking correction loops | PASS asymptotically | With δ=||D||^(1/3) near D=0, the solved widths are O(||D||^(1/3)); all correction loops shrink uniformly to the constant path. |
+| Uniform chart containment | PASS if finite subdivision N is chosen from the global bound | D is continuous on compact [0,1], so the widths are bounded and one finite N suffices. |
+| C1 concatenation | PASS slice-by-slice | Smoothstep rectangle edges and terminal flattening of the base path give zero twist at each join. The topology required of the family is uniform C0, not continuity in C1 norm. |
+| Complete SE(3) endpoint correction | PASS algebraically | Translation correction is -D(s), while every rectangle returns orientation to the base orientation. |
+| Boundary path preservation | PASS | D(0)=D(1)=0, so the correction is constant on both original boundary loops. |
+| Theorem IV completeness | NOT CLAIMED | Equal-parity injectivity and topology comparison remain open. |
+
+## 3. Independent algebra checks performed
+
+The local translation one-form was checked by differentiating
+[
+Phi(a,c)=\tfrac12\cos a(\sin c,-\cos c).
+]
+The residual coefficients are
+[
+A_a-\partial_a\Phi=(\sin c,-\cos c),\qquad
+A_c-\partial_c\Phi=(0,0).
+]
+The determinant of the two correction vectors simplifies to
+[
+\det[v(\delta),v(2\delta)]
+=2\sin\delta(1-\cos\delta).
+]
+These checks confirm the written algebraic identities but do not replace the analytic proof of the homotopy or establish priority.
+
+## 4. Issues and residual risks
+
+### R1 — External specialist review absent (BLOCKER for full Stage 4)
+The proof's hardest analytic steps are the parameterized fold estimate, continuity of the inverse singular-density reparameterization, and the interaction of the tie-stopped translation lift with the correction concatenation. An independent geometer/control theorist should attempt to break these steps. Internal AI-assisted checking is not peer review.
+
+### R2 — Full theorem-by-theorem prior-art comparison incomplete (BLOCKER for novelty clearance)
+Boarotto–Lerario's horizontal-path results and Lawson–Kizil's admissible-family framework are close conceptual comparators. The manuscript's stratified tie constraint, no-slip lift, SE(3) endpoint and uniform C0 topology distinguish the current model, but no formal theorem-reduction or non-applicability proof is yet supplied. Novelty remains unresolved.
+
+### R3 — Manuscript is a Markdown draft, not a visually inspected final PDF (BLOCKER for Stage 4 exit)
+The source is not yet a journal-typeset PDF. No page-by-page PDF inspection, final figure inspection, or submission-ready source bundle is claimed.
+
+### R4 — Bibliography needs final venue-level reconciliation
+The primary records checked for the sources in the Stage 3 matrix support the bibliographic metadata listed there. Before submission, verify every in-text citation, full author list, DOI, volume, issue, page range, and journal-specific style against the primary publisher record. Some sources are currently cited in the literature audit but not yet integrated into the manuscript's numbered bibliography.
+
+### R5 — Scope boundary must remain explicit
+Theorem III is one pair only, not a classification. It concerns prescribed-control no-slip point-mode paths, with spin about the support normal allowed; it is not classical no-slip-and-no-spin rolling and not force-driven dynamics. Theorem IV remains open.
+
+### R6 — Path-space topology is intentionally weak
+The family is continuous in uniform C0 topology while each slice is globally C1. No continuity in the C1 norm is established. The theorem statement and every abstract/summary must preserve this distinction.
+
+### R7 — Numerical/symbolic checks are not proofs
+The determinant and one-form simplifications are algebra checks only. The relative transversality theorem, parameterized L1 estimate, and pathwise regularity arguments need written hypotheses and a human referee's scrutiny.
+
+## 5. Objection / response log
+
+| Objection | Response | Disposition |
+|---|---|---|
+| The original direct cumulative tie-stop formula did not force zero speed at the composed path's actual tie preimages. | It is explicitly withdrawn and replaced by the inverse singular-density construction. | Corrected; retain the correction history. |
+| A tie can be a nontransverse grazing contact rather than a simple crossing. | The relative genericity step makes such contacts nondegenerate folds; the inverse increment is quadratic and the inverse derivative is zero. | Addressed under the stated Morse hypothesis. |
+| A translation correction might fail when D(s) approaches zero. | The two-vector basis degenerates at δ=0, but choosing δ=||D||^(1/3) makes the solved widths O(||D||^(1/3)); correction loops shrink to constants. | Addressed by the asymptotic estimate. |
+| A fixed-duration correction interval could destroy continuity as D→0. | The correction interval shrinks with ε(s), while the base time change tends uniformly to identity. | Addressed in uniform C0 topology. |
+| The proof might accidentally change the original boundary loops. | The correction vanishes at s=0,1 and the time-change cutoff is identity in the boundary collars. | Addressed; verify in final source. |
+| Theorem III might be read as a full classification. | Theorem series and status board retain the pairwise scope; Theorem IV remains open. | Editorial control required. |
+
+## 6. Manuscript-hardening actions required before submission
+
+1. Integrate the Stage 3 claim-to-prior-art matrix into the manuscript's prior-work discussion and bibliography.
+2. Add a clear statement that the family is continuous in uniform C0 topology while each slice is globally C1; do not imply C1-topology continuity.
+3. Add a precise limitation paragraph on Boarotto–Lerario and Lawson–Kizil, including why their theorems are not yet shown to imply the SABNAM result.
+4. Have an independent specialist check the fold normal form, L1 estimate, inverse derivative, translation lift and concatenation.
+5. Typeset the manuscript and inspect every PDF page, equation, figure, link, reference and page break.
+6. Reconcile the final bibliography and any AI-assistance disclosure with the chosen journal's current policy.
+
+## 7. Stage 4 disposition
+
+**Internal adversarial audit:** COMPLETED for the specific Theorem III construction and current source files.
+
+**Source-level hardening:** COMPLETED to the extent recorded by this report and the updated manuscript prior-work section.
+
+**Full Stage 4 exit criteria:** NOT YET SATISFIED. External specialist review and page-by-page final PDF inspection are still required. No submission-ready or peer-reviewed claim is made.
+
+**No mathematical status change:** Theorem I remains proved under its model; Theorem II remains derived with novelty unresolved; Theorem III remains proved for one specified pair pending external specialist review; Theorem IV remains open.
