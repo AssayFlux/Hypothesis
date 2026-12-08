@@ -132,7 +132,7 @@ for small \(\lambda\). Thus \(C(s)\), \(T_s\), and the strictly increasing inver
 \[
 \eta_s'(t)=C(s)\,|f(s,\eta_s(t))|^{1/4},
 \]
-with the right side extended by zero at tie preimages. Hence \(\eta_s\) is \(C^1\), strictly increasing, fixes the endpoints, and its derivative vanishes exactly when \(H(s,\eta_s(t))\in\Sigma\).
+At a simple zero, the cumulative increment has order \(|u-u_0|^{3/4}\), so the inverse increment has order \(|t-t_0|^{4/3}\). At a fold, the cumulative increment has order \(|u-u_0|^{1/2}\), so the inverse increment has order \(|t-t_0|^2\). Thus the inverse is differentiable at every zero with derivative zero, and the displayed derivative extends continuously by zero there. Hence \(\eta_s\) is \(C^1\), strictly increasing, fixes the endpoints, and its derivative vanishes exactly when \(H(s,\eta_s(t))\in\Sigma\).
 
 To keep the exact boundary loops unchanged, choose a cutoff \(\chi(s)\) that is zero near \(s=0,1\), equals one wherever \(\Gamma\) projects, and changes only in the tie-free boundary collars. Set
 \[
