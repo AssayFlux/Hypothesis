@@ -41,7 +41,7 @@ Source mathematical/documentation files retained:
 - `research/CLAIM_AND_PROOF_REGISTER.md`
 - `research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md`
 - `research/SOURCE_BRANCH_MATHEMATICS_REGISTER.md`
-- All 14 source files under `research/theorem/`, including both SVG figures.
+- All 15 source files under `research/theorem/` (13 Markdown audits and 2 SVG figures).
 
 Destination-only governance files:
 - `GOVERNANCE.md`
