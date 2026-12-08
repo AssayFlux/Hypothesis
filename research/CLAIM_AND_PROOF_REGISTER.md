@@ -43,7 +43,7 @@ Every theorem statement must include:
 - complete endpoint conditions;
 - all exceptional/degenerate cases.
 
-A finite numerical test can expose a false identity but cannot establish a universal theorem. A code implementation is not a substitute for proof. Any statement that depends on an earlier branch must cite its exact source file and commit in SOURCE_BRANCH_MATHEMATICS_REGISTER.md.
+A finite numerical test can expose a false identity but cannot establish a universal theorem. A code implementation is not a substitute for proof. Every claim must cite its definitions, derivation, proof dependencies, and relevant documents within this repository, together with external literature where appropriate.
 
 ## Additional equation-level controls (2026-12-08)
 
