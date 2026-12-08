@@ -5,6 +5,7 @@
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
 **Research title:** SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
+**Author:** Md Safarujjaman  
 **Last reviewed:** 2026-12-08  
 **Controlling policy:** [GOVERNANCE.md](GOVERNANCE.md)
 
@@ -23,8 +24,8 @@ This board is the authoritative high-level status. A result's status is limited 
 | Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
 | One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
 | Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
-| Full hybrid path classification | **OPEN** | Completeness not proved |
-| Publication novelty | **UNRESOLVED** | Broader prior-art comparison still required |
+| Full hybrid path classification | **OPEN** | Equal-parity injectivity and complete classification remain unproved |
+| Publication novelty | **UNRESOLVED** | Broader prior-art comparison remains required |
 | Cryptographic application/security | **NOT ESTABLISHED** | No hardness or security theorem |
 
 ## Theorem board
@@ -33,38 +34,172 @@ This board is the authoritative high-level status. A result's status is limited 
 |---|---|---|---|
 | I | Point-or-segment support-face classification | **PROVED** | Declared oloid convex-hull model; ruling length itself is known prior art |
 | II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Local rolling kinematics and angle law match classical literature; exact full-cycle extraction remains to be compared more broadly |
-| III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; independent specialist review remains desirable |
-| IV | Full fixed-endpoint hybrid path classification | **OPEN** | No-slip-only point modes plus segment-mode constraints; parity invariance is necessary, but equal-parity completeness remains unproved |
+| III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; internal inclusion audit is recorded, external specialist review remains desirable |
+| IV | Full fixed-endpoint hybrid path classification | **OPEN** | Finite-schedule globally (C^1) model with uniform (C^0) topology; parity invariance and both-parity representation do not prove equal-parity completeness |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
-## Theorem IV proof gates
+## Theorem IV proof gates — canonical numbering
+
+The following numbering is authoritative. Earlier duplicate or shifted Gate E/G references are superseded by this table.
 
 | Gate | Task | Status |
 |---|---|---|
-| A | Remove positive-duration segment intervals by fixed-endpoint normal push-off | **PROVED** |
-| B | Conditional continuity of translation lift for jointly continuous tie-compatible velocity families | **PROVED CONDITIONALLY** |
+| A | Remove positive-duration segment intervals by fixed-complete-endpoint admissible homotopy | **PROVED** |
+| B | Conditional continuity of translation lift for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
 | C | Arbitrary-base exact translation correction | **PROVED** |
-| D | Relative orientation homotopy for arbitrary same-parity boundary paths with required regularity | **OPEN** |
-| E | Represent both relative orientation parities when path space is nonempty | **PROVED** |
-| F | Prove equal-parity injectivity / completeness | **OPEN** |
-| G | Compare path-space topologies and ensure claimed equivalences are topology-independent where asserted | **OPEN** |
+| D | Relative orientation homotopy for arbitrary same-parity boundary paths; equal-parity injectivity | **OPEN** |
+| E | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
+| F | Compare path-space topologies and delimit which equivalences are topology-dependent | **OPEN** |
 
-The candidate two-component classification remains a conjecture. Do not report Theorem IV as proved until Gates D, F and G are resolved and the full theorem is audited.
+The candidate two-component classification remains a conjecture. Do not report Theorem IV as proved until Gate D is resolved and Gate F's claimed topology scope is settled. Gate B is conditional exactly as stated in its proof; it does not assert continuity for arbitrary (C^0)-continuous homotopies.
 
-## Mandatory next research sequence
+## Five-stage publication execution plan
 
-1. Re-verify every derivation and convention against the definitions in this repository, including the local point-contact chart and algebraic state model.
-2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including the distinction between no-slip-only and no-slip-and-no-spin models.
-3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, exact translation correction, and the distinction from no-slip-and-no-spin rolling.
-4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
-5. Prove or refute equal-parity injectivity (Gate F); do not assume parity completeness.
-6. Resolve the topology comparison (Gate G).
-7. Only after those gates, consolidate a self-contained publication manuscript.
+**Control rule:** Execute one stage at a time. Do not start the next stage until the current stage's deliverables have been checked against its exit criteria and its actual result has been recorded here. All work is direct to `Alpha`; no new branch, pull request, or parallel canonical repository is permitted.
+
+### Stage 1 — Canonical research audit and consistency control
+
+**Objective:** Establish one internally consistent source of truth before changing the mathematical substance.
+
+**Directions**
+1. Read the governance rules, status board, theorem series, proof register, equation ledger, Theorem III audit, Theorem IV path-space document, novelty audit and manuscript.
+2. Compare every theorem and gate label across those documents. Resolve duplicate IDs, conflicting statuses, stale references and incompatible regularity/topology conventions.
+3. Preserve every mathematical argument and correction history. Do not erase a failed proof; mark it withdrawn and point to the corrected construction.
+4. Freeze the exact theorem statements and model scope intended for the first manuscript. Keep Theorem IV open unless its completeness proof actually passes.
+5. Verify the remote tree, file links, branch count and resulting commit after each coherent change.
+
+**Deliverables**
+- One canonical theorem/gate numbering scheme.
+- Reconciled claim register and status board.
+- Explicitly recorded proof dependencies and open blockers.
+- A stage-completion record with changed files and commit identifiers.
+
+**Exit criteria**
+- No contradictory status for the same mathematical claim.
+- No duplicate claim counted as a separate theorem.
+- Theorem III and IV regularity, endpoint and topology conventions agree across the board, register and detailed proof records.
+- Every claimed proof status points to an actual proof record.
+
+**Status:** **COMPLETED** — 2026-12-08. Gate numbering A–F is normalized; HOM-08 is the canonical proved segment-removal claim; HOM-11 is withdrawn only as a duplicate register entry; Theorem III's path-space inclusion statement is reconciled with the detailed disposition. Remote verification is recorded in the execution log below.
+
+### Stage 2 — Proof consolidation and mathematical verification
+
+**Objective:** Make the selected first-paper result mathematically self-contained, with Theorem III as the principal candidate and Theorems I–II only as supporting model/results.
+
+**Directions**
+1. Freeze the exact theorem statement, all quantifiers, model/radius, support plane, initial pose, contact modes, allowed switches, regularity, topology and complete (SE(3)) endpoint conditions.
+2. Put every essential proof step into the manuscript or its formal appendices; internal audit documents may support traceability but must not be required for a reader to reconstruct the proof.
+3. Audit the based orientation homotopy, transversality/Morse hypotheses, tie-zero classification, corrected inverse-singular-density reparameterization, global (C^1) regularity, point-mode no-slip lift, exact translation rectangle corrections, subdivision bounds, and fixed-boundary contractions.
+4. Verify all degenerate cases, endpoint collars, continuity assertions and dependence on the homotopy parameter. Explicitly separate proved lemmas from assumptions invoked by the construction.
+5. Re-derive critical equations independently and use symbolic/numerical checks only as error detectors, never as proof substitutes.
+6. Cross-check every equation ID and dependency against the foundations, theorem series, proof ledger and claim register.
+
+**Deliverables**
+- Self-contained theorem and proof in the manuscript/appendix.
+- Updated proof audit identifying every checked obligation and any remaining gap.
+- Reconciled theorem series, proof ledger, claim register and status board.
+
+**Exit criteria**
+- No essential proof step is delegated to an unexplained internal note.
+- Every hypothesis is stated and used; every cited lemma is available and has compatible assumptions.
+- Complete endpoint equality and admissibility hold for every homotopy slice.
+- No unresolved analytic or topological gap is labelled proved. If a gap survives, narrow or withdraw the theorem rather than conceal it.
+
+**Status:** **PENDING**.
+
+### Stage 3 — Novelty and prior-art assessment
+
+**Objective:** Determine exactly what the first paper contributes and whether that contribution is distinct from established results.
+
+**Directions**
+1. Search the exact theorem statement and its hypotheses across MathSciNet, zbMATH, Crossref, arXiv, Google Scholar, cited-by chains and relevant non-English literature where accessible.
+2. Compare primary sources on oloid development/rolling, geometric phase, rolling controllability, horizontal path spaces, admissible path families and geometric hybrid control.
+3. Compare definitions, path regularity, topology, switching/junction rules, endpoint constraints and conclusions—not just keywords or titles.
+4. Record theorem/equation/page locations for material comparisons. Distinguish a new proof, a new parameterization, an exact model-specific consequence and a genuinely new theorem.
+5. Test whether existing general theorems imply the proposed result after a legitimate reduction. If so, state the reduction and do not claim independent novelty.
+6. Prepare a claim-to-prior-art matrix and a conservative novelty statement. Leave novelty unresolved if the search cannot establish priority.
+
+**Deliverables**
+- Updated literature/novelty audit with primary-source citations.
+- Claim-to-prior-art comparison matrix.
+- Defensible contribution statement and explicit limitations.
+
+**Exit criteria**
+- Every novelty sentence is supported by a precise comparison.
+- No known classical result is represented as new.
+- No priority claim exceeds the search evidence.
+- A plausible journal scope and suitable target venues are identified without claiming acceptance.
+
+**Status:** **PENDING**.
+
+### Stage 4 — Adversarial review and manuscript hardening
+
+**Objective:** Try to break the proof and turn the corrected manuscript into a coherent submission package.
+
+**Directions**
+1. Perform a hostile-reader audit: search for hidden assumptions, circular dependencies, sign/frame errors, regularity failures, nonuniform bounds, endpoint drift and invalid exchanges of limits/integrals.
+2. Recheck theorem statements and all equations against the accepted proof record; reconcile all notation, symbols, numbering and cross-references.
+3. Obtain an independent specialist review where feasible. Record reviewer objections and the author's mathematical responses; do not describe internal AI-assisted checking as external peer review.
+4. Reconcile the bibliography with actual in-text citations. Verify DOI, title, authors, publication venue, year and page/equation references against primary records.
+5. Use only diagrams that clarify the proof; label frames, orientation, contact strata, parameters and arrows. Diagrams are explanatory, not evidence.
+6. Typeset the full manuscript, inspect every PDF page, equations, figures, links, references and page breaks, and produce an editable source package.
+
+**Deliverables**
+- Adversarial proof-check report and objection/response log.
+- Reconciled references and final figures.
+- Typeset manuscript PDF plus editable source.
+
+**Exit criteria**
+- No unresolved critical proof objection is hidden or labelled resolved without evidence.
+- The PDF is visually inspected page by page.
+- The manuscript, proof audit, theorem series and status board agree.
+- Any external review is accurately described; if unavailable, the manuscript says no external review has yet occurred.
+
+**Status:** **PENDING**.
+
+### Stage 5 — Publication release gate
+
+**Objective:** Freeze, package and submit/archive only the exact version that passed the preceding stages.
+
+**Directions**
+1. Run a final clean-tree and consistency audit: theorem status, proof, novelty wording, references, author name (`Md Safarujjaman`), dedication, licence, metadata and version must agree.
+2. Prepare a journal-specific submission package: cover letter, abstract, keywords, manuscript, source, figures and declarations required by the selected venue. Do not invent affiliation, funding, ethics approval or reviewer information.
+3. Verify the target journal's current scope, formatting, publication policies, AI disclosure and originality requirements from its official instructions.
+4. Separate submission from acceptance: do not call the work peer-reviewed or published before the venue confirms that status.
+5. If an archival DOI is desired, confirm the Zenodo integration and repository metadata, then obtain the author's explicit approval before creating a public GitHub release. Use only the DOI Zenodo actually mints; its suffix is not user-selectable.
+6. After submission or archival, record the exact version, date, DOI if actually issued, venue/status and immutable artifact checksums.
+
+**Deliverables**
+- Final submission package and journal compliance checklist.
+- Final frozen manuscript/source version.
+- Archival record and actual DOI only if authorized and successfully minted.
+- Final board disposition distinguishing submitted, accepted, published and archived.
+
+**Exit criteria**
+- All previous stages pass.
+- Final files are verified against the frozen source.
+- No invented DOI, affiliation, review, acceptance or publication status.
+- Any release/DOI action has explicit author approval.
+
+**Status:** **PENDING**.
+
+## Publication execution log
+
+| Stage | Status | Completion evidence |
+|---|---|---|
+| 1 — Canonical research audit and consistency control | **COMPLETED** | See 2026-12-08 consistency-control commit(s); files verified on remote `Alpha` |
+| 2 — Proof consolidation and mathematical verification | **PENDING** | Not started |
+| 3 — Novelty and prior-art assessment | **PENDING** | Not started |
+| 4 — Adversarial review and manuscript hardening | **PENDING** | Not started |
+| 5 — Publication release gate | **PENDING** | Not started |
+
+**Temporary-plan cleanup rule:** The five-stage execution plan above is temporary operational documentation. Only after all five stages have passed their exit criteria, remove this plan text and any separate plan-only files created for execution. Do not delete or rewrite mathematical work, proofs, derivations, corrections, literature evidence, manuscript/source files, citations, or the permanent completion record. Retain this status board and a concise final audit trail of the completed publication work.
 
 ## Change log
 
 | Date | Change | Evidence |
 |---|---|---|
+| 2026-12-08 | Canonical five-stage publication execution plan added; gate numbering and duplicate proof-register claim reconciled | Stage 1 consistency-control work and remote verification |
 | 2026-12-08 | Mathematical foundations, theorem series, proof audits and status control consolidated | Internal proof records and remote branch verification |
 
 ## Status vocabulary
@@ -77,5 +212,6 @@ The candidate two-component classification remains a conjecture. Do not report T
 - **CONJECTURE:** plausible statement not proved.
 - **UNRESOLVED NOVELTY:** prior-art comparison incomplete or priority not established.
 - **NOT ESTABLISHED:** no valid theorem supports the claim.
+- **WITHDRAWN:** removed from active claim counting with reason/history retained; underlying mathematical work is not deleted.
 
 If this board conflicts with a detailed proof audit, stop and reconcile the documents before further theorem work.
