@@ -101,3 +101,10 @@ The frozen Cryptographic-Capabilities proof describes isolated transversal point
 The current proof's translation correction also distinguishes the *per-unit-width holonomy vectors* from an actual width-one rectangle. Actual correction rectangles are subdivided to remain inside the local strict-support chart. This distinction is mandatory.
 
 The branch trees were enumerated at the recorded snapshot commits. The equation ledger is a selective mathematical extraction of the principal theorem-relevant formulas; it is not a claim that every historical implementation, experiment, or mechanics model has been imported.
+
+
+## 9. Canonical migration into AssayFlux/Hypothesis (2026-12-08)
+
+The mathematical record was migrated to the dedicated repository `AssayFlux/Hypothesis`, canonical branch `Alpha`. The source repository `AssayFlux/Sabnam`, branch `Theorem`, was read at commit `17b13c7686f3a3268bd4b26ab7d62e1c1884cfa2`. The migration preserves the mathematical foundations, theorem series, equation ledger, result catalogues, research registers, theorem audits, manuscript drafts, bibliography, citation metadata, dedication, and two original SVG proof diagrams. The root README was rewritten for the new repository; the source repository's former LICENSE was not copied because Hypothesis uses the custom AssayFlux Licencing Terms.
+
+No source branch was modified by this migration. The full target inventory and remote verification are recorded in `MIGRATION_PROVENANCE.md`.
