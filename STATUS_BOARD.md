@@ -183,6 +183,8 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 **Status:** **PENDING**.
 
+**Stage 2 evidence (2026-12-08):** manuscript Appendix A commit `c0a8ef2942b762166eda3cd882ace5b84cdd1fe1`; independent proof-audit refinement commit `bdfb21cf1ca79f4e19282dbc70427d6dee0a91e1`; theorem-series synchronization commit `26a857015a6f4c063487c3a861e2029ae2766717`; README synchronization commit `184d07f9a8452e7df7139ff5ad0b380078b4c626`. The proof-ledger synchronization is included in this follow-up commit. External specialist review remains Stage 4.
+
 ## Publication execution log
 
 | Stage | Status | Completion evidence |
