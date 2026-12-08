@@ -1,6 +1,6 @@
 # Source-branch mathematics register
 
-This file records what was examined in the historical branches and what mathematical content was consolidated into the pure-mathematics Theorem branch.
+This file records what was examined in the historical branches and what mathematical content was consolidated into the dedicated `AssayFlux/Hypothesis` repository, canonical branch `Alpha`.
 
 ## 1. Frozen source snapshots
 
@@ -11,7 +11,7 @@ This file records what was examined in the historical branches and what mathemat
 | Publication/Cryptographic-Capabilities/v0.1.1 | \`482483f56dfe1ac756e8b1e6987c8b63e32e7830\` | 271 | Later hybrid, spinor and endpoint-homotopy work |
 | Publication/Novel-Theorem | \`1197b9d4b134347df4b5c3ba341ab05e978a3987\` | 24 tree entries | Existing pure-mathematics consolidation used as base |
 
-The tree-entry counts include directories and blobs; they are not counts of source documents. No source branch was modified by creating this branch.
+The tree-entry counts include directories and blobs; they are not counts of source documents. No historical source branch was modified during the migration into Hypothesis.
 
 ## 2. Alpha — mathematical sources examined
 
@@ -42,7 +42,7 @@ The tree-entry counts include directories and blobs; they are not counts of sour
 
 ## 5. Current theorem-source documents retained
 
-The following documents remain in this branch and are controlling detailed records:
+The following documents are retained in Hypothesis/Alpha and are controlling detailed records:
 
 - \`research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md\`
 - \`research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md\`
@@ -108,3 +108,8 @@ The branch trees were enumerated at the recorded snapshot commits. The equation 
 The mathematical record was migrated to the dedicated repository `AssayFlux/Hypothesis`, canonical branch `Alpha`. The source repository `AssayFlux/Sabnam`, branch `Theorem`, was read at commit `17b13c7686f3a3268bd4b26ab7d62e1c1884cfa2`. The migration preserves the mathematical foundations, theorem series, equation ledger, result catalogues, research registers, theorem audits, manuscript drafts, bibliography, citation metadata, dedication, and two original SVG proof diagrams. The root README was rewritten for the new repository; the source repository's former LICENSE was not copied because Hypothesis uses the custom AssayFlux Licencing Terms.
 
 No source branch was modified by this migration. The full target inventory and remote verification are recorded in `MIGRATION_PROVENANCE.md`.
+
+
+## 10. Canonical destination
+
+The single canonical location is now `AssayFlux/Hypothesis`, branch `Alpha`. The former `AssayFlux/Sabnam` branch `Theorem` is retained as a historical read-only source. All future mathematical corrections and theorem development must be recorded in Hypothesis/Alpha under the repository rules.
