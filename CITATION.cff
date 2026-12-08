@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite the exact archived version or manuscript you used."
+title: "SABNAM: Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics"
+type: article
+authors:
+  - family-names: Safarujjaman
+    given-names: Md
+version: 0.1.2
+abstract: >-
+  SABNAM is a pure-mathematics research programme studying the support geometry
+  of an oloid convex-hull model, point and segment support strata, constrained
+  rigid-pose paths, segment-stratum flow, holonomy, and endpoint-preserving
+  homotopy. A restricted pairwise homotopy result is recorded under explicit
+  hypotheses. The global classification of admissible hybrid paths, including
+  positive-duration segment-contact intervals, remains open. No cryptographic
+  security or physical specimen-validation claim is made.
+keywords:
+  - convex geometry
+  - support functions
+  - exposed-face stratification
+  - rigid-pose kinematics
+  - constrained paths
+  - holonomy
+  - homotopy
+  - Lie groups
+  - covering spaces
+license: "LicenseRef-All-Rights-Reserved"
+repository-code: "https://github.com/AssayFlux/Sabnam"
