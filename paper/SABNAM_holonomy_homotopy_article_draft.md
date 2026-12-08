@@ -534,14 +534,20 @@ Parameterize each of the four edges of every rectangle by
 \[
 \sigma(u)=3u^2-2u^3,\qquad 0\le u\le1.
 \]
-Since \(\sigma'(0)=\sigma'(1)=0\), the angular and translational velocities vanish at every rectangle vertex. To join a nonconstant correction to the lifted base path, use the continuous parameter
+Since \(\sigma'(0)=\sigma'(1)=0\), the angular and translational velocities vanish at every rectangle vertex. Let
 \[
+\varepsilon(s)=\min\{1/2,\sqrt{\|D(s)\|}\},\qquad
 \lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\qquad
-\phi_{\lambda}(t)=1-(1-t)^{1+\lambda}.
+\phi_\lambda(u)=1-(1-u)^{1+\lambda}.
 \]
-If \(D(s)\ne0\), then \(\lambda(s)>0\) and \(\phi_\lambda'(1)=0\), so the base path arrives at its terminal pose with zero twist before the correction begins. If \(D(s)=0\), then \(\lambda(s)=0\), \(\phi_0(t)=t\), and the correction is constant, so no pause is needed. The map \((s,t)\mapsto\phi_{\lambda(s)}(t)\) is continuous, and composing the base path with it preserves every zero-twist tie. Thus the concatenated family is continuous in the uniform \(C^0\) path topology and every individual path is globally \(C^1\).
+When \(D(s)\ne0\), allocate the interval \([0,1-\varepsilon(s)]\) to the lifted base path, traversed as
+\[
+\widehat g_s(t)=\widetilde g_s\!\left(\phi_{\lambda(s)}
+\left(\frac{t}{1-\varepsilon(s)}\right)\right).
+\]
+Allocate \([1-\varepsilon(s),1]\) to the correction loop, traversed through all \(N\) rectangles with the smoothstep edge parameter. Since \(\lambda(s)>0\), \(\phi_{\lambda(s)}'(1)=0\), so the base path reaches its terminal pose with zero twist. Every correction rectangle also starts and ends with zero twist; the concatenation is therefore globally \(C^1\). If \(D(s)=0\), define the corrected path to be just \(\widetilde g_s\), with no correction interval. This includes \(s=0,1\), where the exact original boundary loops are retained.
 
-The correction ends at the original orientation and cancels exactly the translation \(D(s)\). Therefore every path in the homotopy has the same complete initial and final \(SE(3)\) poses. At \(s=0,1\), the time change is the identity and the correction is constant, so the boundary paths are exactly \(g_3\) and \(g_1\), not merely paths with the same endpoints. This proves Theorem 8. \(\square
+As \(D(s)\to0\), one has \(\varepsilon(s)\to0\), \(\lambda(s)\to0\), and \(\phi_{\lambda(s)}\to\mathrm{id}\) uniformly. The correction heights and widths also tend to zero by the estimate in A.5, so the correction loop converges uniformly to the constant path at the base endpoint. Thus the piecewise-defined family is continuous in the uniform \(C^0\) path topology even at zeros of \(D\). The time changes preserve every zero-twist tie. Every homotopy slice has the same complete initial and final \(SE(3)\) poses, and the boundary paths are exactly \(g_3\) and \(g_1\). This proves Theorem 8. \(\square
 
 
 ### Proposition 9 — Relative orientation parity
