@@ -1,7 +1,7 @@
 # Prior-work comparison: SABNAM Theorem II and classical oloid rolling
 
 **Date:** 2026-12-08  
-**Repository branch:** \`Theorem\`  
+**Research record:** Independent prior-work comparison for Theorem II  
 **Compared work:**
 1. H. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1 (1997), 105–118.
 2. A. S. Kuleshov, M. Hubbard, D. L. Peterson and G. Gede, “Motion of the oloid on the horizontal plane,” *Russian Journal of Nonlinear Dynamics* 7 (2011), 825–835, DOI: 10.20537/nd1104006.
