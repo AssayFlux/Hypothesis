@@ -9,8 +9,8 @@
 1. `AssayFlux/Hypothesis` is the only canonical repository for this programme's mathematics.
 2. `Alpha` is the only permitted working and publication branch.
 3. Do not create branches, pull requests, release branches, tags used as alternate working lines, or parallel canonical repositories.
-4. Do not place canonical mathematics in the former `AssayFlux/Sabnam` repository or any software/cryptography repository. Treat earlier copies as historical provenance only.
-5. All canonical commits must target `Alpha` directly. Never force-push, reset, rewrite, or delete history.
+4. All canonical mathematics must be developed, corrected and maintained directly in this repository.
+5. Never force-push, reset, rewrite, or delete history.
 6. If a change cannot be made safely without branching, stop and request the author's explicit approval; do not improvise.
 
 ## Rule 2 — Mathematics before narrative
@@ -85,7 +85,7 @@ A different model requires a separate definition, explicit relation to the core 
 ## Rule 8 — Formula and document integrity
 
 1. Every principal equation receives a stable ledger identifier.
-2. Every equation records provenance, definitions, derivation, assumptions, status, and cross-references.
+2. Every equation records definitions, derivation, assumptions, status, and cross-references.
 3. A correction must identify the erroneous expression, corrected expression, reason, affected conclusions, and downstream files updated.
 4. Preserve withdrawn arguments in a correction/audit record; do not erase history to make a manuscript look clean.
 5. Keep one authoritative version of each current theorem statement.
@@ -101,7 +101,7 @@ A different model requires a separate definition, explicit relation to the core 
 
 ## Rule 10 — Citation, attribution and AI use
 
-1. Cite every nontrivial external theorem, formula, figure, dataset or borrowed idea.
+1. Cite every nontrivial external theorem, formula, figure, dataset or prior idea.
 2. Distinguish the author's contribution from standard facts and prior work.
 3. AI tools may assist drafting or checking, but the author remains responsible for every mathematical statement.
 4. AI output must never be treated as a source or proof.
@@ -140,7 +140,7 @@ All original repository materials are subject to the custom AssayFlux Licencing 
 ## Rule 14 — Stop conditions
 
 Stop and report instead of guessing if:
-- a source file or branch cannot be verified;
+- a mathematical definition or source cannot be verified;
 - two documents state incompatible conventions or theorem statuses;
 - a proof step depends on an unproved claim;
 - prior art materially changes the claimed contribution;
