@@ -105,7 +105,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - Complete endpoint equality and admissibility hold for every homotopy slice.
 - No unresolved analytic or topological gap is labelled proved. If a gap survives, narrow or withdraw the theorem rather than conceal it.
 
-**Status:** **PENDING**.
+**Status:** **COMPLETED** — 2026-12-08. The manuscript now contains a self-contained Appendix A proving the specified winding-1/winding-3 homotopy under the declared globally (C^1), finite-schedule model. The proof includes the explicit based orientation homotopy, relative transversality/Morse tie set, (L^1)-continuous inverse-singular-density tie stop, contact-preserving point-mode translation lift, exact two-direction rectangle correction with correction loops shrinking to the constant path as the endpoint error vanishes, and zero-twist concatenation. The complete endpoint equality and exact original boundary paths are stated and checked. External specialist review remains Stage 4 and is not claimed complete.
 
 ### Stage 3 — Novelty and prior-art assessment
 
@@ -200,7 +200,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 | Date | Change | Evidence |
 |---|---|---|
 | 2026-12-08 | Canonical five-stage publication execution plan added; gate numbering and duplicate proof-register claim reconciled | Stage 1 consistency-control work and remote verification |
-| 2026-12-08 | Mathematical foundations, theorem series, proof audits and status control consolidated | Internal proof records and remote branch verification |
+| 2026-12-08 | Stage 2 completed: Theorem III proof consolidated into manuscript Appendix A; endpoint correction refined so correction loops shrink continuously to constants; README and proof records synchronized | See Stage 2 commits in repository history; external specialist review remains Stage 4 |
 
 ## Status vocabulary
 
