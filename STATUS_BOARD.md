@@ -47,7 +47,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 ## Mandatory next research sequence
 
 1. Re-verify all imported derivations and conventions inside Hypothesis/Alpha; migration is complete, but mathematical re-audit remains necessary.
-2. Complete a broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift.
+2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including Moghadasi's no-spin controllability theorem and the no-slip-only versus no-slip-and-no-spin model distinction.
 3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, and exact translation correction.
 4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
 5. Prove or refute equal-parity injectivity (Gate F); do not assume parity completeness.
