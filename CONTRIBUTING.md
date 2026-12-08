@@ -1,5 +1,7 @@
 # Contribution and Change Protocol
 
+**Research version:** `v0.1.0`
+
 This repository is author-controlled. Contributions are not accepted by opening branches or pull requests. The canonical work is maintained directly on `Alpha`.
 
 ## Before changing mathematics
