@@ -1,7 +1,6 @@
 # Segment-stratum flow and the hybrid-theorem extension
 
 **Programme branch:** \`Publication/Novel-Theorem/v0.1.2\`  
-**Frozen source:** Cryptographic Capabilities v0.1.1 at \`482483f56dfe1ac756e8b1e6987c8b63e32e7830\`  
 **Status:** model-specific reduction recorded; independent full re-derivation and hybrid classification remain open
 
 ## 1. Research question
