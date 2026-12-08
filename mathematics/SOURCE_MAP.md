@@ -1,4 +1,4 @@
-# SABNAM mathematical source map
+# Hypothesis mathematical source map
 
 ## Active mathematical manuscript
 
@@ -29,7 +29,7 @@ The original source branches are not modified by this programme:
 - `Publication/Mathmatics-Foundation/v0.1.0` — frozen mathematical-foundation source branch.
 - `Publication/Cryptographic-Capabilities/v0.1.1` — frozen source branch containing some mathematical derivations as well as separate cryptographic work.
 
-The current pure-mathematics branch no longer carries duplicate provenance snapshots, software, tests, or unrelated research records. The source branches remain the historical record. Their contents must be consulted only when a mathematical claim needs source-level provenance.
+The canonical pure-mathematics repository is now `AssayFlux/Hypothesis`, branch `Alpha`. The former `AssayFlux/Sabnam` repository is a historical source archive, not a canonical working location. Its source branches remain unchanged and must be consulted only when a mathematical claim needs source-level provenance. The migration is recorded in [MIGRATION_PROVENANCE.md](../MIGRATION_PROVENANCE.md).
 
 ## Selection rule
 
