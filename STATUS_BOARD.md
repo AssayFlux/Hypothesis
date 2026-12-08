@@ -130,7 +130,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - No priority claim exceeds the search evidence.
 - A plausible journal scope and suitable target venues are identified without claiming acceptance.
 
-**Status:** **PENDING**.
+**Status:** **COMPLETED — TARGETED ASSESSMENT ONLY** — 2026-12-08. The primary-source comparison and claim-to-prior-art matrix are recorded in [CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md), with the literature audit updated. Classical oloid geometry/kinematics, geometric phase, rolling controllability, horizontal path-space topology, admissible-path frameworks, and stratified/hybrid control are explicitly separated from the model-specific Theorem III construction. The defensible contribution statement is pairwise only. **Novelty and priority remain UNRESOLVED**; the search was targeted, not exhaustive, and no human specialist novelty opinion was obtained.
 
 ### Stage 4 — Adversarial review and manuscript hardening
 
@@ -155,7 +155,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - The manuscript, proof audit, theorem series and status board agree.
 - Any external review is accurately described; if unavailable, the manuscript says no external review has yet occurred.
 
-**Status:** **PENDING**.
+**Status:** **PARTIALLY COMPLETED** — 2026-12-08. The internal hostile-reader audit and source-level manuscript hardening are recorded in [ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md). The manuscript prior-work section and bibliography now include the main horizontal-path, admissible-path, stratified/hybrid-control comparators, and the uniform-C0-versus-slice-C1 distinction is explicit. **Full Stage 4 exit criteria are not met:** independent human specialist review has not occurred, and the manuscript has not been typeset as a final PDF and inspected page by page. Do not describe this as external peer review or submission-ready.
 
 ### Stage 5 — Publication release gate
 
@@ -190,9 +190,9 @@ The candidate two-component classification remains a conjecture. Do not report T
 | Stage | Status | Completion evidence |
 |---|---|---|
 | 1 — Canonical research audit and consistency control | **COMPLETED** | Gate document `d155ced398985d5c1bb6d66e11c702ce6455831c`; claim register `db8183173ed276e85ea6c4fa50e65dec20a227c2`; status board plan `aade417973c5ba7a275fd9732faff09322fda301`; gate order follow-up recorded in subsequent commit |
-| 2 — Proof consolidation and mathematical verification | **PENDING** | Not started |
-| 3 — Novelty and prior-art assessment | **PENDING** | Not started |
-| 4 — Adversarial review and manuscript hardening | **PENDING** | Not started |
+| 2 — Proof consolidation and mathematical verification | **COMPLETED** | Manuscript Appendix A; proof audit; ledger and theorem-series synchronization; commits recorded above |
+| 3 — Novelty and prior-art assessment | **COMPLETED — TARGETED** | `research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md`; novelty remains unresolved |
+| 4 — Adversarial review and manuscript hardening | **PARTIALLY COMPLETED** | `research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md`; external review and final PDF inspection outstanding |
 | 5 — Publication release gate | **PENDING** | Not started |
 
 **Temporary-plan cleanup rule:** The five-stage execution plan above is temporary operational documentation. Only after all five stages have passed their exit criteria, remove this plan text and any separate plan-only files created for execution. Do not delete or rewrite mathematical work, proofs, derivations, corrections, literature evidence, manuscript/source files, citations, or the permanent completion record. Retain this status board and a concise final audit trail of the completed publication work.
@@ -202,7 +202,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 | Date | Change | Evidence |
 |---|---|---|
 | 2026-12-08 | Canonical five-stage publication execution plan added; gate numbering and duplicate proof-register claim reconciled | Stage 1 consistency-control work and remote verification |
-| 2026-12-08 | Stage 2 completed: Theorem III proof consolidated into manuscript Appendix A; endpoint correction refined so correction loops shrink continuously to constants; README and proof records synchronized | See Stage 2 commits in repository history; external specialist review remains Stage 4 |
+| 2026-12-08 | Stage 2 completed: Theorem III proof consolidated into manuscript Appendix A; endpoint correction refined so correction loops shrink continuously to constants; README and proof records synchronized | See Stage 2 commits in repository history |\n| 2026-12-08 | Stage 3 targeted novelty assessment completed; primary-source claim matrix added; novelty and priority explicitly remain unresolved | `research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md`; literature audit update |\n| 2026-12-08 | Stage 4 internal adversarial audit and source-level hardening completed; full stage remains partial pending external specialist review and final PDF inspection | `research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md` |
 
 ## Status vocabulary
 
