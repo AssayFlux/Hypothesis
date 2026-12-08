@@ -1,0 +1,69 @@
+# Claim-to-prior-art matrix — Stage 3
+
+**Date:** 2026-12-08  
+**Repository:** `AssayFlux/Hypothesis`, canonical branch `Alpha`  
+**Author:** Md Safarujjaman  
+**Scope:** targeted primary-source comparison for the current SABNAM manuscript and Theorems I–IV.  
+**Search limitation:** this is not an exhaustive MathSciNet/zbMATH subscription search, complete citation-network review, non-English systematic review, patent search, or independent referee report.
+
+## Executive verdict
+
+**Stage 3 deliverable completed as a targeted novelty assessment. Global novelty and priority remain UNRESOLVED.** The reviewed sources establish substantial prior art for the oloid geometry, rolling kinematics, geometric phase, rolling controllability, horizontal path-space topology, admissible path families, and stratified/hybrid control. No reviewed source was located that states the exact SABNAM Theorem III pairwise construction with its particular support-face model, isolated tie-stopping, contact-preserving translation lift, exact translation correction, globally C1 slices, fixed complete SE(3) endpoints, and uniform C0 family topology. That is a bounded search observation, not proof of novelty.
+
+## Claim-to-prior-art matrix
+
+| SABNAM claim or ingredient | Closest verified prior art | Exact overlap | Difference / current disposition |
+|---|---|---|---|
+| Oloid as convex hull of two perpendicular unit circles; circle coordinates | Dirnböck & Stachel (1997), §1, equations (1)–(6), pp. 106–108 | Same two-circle geometry and coordinate placement | **Known prior art.** Do not claim the body construction as new. |
+| Constant support/ruling segment length \(\sqrt3 r\) | Dirnböck & Stachel (1997), Theorem 1, equation (5), p. 107 | Explicit proof that every generator has length \(\sqrt3\) at unit radius | **Known prior art.** SABNAM's support-face proof may be a useful convex-analysis formulation, not a new length result. |
+| Oloid rolling development and contact-point kinematics | Dirnböck & Stachel (1997), especially §§2–4; Kuleshov et al. (2011), kinematic derivations and contact trajectories | Explicit rolling of the oloid and contact-point/ruling-direction formulas | **Known prior art / reparameterization.** The manuscript already records an equation-level parameter cross-check. No new rolling law claimed. |
+| Segment no-slip at both endpoints forces angular velocity parallel to segment | Standard rigid-body velocity field; classical oloid generator rolling descriptions | The same instantaneous rigid-body constraint is inherent in two-point no-slip along a rigid segment | **Elementary model consequence, not a novelty claim.** Keep as a proposition under the declared support-face model. |
+| Tie-orbit parameterization, elliptic period and ruling-direction rate | Dirnböck–Stachel (1997); Kuleshov et al. (2011) | Same classical rolling branch and developed generator evolution | **Parameterization/continuation, priority unresolved.** The manuscript itself derives the relation to the classical parameter. |
+| Exact full-cycle translation and SO(3)/SU(2) endpoint extraction for the declared tie orbit | Dirnböck–Stachel (1997); Kuleshov et al. (2011); Levi (1993) | Prior explicit rigid motion, rolling holonomy, and geometric phase | The integrated expression may be a new extraction for this chosen parameterization, but no priority claim is cleared. **Novelty unresolved.** |
+| General rolling controllability | Marigo & Bicchi (2000); Grong (2012); Moghadasi (2004) | Reachability/controllability for rolling bodies under their stated smooth-body constraints | **Known field.** SABNAM must not claim to introduce rolling controllability. Moghadasi's no-slip-and-no-spin model is not identical to SABNAM's no-slip-only point mode. |
+| Geometric phase / rolling holonomy | Levi (1993) | Rolling convex surfaces, parallel transport, Gauss–Bonnet and rigid-body geometric phase | **Known prior art.** Only a model-specific exact calculation can be claimed, subject to priority verification. |
+| Horizontal path-space homotopy | Boarotto & Lerario (2017), abstract and §§1–2, Theorems 4–5 | Under bracket-generating smooth sub-Riemannian hypotheses and W^{1,p} topology, horizontal path spaces have strong homotopy properties; in the sub-Riemannian case inclusion into ordinary path space is a homotopy equivalence | **Critical but not directly dispositive.** SABNAM's path constraint is stratified and changes at a support tie, includes an SE(3) translation lift and segment-axis compatibility, and uses globally C1 paths with uniform C0 homotopy topology. A precise reduction or non-applicability proof remains needed before submission. |
+| Abstract homotopies of admissible path families | Lawson & Kizil (2017), abstract and theorem framework | Very general admissible-family and homotopy-path-space framework, including covering-space criteria | **Strong conceptual prior art.** Exact axioms and possible theorem coverage have not been checked line-by-line from the full article; novelty remains unresolved. |
+| Stratified configuration spaces with mode-dependent equations | Goodwine & Burdick (2001), abstract and main controllability test | Different equations on different strata and controllability consequences | **Known conceptual precedent.** It does not, from the inspected record, provide the SABNAM fixed-SE(3)-endpoint component classification. |
+| Hybrid path-space topology | Collins (2005), abstract and trajectory-space framework; Davoren & Epstein (2008), §§1 onward | Topologies, convergence, compactness and hybrid time domains for hybrid trajectories | **Known topology literature.** Their trajectory models/topologies differ from SABNAM's finite-schedule globally C1 curves with fixed complete pose endpoints; detailed comparison still needed. |
+| Geometric hybrid controllability | Barbero Liñán et al. (2020), abstract | Uses geometry/topology of jump sets to establish global controllability tests | **Known conceptual precedent.** Not a direct fixed-endpoint path-component theorem for this oloid model. |
+| Theorem III: specified winding-1 / winding-3 loops are homotopic in the declared hybrid path space | Boarotto–Lerario (2017); Lawson–Kizil (2017); Goodwine–Burdick (2001); Collins (2005); Davoren–Epstein (2008) | Broad overlap in constrained path spaces, admissible homotopies and hybrid/stratified systems | No exact theorem statement was located in the inspected sources. The particular proof mechanism is model-specific. **Potential contribution only; novelty/priority unresolved pending full-text and citation-network comparison and human specialist review.** |
+| Theorem IV: parity completely classifies all components | Same path-space literature | General topology may constrain the result or imply a reduction | **Not proved by SABNAM and not established by this search.** Equal-parity injectivity remains open; do not claim two components. |
+
+## Primary sources checked
+
+1. H. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1(2) (1997), 105–118. Primary PDF: https://www.heldermann-verlag.de/jgg/jgg01_05/jgg0113.pdf. Theorem 1 and equation (5), p. 107; circle equations (1), p. 106.
+2. A. S. Kuleshov, M. Hubbard, D. L. Peterson and G. Gede, “Motion of the oloid on the horizontal plane,” *Russian Journal of Nonlinear Dynamics* 7(4) (2011), 825–835. DOI: https://doi.org/10.20537/nd1104006. Primary article: https://nd.ics.org.ru/nd1104006/.
+3. M. Levi, “Geometric phases in the motion of rigid bodies,” *Archive for Rational Mechanics and Analysis* 122(3) (1993), 213–229. DOI: https://doi.org/10.1007/BF00380255.
+4. A. Marigo and A. Bicchi, “Rolling Bodies with Regular Surface: Controllability Theory and Applications,” *IEEE Transactions on Automatic Control* 45 (2000), 1586–1599. DOI: https://doi.org/10.1109/9.880610. Institutional record: https://arpi.unipi.it/handle/11568/164132.
+5. B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” *IEEE Transactions on Automatic Control* 46(3) (2001), 358–368. DOI: https://doi.org/10.1109/9.911414. Institutional record: https://authors.library.caltech.edu/records/nrz6b-rk941.
+6. S. Reza Moghadasi, “Rolling of a body on a plane or a sphere: a geometric point of view,” *Bulletin of the Australian Mathematical Society* 70 (2004), 245–256. DOI: https://doi.org/10.1017/S0004972700034468. Cambridge primary PDF: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5B03B9421D274161CC0DAFBD3017759B/S0004972700034468a.pdf/div-class-title-rolling-of-a-body-on-a-plane-or-a-sphere-a-geometric-point-of-view-div.pdf.
+7. P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501 (2005). Primary record/PDF: https://ir.cwi.nl/pub/10945/.
+8. J. M. Davoren and I. Epstein, “Topologies and convergence in general hybrid path spaces,” MTNS 2008. Primary PDF: https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf.
+9. E. Grong, “Controllability of Rolling without Twisting or Slipping in Higher Dimensions,” *SIAM Journal on Control and Optimization* 50(4) (2012), 2462–2485. DOI: https://doi.org/10.1137/110829581.
+10. M. Godoy Molina and E. Grong, “Geometric conditions for the existence of a rolling without twisting or slipping,” *Communications on Pure and Applied Analysis* 13(1) (2014), 435–452. DOI: https://doi.org/10.3934/cpaa.2014.13.435.
+11. F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” *Communications in Analysis and Geometry* 25(2) (2017), 269–301. DOI: https://doi.org/10.4310/CAG.2017.v25.n2.a1. Full primary PDF: https://intlpress.com/site/pub/files/_fulltext/journals/cag/2017/0025/0002/CAG-2017-0025-0002-a001.pdf.
+12. J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” *Journal of Dynamical and Control Systems* 23 (2017), 635–654. DOI: https://doi.org/10.1007/s10883-016-9346-3. Institutional record: https://repository.lsu.edu/mathematics_pubs/577/.
+13. A. Lerario and A. Mondino, “Homotopy properties of horizontal loop spaces and applications to closed sub-Riemannian geodesics,” *Transactions of the American Mathematical Society, Series B* 5 (2018), 91–128. Preprint: https://arxiv.org/abs/1509.07000.
+14. M. Barbero Liñán, J. Cortés, D. Martín de Diego, S. Martínez and M. C. Muñoz Lecanda, “Global controllability tests for geometric hybrid control systems,” *Nonlinear Analysis: Hybrid Systems* 38 (2020), 100935. DOI: https://doi.org/10.1016/j.nahs.2020.100935.
+15. M. Costa-Villegas and L. C. García-Naranjo, “Affine Generalizations of the Nonholonomic Problem of a Convex Body Rolling without Slipping on the Plane,” *Regular and Chaotic Dynamics* 30(3) (2025), 354–381. DOI: https://doi.org/10.1134/S1560354725510021.
+16. D. Qian, Y. Jung and L. Mahadevan, “Phase transitions in the rolling of irregular cylinders and spheres,” *PNAS* 122(10) (2025), e2417161122. DOI: https://doi.org/10.1073/pnas.2417161122.
+
+## Defensible contribution statement
+
+The strongest statement currently supportable is:
+
+> We give an explicit construction showing that one specified pair of strict point-contact loops with fibre winding numbers 1 and 3, which have the same complete pose endpoints, are homotopic through the declared finite-schedule globally C1 no-slip hybrid path space, with the homotopy continuous in the uniform C0 path topology. The construction uses a relative generic orientation homotopy, tie-stopping reparameterization, contact-preserving translation lift, and exact local translation corrections.
+
+This is a **pairwise existence theorem**, not a path-component classification. It is not yet established that the result is new relative to the general admissible-path frameworks. Theorem IV's proposed two-component classification remains open. Theorem II's exact holonomy extraction also remains priority-unresolved.
+
+## Stage 3 completion disposition
+
+- Targeted primary-source search and comparison matrix: **COMPLETED**.
+- Known classical ingredients separated from SABNAM-specific constructions: **COMPLETED**.
+- Conservative contribution statement drafted: **COMPLETED**.
+- Exhaustive systematic/citation-network search and full-text theorem-by-theorem comparison of Lawson–Kizil and all related sources: **NOT COMPLETED**.
+- Novelty/priority: **UNRESOLVED**.
+- Human specialist opinion on novelty: **NOT OBTAINED**.
+
+No “first,” “novel,” “original theorem,” or priority claim is authorized by this audit.
