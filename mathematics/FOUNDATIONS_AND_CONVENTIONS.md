@@ -66,10 +66,11 @@ Spatial and body twists are different coordinates. Any conversion must use the f
 
 ## 3. Point and segment contact
 
-On a strict point-support interval, the active support point (b_i(q)) determines the no-slip translation equation
-[
+On a strict point-support interval, the active support point \(b_i(q)\) determines the no-slip translation equation
+\[
 \dot p=-\omega_s\times Rb_i(q).
-]
+\]
+**Important model boundary:** this is a no-slip condition at one point only. It does **not** impose the additional no-spin/no-twist condition \(\omega_s\cdot n=0\). Thus strict point-mode paths may include spin about the support normal, with translation chosen to keep the active point stationary. The winding loops used in the restricted homotopy construction use this freedom. A classical no-slip-and-no-spin rolling model is a different, narrower path space and must not be silently substituted.
 
 On the tie stratum, no slip at both segment endpoints gives
 [
