@@ -1,12 +1,11 @@
 # Independent segment-stratum derivation — audit pass 1
 
-**Controlled branch:** Theorem
+**Research area:** Segment-stratum geometry and flow
 
 **Series designation:** SABNAM Hybrid Path Classification Theorem II  
 **Audit date:** 2026-12-08  
-**Source snapshot:** Cryptographic Capabilities v0.1.1, commit 482483f56dfe1ac756e8b1e6987c8b63e32e7830  
 **Scope:** support tie geometry, segment vector field, scalar first integral, normalized period, horizontal-lift angular rate, and one positive-lobe translation integral  
-**Status:** exact identities re-derived for the stated ideal kinematic model, including four-lobe translation assembly; explicit source/code boundary mapped; global hybrid classification and a code-level pathwise spinor lift remain open
+**Status:** exact identities re-derived for the stated ideal kinematic model, including four-lobe translation assembly; global hybrid classification and a code-level pathwise spinor lift remain open
 
 ## 1. Conventions and scope
 
