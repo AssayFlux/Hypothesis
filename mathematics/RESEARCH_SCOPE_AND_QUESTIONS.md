@@ -1,6 +1,6 @@
 # Research scope and core questions
 
-**Canonical title:** SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
+**Canonical title:** SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
 **Programme expansion:** Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Author:** Md Safarujjaman  
 **Dedication:** Sabnam Sultana  
