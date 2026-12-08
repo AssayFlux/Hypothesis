@@ -193,3 +193,20 @@ A difference in terminology or a different example is not enough. The result mus
 The most promising novelty target is a theorem about the exact topology of this specific fixed-endpoint hybrid path space, especially the effect of positive-duration segment-flow intervals and switching regularity. It is equally possible that the correct theorem is a reduction to an established path-space result or a counterexample to the \(\mathbb Z_2\)-completeness conjecture.
 
 This review is targeted rather than exhaustive. Before submission, search MathSciNet, zbMATH, Crossref, arXiv, Google Scholar, cited-by chains and non-English sources using the final exact theorem statement and hypotheses.
+
+
+## Additional literature checked after migration: rolling controllability and modern rolling dynamics
+
+### Moghadasi (2004)
+
+S. Reza Moghadasi, “Rolling of a body on a plane or a sphere: a geometric point of view,” *Bulletin of the Australian Mathematical Society* 70 (2004), 245–256, DOI: 10.1017/S0004972700034468.
+
+Theorem 2 (pp. 251–252) proves global contact-configuration reachability for a smooth body rolling on a plane in the paper's no-slip-and-no-spin model. The paper explicitly imposes the no-spin condition \(\omega\perp n\) in its rolling kinematics (discussion around equation (2.6), pp. 247–248). This is distinct from the SABNAM path space: strict point-mode SABNAM imposes no slip but allows spin about the support normal; the segment mode imposes the segment-axis condition. Moghadasi's endpoint reachability theorem is not a classification of fixed-endpoint path-space components, and the oloid's nonsmooth contact-stratum structure also prevents direct application without a separate regularity argument.
+
+### Qian, Jung and Mahadevan (2025)
+
+D. Qian, Y. Jung and L. Mahadevan, “Phase transitions in the rolling of irregular cylinders and spheres,” *PNAS* 122(10), e2417161122 (2025), DOI: 10.1073/pnas.2417161122.
+
+This work studies force/dissipation/inertia-driven rolling of irregular shapes, including closed orbits and period doubling for spheres and the topology of \(SO(3)\). It is adjacent physical/dynamical literature, not a direct proof or disproof of the prescribed-control oloid hybrid path-space results. It reinforces that closed rolling orbits and the double connectivity of \(SO(3)\) are established phenomena rather than novelty claims by themselves.
+
+**Consequence for novelty language:** distinguish (i) endpoint reachability, (ii) geometric-phase/holonomy calculation, and (iii) homotopy classification of the fixed-endpoint admissible path space. They are different mathematical questions. Also distinguish no-slip from no-slip-and-no-spin throughout.
