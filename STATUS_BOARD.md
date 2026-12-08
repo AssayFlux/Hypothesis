@@ -5,11 +5,11 @@
 **Last reviewed:** 2026-12-08  
 **Controlling policy:** [GOVERNANCE.md](GOVERNANCE.md)
 
-This board is the authoritative high-level status. A result's status is limited to the exact model, hypotheses, path space and examples stated in its proof record.
+This board is the authoritative high-level status. A result's status is limited to the exact model, hypotheses, path space and examples stated in its proof record. The theorem statuses below are carried forward from the detailed audits imported from the historical Theorem branch; repository migration does not itself re-prove or independently certify them.
 
 ## Overall programme
 
-| Workstream | Status | Meaning |
+| Workstream | Status | Meaning |\n|---|---|---|\n| Dedicated repository migration | **COMPLETE** | Mathematical record transferred to Hypothesis/Alpha; source Theorem branch preserved unchanged |
 |---|---|---|
 | Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
 | Segment-stratum kinematics | **DERIVED** | Independent derivations exist; literature equivalence narrows novelty |
@@ -45,7 +45,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 ## Mandatory next research sequence
 
-1. Re-verify all source derivations and conventions after migration into this repository.
+1. Re-verify all imported derivations and conventions inside Hypothesis/Alpha; migration is complete, but mathematical re-audit remains necessary.
 2. Complete a broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift.
 3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, and exact translation correction.
 4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
@@ -57,7 +57,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 | Date | Change | Evidence |
 |---|---|---|
-| 2026-12-08 | Initial status board established during migration into Hypothesis | Initial imported theorem and audit records; verify all source links during migration |
+| 2026-12-08 | Initial status board established during migration into Hypothesis | Imported theorem and audit records; migration inventory and branch verification completed |
 
 ## Status vocabulary
 
