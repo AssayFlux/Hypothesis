@@ -187,8 +187,7 @@ The body symmetry \(S\) exchanges the two generating circles and satisfies \(\De
 
 Use the transformed local chart
 \[
-\widetilde R=R_z(c)R_x(a),\qquad b=0,\qquad
-\widetilde q=(0,\sin a,\cos a).
+\widetilde R=R_z(c)R_x(a),\qquad \widetilde q=(0,\sin a,\cos a).
 \]
 For \(|a|<0.1\),
 \[
@@ -198,7 +197,7 @@ so the entire chart is strict transformed \(C_2\), hence original strict \(C_1\)
 \[
 \widetilde b_2=(0,1/2-\sin a,-\cos a).
 \]
-Direct substitution into \(\dot p=-\omega_s\times\widetilde R\widetilde b_2\) gives the horizontal one-form coefficients
+Direct substitution into \(\dot p=-\omega_s\times\widetilde R\widetilde b_2\) gives
 \[
 A_a=(1-\tfrac12\sin a)(\sin c,-\cos c),\qquad
 A_c=\tfrac12\cos a(\cos c,\sin c).
@@ -218,39 +217,47 @@ For the closed rectangle
 \]
 the exact potential integrates to zero, and
 \[
-H(\alpha,\delta)
-=\alpha\bigl(u(0)-u(\delta)\bigr)
-=\alpha(-\sin\delta,\cos\delta-1).
+H(\alpha,\delta)=\alpha v(\delta),\qquad
+v(\delta)=(-\sin\delta,\cos\delta-1).
 \]
-The formula holds for signed \(\alpha\), with negative width represented by the reverse-oriented rectangle.
 
-Choose \(\epsilon=0.04\), and define the *per-unit-width holonomy vectors*
+For every \(0<\delta\le\delta_0:=0.04\),
 \[
-v_1:=(-\sin\epsilon,\cos\epsilon-1),\qquad
-v_2:=(-\sin(2\epsilon),\cos(2\epsilon)-1).
+\det[v(\delta)\ v(2\delta)]
+=2\sin\delta(1-\cos\delta)>0.
 \]
-These are the coefficients in \(H(\alpha,\delta)=\alpha v(\delta)\), not claims that a width-one rectangle is contained in the local chart. Their determinant is
+Thus the two holonomy vectors span \(n^\perp\). Let \(D(s)\) be the continuous bounded endpoint translation error from Section 5, and choose
 \[
-\det[v_1\ v_2]=2\sin\epsilon(1-\cos\epsilon)>0.
+\delta(s)=
+\begin{cases}
+0,&D(s)=0,\\
+\min\{\delta_0,\|D(s)\|^{1/3}\},&D(s)\ne0.
+\end{cases}
 \]
-Thus \(v_1,v_2\) form a basis of \(n^\perp\). An actual rectangle of width \(w\) and height \(\epsilon\) has displacement \(w v_1\), and similarly for height \(2\epsilon\); all realized rectangles below are subdivided to have width strictly below \(0.1\). Write
+For \(D(s)\ne0\), solve
 \[
 \begin{pmatrix}\alpha(s)\\\beta(s)\end{pmatrix}
-=-[v_1\ v_2]^{-1}D(s).
+=-[v(\delta(s))\ v(2\delta(s))]^{-1}D(s),
 \]
-The coefficients are continuous and bounded. Choose one finite integer \(N\) so that
+and define \(\alpha=\beta=0\) at \(D=0\). Since the determinant is \(O(\delta^3)\) and the adjugate entries are \(O(\delta)\) and \(O(\delta^2)\),
 \[
-|\alpha(s)|/N<0.1,\qquad|\beta(s)|/N<0.1
+|\alpha(s)|+|\beta(s)|
+\le C\|D(s)\|/\delta(s)^2
+=O(\|D(s)\|^{1/3})
 \]
-for all \(s\). Append \(N\) rectangles of signed width \(\alpha(s)/N\) and height \(\epsilon\), then \(N\) rectangles of signed width \(\beta(s)/N\) and height \(2\epsilon\). Each returns to the same orientation; translation increments add because the one-form depends on orientation, not on the current translation. The total correction is
+as \(D(s)\to0\). Hence the widths are continuous, including at every zero of \(D\), and are bounded on the compact parameter interval. Choose one finite \(N\) such that \(|\alpha|/N,|\beta|/N<0.1\) uniformly. Append \(N\) rectangles of width \(\alpha/N\) and height \(\delta(s)\), then \(N\) rectangles of width \(\beta/N\) and height \(2\delta(s)\). Since \(2\delta(s)\le0.08<0.1\), every rectangle stays in the strict chart. Their total displacement is
 \[
-N\frac{\alpha(s)}N v_1+N\frac{\beta(s)}N v_2=-D(s).
+\alpha(s)v(\delta(s))+\beta(s)v(2\delta(s))=-D(s).
 \]
-At \(s=0,1\), both widths vanish. The corrected family has the same initial and final complete \(SE(3)\) pose for every \(s\).
+At \(D(s)=0\), the widths and heights all vanish, so the correction is the constant path. In particular, the original boundary loops at \(s=0,1\) are preserved exactly; no retraced boundary loop needs a separate contraction.
 
-**Global \(C^1\) concatenation detail:** reparameterize every edge of each correction rectangle by a smooth increasing edge parameter such as \(\sigma(u)=3u^2-2u^3\), whose derivative vanishes at both endpoints. Every rectangle vertex then has zero twist, without changing its line integral or holonomy. For homotopy parameters where a nonzero correction is appended, also pause the lifted base path at its terminal endpoint. Use an \(s\)-dependent endpoint-flat reparameterization that is the identity on the strict boundary collars \(s\approx0,1\) and has zero terminal derivative wherever correction rectangles are appended. Since the tie-stopped base path already has zero twist at each tie value, this additional scalar reparameterization preserves the tie condition. The correction loop and base path therefore join with matching zero twist.
+**Global \(C^1\) concatenation.** Parameterize each rectangle edge by \(\sigma(u)=3u^2-2u^3\), whose derivative vanishes at both endpoints. To join the base path to a nonconstant correction, use
+\[
+\lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\qquad
+\phi_\lambda(t)=1-(1-t)^{1+\lambda}.
+\]
+For \(D(s)\ne0\), \(\phi_\lambda'(1)=0\), so the base path arrives with zero twist. For \(D(s)=0\), \(\phi_0(t)=t\) and the correction is constant. The family is continuous in the uniform path topology, preserves the zero-twist tie instants, and all concatenations are globally \(C^1\). The correction cancels the complete translation error without changing orientation. Thus every homotopy slice has the exact same complete \(SE(3)\) endpoints, and the boundary paths are exactly the original loops.
 
-**Boundary-path detail:** a zero-width rectangle is not literally a constant path: it reduces to a \(c\)-edge followed by the same edge in reverse. This retraced path has zero displacement because the \(a=0\) subchart is exact, with potential \(\Phi(0,c)=\tfrac12(\sin c,-\cos c)\). Contract it by replacing its height \(\delta\) with \(\lambda\delta\), \(0\le\lambda\le1\). This is a contact no-slip homotopy entirely inside the strict point-mode chart. Append these contractions as collars at \(s=0\) and \(s=1\); the resulting homotopy has the exact original loops as its boundary paths, not merely paths with the same endpoints.
 
 ## 7. Proof disposition and remaining boundaries
 
@@ -259,7 +266,7 @@ The pairwise winding-1/winding-3 theorem is independently supported by:
 - relative transversality and Morse projection giving finitely many isolated tie times;
 - a tie-stopping reparameterization that enforces zero twist at every tie instant;
 - point-mode no-slip translation integration with contact preservation and continuous dependence;
-- two exact strict point-mode rectangle holonomies spanning the translation plane, with zero-width boundary retraces explicitly contracted;
+- two exact strict point-mode rectangle holonomies spanning the translation plane, with correction loops shrinking continuously to the constant path as the endpoint error vanishes;
 - a bounded finite repetition scheme that cancels the endpoint translation exactly.
 
 The proof contains the orientation homotopy, generic tie-crossing, translation-lift and endpoint-correction arguments. The tie-stopping reparameterization explicitly handles isolated grazing ties and ensures zero twist at their preimages.
