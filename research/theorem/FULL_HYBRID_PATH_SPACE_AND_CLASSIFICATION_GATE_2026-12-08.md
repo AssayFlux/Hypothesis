@@ -159,7 +159,7 @@ This is **not Theorem IV** and is not currently proved. It is a research conject
 
 Theorem III constructs one fixed-endpoint homotopy between two specific strict point-mode loops of fibre winding 1 and 3. It establishes that this particular integer winding is not invariant under the stated hybrid equivalence.
 
-The existing Theorem III audit uses tie-stopping at isolated tie instants. That construction appears compatible with the globally \(C^1\) convention above, but the audit has not yet been formally checked line by line against every clause of this newly defined finite-schedule path space. That inclusion check is part of Gate A below.
+The existing Theorem III audit uses tie-stopping at isolated tie instants. Its inclusion in the globally \(C^1\), finite-schedule path space defined above is recorded as verified in Section 9, under the corrected inverse-singular-density construction and endpoint-flat concatenation. This is an internal proof-audit result, not an external specialist review.
 
 Theorem III does not establish:
 - that every pair of paths with equal relative orientation parity are homotopic;
@@ -257,10 +257,6 @@ The unresolved part is to take two arbitrary finite-schedule boundary paths with
 ### Gate D — injectivity
 
 Combine Gates A–C with a based orientation homotopy to prove that any two admissible paths with the same relative orientation parity are connected by an admissible fixed-endpoint homotopy.
-
-### Gate E — both parity classes
-
-Show that whenever the path space is nonempty, both relative orientation parities are represented for the same complete endpoint poses, or state and prove the exact endpoint-dependent alternative if that fails.
 
 ### Gate F — topology sensitivity
 
