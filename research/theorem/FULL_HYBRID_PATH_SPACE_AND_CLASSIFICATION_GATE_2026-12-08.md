@@ -77,7 +77,7 @@ On a strict point interval, with active support point \(b_{i,r}(q)\),
 \[
 \dot p=-\omega_s\times Rb_{i,r}(q).
 \]
-This is a prescribed-control kinematic constraint: it does not determine \(\omega_s\), and it is not a force law.
+This is a prescribed-control kinematic constraint: it does not determine \(\omega_s\), and it is not a force law. It imposes no slip at the active point but does **not** impose the additional no-spin condition \(\omega_s\cdot n=0\). Point-mode spin about the support normal is therefore allowed, with translation fixed by the no-slip equation. This is a deliberate model choice; no-slip-and-no-spin rolling is a different, narrower admissible path space.
 
 ### 3.3 Segment-mode no-slip
 
