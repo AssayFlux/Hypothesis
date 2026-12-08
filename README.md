@@ -6,6 +6,7 @@
 **Canonical branch:** `Alpha`  
 **Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Author:** Md Safarujjaman  
+**Research version:** `v0.1.0`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved
 
 Hypothesis is the self-contained mathematical research repository for SABNAM. It contains its own definitions, mathematical models, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, diagrams and publication manuscripts.
@@ -55,9 +56,11 @@ This is a pure-mathematics research repository. Do not silently mix in force-dri
 
 See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
 
-## Citation versioning
+## Research version and citation
 
-`CITATION.cff` uses `cff-version: 1.2.0` for the Citation File Format schema and `version: 0.1.2` for this repository's research-record version. These numbers describe different things and are not conflicting versions. A separately issued manuscript or Zenodo deposit may have its own version number; cite that publication by its own DOI and version rather than substituting the repository version.
+**SABNAM research version: `v0.1.0`.** This version applies consistently to the mathematical research record, theorem series, status board, manuscript drafts and citation metadata.
+
+The `cff-version: 1.2.0` field in `CITATION.cff` is deliberately unchanged: it identifies the Citation File Format schema, not the SABNAM research version. The CFF schema's root work types are limited to software and datasets, so the file omits the incorrect explicit `type: software` and supplies a `preferred-citation` of type `generic` for the mathematical research framework. The preferred citation is the intended citation target.
 
 ## Licence and rights
 
