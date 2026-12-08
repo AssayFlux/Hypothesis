@@ -1,5 +1,7 @@
 # Mathematical Research Status Board
 
+**Research version:** `v0.1.0`
+
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
 **Research title:** SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
