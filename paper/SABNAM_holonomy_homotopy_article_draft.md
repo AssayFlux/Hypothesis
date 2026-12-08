@@ -407,7 +407,7 @@ At every point where \(f(s,\eta_s(t))\ne0\), inverse differentiation gives
 \[
 \eta_s'(t)=C(s)|f(s,\eta_s(t))|^{1/4}.
 \]
-The right side extends continuously by zero at every tie preimage. Thus each \(\eta_s\) is \(C^1\), strictly increasing, endpoint-fixing, and has derivative zero exactly at the tie preimages.
+At a simple zero, the cumulative increment has order \(|u-u_0|^{3/4}\), so its inverse differs from \(u_0\) by order \(|t-t_0|^{4/3}\); at a fold, the cumulative increment has order \(|u-u_0|^{1/2}\), so its inverse differs from \(u_0\) by order \(|t-t_0|^2\). Hence the inverse is differentiable at each zero with derivative zero, and the displayed derivative formula extends continuously there. Thus each \(\eta_s\) is \(C^1\), strictly increasing, endpoint-fixing, and has derivative zero exactly at the tie preimages.
 
 Choose a continuous cutoff \(\chi:[0,1]\to[0,1]\) that is zero on collars of \(s=0,1\) and equals one on a neighborhood of the projection of \(\Gamma\). This is possible because that projection is compactly contained in \((0,1)\). Set
 \[
