@@ -1,7 +1,7 @@
 # Spinor path lifting and contact-pose topology audit
 
 **Date:** 2026-12-08  
-**Controlled branch:** \`Publication/Novel-Theorem/v0.1.2\`  
+**Research area:** Spinor path lifting and contact-pose topology  
 **Review class:** independent covering-space and fundamental-group proof audit  
 **Disposition:** LIFT-001 and LIFT-002 verified as standard topology. The constrained hybrid no-slip path-space classification remains restricted to the proved pairwise result.
 
@@ -52,15 +52,15 @@ Therefore the spinor sign is retained by a spinorial lift but discarded by the p
 
 The unrestricted contact-pose manifold allows every continuous path in \(\mathcal C_n\). A no-slip rolling path must additionally be tangent to the relevant contact distribution, obey the support-mode constraints and respect admissible point/segment switches. Its constrained path space can have a finer component structure than the unrestricted manifold. The fact \(\pi_1(\mathcal C_n)=\mathbb Z_2\) is therefore not, by itself, a classification of no-slip hybrid paths.
 
-The frozen spinor-path report also constructs representatives of both unrestricted π₁ classes: the constant loop and one admissible hybrid loop representing the nontrivial class. This proves that both ordinary classes have admissible representatives (surjectivity onto π₁), not that each fibre of the map from constrained hybrid path components to π₁ has one element. The active theorem-branch proof audit establishes a **specific pairwise** result: the designated winding-1 and winding-3 point-mode loops are homotopic through the stated prescribed-control hybrid no-slip paths with fixed complete pose endpoints. It does not prove that every pair of admissible paths with the same spinor sheet are homotopic, that every even loop contracts, or that the full constrained hybrid path-space has exactly two components.
+There are representatives of both unrestricted \(\pi_1\) classes: the constant loop and an admissible hybrid loop representing the nontrivial class. This proves that both ordinary classes have admissible representatives (surjectivity onto π₁), not that each fibre of the map from constrained hybrid path components to π₁ has one element. The active theorem-branch proof audit establishes a **specific pairwise** result: the designated winding-1 and winding-3 point-mode loops are homotopic through the stated prescribed-control hybrid no-slip paths with fixed complete pose endpoints. It does not prove that every pair of admissible paths with the same spinor sheet are homotopic, that every even loop contracts, or that the full constrained hybrid path-space has exactly two components.
 
-Accordingly, the older sentence in the frozen continuous-lift note that the superseding constrained result makes “the full hybrid constrained class” \(\mathbb Z_2\) is too broad if read as a global classification. The current theorem-branch audit explicitly narrows the proved statement to the specified winding-1/winding-3 pair. The global classification remains open.
+A claim that the full hybrid constrained path space has exactly two components would be too broad. The proved statement is limited to the specified winding-1/winding-3 pair. The global classification remains open.
 
 **Current controlling proof:** \`research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md\`. Its conclusion explicitly excludes a full \(\mathbb Z_2\) classification, positive-duration segment-flow intervals and force-driven/frictional reachability.
 
 ## 4. Specific same-\(SE(3)\)-endpoint spinor example
 
-The frozen spinor-path audit constructs two admissible path words with identical complete \(SE(3)\) endpoints but different lifted spinor endpoints:
+There are two admissible path words with identical complete \(SE(3)\) endpoints but different lifted spinor endpoints:
 \[
 \operatorname{End}_{SE(3)}(\mathcal P_A)
 =\operatorname{End}_{SE(3)}(\mathcal P_B),
@@ -75,7 +75,7 @@ The example uses the segment-orbit translation
 \]
 and an additional closed point-mode \(2\pi\) loop. This is a concrete path-pair example, not a global classification. Its adjoint matrix endpoints coincide because the central sign is invisible to conjugation.
 
-**Source:** frozen \`research/HYBRID_SPINOR_PATH_CLASS_AUDIT.md\`, lines 78–122, blob \`5dc4781bf3512ce18bacc511ca1f6fa2d90ca47b\`; the segment translation is independently derived in \`INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md\`.
+The segment translation is independently derived in \`INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md\`.
 
 ## 5. Audit disposition
 
@@ -93,4 +93,4 @@ Neither LIFT-001 nor LIFT-002 establishes a new physical internal degree of free
 
 ### 3.1 Interpretation of the historical “only \(\mathbb Z_2\) survives globally” sentence
 
-The final paragraph of the frozen \`HYBRID_SPINOR_PATH_CLASS_AUDIT.md\` should be read as saying that the ordinary endpoint-sheet/\(\pi_1(\mathcal C_n)\) invariant is the surviving **ordinary topological** invariant. It must not be read as proving that the constrained no-slip hybrid path space has exactly two path components. The report's construction of one admissible representative of each ordinary class proves surjectivity onto \(\mathbb Z_2\); it does not prove injectivity. The active theorem-branch H1 audit supplies only the stated winding-1/winding-3 pairwise equivalence.
+The endpoint-sheet invariant classifies ordinary homotopy in the unrestricted contact-pose manifold. It does not prove that the constrained no-slip hybrid path space has exactly two path components. Constructing one admissible representative of each ordinary class proves surjectivity onto \(\mathbb Z_2\), not injectivity. The established hybrid result remains the stated winding-1/winding-3 pairwise equivalence.
