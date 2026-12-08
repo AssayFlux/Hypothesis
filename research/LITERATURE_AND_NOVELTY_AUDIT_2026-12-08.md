@@ -195,7 +195,7 @@ The most promising novelty target is a theorem about the exact topology of this 
 This review is targeted rather than exhaustive. Before submission, search MathSciNet, zbMATH, Crossref, arXiv, Google Scholar, cited-by chains and non-English sources using the final exact theorem statement and hypotheses.
 
 
-## Additional literature checked after migration: rolling controllability and modern rolling dynamics
+## Additional literature checked: rolling controllability and modern rolling dynamics
 
 ### Moghadasi (2004)
 
