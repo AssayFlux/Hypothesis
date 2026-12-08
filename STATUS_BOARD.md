@@ -11,13 +11,13 @@ This board is the authoritative high-level status. A result's status is limited 
 
 | Workstream | Status | Meaning |
 |---|---|---|
-| Core geometric support model | <badge>PROVED</badge> | Convex-hull support analysis under declared conventions |
-| Segment-stratum kinematics | <badge>DERIVED</badge> | Independent derivations exist; literature equivalence narrows novelty |
-| One-cycle holonomy | <badge>DERIVED</badge> | Model-specific calculation audited; priority unresolved |
-| Restricted hybrid homotopy | <badge>PROVED</badge> | One specified winding-1 / winding-3 pair only |
-| Full hybrid path classification | <badge color="warning">OPEN</badge> | Completeness not proved |
-| Publication novelty | <badge color="warning">UNRESOLVED</badge> | Broader prior-art comparison still required |
-| Cryptographic application/security | <badge color="danger">NOT ESTABLISHED</badge> | No hardness or security theorem |
+| Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
+| Segment-stratum kinematics | **DERIVED** | Independent derivations exist; literature equivalence narrows novelty |
+| One-cycle holonomy | **DERIVED** | Model-specific calculation audited; priority unresolved |
+| Restricted hybrid homotopy | **PROVED** | One specified winding-1 / winding-3 pair only |
+| Full hybrid path classification | **OPEN** | Completeness not proved |
+| Publication novelty | **UNRESOLVED** | Broader prior-art comparison still required |
+| Cryptographic application/security | **NOT ESTABLISHED** | No hardness or security theorem |
 
 ## Theorem board
 
