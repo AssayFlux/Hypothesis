@@ -19,7 +19,8 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 2. [Live theorem and research status board](STATUS_BOARD.md)
 3. [Contribution and change protocol](CONTRIBUTING.md)
 4. [AssayFlux Licencing Terms](LICENSE)
-5. [Citation metadata](CITATION.cff)
+5. [Citation record](CITATION.md)
+6. [BibTeX citation](CITATION.bib)
 6. [Dedication](DEDICATION.md)
 
 ## Mathematical reading order
@@ -58,9 +59,9 @@ See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
 
 ## Research version and citation
 
-**SABNAM research version: `v0.1.0`.** This version applies consistently to the mathematical research record, theorem series, status board, manuscript drafts and citation metadata.
+**SABNAM research version: `v0.1.0`.** This version applies consistently to the mathematical research record, theorem series, status board, manuscript drafts and citation metadata. The canonical human-readable and BibTeX citations are maintained in [CITATION.md](CITATION.md) and [CITATION.bib](CITATION.bib).
 
-The `cff-version: 1.2.0` field in `CITATION.cff` is deliberately unchanged: it identifies the Citation File Format schema, not the SABNAM research version. The CFF schema's root work types are limited to software and datasets, so the file omits the incorrect explicit `type: software` and supplies a `preferred-citation` of type `generic` for the mathematical research framework. The preferred citation is the intended citation target.
+`CITATION.cff` is intentionally not used: the current CFF 1.2.0 schema only supports `software` and `dataset` as root work types, and its default root type is `software`. It cannot accurately classify SABNAM as a mathematical research framework. A generic preferred-citation entry would still sit inside a root record that defaults to software. The repository therefore uses direct Markdown and BibTeX citation records instead.
 
 ## Licence and rights
 
