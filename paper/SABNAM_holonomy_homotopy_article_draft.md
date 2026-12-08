@@ -1,5 +1,7 @@
 # Hybrid Rolling Geometry, Geometric Phase, and Constrained Path Homotopy in an Oloid Support Model
 
+**Research version:** `v0.1.0`
+
 **Md Safarujjaman**  
 *Dedicated to Sabnam Sultana (SABNAM)*  
 **SABNAM research manuscript draft — 8 December 2026**
