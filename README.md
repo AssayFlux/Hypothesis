@@ -34,19 +34,19 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 6. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md)
 7. [Mathematical document map](mathematics/RESEARCH_MAP.md)
 8. [Claim and proof register](research/CLAIM_AND_PROOF_REGISTER.md)
-9. [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md)
-10. [Theorem IV path-space definition and proof gates](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md)
-11. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
-12. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
-13. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
+9. [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md)\n10. [Stage 3 claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md)\n11. [Stage 4 adversarial review and manuscript-hardening record](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md)
+12. [Theorem IV path-space definition and proof gates](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md)
+13. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
+14. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
+15. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
 
 The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. The endpoint-correction construction shrinks continuously to the constant path whenever the endpoint translation error vanishes, preserving the exact original boundary loops. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
 
 ## Current research status
 
-- **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. External specialist review and novelty assessment are still pending.
+- **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. The targeted prior-art assessment is recorded; novelty/priority remains unresolved. External specialist review and final PDF inspection are still pending.
 - **Theorem IV:** open. Equal-parity injectivity and topology-sensitivity questions remain unresolved.
-- **Publication plan:** Stage 1 (canonical consistency) and Stage 2 (proof consolidation and mathematical verification) are complete. Stage 3 (novelty and prior-art assessment) is next.
+- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment and claim matrix are complete, but novelty/priority remains unresolved. Stage 4's internal adversarial audit and source-level hardening are recorded; external specialist review and page-by-page final PDF inspection remain outstanding. Stage 5 has not started.
 - **Archival status:** no release or DOI is claimed by this README.
 
 ## Scope boundary
