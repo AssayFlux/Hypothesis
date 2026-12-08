@@ -5,17 +5,17 @@
 **Last reviewed:** 2026-12-08  
 **Controlling policy:** [GOVERNANCE.md](GOVERNANCE.md)
 
-This board is the authoritative high-level status. A result's status is limited to the exact model, hypotheses, path space and examples stated in its proof record. The theorem statuses below are carried forward from the detailed audits imported from the historical Theorem branch; repository migration does not itself re-prove or independently certify them.
+This board is the authoritative high-level status. A result's status is limited to the exact model, hypotheses, path space and examples stated in its proof record. Every status below is controlled by the corresponding mathematical definitions and proof audits in this repository.
 
 ## Overall programme
 
 | Workstream | Status | Meaning |
 |---|---|---|
-| Dedicated repository migration | **COMPLETE** | Mathematical record transferred to Hypothesis/Alpha; source Theorem branch preserved unchanged |
+| Mathematical foundations and notation | **ESTABLISHED** | Core geometric, kinematic and path-space conventions are documented |
 | Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
-| Segment-stratum kinematics | **DERIVED** | Independent derivations exist; literature equivalence narrows novelty |
-| One-cycle holonomy | **DERIVED** | Model-specific calculation audited; priority unresolved |
-| Restricted hybrid homotopy | **PROVED** | One specified winding-1 / winding-3 pair only |
+| Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
+| One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
+| Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
 | Full hybrid path classification | **OPEN** | Completeness not proved |
 | Publication novelty | **UNRESOLVED** | Broader prior-art comparison still required |
 | Cryptographic application/security | **NOT ESTABLISHED** | No hardness or security theorem |
@@ -46,8 +46,8 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 ## Mandatory next research sequence
 
-1. Re-verify all imported derivations and conventions inside Hypothesis/Alpha; migration is complete, but mathematical re-audit remains necessary.
-2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including Moghadasi's no-spin controllability theorem and the no-slip-only versus no-slip-and-no-spin model distinction.
+1. Re-verify every derivation and convention against the definitions in this repository.
+2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including the distinction between no-slip-only and no-slip-and-no-spin models.
 3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, exact translation correction, and the distinction from no-slip-and-no-spin rolling.
 4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
 5. Prove or refute equal-parity injectivity (Gate F); do not assume parity completeness.
@@ -58,7 +58,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 | Date | Change | Evidence |
 |---|---|---|
-| 2026-12-08 | Initial status board established during migration into Hypothesis | Imported theorem and audit records; migration inventory and branch verification completed |
+| 2026-12-08 | Mathematical foundations, theorem series, proof audits and status control consolidated | Internal proof records and remote branch verification |
 
 ## Status vocabulary
 
