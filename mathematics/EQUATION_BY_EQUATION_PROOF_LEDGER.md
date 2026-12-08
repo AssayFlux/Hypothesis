@@ -454,29 +454,27 @@ W=\frac1{2\pi}\int_0^T n\cdot(\hat d\times\dot{\hat d})dt\in\mathbb Z.
 
 ### E30. Winding-1/winding-3 endpoint-preserving pairwise homotopy
 
-Let R0=S, with S(x,y,z)=(z,-y,x), and define
+Let \(R_0=S\), with \(S(x,y,z)=(z,-y,x)\), and define
 \[
 R_k(t)=Z_n(2\pi kt)R_0,\quad 0\le t\le1.
 \]
-For k=1,3 these are strict point-mode loops with identical complete pose endpoints and zero net translation.
+For \(k=1,3\) these are strict point-mode loops with identical complete pose endpoints and zero net translation.
 
-**Claim.** Under the globally \(C^1\), finite-schedule, prescribed-control path convention with isolated tie instants made zero-twist by the corrected inverse-singular-density reparameterization, the loops are homotopic through admissible contact paths with the complete SE(3) endpoint fixed. No positive-duration segment interval or pose reset is inserted.
+**Claim.** Under the globally \(C^1\), finite-schedule, prescribed-control path convention with isolated tie instants made zero-twist by the corrected inverse-singular-density reparameterization, the loops are homotopic through admissible contact paths with the complete \(SE(3)\) endpoint fixed. No positive-duration segment interval or pose reset is inserted.
 
 **Proof structure.**
-1. Construct a based orientation homotopy using the explicit S³ contraction in the source proof.
-2. Make the interior homotopy transverse to the tie hypersurface while fixing strict boundary collars; make the projection of the tie preimage to the homotopy parameter Morse. Each fixed-parameter path then has finitely many simple or nondegenerate double tie zeros.
-3. Use the corrected inverse-singular-density reparameterization, with weight \(|\Delta(H(s,u)^Tn)|^{-1/4}\), so the derivative vanishes at the actual preimages of the ties after composition. The earlier direct-cumulative formula is withdrawn.
-4. On each open point-mode interval, integrate the active-point no-slip velocity. The corrected reparameterization makes the lifted pose globally \(C^1\) at every isolated tie.
-5. The intermediate translation error D(s) lies in the support plane and is continuous.
-6. Cancel D(s) with two independent exact strict point-mode rectangle holonomies. Let v1=(-sin ε, cos ε-1) and v2=(-sin(2ε), cos(2ε)-1) be the per-unit-width holonomy coefficient vectors in H(α,δ)=α(-sin δ, cos δ-1); they are not width-one correction loops in the local chart. Actual correction rectangles have widths α(s)/N and β(s)/N, with N chosen so every width is below 0.1.
-\[
-\det[v_1\ v_2]=2\sin\epsilon(1-\cos\epsilon)>0.
-\]
-7. Reparameterize each rectangle edge to zero speed at its vertices and pause the lifted base path at the concatenation point. Append continuously varying sufficiently small rectangles with signed widths from -[v1 v2]⁻¹D(s). This closes the full translation endpoint for every homotopy parameter without changing orientation endpoints. Zero-width boundary retraces are contracted inside the strict support chart.
+1. Construct the explicit based orientation homotopy using the unit-quaternion contraction.
+2. Perturb it relative to a strict boundary collar to be transverse to the tie hypersurface, then make the projection of the tie preimage Morse. Each fixed-parameter path has finitely many simple or nondegenerate double tie zeros.
+3. Use the weight \(\varpi_s(u)=|\Delta(H(s,u)^Tn)|^{-1/4}\), its normalized cumulative map and inverse. The \(L^1\)-continuity through simple and fold zeros gives a jointly continuous family of inverse time changes whose derivative vanishes at the actual tie preimages.
+4. Integrate the active-point no-slip velocity. The contact gap remains zero; uniform boundedness and dominated convergence give a continuous translation lift. The zero-speed tie reparameterization makes each lifted pose globally \(C^1\).
+5. The endpoint translation error \(D(s)\) is continuous, bounded and belongs to the support plane.
+6. In the strict transformed point-mode chart, the exact rectangle displacement is \(H(\alpha,\delta)=\alpha v(\delta)\), where \(v(\delta)=(-\sin\delta,\cos\delta-1)\). The vectors \(v(\delta)\), \(v(2\delta)\) are independent because their determinant is \(2\sin\delta(1-\cos\delta)>0\).
+7. Choose \(\delta(s)=0\) when \(D(s)=0\), and \(\delta(s)=\min(0.04,\|D(s)\|^{1/3})\) otherwise. Solve the exact two-vector correction system. The inverse-matrix estimate gives widths \(O(\|D(s)\|^{1/3})\) as \(D(s)\to0\), so the correction loops shrink continuously to the constant path at every zero of \(D\). A single finite subdivision count keeps every width inside the strict chart.
+8. Reparameterize rectangle edges by a smoothstep so their endpoint twists vanish. If the correction is nonconstant, pause the lifted base path with \(\phi_\lambda(t)=1-(1-t)^{1+\lambda}\), \(\lambda=\|D\|/(1+\|D\|)\), which gives zero terminal twist. If \(D=0\), the time change is the identity and the correction is constant. Thus the concatenation is globally \(C^1\), the family is continuous in the uniform path topology, and the complete \(SE(3)\) endpoint is exact for every homotopy parameter. At \(s=0,1\), \(D=0\), so the original boundary loops are preserved exactly.
 
-**Status.** The specific winding-1/winding-3 pairwise homotopy is recorded as proved in the globally \(C^1\), finite-schedule path space defined for Theorem IV, under the relative-transversality/Morse hypotheses and the corrected reparameterization audit. It does not classify all admissible paths and has no positive-duration segment-flow interval. It does not establish universal two-component classification.
+**Status.** Proved for this specified winding-1/winding-3 pair under the stated relative-transversality/Morse hypotheses and corrected reparameterization. The complete proof is in Appendix A of the integrated manuscript and the independent proof audit. It does not classify all admissible paths, include positive-duration segment-flow intervals in the constructed homotopy, or establish universal two-component classification. External specialist review remains pending.
 
-**In-repository references:** [research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md); independent proof audits; [research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md](../research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
+**In-repository references:** [research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md); [research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md](../research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md); [research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md](../research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
 
 ## H. Separate models deliberately excluded from the theorem
 
