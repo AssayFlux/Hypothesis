@@ -1,6 +1,5 @@
 # Restricted hybrid homotopy theorem — baseline and extension boundary
 
-**Source:** frozen Cryptographic Capabilities v0.1.1 snapshot  
 **Status:** pairwise winding-1/winding-3 theorem independently re-derived in theorem branch; external review and end-to-end regression remain open  
 **Audit:** [Independent proof audit, 2026-12-08](BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
 
