@@ -2,6 +2,7 @@
 
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
+**Research title:** SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
 **Last reviewed:** 2026-12-08  
 **Controlling policy:** [GOVERNANCE.md](GOVERNANCE.md)
 
