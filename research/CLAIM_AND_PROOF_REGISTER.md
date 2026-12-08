@@ -22,13 +22,13 @@
 | GEN-01 | Classification generalizes to broader convex support bodies | Open | Identify minimal geometric hypotheses |
 | PATH-01 | Finite-schedule globally \(C^1\) hybrid path space with positive-duration segment intervals and uniform \(C^0\) topology | Formally defined in FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md | This is one declared class, not every possible nonsmooth or infinite-switch trajectory |
 | HOM-06 | Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant for PATH-01 | Proved | Necessary invariant only; does not establish completeness |
-| HOM-07 | PATH-01 has exactly two path components when nonempty | Open conjecture | Complete Gates A–E; test endpoint-dependent alternatives |
-| HOM-08 | Arbitrary positive-duration segment intervals can be removed by fixed-endpoint admissible homotopy | Open | Prove boundary-path genericization and construct a jointly velocity-continuous homotopy family |
+| HOM-07 | PATH-01 has exactly two path components when nonempty | Open conjecture | Equal-parity injectivity remains unproved; see Gate D. Topology sensitivity is separate Gate F. |
+| HOM-08 | Arbitrary positive-duration segment intervals can be removed by fixed-endpoint admissible homotopy | Proved (canonical claim; Theorem IV Gate A) | Complete proof is in the Gate A normal-push-off and exact-translation-correction argument; see also HOM-11 duplicate disposition |
 | HOM-09 | Exact translation correction works at arbitrary endpoint orientations | Proved by connector-conjugation | Uses the audited strict-chart rectangle holonomy basis and an admissible tie-stopped connector |
 
 | HOM-10 | Translation-lift map extends continuously across the tie set for jointly continuous, tie-compatible velocity families | Proved conditionally | Does not establish continuity for arbitrary (C^0)-continuous homotopies, whose derivatives need not be controlled |
 
-| HOM-11 | Every positive-duration segment interval can be removed by fixed-complete-endpoint homotopy in PATH-01 | Proved by normal push-off and exact translation correction | Uses regularity of the tie hypersurface and the Gate B/C lemmas |
+| HOM-11 | Duplicate identifier for the same segment-interval-removal proposition as HOM-08 | WITHDRAWN as a separate claim; substantive result retained under HOM-08 | No mathematical result is deleted; use HOM-08 as the single canonical register entry. The detailed proof remains in Theorem IV Gate A |
 | HOM-12 | Both relative orientation parities are represented whenever PATH-01 is nonempty | Proved by inserting a zero-translation odd loop | Does not prove equal-parity injectivity or exactly two components |
 
 ## Proof standards
