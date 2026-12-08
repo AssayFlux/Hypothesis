@@ -203,7 +203,8 @@ The candidate two-component classification remains a conjecture. Do not report T
 |---|---|---|
 | 2026-12-08 | Canonical five-stage publication execution plan added; gate numbering and duplicate proof-register claim reconciled | Stage 1 consistency-control work and remote verification |
 | 2026-12-08 | Stage 2 completed: Theorem III proof consolidated into manuscript Appendix A; endpoint correction refined so correction loops shrink continuously to constants; README and proof records synchronized | See Stage 2 commits in repository history |
-| 2026-12-08 | Stage 3 targeted novelty assessment completed; primary-source claim matrix added; full Lawson–Kizil author proof inspected and compared at theorem level; novelty and priority explicitly remain unresolved | `research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md`; literature audit update |\n| 2026-12-08 | Stage 4 internal adversarial audit and source-level hardening completed; Lawson–Kizil admissible-family closure issue added as a critical research task; full stage remains partial pending external specialist review and final PDF inspection | `research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md` |
+| 2026-12-08 | Stage 3 targeted novelty assessment completed; primary-source claim matrix added; full Lawson–Kizil author proof inspected and compared at theorem level; novelty and priority explicitly remain unresolved | `research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md`; literature audit update |
+| 2026-12-08 | Stage 4 internal adversarial audit and source-level hardening completed; Lawson–Kizil admissible-family closure issue added as a critical research task; full stage remains partial pending external specialist review and final PDF inspection | `research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md` |
 
 ## Status vocabulary
 
