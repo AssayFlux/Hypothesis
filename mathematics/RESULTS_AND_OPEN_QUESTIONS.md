@@ -48,7 +48,7 @@ No global two-component classification, universal rolling-body theorem, force-dr
 
 ## Theorem-series designation
 
-The canonical research title is **SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV remains open. See mathematics/THEOREM_SERIES.md.
+The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV remains open. See mathematics/THEOREM_SERIES.md.
 
 ## Equation control
 
