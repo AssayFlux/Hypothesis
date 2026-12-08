@@ -1,5 +1,7 @@
 # Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
 
+**Research version:** `v0.1.0`
+
 **Author:** Md Safarujjaman  
 **Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Document role:** Core mathematical manuscript  
