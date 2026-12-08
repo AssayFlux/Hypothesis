@@ -6,9 +6,9 @@
 **Author:** Md Safarujjaman  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved
 
-Hypothesis is the sole canonical home for the mathematical definitions, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, and publication manuscripts of this programme.
+Hypothesis is an independent mathematical research repository. It contains the complete working definitions, mathematical models, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, diagrams and publication manuscripts for this programme.
 
-> **Single-source rule:** Mathematical work is maintained on `Alpha` only. Do not create another branch, pull request, or parallel mathematical repository for this programme.
+> **Single-source rule:** All canonical mathematical work is maintained on `Alpha` only. Do not create another branch, pull request, or parallel mathematical repository for this programme.
 
 ## Repository control documents
 
@@ -18,7 +18,6 @@ Hypothesis is the sole canonical home for the mathematical definitions, derivati
 4. [AssayFlux Licencing Terms](LICENSE)
 5. [Citation metadata](CITATION.cff)
 6. [Dedication](DEDICATION.md)
-7. [Migration provenance](MIGRATION_PROVENANCE.md)
 
 ## Mathematical reading order
 
@@ -28,15 +27,15 @@ Hypothesis is the sole canonical home for the mathematical definitions, derivati
 4. [Proven-results catalogue](mathematics/PROVEN_RESULTS_CATALOG.md)
 5. [Results and open questions](mathematics/RESULTS_AND_OPEN_QUESTIONS.md)
 6. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md)
-7. [Claim and proof register](research/CLAIM_AND_PROOF_REGISTER.md)
-8. [Source-branch provenance register](research/SOURCE_BRANCH_MATHEMATICS_REGISTER.md)
+7. [Mathematical document map](mathematics/RESEARCH_MAP.md)
+8. [Claim and proof register](research/CLAIM_AND_PROOF_REGISTER.md)
 9. [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md)
 10. [Theorem IV path-space definition and proof gates](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md)
 11. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
 12. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
 13. [Integrated mathematical manuscript](paper/SABNAM_holonomy_homotopy_article_draft.md)
 
-The research files preserve the derivations and audits that support the theorem statements. The status board, not a commit message or an informal conversation, is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+The research files contain the definitions and derivations needed to reconstruct the results. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
 
 ## Scope boundary
 
@@ -49,7 +48,7 @@ This is a pure-mathematics research repository. Do not silently mix in force-dri
 - No theorem status is upgraded without a complete proof audit and a corresponding status-board update.
 - No novelty or priority claim without cited prior-art comparison.
 - No existing formula is presented as new merely because it has been independently derived.
-- Never delete or overwrite historical derivations without preserving provenance and explaining the correction.
+- Never delete or overwrite a mathematical argument without preserving the correction history and explaining the change.
 - Every substantive change must be verified from the remote `Alpha` branch after commit.
 
 See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
