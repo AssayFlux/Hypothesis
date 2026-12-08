@@ -13,6 +13,8 @@ This board is the authoritative high-level status. A result's status is limited 
 |---|---|---|
 | Mathematical foundations and notation | **ESTABLISHED** | Core geometric, kinematic and path-space conventions are documented |
 | Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
+| Local point-contact connection | **DERIVED — LOCAL CHART** | Exact one-form, gauge potential, curvature and rectangle holonomy; global continuation open |
+| Algebraic state transport | **STANDARD REFERENCE MODEL** | Pauli/SU(2) conjugation and reversibility; no novelty claim |
 | Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
 | One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
 | Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
@@ -46,7 +48,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 ## Mandatory next research sequence
 
-1. Re-verify every derivation and convention against the definitions in this repository.
+1. Re-verify every derivation and convention against the definitions in this repository, including the local point-contact chart and algebraic state model.
 2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including the distinction between no-slip-only and no-slip-and-no-spin models.
 3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, exact translation correction, and the distinction from no-slip-and-no-spin rolling.
 4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
