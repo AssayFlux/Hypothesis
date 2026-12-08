@@ -20,7 +20,7 @@ C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
 
 **Derivation/status.** Chosen unit-radius coordinate definition of the oloid convex-hull model. For radius r, replace unit radii by r and offsets 1/2 by r/2. This is established oloid geometry, not a discovery.
 
-**In-repository reference:** [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md); [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
+**In-repository reference:** [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](FOUNDATIONS_AND_CONVENTIONS.md); [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
 
 ### E02. Support direction and projected radii
 
@@ -42,7 +42,7 @@ h^-_{\mathcal B}(q)=\min(m_1,m_2).
 **Derivation.** A linear functional on a unit circle has minimum equal to its centre contribution minus the norm of its projected coefficient vector. On C1 the centre contribution is -y/2 and the projected norm is A. On C2 these are y/2 and B. A linear functional has the same minimum on a convex hull as on its generating set, so take the smaller value.
 
 **Status.** Exact model-specific derivation; the oloid itself is established prior art.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §2.
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §2.
 
 ### E04. Active support points
 
@@ -55,7 +55,7 @@ b_2=(0,1/2-y/B,-z/B).
 **Proof.** The unique minimizer of a nonzero linear functional u·s on a unit circle is -u/||u||. Apply this to projected coefficient vectors (x,y) and (y,z), then add circle centres. If A=0, the first circle has minimum 0 while the second has strictly negative minimum; if B=0, the second is inactive. Thus zero-projection degeneracies do not create an active whole circle for nonzero q.
 
 **Status.** Proved for the declared model.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §§2–3.
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §§2–3.
 
 ### E05. Support discriminator and contact strata
 
@@ -76,7 +76,7 @@ Strict Δ<0 selects b1; strict Δ>0 selects b2; Δ=0 selects [b1,b2].
 **Proof.** If A,B>0, each generating circle has one unique minimizer. Strict comparison selects one point; equality selects the segment between them. If A=0, then x=y=0 and z≠0, so m1=0 and m2=-|z|<0; C1 is inactive. If B=0, then y=z=0 and x≠0, so m2=0 and m1=-|x|<0; C2 is inactive. These exhaust the degeneracies.
 
 **Status.** Proved model-specific proposition, not a new general convex-geometry theorem.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Theorem 1.
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Theorem 1.
 
 ### E07. Tie-set algebraic identities
 
@@ -119,7 +119,7 @@ Use x²+y²=A², y²+z²=B² and B-A=y.
 **Length proof.** Expand ||b2-b1||², substitute x²=A²-y², z²=B²-y², B-A=y and AB=1/2; simplification gives 3. At radius r, length is r√3.
 
 **Status.** Proved; constant segment length is also reported in oloid literature and is not a novelty claim.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Corollary 1.
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Corollary 1.
 
 ### E09. Support gap and contact equation
 
@@ -148,7 +148,7 @@ Contact is g=0; nonpenetration is g≥0 under the declared sign convention.
 **Proof.** Differentiate the homogeneous pose matrix and multiply by T⁻¹. This is the spatial, not body, twist convention. A body-twist substitution requires the SE(3) adjoint map.
 
 **Status.** Standard rigid-body kinematics.  
-**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](mathematics/ALGEBRAIC_STATE_TRANSPORT.md); [research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md](research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md).
+**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](ALGEBRAIC_STATE_TRANSPORT.md); [research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md](../research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md).
 
 ### E11. Material-point velocity and point no-slip
 
@@ -165,7 +165,7 @@ v_s=-\omega_s\times x_0,\qquad
 **Proof.** Differentiate x=Rb+p, substitute E10, and impose zero contact-point velocity. Substitute x0=Rb0+p to cancel the p terms.
 
 **Status.** Standard kinematic derivation.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md); [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](mathematics/LOCAL_POINT_CONTACT_CONNECTION.md).
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md); [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](LOCAL_POINT_CONTACT_CONNECTION.md).
 
 ### E12. Segment no-slip compatibility
 
@@ -182,7 +182,7 @@ v_s+\omega_s\times x(\lambda)
 Thus endpoint compatibility is necessary and sufficient on the entire segment.
 
 **Status.** Proved elementary kinematic proposition.  
-**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Theorem 2.
+**In-repository references:** [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), Theorem 2.
 
 ### E13. Segment twist reduction
 
@@ -195,7 +195,7 @@ For a support-plane segment, let d-hat=dw/||dw||:
 **Proof.** E12 forces angular velocity parallel to the segment, which lies in n-perp. The cross product of two vectors in n-perp is parallel to n.
 
 **Status.** Proved for the ideal segment-contact model.  
-**In-repository references:** [mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md](mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md), Proposition 1.
+**In-repository references:** [mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md](SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md), Proposition 1.
 
 ### E14. Translation equation in the spatial convention
 
@@ -206,7 +206,7 @@ For a support-plane segment, let d-hat=dw/||dw||:
 **Proof.** Combine p-dot=ωs×p+vs with vs=-ωs×(Rb0+p); cancellation gives the result.
 
 **Status.** Exact convention-sensitive identity.  
-**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](mathematics/LOCAL_POINT_CONTACT_CONNECTION.md); F0 audit.
+**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](LOCAL_POINT_CONTACT_CONNECTION.md); F0 audit.
 
 ## C. Segment-stratum flow
 
@@ -228,7 +228,7 @@ Differentiate q=Rᵀn using R-dot=ω-hat R to get q-dot=-w×q. The chain rule an
 **Correction note (2026-12-08).** The earlier ledger revision transposed the y- and z-components. The displayed gradient above is the corrected (x,y,z)-ordered expression; the independent cycle-holonomy audit records the reconciliation.
 
 **Status.** Exact tie-stratum identity.  
-**In-repository reference:** [research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
+**In-repository reference:** [research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](../research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
 
 ### E16. First-order switch condition and grazing
 
@@ -240,7 +240,7 @@ For segment-compatible w=κd,
 **Proof.** The scalar triple product has two copies of d. A globally C¹ switch must have a common limiting angular velocity, so a transversal point-side approach with Δ-dot≠0 cannot match segment mode as a C¹ path. At a grazing switch w(0)=κd; the component of w-dot along q×d controls the second-order departure. Since ||q×d||²=3, either local quadratic sign can be selected.
 
 **Status.** First-order necessity and local second-order grazing result; not a global reachability theorem. Piecewise-C¹ transversal corners are a different convention.  
-**In-repository references:** [research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
+**In-repository references:** [research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](../research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
 
 ### E17. Segment-mode support-direction flow
 
@@ -252,7 +252,7 @@ For unit radius and normalized segment time τ,
 **Proof.** Segment compatibility gives body angular velocity w=κd. Substitute into q-dot=-w×q and reparameterize. The formula is restricted to the tie stratum.
 
 **Status.** Exact derived vector field.  
-**In-repository references:** [research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md](research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md); independent segment derivation.
+**In-repository references:** [research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md](../research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md); independent segment derivation.
 
 ### E18. Segment scalar first integral
 
@@ -288,7 +288,7 @@ P=8\int_0^{\pi/2}\frac{d\theta}{\sqrt{8+\sin^2\theta}}
 \]
 
 **Status.** Exact period derivation. Do not confuse elliptic parameter m with modulus k.  
-**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
 
 ### E20. Segment-direction angular rate
 
@@ -306,7 +306,7 @@ in normalized orbit time.
 Differentiate explicit d(q) along E17 and apply tie identities to obtain q·(d×d-dot)=12y.
 
 **Status.** Exact identity; four-arc sign verification is retained in the source audit.  
-**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
 
 ## D. Exact segment holonomy
 
@@ -323,7 +323,7 @@ Let h(q)=q·b1=q·b2 on the tie set. Then
 On the tie set, h=m1=m2=-(1/2)√(2+y²).
 
 **Status.** Exact reduction to a line integral.  
-**In-repository references:** [research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md](research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md).
+**In-repository references:** [research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md](../research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md).
 
 ### E22. Exact one-cycle segment translation
 
@@ -348,7 +348,7 @@ Integrating α-dot=4y against the first integral gives the two half-arc angle re
 Four symmetry-related lobes contribute equally. The resulting magnitude is 8π√3/9; the reference frame simplifies the direction to the vector above.
 
 **Status.** Exact holonomy for this particular segment orbit and frame. It is part of the complete SE(3) endpoint, not an independent hidden path coordinate or a classification theorem.  
-**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
 
 ### E23. Radius, phase, yaw and reversal
 
@@ -361,7 +361,7 @@ A world-yaw change rotates the vector by that yaw; a phase shift along the same 
 **Proof.** Body lengths and d scale by r. Normalized support-direction dynamics are unchanged after τ=r∫κdt, while translation differential scales by r in normalized time. Phase invariance follows from periodicity of the full-period integral. Yaw covariance follows by left multiplication. Reversal changes line-integral orientation. Repeated cycles add because SO(3) orientation closes after each cycle.
 
 **Status.** Exact within the one-cycle segment-orbit model.  
-**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+**In-repository references:** [research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md](../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
 
 ## E. Point-mode translation one-form and curvature
 
@@ -377,7 +377,7 @@ Then dp-parallel=𝒜_R(dR).
 **Proof.** This is the point no-slip equation E14, projected onto the support plane. It is a translational kinematic one-form, not an SU(2) connection.
 
 **Status.** Exact on a strict point-contact chart.  
-**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](mathematics/LOCAL_POINT_CONTACT_CONNECTION.md).
+**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](LOCAL_POINT_CONTACT_CONNECTION.md).
 
 ### E25. Local curvature and rectangle holonomy
 
@@ -394,7 +394,7 @@ Thus F_ac(0,0,0)=(-1,0)ᵀ≠0. For a small positively oriented (a,c)-rectangle 
 **Proof.** The translation group is abelian, so F=d𝒜. Substitute the active support point into E24, compute the chart coefficients, and differentiate. Integrate curvature over the rectangle. The source audit supplies strict-chart dominance bounds; the rectangle must remain inside that chart.
 
 **Status.** Exact local geometric-phase result. It is not a global classification or cryptographic hardness result.  
-**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](mathematics/LOCAL_POINT_CONTACT_CONNECTION.md), §4.1.
+**In-repository references:** [mathematics/LOCAL_POINT_CONTACT_CONNECTION.md](LOCAL_POINT_CONTACT_CONNECTION.md), §4.1.
 
 ## F. Standard internal matrix baseline
 
@@ -411,7 +411,7 @@ X=aI_2+w\cdot\sigma.
 \]
 
 **Status.** Definitions and model choices using standard manifolds and matrix algebra; not a new algebra.  
-**In-repository references:** [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md) and [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md).
+**In-repository references:** [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](FOUNDATIONS_AND_CONVENTIONS.md) and [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](FOUNDATIONS_AND_CONVENTIONS.md).
 
 ### E27. SU(2) lift and commutator transport
 
@@ -424,7 +424,7 @@ Equivalently, a-dot=0 and w-dot=ωs×w.
 **Proof.** Differentiate X=UYU† with Y constant. The Pauli identity [σ(u),σ(w)]=2iσ(u×w) gives the vector equation.
 
 **Status.** Standard SU(2)-SO(3) adjoint transport. It factors through endpoint orientation and does not store detailed contact history.  
-**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](mathematics/ALGEBRAIC_STATE_TRANSPORT.md).
+**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](ALGEBRAIC_STATE_TRANSPORT.md).
 
 ### E28. Unitary invariants and reversibility
 
@@ -436,7 +436,7 @@ Trace, determinant, characteristic polynomial, eigenvalues, singular values and 
 **Proof.** Unitary similarity preserves spectrum and singular values; cyclicity of trace gives trace-power invariants; Q†Q=I gives the inverse.
 
 **Status.** Standard theorem; not a new SABNAM invariant or cryptographic property.  
-**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](mathematics/ALGEBRAIC_STATE_TRANSPORT.md).
+**In-repository references:** [mathematics/ALGEBRAIC_STATE_TRANSPORT.md](ALGEBRAIC_STATE_TRANSPORT.md).
 
 ### E29. Contact-axis winding
 
@@ -448,7 +448,7 @@ W=\frac1{2\pi}\int_0^T n\cdot(\hat d\times\dot{\hat d})dt\in\mathbb Z.
 **Proof.** Lift the circle-valued angle continuously to φ:[0,T]→R. Closure gives φ(T)-φ(0)=2πk; the integral equals k. Degree is invariant under homotopies through closed nonzero planar loops.
 
 **Status.** Standard degree invariant, only defined while the axis remains a closed nondegenerate loop in the fixed plane. Not defined across arbitrary mode transitions.  
-**In-repository references:** [mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md](mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md).
+**In-repository references:** [mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md](SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md).
 
 ## G. Restricted hybrid homotopy theorem
 
@@ -476,7 +476,7 @@ For k=1,3 these are strict point-mode loops with identical complete pose endpoin
 
 **Status.** The specific winding-1/winding-3 pairwise homotopy is recorded as proved in the globally \(C^1\), finite-schedule path space defined for Theorem IV, under the relative-transversality/Morse hypotheses and the corrected reparameterization audit. It does not classify all admissible paths and has no positive-duration segment-flow interval. It does not establish universal two-component classification.
 
-**In-repository references:** [research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md); independent proof audits; [research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md](research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
+**In-repository references:** [research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md); independent proof audits; [research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md](../research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
 
 ## H. Separate models deliberately excluded from the theorem
 
