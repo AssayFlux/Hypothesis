@@ -8,7 +8,7 @@
 
 ## Recommended citation
 
-Safarujjaman, M. (2026). *SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology* (v0.1.0). AssayFlux/Hypothesis. https://github.com/AssayFlux/Hypothesis/tree/Alpha
+Md Safarujjaman (2026). *SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology* (v0.1.0). AssayFlux/Hypothesis. https://github.com/AssayFlux/Hypothesis/tree/Alpha
 
 No DOI is assigned to this repository record in this release. Do not invent or infer a DOI. If a separately archived manuscript is cited, use that archive's own DOI and version.
 
