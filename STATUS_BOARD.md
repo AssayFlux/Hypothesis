@@ -26,8 +26,8 @@ This board is the authoritative high-level status. A result's status is limited 
 |---|---|---|---|
 | I | Point-or-segment support-face classification | **PROVED** | Declared oloid convex-hull model; ruling length itself is known prior art |
 | II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Local rolling kinematics and angle law match classical literature; exact full-cycle extraction remains to be compared more broadly |
-| III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops under the stated globally (C^1), finite-schedule path-space conventions; independent specialist review remains desirable |
-| IV | Full fixed-endpoint hybrid path classification | **OPEN** | Parity invariance is necessary, but equal-parity completeness remains unproved |
+| III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; independent specialist review remains desirable |
+| IV | Full fixed-endpoint hybrid path classification | **OPEN** | No-slip-only point modes plus segment-mode constraints; parity invariance is necessary, but equal-parity completeness remains unproved |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
 ## Theorem IV proof gates
@@ -48,7 +48,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 1. Re-verify all imported derivations and conventions inside Hypothesis/Alpha; migration is complete, but mathematical re-audit remains necessary.
 2. Continue the broader literature comparison for the exact Theorem II closed-orbit (SE(3)) displacement and orientation lift, including Moghadasi's no-spin controllability theorem and the no-slip-only versus no-slip-and-no-spin model distinction.
-3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, and exact translation correction.
+3. Independently review the complete Theorem III proof, especially relative transversality, tie-stopping regularity, exact translation correction, and the distinction from no-slip-and-no-spin rolling.
 4. Attack Theorem IV Gate D with explicit constructions and counterexample searches.
 5. Prove or refute equal-parity injectivity (Gate F); do not assume parity completeness.
 6. Resolve the topology comparison (Gate G).
