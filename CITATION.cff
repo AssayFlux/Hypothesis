@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Cite the exact research-record version you consulted. cff-version identifies the Citation File Format schema; version identifies this research record."
-title: "SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology"
+title: "SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology"
 type: software
 authors:
   - family-names: Safarujjaman
