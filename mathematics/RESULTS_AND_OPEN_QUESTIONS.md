@@ -1,5 +1,7 @@
 # SABNAM — mathematical results and open questions
 
+**Research version:** `v0.1.0`
+
 This file separates established dependencies, internally derived model-specific results, the restricted homotopy theorem, and unresolved research targets.
 
 ## Established model-specific results
