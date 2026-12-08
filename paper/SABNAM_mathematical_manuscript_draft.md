@@ -1,8 +1,8 @@
-# SABNAM — pure mathematical manuscript
+# Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
 
 **Author:** Md Safarujjaman  
-**Project:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
-**Destination:** `Theorem`  
+**Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
+**Document role:** Core mathematical manuscript  
 **Document status:** mathematical manuscript framework; the restricted theorem below has an independently audited proof, while the full hybrid classification remains open.
 
 ## Series title
