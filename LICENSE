@@ -1,37 +1,147 @@
 ASSAYFLUX LICENCING TERMS
-Custom Proprietary Research and Documentation Terms
-Version 1.0 — 8 December 2026
+Proprietary Mathematical Research, Scholarly Writing and Documentation
+Version 2.0 — 8 December 2026
 
 Copyright © 2026 Md Safarujjaman. All rights reserved.
-Rights holder and research identity: AssayFlux.
+Copyright holder: Md Safarujjaman, as identified in the repository's copyright notices.
+Research identity / imprint: AssayFlux.
 Repository: AssayFlux/Hypothesis.
 Canonical branch: Alpha.
+Governing law: Laws in force in the Republic of India.
 
-1. OWNERSHIP AND RESERVATION
-All rights, title, and interest in the original mathematical writing, original derivations, theorem formulations, diagrams, figures, manuscripts, documentation, and other original materials in this repository are reserved by the copyright holder, subject to applicable law and the rights of third parties in their own materials. No transfer of ownership is made by publication or repository access.
+IMPORTANT NOTICE
+These terms are not an open-source licence, a Creative Commons licence, or a public-domain dedication. No general reuse licence is granted. The terms apply only to rights that the copyright holder owns or is legally authorised to license. They do not claim ownership over abstract mathematical ideas, facts, methods, principles, or results that copyright law does not protect.
 
-2. NO GENERAL LICENCE
-Except for the limited technical permissions necessarily granted by GitHub's platform terms to operate the service, no licence or permission is granted to any person to reproduce, copy, adapt, modify, translate, distribute, republish, publicly display, publicly perform, sublicense, sell, commercialize, train a model on, or create derivative works from repository materials. Any additional use requires prior, express, written permission from the rights holder.
+1. DEFINITIONS AND SCOPE
 
-3. LIMITED ACCESS
-Viewing the repository through GitHub is not a general copyright licence. Users must comply with GitHub's applicable Terms of Service, including any platform permissions that apply to viewing, forking, caching, or displaying public repositories. This document does not purport to override those platform terms.
+1.1 "Materials" means the original copyrightable expression made available in this repository by or on behalf of the copyright holder, including original prose, explanatory text, diagrams, figures, illustrations, tables, compilations, original presentations, and manuscript expression, together with any other material in which the copyright holder owns enforceable rights.
 
-4. THIRD-PARTY MATERIAL
-References, quotations, external figures, datasets, and other third-party materials remain subject to their respective owners' rights and licences. Nothing in these terms grants rights over third-party material. Proper scholarly citation does not by itself grant permission to reproduce protected material.
+1.2 "You" means any individual or legal person accessing, receiving, or using the Materials.
 
-5. MATHEMATICAL FACTS
-Copyright does not ordinarily confer ownership over abstract mathematical facts, ideas, methods, equations, or theorem statements as such. These terms reserve rights only to the extent applicable law protects the particular original expression, documentation, figures, and other copyrightable material. No claim is made here to monopolize mathematics, facts, or independently developed results.
+1.3 These terms do not cover third-party materials, public-domain materials, or material expressly identified as being under a different licence. Such material remains governed by its own applicable terms.
 
-6. NO WARRANTY
-Materials are provided for research and scholarly discussion "as is", without warranty of accuracy, completeness, fitness for a particular purpose, or non-infringement, to the maximum extent permitted by law. The repository is research in progress; a status label is not a guarantee of correctness.
+1.4 The repository is a mathematical research record. It is not software, and these terms do not grant a software licence.
 
-7. PERMISSIONS
-Permission requests must identify the material, intended use, territory, duration, distribution method, and whether the use is commercial. Permission is effective only when expressly granted in writing by the rights holder.
+2. OWNERSHIP AND RESERVATION OF RIGHTS
 
-8. GOVERNING LAW
-These terms are intended to operate subject to applicable mandatory laws and the laws governing the rights holder. Nothing here excludes rights or exceptions that cannot lawfully be excluded.
+2.1 All rights, title, and interest in the Materials owned by the copyright holder are reserved. No ownership, assignment, transfer, or other proprietary interest is conveyed by publication, access, download, citation, or possession of a copy.
 
-9. NO OPEN-SOURCE OR PUBLIC-DOMAIN DEDICATION
-These terms are proprietary and all-rights-reserved. They are not an OSI-approved open-source licence, a Creative Commons licence, or a public-domain dedication.
+2.2 Copyright and related rights are asserted only to the extent they subsist under applicable law. The copyright holder does not claim exclusive ownership of mathematical facts, abstract ideas, equations as abstract subject matter, methods, systems, principles, independently discoverable results, or other subject matter not protected by copyright.
+
+2.3 Nothing in these terms transfers or licenses any patent, trademark, design, database, privacy, publicity, or other right. Any such right, if it exists, must be assessed independently under applicable law.
+
+2.4 The name "AssayFlux", its logos, and other brand identifiers are not licensed for endorsement, affiliation, or branding use by these terms. No person may falsely imply sponsorship, approval, authorship, or institutional affiliation.
+
+3. NO GENERAL LICENCE; EXPRESS PERMISSION REQUIRED
+
+3.1 Except for the limited permissions expressly stated in Section 4 and permissions that cannot lawfully be restricted, no licence is granted to reproduce, adapt, translate, modify, publish, distribute, communicate to the public, commercially exploit, sublicense, or create derivative expression from the Materials.
+
+3.2 Any use requiring the copyright holder's permission must receive prior, express, written authorisation. Silence, failure to respond, public availability, citation, or access to the repository does not constitute consent.
+
+3.3 No implied licence, waiver, estoppel, abandonment, or consent is created merely because the Materials are publicly accessible, indexed by a search engine, cached, quoted in a third-party discussion, or hosted by GitHub.
+
+3.4 Permission is limited to the specific material, purpose, territory, duration, format, audience, and commercial or non-commercial conditions stated in the written authorisation. Permission for one use does not authorise another use.
+
+4. LIMITED PERMITTED ACTIVITIES
+
+4.1 You may access and read the public repository through GitHub and may cite the research in accordance with ordinary scholarly practice, provided that the citation is accurate and does not imply endorsement.
+
+4.2 You may identify the title, author, repository URL, bibliographic details, and individual mathematical facts or results to the extent those acts do not reproduce protected expression or otherwise infringe a right recognised by law.
+
+4.3 Short quotations, criticism, review, research, private or personal use, educational use, and other acts may be undertaken only to the extent that they are permitted by applicable law, including applicable exceptions and limitations under the Copyright Act, 1957. This section does not enlarge or contract any statutory exception.
+
+4.4 Any permission necessarily granted by GitHub's Terms of Service to host, display, transmit, cache, index, or otherwise operate the repository remains governed by GitHub's terms. These terms do not purport to revoke or override platform permissions to which the copyright holder has agreed.
+
+5. RESTRICTED USES
+
+To the extent the relevant act concerns protected Materials, is not permitted by applicable law, and is not separately authorised in writing, You must not:
+
+(a) reproduce or republish substantial portions of the Materials;
+(b) distribute, sell, rent, sublicense, or commercially exploit copies;
+(c) adapt, translate, rearrange, or prepare derivative versions of protected expression;
+(d) remove, obscure, or falsify copyright, authorship, attribution, or rights notices;
+(e) present the Materials or protected expression as Your own work;
+(f) use the Materials in a manner that falsely suggests endorsement, authorship, affiliation, or approval by the copyright holder or AssayFlux;
+(g) upload, mirror, or redistribute the Materials as a substitute repository or publication;
+(h) use protected expression in a compilation, publication, course pack, database, or other collection where permission is required;
+(i) reproduce protected text, diagrams, figures, or manuscript expression for commercial model training, dataset distribution, or another commercial reuse where such reproduction or use requires permission.
+
+Nothing in this section prohibits independent mathematical research, independent derivation, lawful discussion, citation, or an act that is outside copyright protection or permitted by a mandatory statutory exception.
+
+6. ATTRIBUTION AND ACADEMIC INTEGRITY
+
+6.1 Where attribution is required by law or by a written permission, identify the author and cite the relevant source accurately.
+
+6.2 Citation does not itself grant permission to reproduce protected expression.
+
+6.3 Do not knowingly misrepresent the authorship, proof status, novelty, or conclusions of the Materials. This clause does not prevent good-faith criticism, peer review, independent verification, or scholarly disagreement.
+
+7. THIRD-PARTY RIGHTS AND STATUTORY EXCEPTIONS
+
+7.1 References, quotations, external figures, datasets, and other third-party materials remain subject to their respective owners' rights and licences. The copyright holder makes no grant of rights in those materials.
+
+7.2 Nothing in these terms excludes, restricts, or overrides fair dealing, statutory exceptions, limitations, author rights, user rights, or any other protection that cannot lawfully be waived or contracted away.
+
+7.3 If a provision conflicts with a mandatory rule of applicable law, the mandatory rule prevails to the extent of the conflict. The remaining provisions continue to operate to the extent legally possible.
+
+8. TERMINATION AND CONSEQUENCES OF UNAUTHORISED USE
+
+8.1 Any express permission granted under these terms ends automatically if You materially breach its conditions, subject to any mandatory legal requirements and any written cure period expressly granted by the copyright holder.
+
+8.2 Upon termination, You must stop the use covered by the terminated permission and, where legally permissible and reasonably practicable, cease further distribution of copies made under that permission.
+
+8.3 Termination does not extinguish accrued rights, claims, or remedies relating to an earlier breach. It does not affect rights or exceptions that arise independently under applicable law.
+
+8.4 Unauthorised use may give rise to remedies available under applicable law, which may include injunctive relief, damages, accounts of profits, delivery or other relief where legally available. No fixed penalty, automatic damages amount, or criminal consequence is created by this document. Civil and criminal consequences, if any, are determined by the applicable statute and competent authority or court.
+
+9. DISCLAIMER AND LIMITATION
+
+9.1 The Materials are provided "AS IS" for scholarly and research purposes. To the maximum extent permitted by applicable law, the copyright holder disclaims warranties concerning accuracy, completeness, non-infringement, merchantability, fitness for a particular purpose, and suitability for any specific decision.
+
+9.2 The Materials may contain errors, incomplete proofs, conjectures, open problems, or results subject to revision. No theorem status, research version, citation, or publication record is a guarantee of correctness or novelty.
+
+9.3 Nothing in these terms excludes or limits liability where such exclusion or limitation is prohibited by applicable law, or for liability that cannot lawfully be excluded.
+
+10. GOVERNING LAW AND JURISDICTION
+
+10.1 These terms, and any non-contractual obligations arising directly from them, are governed by the laws in force in the Republic of India, without displacing mandatory rules that apply under Indian law.
+
+10.2 Subject to mandatory statutory jurisdiction, disputes arising from these terms or the Materials shall be brought before the competent courts in India that have territorial and subject-matter jurisdiction under applicable Indian law, including the Code of Civil Procedure, 1908 and, where applicable, the Copyright Act, 1957.
+
+10.3 Nothing in this section confers jurisdiction on a court that would not otherwise have jurisdiction under applicable law, excludes a statutory forum, or limits any non-waivable remedy or jurisdiction.
+
+10.4 The parties may attempt good-faith written resolution before commencing ordinary civil proceedings, but this does not prevent either party from seeking urgent interim or injunctive relief from a competent court or exercising a statutory right within the applicable limitation period.
+
+11. CONSTITUTIONAL AND MANDATORY LEGAL SAVINGS
+
+11.1 These are private terms and are subordinate to the Constitution of India and all applicable mandatory laws. They do not purport to amend, displace, restrict, or contract out of the Constitution.
+
+11.2 Nothing in these terms is intended to impose a private contractual restriction on a constitutional right where such a restriction is not legally permissible, or to waive a protection that cannot lawfully be waived.
+
+11.3 The parties' rights and obligations are interpreted consistently with applicable constitutional principles and legislation, to the extent those principles and laws apply to the relevant private relationship.
+
+12. PERMISSION REQUESTS AND WRITTEN AUTHORISATION
+
+12.1 A permission request should identify: (a) the exact Materials; (b) the proposed use; (c) whether the use is commercial; (d) the territory and duration; (e) the audience and distribution method; and (f) any proposed modifications.
+
+12.2 A permission is valid only if expressly granted in writing by the copyright holder or a person demonstrably authorised to act for the copyright holder. A public issue, discussion, acknowledgement, or automated response is not permission unless it expressly says so.
+
+13. GENERAL PROVISIONS
+
+13.1 Severability: If any provision is held invalid or unenforceable, it shall be limited or severed only to the minimum extent necessary, and the remaining provisions shall continue to apply.
+
+13.2 No waiver: Failure or delay in enforcing a right is not a waiver of that right. A waiver must be express and in writing and applies only to the specific instance stated.
+
+13.3 No assignment by user: You may not transfer a permission granted under these terms without the copyright holder's prior written consent, except where applicable law provides otherwise.
+
+13.4 Amendments: The copyright holder may publish a revised version of these terms for future access and permissions. A revision does not retroactively alter a separate written permission or accrued rights unless the parties lawfully agree otherwise.
+
+13.5 Entire terms: This document states the terms governing the Materials to the extent the copyright holder has authority to impose them. It does not supersede GitHub's platform terms, third-party licences, or mandatory law.
+
+13.6 Language: These terms are written in English. If a translation is provided for convenience, the English text controls to the extent permitted by applicable law.
+
+14. NO OPEN-SOURCE OR PUBLIC-DOMAIN DEDICATION
+
+These terms are proprietary and all-rights-reserved. They are not an OSI-approved open-source licence, a Creative Commons licence, or a public-domain dedication. No general permission to reuse protected expression is granted.
 
 END OF ASSAYFLUX LICENCING TERMS
