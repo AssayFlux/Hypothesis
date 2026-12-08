@@ -7,7 +7,8 @@
 **Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Author:** Md Safarujjaman  
 **Research version:** `v0.1.0`  
-**Rights:** AssayFlux Licencing Terms — All Rights Reserved
+**Rights:** AssayFlux Licencing Terms — All Rights Reserved  
+**Governing law:** Republic of India, subject to mandatory law and statutory jurisdiction
 
 Hypothesis is the self-contained mathematical research repository for SABNAM. It contains its own definitions, mathematical models, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, diagrams and publication manuscripts.
 
@@ -65,6 +66,6 @@ See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
 
 ## Licence and rights
 
-The repository is governed by the custom **AssayFlux Licencing Terms**. All rights are reserved. No general permission to reproduce, modify, redistribute, publish, commercialize, or create derivative works is granted. Access to a public GitHub repository is not a grant of copyright permission; GitHub's platform terms may separately permit viewing and forking on the platform. See [LICENSE](LICENSE) and GitHub's [licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+The repository is governed by the custom **AssayFlux Licencing Terms**, Version 2.0, under the laws in force in the Republic of India. All rights are reserved. No general permission to reproduce, modify, redistribute, publish, commercialize, or create derivative expression is granted, subject always to mandatory Indian law, statutory exceptions, third-party rights, and GitHub's platform terms. Access to a public GitHub repository is not a grant of copyright permission; GitHub's platform terms may separately permit viewing and forking on the platform. See [LICENSE](LICENSE) and GitHub's [licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
 © 2026 Md Safarujjaman. All rights reserved.
