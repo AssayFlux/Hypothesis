@@ -1,6 +1,5 @@
 # F2 pose kinematics and frame-covariance audit
 
-**Controlled branch:** Publication/Novel-Theorem/v0.1.2  
 **Audit date:** 2026-12-08  
 **Status:** instantaneous pose/no-slip and rigid-frame covariance identities re-derived; a seeded 30-frame direct covariance regression now passes; exhaustive occurrence mapping and general plane-offset covariance coverage remain open
 
