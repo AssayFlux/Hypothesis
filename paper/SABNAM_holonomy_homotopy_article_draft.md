@@ -280,7 +280,7 @@ The translation is the integral of the point no-slip law, whose velocity is \(\d
 
 The specified loops \(k=1\) and \(k=3\) are homotopic through admissible no-slip contact paths with the complete \(SE(3)\) endpoints fixed, in the globally \(C^1\), finite-schedule path space defined in the Theorem IV path-space document.
 
-**Proof outline with the controlling corrections.**
+**Proof.** The construction is summarized below; the complete estimates, regularity arguments and exact endpoint correction are proved in Appendix A.
 
 1. **Based orientation homotopy.** Put
    \[
@@ -323,7 +323,226 @@ The specified loops \(k=1\) and \(k=3\) are homotopic through admissible no-slip
 
 6. **Boundary loops.** At \(s=0,1\), zero-width rectangles are retraced chart paths; contract them by shrinking their heights. The endpoint-flat connector retrace is contracted within the strict chart. Thus the original boundary loops, not merely their endpoints, are fixed.
 
-The detailed \(L^1\)-continuity at folds, point-mode lift, exact rectangle one-form, subdivision, and boundary contractions are given in the independent proof audits. The theorem is pairwise; it does not classify all hybrid paths. \(\square\)
+Theorem 8 is pairwise; it does not classify all hybrid paths. The full construction and its endpoint/regularity checks are supplied in Appendix A. \(\square\)
+
+
+
+## Appendix A — Complete proof of Theorem 8
+
+This appendix supplies the constructions and continuity details needed to verify Theorem 8 without relying on an internal audit note. All paths below are parameterized on \([0,1]\). The homotopy parameter is \(s\in[0,1]\). The pose endpoints are fixed in the full group \(SE(3)\), not merely in orientation.
+
+### A.1. The based orientation homotopy
+
+For
+\[
+Q(t)=(\cos 2\pi t,0,0,\sin 2\pi t),\quad
+e_0=(1,0,0,0),\quad m=(0,1,0,0),
+\]
+put \(x_s=(1-s)Q+se_0\) and
+\[
+Q_s(t)=\frac{2x_s(t)+(\|x_s(t)\|^2-1)m}{\|x_s(t)\|^2+1}.
+\]
+Since \(x_s\perp m\),
+\[
+\|2x_s+(\|x_s\|^2-1)m\|^2
+=4\|x_s\|^2+(\|x_s\|^2-1)^2
+=(\|x_s\|^2+1)^2,
+\]
+so \(Q_s(t)\in S^3\). Moreover \(Q_0=Q\), \(Q_1=e_0\), and \(Q_s(0)=Q_s(1)=e_0\). With the standard unit-quaternion covering \(\rho:S^3\to SO(3)\),
+\[
+H(s,t)=Z_n(2\pi t)\rho(Q_s(t))S
+\]
+satisfies
+\[
+H(0,t)=Z_n(6\pi t)S=R_3(t),\qquad
+H(1,t)=Z_n(2\pi t)S=R_1(t),
+\]
+and \(H(s,0)=H(s,1)=S\). The four boundary edges are strict point-mode paths: \(H(0,t)\) and \(H(1,t)\) have \(q=e_1\), while the two endpoint edges have the constant pose orientation \(S\), also with \(q=e_1\). Their support discriminator is \(\Delta=-1\). Thus there is a closed collar of the square boundary on which the orientation homotopy is strict point mode.
+
+### A.2. Relative genericity and the tie set
+
+On the tie set \(\Sigma\subset S^2\), the identities in Lemma 2 give
+\[
+\nabla_{S^2}\Delta=-d,\qquad \|d\|=\sqrt3.
+\]
+Hence \(\Sigma\) is a regular embedded curve. The map \(R\mapsto R^Tn\) is a submersion, so
+\[
+\mathscr S=\{R\in SO(3):\Delta(R^Tn)=0\}
+\]
+is a smooth embedded hypersurface of \(SO(3)\).
+
+Apply relative transversality to perturb \(H\) in the interior of the square, leaving a smaller closed boundary collar fixed. The perturbed map, still denoted \(H\), is transverse to \(\mathscr S\). Therefore
+\[
+\Gamma=\{(s,u):f(s,u)=0\},\qquad
+f(s,u)=\Delta(H(s,u)^Tn),
+\]
+is a compact smooth one-dimensional submanifold in the interior. A further arbitrarily small relative perturbation makes the projection \((s,u)\mapsto s\) Morse on \(\Gamma\). For each fixed \(s\), the zeros of \(u\mapsto f(s,u)\) are finite: the level is a compact zero-dimensional submanifold. At regular projection values they are simple; at a Morse critical value the local zero is a nondegenerate double zero. In particular, no slice contains a positive-duration interval in the tie set. Since the boundary collar is strict, the projection of \(\Gamma\) is contained in a compact subinterval of \((0,1)\).
+
+### A.3. Tie-stopping with a jointly continuous family
+
+For each \(s\), define the integrable density
+\[
+\varpi_s(u)=|f(s,u)|^{-1/4},\qquad
+C(s)=\int_0^1\varpi_s(u)\,du,
+\]
+and its normalized cumulative map
+\[
+T_s(u)=C(s)^{-1}\int_0^u\varpi_s(v)\,dv,\qquad
+\eta_s=T_s^{-1}.
+\]
+At a simple zero, the density has local order \(|u-u_0|^{-1/4}\); at a fold its worst local order is \(|u-u_0|^{-1/2}\). Both are integrable.
+
+The family \(\varpi_s\) is continuous in \(L^1([0,1])\). Away from the zero set this follows from uniform continuity and a positive lower bound for \(|f|\). Near a simple zero, the implicit-function theorem reduces the singularity to a continuous translation of \(|u|^{-1/4}\), which is \(L^1_{\rm loc}\)-continuous. Near a fold, the parameterized Morse lemma gives local coordinates in which
+\[
+f(s,u)=a(s,u)(u^2-\lambda(s)),
+\]
+where \(a\) is bounded away from zero. For a sufficiently small fixed neighborhood \(|u|\le\delta\), scaling \(u=\delta v\) and using the local integrability of \(|v^2-\mu|^{-1/4}\), uniformly for \(\mu\) in a compact interval, gives
+\[
+\int_{|u|\le\delta}|u^2-\lambda|^{-1/4}\,du
+\le C_0\sqrt{\delta}.
+\]
+This uniform small-neighborhood bound, together with ordinary dominated convergence on its complement, proves \(L^1\)-continuity through the fold. Consequently \(C(s)\) is continuous and positive, \(T_s\) varies uniformly continuously in \(s\), and the strictly increasing inverses \(\eta_s\) vary continuously on the compact square.
+
+At every point where \(f(s,\eta_s(t))\ne0\), inverse differentiation gives
+\[
+\eta_s'(t)=C(s)|f(s,\eta_s(t))|^{1/4}.
+\]
+The right side extends continuously by zero at every tie preimage. Thus each \(\eta_s\) is \(C^1\), strictly increasing, endpoint-fixing, and has derivative zero exactly at the tie preimages.
+
+Choose a continuous cutoff \(\chi:[0,1]\to[0,1]\) that is zero on collars of \(s=0,1\) and equals one on a neighborhood of the projection of \(\Gamma\). This is possible because that projection is compactly contained in \((0,1)\). Set
+\[
+\eta_s^*(t)=(1-\chi(s))t+\chi(s)\eta_s(t).
+\]
+It is strictly increasing and endpoint-fixing. At every tie preimage \(\chi=1\), so \((\eta_s^*)'=0\); near \(s=0,1\), it is the identity. Define
+\[
+\widehat R_s(t)=H(s,\eta_s^*(t)).
+\]
+Its angular velocity vanishes at every tie instant. This is precisely the instantaneous segment compatibility condition at a tie, and it does not create a positive-duration segment interval because \(\eta_s^*\) is strictly increasing.
+
+### A.4. Point-mode no-slip translation lift
+
+Away from the finite tie set of a fixed slice, let \(b_i(q_s(t))\) be the unique active support point and define
+\[
+\nu_s(t)=-\omega_s(t)\times R_s(t)b_i(q_s(t)),\qquad
+p_s(t)=p_0+\int_0^t\nu_s(\tau)\,d\tau.
+\]
+On a strict point-mode interval the support function is differentiable with gradient \(b_i\). For the contact gap
+\[
+g_s(t)=n\cdot p_s(t)+h^-_{\mathcal B}(q_s(t)),
+\]
+the spatial/body twist convention gives
+\[
+\dot g_s=n\cdot\dot p_s+b_i\cdot\dot q_s
+=w_s\cdot(q_s\times b_i)-w_s\cdot(q_s\times b_i)=0.
+\]
+Since \(g_s(0)=0\), continuity across the finite tie set gives \(g_s(t)=0\) for all \(t\).
+
+The support points lie in a compact set and the smooth orientation homotopy has bounded angular velocity, so \(\nu_s\) is uniformly bounded. If \(s_j\to s\), then for every \(t\) outside the finite tie set of the limiting slice, the active mode and support point converge. Dominated convergence yields
+\[
+\|\nu_{s_j}-\nu_s\|_{L^1}\longrightarrow0.
+\]
+Therefore \(p_s(t)\) depends continuously on \((s,t)\), uniformly in \(t\). It is Lipschitz in \(t\), with a uniform bound. Composing both \(R_s\) and \(p_s\) with \(\eta_s^*\) gives a continuous family of contact paths. At a tie preimage, the time-change derivative is zero; the Lipschitz bound then implies that the composed translation has derivative zero there. Thus the pose is globally \(C^1\), and both point no-slip and instantaneous segment no-slip hold at every time.
+
+Let
+\[
+D(s)=p_s(1)-p_0.
+\]
+The orientation endpoint is \(S\) for every \(s\), and the contact gap is zero, so \(n\cdot D(s)=0\). The boundary paths are the original loops, hence \(D(0)=D(1)=0\). The map \(D:[0,1]\to n^\perp\) is continuous and bounded.
+
+### A.5. Exact local translation holonomy
+
+Use the body symmetry \(S(x,y,z)=(z,-y,x)\) and write \(\widetilde R=RS\). Near \(\widetilde R=I\), choose
+\[
+\widetilde R=R_z(c)R_x(a),\qquad
+\widetilde q=\widetilde R^Tn=(0,\sin a,\cos a).
+\]
+For \(|a|<0.1\),
+\[
+\widetilde\Delta=1-|\sin a|-\sin a>0,
+\]
+so this is a strict transformed \(C_2\) chart, equivalently a strict original \(C_1\) chart. The transformed active point is
+\[
+\widetilde b_2=(0,\tfrac12-\sin a,-\cos a).
+\]
+Direct substitution in the no-slip law gives the horizontal translation one-form
+\[
+\mathcal A=A_a\,da+A_c\,dc,
+\]
+where
+\[
+A_a=(1-\tfrac12\sin a)(\sin c,-\cos c),\qquad
+A_c=\tfrac12\cos a(\cos c,\sin c).
+\]
+With
+\[
+\Phi(a,c)=\tfrac12\cos a(\sin c,-\cos c),
+\]
+one has
+\[
+\mathcal A=d\Phi+(\sin c,-\cos c)\,da.
+\]
+For the closed rectangle
+\[
+(0,0)\to(\alpha,0)\to(\alpha,\delta)
+\to(0,\delta)\to(0,0),
+\]
+the exact term integrates to zero, giving the exact displacement
+\[
+H(\alpha,\delta)=\alpha v(\delta),\qquad
+v(\delta)=(-\sin\delta,\cos\delta-1).
+\]
+
+For every \(0<\delta\le\delta_0:=0.04\), the two vectors \(v(\delta)\) and \(v(2\delta)\) are linearly independent, since
+\[
+\det[v(\delta)\ v(2\delta)]
+=2\sin\delta(1-\cos\delta)>0.
+\]
+Define the correction height continuously by
+\[
+\delta(s)=
+\begin{cases}
+0,&D(s)=0,\\
+\min\{\delta_0,\|D(s)\|^{1/3}\},&D(s)\ne0.
+\end{cases}
+\]
+For \(D(s)\ne0\), solve uniquely
+\[
+\begin{pmatrix}\alpha(s)\\ \beta(s)\end{pmatrix}
+=-[v(\delta(s))\ v(2\delta(s))]^{-1}D(s),
+\]
+and put \(\alpha(s)=\beta(s)=0\) when \(D(s)=0\). As \(\delta\downarrow0\), the determinant is of order \(\delta^3\), while the entries in the adjugate are \(O(\delta)\) and \(O(\delta^2)\). Hence
+\[
+|\alpha(s)|+|\beta(s)|
+\le C\,\frac{\|D(s)\|}{\delta(s)^2}
+=O(\|D(s)\|^{1/3})
+\quad\text{as }D(s)\to0.
+\]
+Thus \(\alpha,\beta\) are continuous even at zeros of \(D\). Since \(D\) is bounded, \(\alpha,\beta\) are bounded. Choose one finite integer \(N\) such that
+\[
+|\alpha(s)|/N<0.1,\qquad |\beta(s)|/N<0.1
+\]
+for every \(s\). Append \(N\) rectangles of signed width \(\alpha(s)/N\) and height \(\delta(s)\), followed by \(N\) rectangles of signed width \(\beta(s)/N\) and height \(2\delta(s)\). Every rectangle stays in the strict chart because \(2\delta(s)\le0.08<0.1\), and its width is less than \(0.1\). Each rectangle returns to the same orientation. Translation increments add independently of the current translation, and the total correction is
+\[
+N\frac{\alpha(s)}N v(\delta(s))
++N\frac{\beta(s)}N v(2\delta(s))=-D(s).
+\]
+If \(D(s)=0\), both heights and widths are zero, so the correction is the constant path. In particular, at \(s=0,1\) the correction is constant: the original boundary loops are preserved exactly, with no extra retraced boundary path.
+
+### A.6. Global \(C^1\) concatenation and fixed endpoints
+
+Parameterize each of the four edges of every rectangle by
+\[
+\sigma(u)=3u^2-2u^3,\qquad 0\le u\le1.
+\]
+Since \(\sigma'(0)=\sigma'(1)=0\), the angular and translational velocities vanish at every rectangle vertex. To join a nonconstant correction to the lifted base path, use the continuous parameter
+\[
+\lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\qquad
+\phi_{\lambda}(t)=1-(1-t)^{1+\lambda}.
+\]
+If \(D(s)\ne0\), then \(\lambda(s)>0\) and \(\phi_\lambda'(1)=0\), so the base path arrives at its terminal pose with zero twist before the correction begins. If \(D(s)=0\), then \(\lambda(s)=0\), \(\phi_0(t)=t\), and the correction is constant, so no pause is needed. The map \((s,t)\mapsto\phi_{\lambda(s)}(t)\) is continuous, and composing the base path with it preserves every zero-twist tie. Thus the concatenated family is continuous in the uniform \(C^0\) path topology and every individual path is globally \(C^1\).
+
+The correction ends at the original orientation and cancels exactly the translation \(D(s)\). Therefore every path in the homotopy has the same complete initial and final \(SE(3)\) poses. At \(s=0,1\), the time change is the identity and the correction is constant, so the boundary paths are exactly \(g_3\) and \(g_1\), not merely paths with the same endpoints. This proves Theorem 8. \(\square\`
+
 
 ### Proposition 9 — Relative orientation parity
 
