@@ -9,8 +9,9 @@ This board is the authoritative high-level status. A result's status is limited 
 
 ## Overall programme
 
-| Workstream | Status | Meaning |\n|---|---|---|\n| Dedicated repository migration | **COMPLETE** | Mathematical record transferred to Hypothesis/Alpha; source Theorem branch preserved unchanged |
+| Workstream | Status | Meaning |
 |---|---|---|
+| Dedicated repository migration | **COMPLETE** | Mathematical record transferred to Hypothesis/Alpha; source Theorem branch preserved unchanged |
 | Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
 | Segment-stratum kinematics | **DERIVED** | Independent derivations exist; literature equivalence narrows novelty |
 | One-cycle holonomy | **DERIVED** | Model-specific calculation audited; priority unresolved |
