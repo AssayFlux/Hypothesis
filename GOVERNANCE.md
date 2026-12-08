@@ -135,9 +135,12 @@ No manuscript is "submission-ready" until:
 - independent mathematical review has been sought for high-risk arguments;
 - the manuscript and status board agree.
 
-## Rule 13 — All rights reserved
+## Rule 13 — Proprietary rights and Indian governing law
 
-All original repository materials are subject to the custom AssayFlux Licencing Terms. No contributor may add open-source terms, public-domain dedications, permissive reuse grants, or conflicting licence headers without explicit written approval.
+1. All original repository materials are subject to the custom AssayFlux Licencing Terms, Version 2.0, governed by the laws in force in the Republic of India, subject to mandatory law and statutory jurisdiction.
+2. All rights in copyrightable expression owned by the rights holder are reserved. No contributor may add open-source terms, public-domain dedications, permissive reuse grants, or conflicting licence headers without explicit written approval.
+3. Do not claim copyright ownership over abstract mathematical ideas, facts, methods, equations as abstract subject matter, or independently developed results where applicable law does not protect them.
+4. Preserve statutory exceptions, third-party rights, GitHub platform terms, and all non-waivable legal rights. Repository policy must not be represented as overriding Indian law or the Constitution of India.
 
 ## Rule 14 — Stop conditions
 
