@@ -20,7 +20,7 @@ Every new claim must include:
 - degenerate and boundary cases;
 - independent verification of critical steps;
 - prior-art comparison and novelty status;
-- provenance and bibliography;
+- internal mathematical cross-references and external bibliography;
 - affected files and status-board changes.
 
 ## Correction protocol
