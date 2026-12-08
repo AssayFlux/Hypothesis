@@ -1,6 +1,5 @@
 # Segment-stratum flow and the hybrid-theorem extension
 
-**Programme branch:** \`Publication/Novel-Theorem/v0.1.2\`  
 **Status:** model-specific reduction recorded; independent full re-derivation and hybrid classification remain open
 
 ## 1. Research question
