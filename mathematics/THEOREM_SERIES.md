@@ -4,7 +4,7 @@
 **Dedication:** Sabnam Sultana (SABNAM)  
 **Programme expansion:** **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**
 
-The canonical research title is **SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results below form the SABNAM theorem series; the title does not imply that the entire programme is already a proved theorem. Its individual theorem statements are numbered with Roman numerals. A numeral identifies a distinct mathematical result; it does not imply that an open conjecture has been proved.
+The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results below form the SABNAM theorem series; the title does not imply that the entire programme is already a proved theorem. Its individual theorem statements are numbered with Roman numerals. A numeral identifies a distinct mathematical result; it does not imply that an open conjecture has been proved.
 
 ## Theorem I — Point-or-segment support-face classification
 
