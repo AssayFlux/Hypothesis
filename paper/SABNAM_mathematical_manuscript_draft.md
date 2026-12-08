@@ -7,9 +7,9 @@
 
 ## Series title
 
-**SABNAM Hybrid Path Classification Theorem**
+**SABNAM theorem series**
 
-**Principal proved result:** SABNAM Hybrid Path Classification Theorem III — restricted pairwise endpoint-preserving homotopy. Theorems I and II are the support-face and segment-stratum results catalogued in mathematics/THEOREM_SERIES.md. Theorem IV, the global classification, remains open.
+**Principal proved result:** SABNAM Theorem III — restricted pairwise endpoint-preserving homotopy. Theorems I and II are the support-face and segment-stratum results catalogued in mathematics/THEOREM_SERIES.md. Theorem IV, the global classification, remains open.
 
 **Descriptive paper title:** Geometry, Holonomy, and Homotopy of Hybrid Contact Paths in an Oloid Support Model.
 
