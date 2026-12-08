@@ -63,8 +63,8 @@ These checks confirm the written algebraic identities but do not replace the ana
 ### R1 — External specialist review absent (BLOCKER for full Stage 4)
 The proof's hardest analytic steps are the parameterized fold estimate, continuity of the inverse singular-density reparameterization, and the interaction of the tie-stopped translation lift with the correction concatenation. An independent geometer/control theorist should attempt to break these steps. Internal AI-assisted checking is not peer review.
 
-### R2 — Full theorem-by-theorem prior-art comparison incomplete (BLOCKER for novelty clearance)
-Boarotto–Lerario's horizontal-path results and Lawson–Kizil's admissible-family framework are close conceptual comparators. The manuscript's stratified tie constraint, no-slip lift, SE(3) endpoint and uniform C0 topology distinguish the current model, but no formal theorem-reduction or non-applicability proof is yet supplied. Novelty remains unresolved.
+### R2 — Lawson–Kizil may subsume a reformulated path-space result (CRITICAL BLOCKER for novelty clearance)
+The full author proof of Lawson–Kizil (2017) is now inspected. Definition 2.2 requires closure under concatenation, affine reparameterization and restriction. Theorem 3.5 gives endpoint-only classification when a global selection exists; Proposition 3.7 gives a partial-selection version; Theorem 6.15 identifies the admissible homotopy path space of a completely nonholonomic smooth differential system with the ordinary simply connected cover. This is a direct theorem-level comparator, not merely a conceptual one. The current SABNAM family is globally C1 and not known to be closed under arbitrary concatenation; the tie set changes the allowed instantaneous velocity rule, so no single smooth bracket-generating distribution has been exhibited. These differences may block direct application, but this has not been proved. A reformulation as endpoint-flat or piecewise-smooth trajectories could change the comparison. Novelty remains unresolved.
 
 ### R3 — Manuscript is a Markdown draft, not a visually inspected final PDF (BLOCKER for Stage 4 exit)
 The source is not yet a journal-typeset PDF. No page-by-page PDF inspection, final figure inspection, or submission-ready source bundle is claimed.
@@ -81,7 +81,7 @@ The family is continuous in uniform C0 topology while each slice is globally C1.
 ### R7 — Numerical/symbolic checks are not proofs
 The determinant and one-form simplifications are algebra checks only. The relative transversality theorem, parameterized L1 estimate, and pathwise regularity arguments need written hypotheses and a human referee's scrutiny.
 
-## 5. Objection / response log
+### R8 — Admissible-family closure and possible reduction (CRITICAL RESEARCH TASK)\nThe declared globally C1 finite-schedule path family is not automatically an admissible family in Lawson–Kizil Definition 2.2: arbitrary concatenation of two C1 paths may create a velocity mismatch at the join, so the concatenation may fail to be C1. Their Theorem 6.15 applies to trajectories of a completely nonholonomic smooth differential system and a piecewise-smooth admissible family. SABNAM's tie-stratified velocity constraint has not been represented by such a single smooth distribution. Before submission, either prove a precise non-applicability result, or reformulate the path family (for example, with endpoint-flat or piecewise-smooth paths) and establish equivalence with the current theorem.\n\n## 5. Objection / response log
 
 | Objection | Response | Disposition |
 |---|---|---|
