@@ -40,7 +40,14 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 12. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
 13. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
 
-The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. The endpoint-correction construction shrinks continuously to the constant path whenever the endpoint translation error vanishes, preserving the exact original boundary loops. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+
+## Current research status
+
+- **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. External specialist review and novelty assessment are still pending.
+- **Theorem IV:** open. Equal-parity injectivity and topology-sensitivity questions remain unresolved.
+- **Publication plan:** Stage 1 (canonical consistency) and Stage 2 (proof consolidation and mathematical verification) are complete. Stage 3 (novelty and prior-art assessment) is next.
+- **Archival status:** no release or DOI is claimed by this README.
 
 ## Scope boundary
 
