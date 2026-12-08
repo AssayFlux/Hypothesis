@@ -1,5 +1,7 @@
 # Binding Governance and Research Rules
 
+**Research version:** `v0.1.0`
+
 **Applies to:** every file, equation, theorem, proof, diagram, manuscript and research decision in `AssayFlux/Hypothesis`.  
 **Canonical branch:** `Alpha` only.  
 **Authority:** these rules control repository practice. Any exception requires the author's explicit written approval recorded in the repository.
