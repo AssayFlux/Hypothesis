@@ -2,7 +2,6 @@
 
 **Controlled branch:** Publication/Novel-Theorem/v0.1.2  
 **Audit date:** 2026-12-08  
-**Frozen source:** Alpha, Mathematics Foundation v0.1.0 and Cryptographic Capabilities v0.1.1  
 **Status:** instantaneous pose/no-slip and rigid-frame covariance identities re-derived; a seeded 30-frame direct covariance regression now passes; exhaustive occurrence mapping and general plane-offset covariance coverage remain open
 
 ## 1. Pose and twist definitions
@@ -144,23 +143,7 @@ Consequently zero no-slip residual remains zero under any fixed rigid change of 
 \]
 the segment compatibility condition is also frame-covariant.
 
-## 5. Implementation mapping
-
-The following core implementation blobs are identical across Alpha, Mathematics Foundation and Cryptographic Capabilities:
-
-| File | Blob SHA | Relevant lines |
-|---|---|---|
-| geometry.py | b5fd757827f494c521c1ce2e2d096a85363df6ae | 34–38, 108–136, 138–169, 185–242 |
-| rolling.py | 9e40b11b9bf893c06634a98e5a24abbc1f21c2bc | 44–94 |
-| contact-closure proof | ab505b10ac6317eb052921d1bf64ee3462dd0b70 | 70–108 |
-| test_oloid_geometry.py | 15e05b8e037023ae40353703364d4843204b72ee | 25–68 |
-| test_rolling_constraints.py | 85a10af6a3522969e06bb11fc8a7262093b8e975 | 16–57, 107–120 |
-
-The implementation agrees with the spatial-twist derivation: it computes a world contact point, obtains \(v_s=-\omega_s\times x_0\), evaluates \(\dot R=\widehat{\omega_s}R\), and returns \(\dot p=\omega_s\times p+v_s\). The compliant-contact solver uses a separate state convention with world COM velocity and body angular velocity, as documented in the F0 audit.
-
-The inspected tests cover point and segment no-slip, compatible and incompatible segment angular rates, and sample pose derivatives. They do not directly test the full \(SE(3)\) adjoint transformation or arbitrary rigid-frame covariance. A dedicated property-based covariance test should be added before the implementation correspondence gate is closed. No source test suite was run during this audit.
-
-## 6. Audit disposition
+## 5. Audit disposition
 
 | Claim | Pass-1 status |
 |---|---|
