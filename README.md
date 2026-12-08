@@ -1,4 +1,6 @@
-# Hypothesis — AssayFlux Mathematical Research
+# SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
+
+**Repository:** AssayFlux/Hypothesis — the independent mathematical research record
 
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
@@ -6,7 +8,7 @@
 **Author:** Md Safarujjaman  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved
 
-Hypothesis is an independent mathematical research repository. It contains the complete working definitions, mathematical models, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, diagrams and publication manuscripts for this programme.
+Hypothesis is the self-contained mathematical research repository for SABNAM. It contains its own definitions, mathematical models, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, diagrams and publication manuscripts.
 
 > **Single-source rule:** All canonical mathematical work is maintained on `Alpha` only. Do not create another branch, pull request, or parallel mathematical repository for this programme.
 
