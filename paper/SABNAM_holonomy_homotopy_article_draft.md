@@ -1,8 +1,8 @@
-# The rolling cycle of the oloid: holonomy and a hybrid path homotopy
+# Hybrid Rolling Geometry, Geometric Phase, and Constrained Path Homotopy in an Oloid Support Model
 
 **Md Safarujjaman**  
 *Dedicated to Sabnam Sultana (SABNAM)*  
-**Working mathematical draft — 8 December 2026**
+**SABNAM research manuscript draft — 8 December 2026**
 
 ## Abstract
 
