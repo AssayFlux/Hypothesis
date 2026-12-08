@@ -4,7 +4,7 @@
 
 ## Proposed title
 
-**SABNAM Hybrid Path Classification Theorem**
+**SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**
 
 ### Descriptive subtitle
 
