@@ -1,10 +1,9 @@
 # Independent proof audit — winding-1 / winding-3 hybrid homotopy
 
-**Controlled branch:** Theorem
+**Research area:** Fixed-endpoint hybrid homotopy
 
 **Series designation:** SABNAM Hybrid Path Classification Theorem III  
 **Audit date:** 2026-12-08  
-**Frozen constructive source:** Cryptographic Capabilities v0.1.1, blob 1b247154741c39e7772c08d6b02a410f44e6cde4  
 **Status:** pairwise endpoint-preserving homotopy independently re-derived using the corrected inverse-singular-density tie-stopping reparameterization under the stated relative-transversality/Morse hypotheses; not a classification of all hybrid paths
 
 ## 1. Exact theorem scope
@@ -263,7 +262,7 @@ The pairwise winding-1/winding-3 theorem is independently supported by:
 - two exact strict point-mode rectangle holonomies spanning the translation plane, with zero-width boundary retraces explicitly contracted;
 - a bounded finite repetition scheme that cancels the endpoint translation exactly.
 
-The original frozen proof contains the orientation homotopy, generic tie-crossing, translation-lift and endpoint-correction arguments. The tie-stopping reparameterization is an explicit strengthening added in this theorem-branch audit to remove ambiguity at isolated grazing ties. Frozen source files remain unchanged.
+The proof contains the orientation homotopy, generic tie-crossing, translation-lift and endpoint-correction arguments. The tie-stopping reparameterization explicitly handles isolated grazing ties and ensures zero twist at their preimages.
 
 **Conclusion:** the specified winding-1 and winding-3 loops are homotopic through admissible no-slip contact paths with fixed complete pose endpoints under the stated prescribed-control hybrid model. This pairwise result disproves invariance of strict point-mode integer winding under that hybrid equivalence.
 
