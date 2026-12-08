@@ -55,6 +55,10 @@ This is a pure-mathematics research repository. Do not silently mix in force-dri
 
 See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
 
+## Citation versioning
+
+`CITATION.cff` uses `cff-version: 1.2.0` for the Citation File Format schema and `version: 0.1.2` for this repository's research-record version. These numbers describe different things and are not conflicting versions. A separately issued manuscript or Zenodo deposit may have its own version number; cite that publication by its own DOI and version rather than substituting the repository version.
+
 ## Licence and rights
 
 The repository is governed by the custom **AssayFlux Licencing Terms**. All rights are reserved. No general permission to reproduce, modify, redistribute, publish, commercialize, or create derivative works is granted. Access to a public GitHub repository is not a grant of copyright permission; GitHub's platform terms may separately permit viewing and forking on the platform. See [LICENSE](LICENSE) and GitHub's [licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
