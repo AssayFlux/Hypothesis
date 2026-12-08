@@ -15,6 +15,8 @@ This board is the authoritative high-level status. A result's status is limited 
 | Core geometric support model | **PROVED** | Convex-hull support analysis under declared conventions |
 | Local point-contact connection | **DERIVED — LOCAL CHART** | Exact one-form, gauge potential, curvature and rectangle holonomy; global continuation open |
 | Algebraic state transport | **STANDARD REFERENCE MODEL** | Pauli/SU(2) conjugation and reversibility; no novelty claim |
+| Conditional connection transport | **PROVED CONDITIONALLY** | Curvature, path holonomy and ODE properties for a specified regular connection; no physical connection selected |
+| Reduced oloid Lagrangian | **DERIVED — SUPPLEMENTARY MODEL** | One-coordinate equations under explicit mass and persistent two-contact assumptions; separate from Theorems I–IV |
 | Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
 | One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
 | Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
