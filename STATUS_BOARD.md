@@ -80,7 +80,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - Theorem III and IV regularity, endpoint and topology conventions agree across the board, register and detailed proof records.
 - Every claimed proof status points to an actual proof record.
 
-**Status:** **COMPLETED** — 2026-12-08. Gate numbering A–F is normalized; HOM-08 is the canonical proved segment-removal claim; HOM-11 is withdrawn only as a duplicate register entry; Theorem III's path-space inclusion statement is reconciled with the detailed disposition. Remote verification is recorded in the execution log below.
+**Status:** **COMPLETED** — 2026-12-08. Gate numbering A–F is normalized; HOM-08 is the canonical proved segment-removal claim; HOM-11 is withdrawn only as a duplicate register entry; Theorem III's path-space inclusion statement is reconciled with the detailed disposition. Theorem III remains pairwise only; Theorem IV remains open. Verification commits: gate-record reconciliation `d155ced398985d5c1bb6d66e11c702ce6455831c`, claim-register reconciliation `db8183173ed276e85ea6c4fa50e65dec20a227c2`, and this board/plan commit is recorded in the repository history.
 
 ### Stage 2 — Proof consolidation and mathematical verification
 
@@ -187,7 +187,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 
 | Stage | Status | Completion evidence |
 |---|---|---|
-| 1 — Canonical research audit and consistency control | **COMPLETED** | See 2026-12-08 consistency-control commit(s); files verified on remote `Alpha` |
+| 1 — Canonical research audit and consistency control | **COMPLETED** | Gate document `d155ced398985d5c1bb6d66e11c702ce6455831c`; claim register `db8183173ed276e85ea6c4fa50e65dec20a227c2`; status board plan `aade417973c5ba7a275fd9732faff09322fda301`; gate order follow-up recorded in subsequent commit |
 | 2 — Proof consolidation and mathematical verification | **PENDING** | Not started |
 | 3 — Novelty and prior-art assessment | **PENDING** | Not started |
 | 4 — Adversarial review and manuscript hardening | **PENDING** | Not started |
