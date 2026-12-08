@@ -1,4 +1,4 @@
-# SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
+# SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
 
 **Repository:** AssayFlux/Hypothesis — the independent mathematical research record
 
