@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Cite the exact research-record version you consulted. cff-version identifies the Citation File Format schema; version identifies this research record."
+message: "SABNAM is a mathematical research framework, not software. Cite the mathematical research work using the preferred-citation metadata below. cff-version is the CFF schema version; version is the SABNAM research version."
 title: "SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology"
-type: software
 authors:
   - family-names: Safarujjaman
     given-names: Md
-version: 0.1.2
+version: "v0.1.0"
 abstract: >-
   SABNAM is a pure-mathematics research programme studying the support geometry
   of an oloid convex-hull model, point and segment support strata, constrained
@@ -26,3 +25,13 @@ keywords:
   - covering spaces
 license: "LicenseRef-AssayFlux-Licencing-Terms"
 repository-code: "https://github.com/AssayFlux/Hypothesis"
+
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Safarujjaman
+      given-names: Md
+  title: "SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology"
+  version: "v0.1.0"
+  year: 2026
+  url: "https://github.com/AssayFlux/Hypothesis/tree/Alpha"
