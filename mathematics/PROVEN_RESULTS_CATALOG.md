@@ -1,5 +1,7 @@
 # Proven-results catalogue and mathematical boundaries
 
+**Research version:** `v0.1.0`
+
 This catalogue records results already present in the repository and the exact limits of their claims. "Proved" here means an internal derivation/audit exists in the repository; it does not mean an independent specialist has certified the manuscript.
 
 ## A. Support geometry
