@@ -251,12 +251,13 @@ as \(D(s)\to0\). Hence the widths are continuous, including at every zero of \(D
 \]
 At \(D(s)=0\), the widths and heights all vanish, so the correction is the constant path. In particular, the original boundary loops at \(s=0,1\) are preserved exactly; no retraced boundary loop needs a separate contraction.
 
-**Global \(C^1\) concatenation.** Parameterize each rectangle edge by \(\sigma(u)=3u^2-2u^3\), whose derivative vanishes at both endpoints. To join the base path to a nonconstant correction, use
+**Global \(C^1\) concatenation.** Parameterize each rectangle edge by \(\sigma(u)=3u^2-2u^3\), whose derivative vanishes at both endpoints. Put
 \[
-\lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\qquad
-\phi_\lambda(t)=1-(1-t)^{1+\lambda}.
+\varepsilon(s)=\min\{1/2,\sqrt{\|D(s)\|}\},\quad
+\lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\quad
+\phi_\lambda(u)=1-(1-u)^{1+\lambda}.
 \]
-For \(D(s)\ne0\), \(\phi_\lambda'(1)=0\), so the base path arrives with zero twist. For \(D(s)=0\), \(\phi_0(t)=t\) and the correction is constant. The family is continuous in the uniform path topology, preserves the zero-twist tie instants, and all concatenations are globally \(C^1\). The correction cancels the complete translation error without changing orientation. Thus every homotopy slice has the exact same complete \(SE(3)\) endpoints, and the boundary paths are exactly the original loops.
+For \(D(s)\ne0\), traverse the lifted base path on \([0,1-\varepsilon(s)]\), using \(\phi_{\lambda(s)}\) after linear rescaling, and traverse the correction loop on the remaining interval. The base path has zero terminal twist because \(\phi_{\lambda(s)}'(1)=0\); every rectangle edge has zero twist at its vertices. If \(D(s)=0\), define the corrected path to be the base path alone. As \(D(s)\to0\), the correction interval shrinks to zero, the base time change converges uniformly to the identity, and the correction loops converge uniformly to the constant path because their widths and heights tend to zero. This proves continuity in the uniform path topology at every zero of \(D\), while each nontrivial concatenation is globally \(C^1\). The tie-stop zero twists are preserved by scalar reparameterization. Every slice has the exact same complete \(SE(3)\) endpoints, and at \(s=0,1\) the boundary paths are exactly the original loops.
 
 
 ## 7. Proof disposition and remaining boundaries
