@@ -2,7 +2,6 @@
 
 **Controlled branch:** Publication/Novel-Theorem/v0.1.2  
 **Audit date:** 2026-12-08  
-**Frozen source:** Cryptographic Capabilities v0.1.1 at 482483f56dfe1ac756e8b1e6987c8b63e32e7830  
 **Status:** exact first-order junction obstruction and second-order local grazing freedom re-derived; global continuation and multi-switch classification remain open
 
 ## 1. Discriminator and tie geometry
@@ -93,7 +92,7 @@ There is no orientation reset, translation reset, impulse law or hidden mode coo
 
 The local switching calculation does not imply that arbitrary tie states can be extended into segment-flow arcs. Such an arc must follow the one-dimensional integral curve of the segment vector field. Nor does local grazing feasibility prove global continuation through multiple switches.
 
-## 5. Source and test mapping
+## 5. Mathematical audit boundary
 
 | Object | Frozen source | Lines | Evidence |
 |---|---|---:|---|
@@ -110,17 +109,4 @@ The second-order regression computes a Taylor trial and checks opposite signs fo
 
 ## 6. Audit disposition
 
-| Claim | Pass-1 status |
-|---|---|
-| \(\nabla_{S^2}\Delta=-d\) on the tie set | Re-derived exactly |
-| \(\dot\Delta=w\cdot(q\times d)\) | Re-derived exactly |
-| C1 point/segment junction requires \(\dot\Delta=0\) | Re-derived as a necessary condition |
-| Transversal point-side approach cannot enter segment mode with common C1 twist | Re-derived |
-| Either-sign local quadratic grazing departure | Re-derived from the nonzero coefficient \(3\lambda\) |
-| Pose transition map is identity | Model definition; no reset |
-| Local grazing continuation | Established only locally under prescribed control |
-| Arbitrary multi-switch continuation/reachability | Open |
-| Positive-duration segment-flow extension of baseline homotopy | Open |
-| Global hybrid path classification | Open |
-
-No force-driven switching law, impact/reset theorem, arbitrary mode reachability or complete hybrid path-space classification follows from this local audit.
+The switch conditions above are necessary regularity constraints for the declared model. They do not establish that arbitrary tie crossings can be continued as positive-duration segment trajectories, nor do they classify the full hybrid path space.
