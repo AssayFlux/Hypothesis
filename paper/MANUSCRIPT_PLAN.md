@@ -1,5 +1,7 @@
 # Manuscript plan
 
+**Research version:** `v0.1.0`
+
 ## Proposed title
 
 **SABNAM Hybrid Path Classification Theorem**
