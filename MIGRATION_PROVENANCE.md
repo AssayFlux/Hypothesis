@@ -6,7 +6,8 @@
 **Source:** `AssayFlux/Sabnam`  
 **Source branch:** `Theorem`  
 **Source commit read:** `17b13c7686f3a3268bd4b26ab7d62e1c1884cfa2`  
-**Destination branch HEAD at inventory:** `40039623e3f18379b68116775bd6ebaa9f5b3eb0`
+**Destination branch HEAD at initial inventory:** `40039623e3f18379b68116775bd6ebaa9f5b3eb0`  
+**Destination branch HEAD at final migration verification:** `ff82ee433476f3476b17d60258627b2b4cf5f7fd`
 
 ## 1. Migration scope
 
