@@ -1,6 +1,5 @@
 # F3 point/segment switching and regularity audit
 
-**Controlled branch:** Publication/Novel-Theorem/v0.1.2  
 **Audit date:** 2026-12-08  
 **Status:** exact first-order junction obstruction and second-order local grazing freedom re-derived; global continuation and multi-switch classification remain open
 
@@ -92,21 +91,6 @@ There is no orientation reset, translation reset, impulse law or hidden mode coo
 
 The local switching calculation does not imply that arbitrary tie states can be extended into segment-flow arcs. Such an arc must follow the one-dimensional integral curve of the segment vector field. Nor does local grazing feasibility prove global continuation through multiple switches.
 
-## 5. Mathematical audit boundary
-
-| Object | Frozen source | Lines | Evidence |
-|---|---|---:|---|
-| Discriminator and tie gradient | HYBRID_POINT_SEGMENT_SWITCHING_AUDIT.md, blob 4bbbde0ee1381c2295ce7dda8b7d2cbcd92c19eb | 12–24 | Exact local identity |
-| First derivative and C1 obstruction | same blob | 26–45 | Exact necessary condition |
-| Second derivative and grazing freedom | same blob | 47–65 | Exact coefficient; local construction |
-| Identity pose transition and mode semantics | same blob | 67–75 | Path definition |
-| Multi-switch boundary | same blob | 77–86, 101–104 | Global classification explicitly open |
-| Test of tie gradient / directional derivative / C1 obstruction / grazing sign | test_hybrid_segment_stratum.py, blob 19b7312113604c2e0fe8f7dd86bfc22eb45d2ec1 | 120–202 | Numerical regression checks |
-| Global path definition and frame covariance | STAGE_2_GLOBAL_CONTACT_PATH_MODEL.md, blob 9da33cec152889c2219c0d036ae7c07c64f21108 | 72–121 | Prescribed-control model semantics |
-| Global path regression | test_global_contact_path_model.py, blob 07263c6206564e4c6fd7d9921058060a9bbe342d | 29–147 | Rotation covariance, mode separation and residual checks |
-
-The second-order regression computes a Taylor trial and checks opposite signs for opposite transverse control derivatives. It corroborates the coefficient; it is not the proof of the derivative formula. No test suite was executed during this audit.
-
-## 6. Audit disposition
+## 5. Audit disposition
 
 The switch conditions above are necessary regularity constraints for the declared model. They do not establish that arbitrary tie crossings can be continued as positive-duration segment trajectories, nor do they classify the full hybrid path space.
