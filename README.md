@@ -1,1 +1,59 @@
-# Hypothesis
+# Hypothesis — AssayFlux Mathematical Research
+
+**Canonical repository:** `AssayFlux/Hypothesis`  
+**Canonical branch:** `Alpha`  
+**Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
+**Author:** Md Safarujjaman  
+**Rights:** AssayFlux Licencing Terms — All Rights Reserved
+
+Hypothesis is the sole canonical home for the mathematical definitions, derivations, theorem statements, proofs, proof audits, literature comparisons, research questions, and publication manuscripts of this programme.
+
+> **Single-source rule:** Mathematical work is maintained on `Alpha` only. Do not create another branch, pull request, or parallel mathematical repository for this programme.
+
+## Repository control documents
+
+1. [Hard research and repository rules](GOVERNANCE.md)
+2. [Live theorem and research status board](STATUS_BOARD.md)
+3. [Contribution and change protocol](CONTRIBUTING.md)
+4. [AssayFlux Licencing Terms](LICENSE)
+5. [Citation metadata](CITATION.cff)
+
+## Mathematical reading order
+
+1. [Research scope and questions](mathematics/RESEARCH_SCOPE_AND_QUESTIONS.md)
+2. [Foundations, definitions and conventions](mathematics/FOUNDATIONS_AND_CONVENTIONS.md)
+3. [Theorem series](mathematics/THEOREM_SERIES.md)
+4. [Proven-results catalogue](mathematics/PROVEN_RESULTS_CATALOG.md)
+5. [Results and open questions](mathematics/RESULTS_AND_OPEN_QUESTIONS.md)
+6. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md)
+7. [Claim and proof register](research/CLAIM_AND_PROOF_REGISTER.md)
+8. [Source-branch provenance register](research/SOURCE_BRANCH_MATHEMATICS_REGISTER.md)
+9. [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md)
+10. [Theorem IV path-space definition and proof gates](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md)
+11. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
+12. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
+13. [Integrated mathematical manuscript](paper/SABNAM_holonomy_homotopy_article_draft.md)
+
+The research files preserve the derivations and audits that support the theorem statements. The status board, not a commit message or an informal conversation, is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+
+## Scope boundary
+
+This is a pure-mathematics research repository. Do not silently mix in force-driven mechanics, friction laws, impact dynamics, software implementation, cryptographic constructions, or security claims. Such subjects require separately stated mathematical models and explicit approval before inclusion.
+
+## Non-negotiable operating rules
+
+- All canonical mathematical changes go directly to `Alpha`.
+- No new branches, pull requests, forks used as working branches, or parallel canonical repositories.
+- No theorem status is upgraded without a complete proof audit and a corresponding status-board update.
+- No novelty or priority claim without cited prior-art comparison.
+- No existing formula is presented as new merely because it has been independently derived.
+- Never delete or overwrite historical derivations without preserving provenance and explaining the correction.
+- Every substantive change must be verified from the remote `Alpha` branch after commit.
+
+See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
+
+## Licence and rights
+
+The repository is governed by the custom **AssayFlux Licencing Terms**. All rights are reserved. No general permission to reproduce, modify, redistribute, publish, commercialize, or create derivative works is granted. Access to a public GitHub repository is not a grant of copyright permission; GitHub's platform terms may separately permit viewing and forking on the platform. See [LICENSE](LICENSE) and GitHub's [licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+
+© 2026 Md Safarujjaman. All rights reserved.
