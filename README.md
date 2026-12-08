@@ -47,7 +47,7 @@ The research files contain the definitions and derivations needed to reconstruct
 
 - **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. The targeted prior-art assessment is recorded; novelty/priority remains unresolved. External specialist review and final PDF inspection are still pending.
 - **Theorem IV:** open. Equal-parity injectivity and topology-sensitivity questions remain unresolved.
-- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment and claim matrix are complete, but novelty/priority remains unresolved. Stage 4's internal adversarial audit and source-level hardening are recorded; external specialist review and page-by-page final PDF inspection remain outstanding. Stage 5 has not started.
+- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment, claim matrix, and provisional journal-scope shortlist are complete. Lawson–Kizil's full admissible-path results are a critical comparator; novelty/priority remains unresolved pending a formal reduction or non-applicability argument. Stage 4's internal adversarial audit and source-level hardening are recorded; external specialist review and page-by-page final PDF inspection remain outstanding. Stage 5 has not started.
 - **Archival status:** no release or DOI is claimed by this README.
 
 ## Scope boundary
