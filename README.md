@@ -38,9 +38,9 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 10. [Theorem IV path-space definition and proof gates](research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md)
 11. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
 12. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
-13. [Integrated mathematical manuscript](paper/SABNAM_holonomy_homotopy_article_draft.md)
+13. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
 
-The research files contain the definitions and derivations needed to reconstruct the results. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
 
 ## Scope boundary
 
