@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Cite the exact archived version or manuscript you used."
-title: "SABNAM: Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics"
-type: article
+message: "Cite the exact research-record version you consulted. cff-version identifies the Citation File Format schema; version identifies this research record."
+title: "SABNAM: A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology"
+type: software
 authors:
   - family-names: Safarujjaman
     given-names: Md
