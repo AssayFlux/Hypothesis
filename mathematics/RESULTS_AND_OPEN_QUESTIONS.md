@@ -1,0 +1,55 @@
+# SABNAM — mathematical results and open questions
+
+This file separates established dependencies, internally derived model-specific results, the restricted homotopy theorem, and unresolved research targets.
+
+## Established model-specific results
+
+1. The lower support minima are \(m_1=-y/2-\sqrt{x^2+y^2}\) and \(m_2=y/2-\sqrt{y^2+z^2}\).
+2. The tie set \(\Delta=0\) is a simple closed curve with four coordinate arcs.
+3. The segment vector satisfies \(d\cdot q=0\) and \(\|d\|=\sqrt3\) at unit radius.
+4. The segment-mode support-direction flow is \(dq/d\tau=-d(q)\times q\).
+5. Its scalar first integral is \((dy/d\tau)^2=(1-4y^2)(2+y^2)\).
+6. Its normalized period is \(P=2\sqrt2K(-1/8)\), with the elliptic parameter convention stated in FOUNDATIONS_AND_CONVENTIONS.md.
+7. Under the stated frame and phase conventions, one segment cycle returns to the identity in \(SO(3)\), has continuous lift \(-I\) in \(SU(2)\), and produces translation \((40\pi/27,-8\pi\sqrt2/27,0)\) at unit radius.
+8. A specific pair of strict point-mode loops with fibre winding 1 and 3 are endpoint-preserving homotopic in the globally \(C^1\), finite-schedule path space. The proof uses the corrected inverse-singular-density tie-stop under simple/fold transversality and endpoint-flat rectangle concatenation.
+
+## Standard mathematical dependencies
+
+- \(\pi_1(SO(3))\cong\mathbb Z_2\).
+- The covering \(SU(2)\to SO(3)\) and path lifting.
+- The ordinary topology of the unrestricted fixed-plane contact-pose manifold \(\mathcal C_n\cong SO(3)\times\mathbb R^2\).
+- Convex support functions and exposed-face properties.
+- Spatial rigid-body kinematics and standard geometric holonomy.
+- Relative transversality and Morse genericity.
+
+These are not claimed as new SABNAM discoveries.
+
+## Restricted theorem
+
+The winding-1/winding-3 pairwise result is the only endpoint-preserving hybrid homotopy theorem currently recorded as proved in the active mathematical dossier. Its complete hypotheses and construction are in research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md.
+
+## Theorem IV path-space result
+
+The finite-schedule, globally \(C^1\) path space with positive-duration segment intervals, complete \(SE(3)\) endpoints, and uniform \(C^0\) topology is now defined in research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md. Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is proved invariant under fixed-endpoint homotopy in this space.
+
+The conjecture that this invariant is complete (exactly two components) remains open. Positive-duration segment intervals are now removable by a normal push-off homotopy with exact endpoint-translation correction. Both relative orientation parities are represented whenever the path space is nonempty, using a zero-translation odd loop. A conditional translation-lift continuity lemma and arbitrary-base translation correction are also proved. The unresolved core is constructing a relative orientation homotopy for arbitrary same-parity boundary paths with the required regularity and proving equal-parity injectivity.
+
+## Open questions
+
+1. Construct a relative orientation homotopy for arbitrary same-parity boundary paths, with finite tie slices and jointly continuous angular velocity after tie-stopping.
+2. Prove equal-parity injectivity in the declared path space, or find a counterexample/invariant refining parity.
+3. Compare the result with \(C^1\), \(W^{1,p}\), and hybrid Skorohod topologies.
+4. Determine the classification for paths with velocity corners, infinitely many switches, or Zeno accumulation.
+5. Determine whether the classification generalizes beyond the oloid.
+
+## Explicit non-claims
+
+No global two-component classification, universal rolling-body theorem, force-driven reachability result, friction/impact theorem, new \(SU(2)\) connection, or cryptographic security claim is established.
+
+## Theorem-series designation
+
+The series title is **SABNAM Hybrid Path Classification Theorem**, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV remains open. See mathematics/THEOREM_SERIES.md.
+
+## Equation control
+
+The principal formulas have been indexed individually, with derivations, source provenance, assumptions and proof status, in mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md. The current pairwise homotopy proof has two important refinements: tie-stopping at isolated tie times, and subdivision of the exact translation-correction rectangles so they remain inside the local support chart.
