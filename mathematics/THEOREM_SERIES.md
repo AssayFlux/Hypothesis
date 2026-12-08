@@ -1,5 +1,7 @@
 # SABNAM — A Theory of Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
 
+**Research version:** `v0.1.0`
+
 **Series author:** Md Safarujjaman  
 **Dedication:** Sabnam Sultana (SABNAM)  
 **Programme expansion:** **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**
