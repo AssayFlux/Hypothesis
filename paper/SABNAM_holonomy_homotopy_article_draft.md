@@ -541,7 +541,7 @@ Since \(\sigma'(0)=\sigma'(1)=0\), the angular and translational velocities vani
 \]
 If \(D(s)\ne0\), then \(\lambda(s)>0\) and \(\phi_\lambda'(1)=0\), so the base path arrives at its terminal pose with zero twist before the correction begins. If \(D(s)=0\), then \(\lambda(s)=0\), \(\phi_0(t)=t\), and the correction is constant, so no pause is needed. The map \((s,t)\mapsto\phi_{\lambda(s)}(t)\) is continuous, and composing the base path with it preserves every zero-twist tie. Thus the concatenated family is continuous in the uniform \(C^0\) path topology and every individual path is globally \(C^1\).
 
-The correction ends at the original orientation and cancels exactly the translation \(D(s)\). Therefore every path in the homotopy has the same complete initial and final \(SE(3)\) poses. At \(s=0,1\), the time change is the identity and the correction is constant, so the boundary paths are exactly \(g_3\) and \(g_1\), not merely paths with the same endpoints. This proves Theorem 8. \(\square\`
+The correction ends at the original orientation and cancels exactly the translation \(D(s)\). Therefore every path in the homotopy has the same complete initial and final \(SE(3)\) poses. At \(s=0,1\), the time change is the identity and the correction is constant, so the boundary paths are exactly \(g_3\) and \(g_1\), not merely paths with the same endpoints. This proves Theorem 8. \(\square
 
 
 ### Proposition 9 — Relative orientation parity
