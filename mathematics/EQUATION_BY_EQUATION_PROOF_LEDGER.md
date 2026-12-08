@@ -20,7 +20,7 @@ C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
 
 **Derivation/status.** Chosen unit-radius coordinate definition of the oloid convex-hull model. For radius r, replace unit radii by r and offsets 1/2 by r/2. This is established oloid geometry, not a discovery.
 
-**In-repository reference:** research/[mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md); research/[research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
+**In-repository reference:** [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md); [research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
 
 ### E02. Support direction and projected radii
 
@@ -42,7 +42,7 @@ h^-_{\mathcal B}(q)=\min(m_1,m_2).
 **Derivation.** A linear functional on a unit circle has minimum equal to its centre contribution minus the norm of its projected coefficient vector. On C1 the centre contribution is -y/2 and the projected norm is A. On C2 these are y/2 and B. A linear functional has the same minimum on a convex hull as on its generating set, so take the smaller value.
 
 **Status.** Exact model-specific derivation; the oloid itself is established prior art.  
-**Source:** research/[research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §2.
+**In-repository references:** research/[research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md), §2.
 
 ### E04. Active support points
 
@@ -148,7 +148,7 @@ Contact is g=0; nonpenetration is g≥0 under the declared sign convention.
 **Proof.** Differentiate the homogeneous pose matrix and multiply by T⁻¹. This is the spatial, not body, twist convention. A body-twist substitution requires the SE(3) adjoint map.
 
 **Status.** Standard rigid-body kinematics.  
-**Source:** research/[mathematics/ALGEBRAIC_STATE_TRANSPORT.md](mathematics/ALGEBRAIC_STATE_TRANSPORT.md); F0 convention audit.
+**Source:** research/[mathematics/ALGEBRAIC_STATE_TRANSPORT.md](mathematics/ALGEBRAIC_STATE_TRANSPORT.md); [research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md](research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md).
 
 ### E11. Material-point velocity and point no-slip
 
@@ -240,7 +240,7 @@ For segment-compatible w=κd,
 **Proof.** The scalar triple product has two copies of d. A globally C¹ switch must have a common limiting angular velocity, so a transversal point-side approach with Δ-dot≠0 cannot match segment mode as a C¹ path. At a grazing switch w(0)=κd; the component of w-dot along q×d controls the second-order departure. Since ||q×d||²=3, either local quadratic sign can be selected.
 
 **Status.** First-order necessity and local second-order grazing result; not a global reachability theorem. Piecewise-C¹ transversal corners are a different convention.  
-**Source:** Cryptographic-Capabilities/v0.1.1 / research/[research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
+**Source:** research/[research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md](research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
 
 ### E17. Segment-mode support-direction flow
 
@@ -411,7 +411,7 @@ X=aI_2+w\cdot\sigma.
 \]
 
 **Status.** Definitions and model choices using standard manifolds and matrix algebra; not a new algebra.  
-**Source:** research/[mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md) and STEP_2_ALGEBRA_AND_ACTION.md.
+**Source:** research/[mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md) and [mathematics/FOUNDATIONS_AND_CONVENTIONS.md](mathematics/FOUNDATIONS_AND_CONVENTIONS.md).
 
 ### E27. SU(2) lift and commutator transport
 
@@ -482,7 +482,7 @@ For k=1,3 these are strict point-mode loops with identical complete pose endpoin
 
 The Alpha branch also contains reduced Lagrangian models for two distinct mass idealizations, Newton–Euler equations for supplied wrenches, a regularized finite-site compliant-contact ODE, and a frictionless instantaneous impact complementarity model. These are not part of the pure geometric hybrid path-classification theorem. They must not be silently mixed with the ideal prescribed-control no-slip model.
 
-The old internal-state and cryptographic experiments are not evidence of a new algebra, hard computational problem, or security.
+The supplementary algebraic state model is a standard representation framework; it does not establish a new algebra, a hard computational problem, or a cryptographic security result.
 
 ## I. Mandatory verification protocol
 
