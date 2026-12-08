@@ -488,7 +488,7 @@ The old internal-state and cryptographic experiments are not evidence of a new a
 
 For every future equation, record:
 
-1. exact source branch, path, and blob/commit provenance;
+1. exact in-repository document path, equation identifier, and derivation cross-reference;
 2. definitions of every symbol and units/scale;
 3. frame and sign conventions;
 4. domain and regularity assumptions;
