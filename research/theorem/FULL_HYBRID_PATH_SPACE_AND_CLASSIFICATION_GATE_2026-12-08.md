@@ -240,6 +240,14 @@ This is strictly increasing and \(C^1\), fixes the endpoints, and has \(\lambda'
 
 Thus Gate C is closed for the declared model. This lemma does not by itself close Gate D: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
 
+### Remaining orientation-homotopy gate
+
+The unresolved part is to take two arbitrary finite-schedule boundary paths with the same relative orientation parity, remove their segment intervals by Gate A, and construct a relative orientation homotopy whose every slice can be made admissible by tie-stopping, with jointly continuous angular velocity. Relative transversality/Morse genericity is available for smooth homotopies, but the boundary-path regularization and the exact \(C^0\)-continuous lift through that construction still need a complete proof. This is the remaining content of Gate D.
+
+### Gate D — injectivity
+
+Combine Gates A–C with a based orientation homotopy to prove that any two admissible paths with the same relative orientation parity are connected by an admissible fixed-endpoint homotopy.
+
 ### Gate E — representation of both orientation parities (proved)
 
 **Proposition.** If the declared path space is nonempty, both relative orientation parities are represented for the same complete endpoint poses.
@@ -250,13 +258,6 @@ R_{\mathrm{odd}}(t)=Z_n(2\pi t)R_*
 \]
 has nontrivial class in \(\pi_1(SO(3))\cong\mathbb Z_2\) and, by the audited full-turn point-mode calculation, zero net translation. Reparameterize it to have zero twist at both endpoints; this changes neither its orientation class nor its net translation. For an arbitrary base orientation \(R_b\), conjugate this loop by the admissible endpoint-paused connector from \(R_b\) to \(R_*\) and its reverse. The connector translations cancel exactly, while the middle loop contributes zero translation and the nontrivial orientation parity. Reparameterize the given path to pause at the insertion endpoint, which is itself an admissible fixed-endpoint homotopy. The concatenation is globally \(C^1\). Inserting this based loop into any admissible path preserves both complete pose endpoints and flips its relative orientation parity. Therefore, whenever one parity is represented, so is the other. \(\square\)
 
-### Remaining orientation-homotopy gate
-
-The unresolved part is to take two arbitrary finite-schedule boundary paths with the same relative orientation parity, remove their segment intervals by Gate A, and construct a relative orientation homotopy whose every slice can be made admissible by tie-stopping, with jointly continuous angular velocity. Relative transversality/Morse genericity is available for smooth homotopies, but the boundary-path regularization and the exact \(C^0\)-continuous lift through that construction still need a complete proof. This is the remaining content of Gate D.
-
-### Gate D — injectivity
-
-Combine Gates A–C with a based orientation homotopy to prove that any two admissible paths with the same relative orientation parity are connected by an admissible fixed-endpoint homotopy.
 
 ### Gate F — topology sensitivity
 
