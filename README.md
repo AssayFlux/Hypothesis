@@ -21,7 +21,7 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 4. [AssayFlux Licencing Terms](LICENSE)
 5. [Citation record](CITATION.md)
 6. [BibTeX citation](CITATION.bib)
-6. [Dedication](DEDICATION.md)
+7. [Dedication](DEDICATION.md)
 
 ## Mathematical reading order
 
