@@ -17,6 +17,8 @@ Hypothesis is the sole canonical home for the mathematical definitions, derivati
 3. [Contribution and change protocol](CONTRIBUTING.md)
 4. [AssayFlux Licencing Terms](LICENSE)
 5. [Citation metadata](CITATION.cff)
+6. [Dedication](DEDICATION.md)
+7. [Migration provenance](MIGRATION_PROVENANCE.md)
 
 ## Mathematical reading order
 
