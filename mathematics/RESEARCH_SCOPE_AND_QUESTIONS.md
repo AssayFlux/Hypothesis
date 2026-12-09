@@ -110,3 +110,20 @@ Continue to test, rather than assume, the classification. Search for equal-endpo
 For every extension, record the exact path space, topology, admissibility law, regularity, exceptional-set assumptions, endpoint conditions, proof, counterexamples, and downstream files. Do not promote a conditional result to an unconditional theorem. Do not call a result novel solely because a limited search did not find it.
 
 **Publication boundary:** internal proof records are not peer review. Independent human specialist review, exhaustive novelty/priority assessment, final bibliography and venue-policy checks, and page-by-page inspection of the final typeset PDF remain outstanding.
+
+
+
+## 7. Theorems VII–IX — conditional results and physical research boundary
+
+Theorem VII proves uniqueness and non-increase of kinetic energy for a finite-contact simultaneous Newton complementarity law under positive-definite mass matrix, independent normal contact rows, closing active contacts and common restitution. Its actual applicability to the oloid segment face is not yet established.
+
+Theorem VIII proves the bounded-temperature criterion (S_{gen}(\infty)<\infty\iff\int_0^\infty D(t)dt<\infty). It does not derive (D(t)) from rolling geometry or prove a temperature bound.
+
+Theorem IX proves density first variations and a Lyapunov sufficient condition for stability persistence under a bounded linearization perturbation. It does not yet derive the physical oloid state matrix, density flux, or a necessary destabilization threshold.
+
+The three analytic proof dossiers are:
+- [VII — multi-contact impact](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md)
+- [VIII — long-time entropy](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md)
+- [IX — density/inertia/stability](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md)
+
+Theorem-specific physical gates remain open. A successful regression suite verifies implementation of selected identities; it does not prove the constitutive assumptions or physical relevance.
