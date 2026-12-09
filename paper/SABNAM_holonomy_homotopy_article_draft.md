@@ -597,7 +597,7 @@ The oloid geometry, its known ruling length, ordinary \\(SO(3)/SU(2)\\) covering
 
 The complete proof below is integrated from the canonical proof record. Its hypotheses and exclusions are exactly those of the frozen finite-schedule, globally C1, uniform C0 path space. The independent specialist review and publication checks remain outstanding.
 
-## 1. Exact scope
+### B.1 Exact scope
 
 This proof closes the remaining construction after Gates 0–5.3. The path space is exactly the finite-schedule, globally \(C^1\), prescribed-control hybrid path space with the instantaneous segment-compatibility rule at every tie, fixed complete \(SE(3)\) endpoints, and the uniform \(C^0\) path topology.
 
@@ -611,9 +611,9 @@ The proof uses the following established inputs at their recorded scopes:
 
 The proof below does not assume that uniform \(C^0\) continuity alone controls derivatives. It constructs the stronger velocity continuity needed by Gate 3a.
 
-## 2. Gate 5.4 — parameterized tie-stopping through simple and fold events
+### B.2 Gate 5.4 — parameterized tie-stopping through simple and fold events
 
-### 2.1 Setup
+#### B.2.1 Setup
 
 Let
 \[
@@ -637,7 +637,7 @@ I(s)=\int_0^1 |f(s,u)|^{-1/4}\,du.
 \]
 The integrand is assigned any value at its finitely many zeros; this does not affect the integral.
 
-### 2.2 Integrability and parameter dependence of \(I(s)\)
+#### B.2.2 Integrability and parameter dependence of \(I(s)\)
 
 At a simple zero \(u_0\), the one-dimensional inverse-function theorem gives
 \[
@@ -657,7 +657,7 @@ is finite and continuous in \(\delta\): on \(|x|\le 2\sqrt{|\delta|}\) its contr
 
 A finite cover of each compact substrip \([\varepsilon,1-\varepsilon]\times[0,1]\) therefore shows that \(I(s)<\infty\) for every \(0<s<1\), and that \(I\) is continuous on \((0,1)\). It need not remain bounded as \(s\) approaches a boundary path with an arbitrary-order tie zero. The construction explicitly allows this.
 
-### 2.3 A boundary-damped singular density
+#### B.2.3 A boundary-damped singular density
 
 Let
 \[
@@ -696,7 +696,7 @@ The family \(A_s\) is jointly continuous. On compact subintervals of \(0<s<1\), 
 \]
 Thus \(A_s\to\mathrm{id}\) uniformly at \(s=0,1\). Their inverses \(\theta_s\) consequently depend jointly continuously on \((s,t)\), and \(\theta_0=\theta_1=\mathrm{id}\).
 
-### 2.4 Slice regularity and tie stopping
+#### B.2.4 Slice regularity and tie stopping
 
 For a fixed \(0<s<1\), the inverse derivative is
 \[
@@ -726,9 +726,9 @@ At every interior tie, \(\theta_s'=0\), so \(\bar\omega=0\). At either boundary 
 
 **Gate 5.4 disposition: PROVED.** This construction handles fold creation/annihilation and arbitrary-order boundary tie zeros. The boundary damping is essential: using the undamped density \(|f|^{-1/4}\) at \(s=0,1\) would not be justified for arbitrary-order or flat boundary zeros.
 
-## 3. Gate 5.5 — joint velocity continuity and translation lift
+### B.3 Gate 5.5 — joint velocity continuity and translation lift
 
-### 3.1 Joint angular-velocity continuity
+#### B.3.1 Joint angular-velocity continuity
 
 The inverse derivative is bounded:
 \[
@@ -748,7 +748,7 @@ tends to zero along every sequence approaching that boundary tie. At a boundary 
 
 Notice that \(\theta_s'\) itself need not converge to 1 at a boundary tie. The product is continuous because the boundary angular velocity vanishes there. This is why Gate 5.1 is needed before this construction.
 
-### 3.2 Hybrid admissibility after stopping
+#### B.3.2 Hybrid admissibility after stopping
 
 The Gate 2 reduction means every slice has only finitely many isolated ties and no positive-duration segment interval. Away from ties, the active support point is unique and the point-mode no-slip law is used. At every tie, the reparameterized angular velocity is zero, so
 \[
@@ -757,7 +757,7 @@ The Gate 2 reduction means every slice has only finitely many isolated ties and 
 \]
 Thus the instantaneous segment compatibility rule is satisfied at every tie. Strict-mode signs and the finite schedule are preserved by increasing reparameterization. Every slice is globally \(C^1\).
 
-### 3.3 Translation lift
+#### B.3.3 Translation lift
 
 Define the active-point no-slip velocity
 \[
@@ -781,7 +781,7 @@ In particular, the complete translation endpoints already agree at both boundary
 
 **Gate 5.5 disposition: PROVED.** The chosen reparameterized family has jointly continuous pose and velocity, and its translation lift is jointly continuous. This is a property of the constructed family, not a claim about arbitrary uniform-\(C^0\) homotopies.
 
-## 4. Gate 5.6 — exact translation correction and boundary gluing
+### B.4 Gate 5.6 — exact translation correction and boundary gluing
 
 The lifted family has the correct initial translation \(p_0\), but at intermediate parameters its terminal translation may differ from the prescribed terminal translation. Define
 \[
@@ -792,7 +792,7 @@ Joint continuity of \(\bar p\) makes \(D\) continuous. Exact contact and the com
 D(0)=D(1)=0.
 \]
 
-### 4.1 A fixed-connector correction family
+#### B.4.1 A fixed-connector correction family
 
 Use the same endpoint-paused, tie-stopped connector \(\gamma\) from Gate 3b for every \(s\), from the initial orientation to the fixed strict chart. Fix a smooth increasing endpoint-paused map \(\sigma\) and write \(\widetilde\gamma=\gamma\circ\sigma\). Use this same reparameterized connector in both the correction loop and the retrace-insertion collar, so their common boundary paths agree literally. The image \(D([0,1])\) is compact. Choose once and for all a finite rectangle subdivision sufficient for every vector in this bounded set. The exact rectangle widths depend continuously on \(D(s)\) and vanish when \(D(s)=0\).
 
@@ -826,7 +826,7 @@ p_0-D(s)+\bigl(\bar p_s(1)-p_0\bigr)=p_1.
 \]
 The final orientation is the prescribed terminal orientation. Translation by \(-D(s)\in n^\perp\) preserves the contact equation. Endpoint pauses make the concatenation globally \(C^1\).
 
-### 4.2 Exact original boundary paths: three collars
+#### B.4.2 Exact original boundary paths: three collars
 
 The central corrected family has the full connector retrace at \(s=0\) and \(s=1\). It must not be claimed to have the original paths as its boundary without removing that retrace. The exact gluing is:
 
@@ -844,13 +844,13 @@ Finally, concatenate the Gate 2 and Gate 5.1 fixed-endpoint homotopies that redu
 
 **Gate 5.6 disposition: PROVED.** The translation correction is continuous in the parameter and the fixed-connector retrace is handled by explicit collars, so the exact boundary paths and complete endpoints are retained.
 
-## 5. Theorem IV — equal-parity injectivity
+### B.5 Theorem IV — equal-parity injectivity
 
 **Theorem.** Let \(g^{(0)},g^{(1)}\) be any two paths in the declared finite-schedule, globally \(C^1\) hybrid path space with the same complete \(SE(3)\) endpoints. If their relative orientation parities agree in \(\pi_1(SO(3))\cong\mathbb Z_2\), then they lie in the same path component of that path space in the uniform \(C^0\) topology.
 
 **Proof.** Apply Gate 2 to remove positive-duration segment intervals from both paths, and Gate 5.1 to stop pose velocity at every remaining boundary tie. The relative orientation parity is unchanged under these fixed-endpoint homotopies. Apply Gates 5.2–5.3 to obtain the relative orientation family. Apply Gate 5.4 to stop every interior simple or fold tie while matching the already-stopped arbitrary-order boundary ties. Gate 5.5 supplies a jointly continuous translation lift. Gate 5.6 corrects its terminal translation and glues the exact boundary paths using the endpoint-pause and connector-retrace collars. Concatenating these homotopies gives the required admissible fixed-complete-endpoint homotopy between the original paths. \(\square\)
 
-## 6. Exact component classification
+### B.6 Exact component classification
 
 Gate 1 proves that relative orientation parity is constant on every path component. Gate 4 proves that, whenever the path space is nonempty, both parity values are represented. Theorem IV above proves that two paths with the same parity lie in the same component. Consequently the parity map induces a bijection
 \[
@@ -861,7 +861,7 @@ whenever the declared path space is nonempty. Thus it has exactly two path compo
 
 If the path space is empty, its component set is empty; no nonemptiness assertion is made.
 
-## 7. Scope and non-claims
+### B.7 Scope and non-claims
 
 This theorem is only for the exact path space defined in the canonical specification:
 
