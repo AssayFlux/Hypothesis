@@ -229,3 +229,10 @@ The oloid geometry and rolling motion must be compared equation by equation with
 ## Standalone SU(2) path-lift regression — 9 December 2026
 
 A standard-library RK4 reference test now integrates the support-direction ODE and the quaternion lift for the body-angular-velocity convention \(R'=R\widehat d\), using \(U'=\tfrac12 U(0,d)\). At 4,096 steps over \(\theta\in[0,4\pi]\), the local preflight produced support-return error \(2.04\times10^{-12}\), negative-lift error \(6.98\times10^{-13}\), distance to the positive lift \(2.0\), and maximum tie residual \(9.05\times10^{-14}\). This checks the sign and frame convention numerically; it does not prove the analytic holonomy result and is not a production orbit integrator. Source: manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py.
+
+
+## 9. Dirnböck–Stachel full-pose prior-art check — 9 December 2026
+
+A page-level review of Dirnböck and Stachel (1997), Theorem 4, pp. 114–115, found an explicit pose matrix for the oloid rolling on a fixed tangent plane and an explicit centre-path vector. This is direct prior art for the classical rolling pose and centre translation, not merely for the generator geometry. Theorem II's contact-direction flow and normalized-time period may be a reparameterization of their contact-arc parameter. The exact SABNAM displacement vector may be an endpoint evaluation of their centre path after the two contact arcs are glued; this equivalence has not yet been worked out.
+
+The correct disposition is therefore: the Theorem II derivation and quaternion sign check are internally consistent, but the full-cycle orbit/period/translation priority is unresolved and materially at risk. No novelty claim is allowed until the frame and parameter conversion is completed.

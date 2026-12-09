@@ -238,3 +238,8 @@ A targeted search identified direct prior art for the central mode-itinerary mec
 - Kern (2024) and Freeman–Swart (arXiv:2301.05637, version dated 22 March 2026) provide modern general Skorokhod-path-space treatments.
 
 **Corrected novelty disposition:** the finite discrete mode-itinerary invariant is not a new general theorem; it is a direct consequence of an established hybrid trajectory metric. Theorem VI records a finite-mode SABNAM specialization and applies it to the fold-created mode intervals in the oloid support-contact path space. The positive-dwell compactness result is a finite-schedule Arzelà–Ascoli criterion, not a claim to a new general compactness theorem. No novelty claim is made for the underlying topology or itinerary mechanism. The model-specific fold consequence remains a candidate for specialist assessment, not a verified original contribution.
+
+
+## Theorem II — stronger classical rolling-pose overlap (9 December 2026)
+
+The priority boundary has been strengthened after inspecting the primary 1997 paper itself. Dirnböck–Stachel Theorem 4 (pp. 114–115) gives an explicit rolling pose matrix and explicitly identifies its translation vector as the oloid centre path. Kuleshov et al. (2011) independently give analytic contact trajectories and integrable no-slip kinematics. Thus the Theorem II pose/orbit and centre displacement may be reparameterizations or endpoint evaluations of known rolling formulas. The exact SABNAM full-cycle displacement vector is not printed verbatim in the sources checked, but this does not establish novelty. An explicit frame/parameter conversion and full-cycle endpoint comparison remain open; no novelty claim is permitted in the meantime.

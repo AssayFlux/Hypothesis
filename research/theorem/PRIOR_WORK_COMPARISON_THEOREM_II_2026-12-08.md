@@ -259,3 +259,16 @@ The current comparison supports these conservative conclusions:
 5. The exact closed-cycle displacement and the particular pairwise hybrid homotopy remain candidates for further study, not priority claims.
 
 A broader search of nonholonomic path-space topology and hybrid constrained homotopies is still required before any novelty claim.
+
+
+## 16. Dirnböck–Stachel (1997): explicit rolling pose and centre path
+
+A fresh page-level check of Dirnböck and Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1(2) (1997), 105–118, changes the priority boundary materially.
+
+- Their Theorem 4 on pp. 114–115 gives an explicit matrix formula for the rolling pose of the oloid relative to a fixed tangent plane. The formula separates a translation vector from a \(3\times3\) moving-frame matrix.
+- The authors explicitly identify the first vector on the right side as the path of the oloid's centre under the rolling motion (p. 115).
+- The derivation is based on the common tangent/ruling generator, the developed contact curves, and a moving frame; it is therefore direct prior art for the classical segment-contact rolling pose evolution and centre trajectory.
+- Theorem II's angular parameter and normalized-time flow may be a reparameterization of this classical contact-arc parameter. Its elliptic period may therefore be a time-change integral rather than a new orbit.
+- The exact translation vector in Theorem II is not printed verbatim in the 1997 paper, but it may be obtainable by evaluating their centre path over the correctly glued full cycle. This endpoint comparison has **not** been completed; the vector must not be described as novel.
+
+The relevant primary-source location is the publisher PDF, printed pp. 114–115 (Theorem 4 and the centre-path discussion). Kuleshov et al. (2011) provide a second independent analysis of the no-slip oloid motion and its analytic contact trajectories. The present comparison is still not an exhaustive equivalence proof. Theorem II's mathematical derivation may be correct, but its novelty/priority remains **unresolved and materially at risk of being a reparameterization of known rolling kinematics**.

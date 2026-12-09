@@ -115,3 +115,6 @@ Theorem IV is now internally proved for the exact finite-schedule, globally C1, 
 
 
 | SABNAM Theorem VI | Synchronized hybrid J1 mode-itinerary rigidity | Broucke–Arapostathis (2002) already augment Skorokhod trajectory distance by the discrete metric on the ordered visited-location sequence; Collins (2005) and Davoren (2009) develop broader hybrid Skorokhod topologies. | **GENERAL MECHANISM PRIOR ART** | Theorem VI is a finite-mode SABNAM specialization and fold-event application; no novelty claim for the invariant or compactness mechanism. |
+
+
+| SABNAM Theorem II — full-cycle pose/translation | Dirnböck–Stachel (1997), Theorem 4, pp. 114–115: explicit rolling pose matrix and centre path; Kuleshov et al. (2011): analytic contact trajectories and integrable no-slip kinematics. | **DIRECT CLASSICAL OVERLAP; EXACT EQUIVALENCE UNRESOLVED** | The elliptic period and displacement may be reparameterizations/endpoint evaluations of these known formulas. No novelty claim until a frame/parameter conversion is completed. |
