@@ -160,7 +160,7 @@ def legacy_inline_math(line: str) -> str:
     )
     relation = re.compile(
         rf"(?<![A-Za-z0-9\\]){atom}"
-        rf"(?:(?:\s*(?:>=|<=|!=|=|>|<|neq|in|union|cong|subset|[+*/-])\s*|\s+){atom})+"
+        rf"(?:(?:\s*(?:>=|<=|!=|≤|≥|=|>|<|neq|in|union|cong|subset|[+*/-])\s*|\s+){atom})+"
         rf"(?![A-Za-z0-9])"
     )
     special_atom = re.compile(
