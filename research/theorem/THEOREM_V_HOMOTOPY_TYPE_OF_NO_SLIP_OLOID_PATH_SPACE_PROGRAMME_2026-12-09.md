@@ -4,7 +4,7 @@
 **Canonical repository:** AssayFlux/Hypothesis  
 **Canonical branch:** Alpha  
 **Opened:** 2026-12-09  
-**Current status:** **PROVED AT THE DECLARED SCOPE — INTERNAL PROOF COMPLETE**  
+**Current status:** **INTERNAL PROOF DOSSIER COMPLETE; INDEPENDENT SPECIALIST REVIEW OPEN**  
 **Source proposal:** Claude (Anthropic), supplied by the author on 2026-12-09  
 **Authority:** This document records the theorem statement, proof-gate history and controlling proof dependencies. The individual gate proof records are authoritative for their detailed arguments.
 
@@ -124,7 +124,7 @@ See [Theorem V targeted prior-art and literature audit](../THEOREM_V_PRIOR_ART_A
 
 ## 6. Completion and remaining work
 
-**Mathematical gates V0–V6: CLOSED.** Theorem V is internally proved at the exact declared scope. Theorem IV remains unchanged and its conditional nonemptiness clause is now discharged for every endpoint pair by V5.
+**Internal proof gates V0–V6: assembled and internally closed.** Theorem V's proof argument is complete at the exact declared scope, but independent specialist verification remains open. V5 discharges Theorem IV's nonemptiness condition for every endpoint pair in this same model. This is not external certification or publication acceptance.
 
 **V7 and publication work remain open:**
 - [Internal hostile-reader audit](THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) is complete; independent specialist review is still required.
