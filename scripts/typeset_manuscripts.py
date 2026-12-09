@@ -70,13 +70,13 @@ def typeset_legacy_ascii_math(body: str) -> str:
         if in_fence:
             output.append(line)
             continue
-        if stripped.startswith("$$") or stripped.startswith(r"\\["):
+        if stripped.startswith("$$") or stripped.startswith(chr(92) + "["):
             in_display_math = True
             output.append(line)
             continue
         if in_display_math:
             output.append(line)
-            if stripped.endswith("$$") or stripped.endswith(r"\\]"):
+            if stripped.endswith("$$") or stripped.endswith(chr(92) + "]"):
                 in_display_math = False
             continue
         if re.search(r"\\begin\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
