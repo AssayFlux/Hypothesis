@@ -3,7 +3,7 @@
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** Alpha  
-**Disposition:** **V5 PROVED as a Serre fibration.** The stronger Hurewicz-fibration assertion in the source draft is not needed for Theorem V and is not claimed here. The Serre property suffices for the long exact homotopy sequences used in V6.
+**Disposition:** **V5 INTERNALLY PROVED AS A SERRE FIBRATION; INDEPENDENT SPECIALIST REVIEW OPEN.** The stronger Hurewicz-fibration assertion in the source draft is not needed for Theorem V and is not claimed here. The Serre property suffices for the long exact homotopy sequences used in V6.
 
 ## 1. Setup
 
