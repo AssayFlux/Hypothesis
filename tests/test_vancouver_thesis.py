@@ -44,6 +44,10 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("../figures/" + name, self.source)
             self.assertTrue((ROOT / "manuscripts" / "figures" / name).is_file())
 
+    def test_component_nonemptiness_status_matches_theorem_v_proof(self):
+        self.assertIn("discharged for every endpoint pair", self.source)
+        self.assertIn("endpoint map is Serre, not Hurewicz", self.source)
+
     def test_vancouver_reference_numbers_are_contiguous(self):
         refs = self.source.split("# References", 1)[1].split("# Appendix A", 1)[0]
         numbers = [
