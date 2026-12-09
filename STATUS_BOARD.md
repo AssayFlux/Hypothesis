@@ -39,7 +39,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | V | Weak homotopy type of the hybrid support-contact path space of the oloid | **INTERNAL PROOF DOSSIER COMPLETE; REVIEW OPEN** | Weak equivalence with the ordinary orientation path space for every complete endpoint pair, including tie endpoints; V5 is Serre, not Hurewicz; novelty unresolved |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
-## Theorem V — completed weak-homotopy proof
+## Theorem V — internal proof dossier and review status
 
 Theorem V's internal proof dossier is assembled at its declared scope; Gates V0–V6 have internal proof records: model reconciliation, polynomial tie-stopping, strict-chart rectangle identity, uniform small-translation steering, tie-inclusive local endpoint steering, endpoint Serre fibration, and weak homotopy equivalence. The controlling proof map is [THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). Individual proofs: [V1](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V2 is established in the V3 record.
 
@@ -321,7 +321,7 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 ## 9 December 2026 — Theorem V completion (Gates V0–V6)
 
 - Added the controlling proofs: [V1 tie-stopping](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3 uniform steering](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4 tie-inclusive local steering](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5 endpoint Serre fibration](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6 weak homotopy equivalence](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V0 is reconciled and V2 is proved in the linked steering record.
-- **Theorem V is PROVED at its declared scope:** for every pair of complete contact poses, including tie endpoints, the orientation projection from the finite-schedule globally C1 hybrid path space (uniform C0 topology) to the ordinary orientation path space is a weak homotopy equivalence.
+- **Theorem V's internal proof dossier is complete at the declared scope:** for every pair of complete contact poses, including tie endpoints, the orientation projection from the finite-schedule globally C1 hybrid path space (uniform C0 topology) to the ordinary orientation path space is a weak homotopy equivalence.
 - Every endpoint fibre is nonempty; there are exactly two path components; each component is simply connected and has second homotopy group Z.
 - V5 is established as a **Serre fibration**, not a Hurewicz fibration. The compact-disk homotopy lifting proof is sufficient for the long exact sequence used in V6.
 - Theorem IV remains at its original declared scope; its nonempty-fibre condition is now discharged for every endpoint pair by Theorem V.
