@@ -626,3 +626,34 @@ Thus \(|\Delta_r(q)|>3r\delta\) certifies that every unit direction within chord
 ## E28. Theorem II SU(2) lift convention regression
 
 For the body-angular-velocity convention \(R'=R\widehat d\), the scalar-first quaternion lift obeys \(U'=\tfrac12 U(0,d)\). A standalone RK4 regression integrates the tie-direction ODE and this lift over \(\theta\in[0,4\pi]\), checking support return and \(U(P)=-U(0)\). The script is supplementary numerical verification, not a production integrator or a substitute for the analytic holonomy proof.
+
+
+
+## Theorem VII — impact equations
+
+**VII-E01.** (W=AM^{-1}A^T), with (M=M^T>0) and full-row-rank (A), is positive definite. This is the Delassus matrix for the finite normal-contact model.
+
+**VII-E02.** The simultaneous Newton complementarity law is (0\le p\perp Wp+(1+e)g^-\ge0), with (g^-=Au^-\le0) and (e\in[0,1]). It is the KKT system of a strictly convex coercive quadratic on the nonnegative orthant, hence has a unique impulse.
+
+**VII-E03.** The energy jump is
+[
+T(u^+)-T(u^-)=p^Tg^-+\tfrac12p^TWp
+=\tfrac12(1-e)p^Tg^-\le0.
+]
+The sign uses (p\ge0), (g^-\le0). All three claims are conditional on the declared simultaneous impact law. See [Theorem VII proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
+
+## Theorem VIII — entropy equations
+
+**VIII-E01.** Under (D\ge0) and (0<T_{min}\le T\le T_{max}<\infty),
+[
+T_{max}^{-1}\int_0^tD\le\int_0^tD/T\le T_{min}^{-1}\int_0^tD.
+]
+The inequality is pointwise comparison followed by integration. It proves finite total internal entropy production iff total dissipated energy is finite. See [Theorem VIII proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
+
+## Theorem IX — density, inertia and stability equations
+
+**IX-E01.** For ρε=ρ0+εη, δM=∫η, δc=M₀⁻¹∫η(x-c₀), and δI=∫η(|x-c₀|²I₃-(x-c₀)(x-c₀)ᵀ). The centre-shift term vanishes at first order by the reference centre-of-mass identity.
+
+**IX-E02.** At fixed angular momentum, differentiating (I\omega=L) gives δω=−I₀⁻¹(δI)I₀⁻¹L.
+
+**IX-E03.** If (A_0^TP+PA_0=-Q), (P,Q>0), and (A=A_0+E), then ẋV≤-[λmin(Q)-2∥P∥₂∥E∥₂]∥x∥² for (V=x^TPx). Thus (2\|P\|_2\|E\|_2<\lambda_{min}(Q)) is sufficient for stability. See [Theorem IX proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
