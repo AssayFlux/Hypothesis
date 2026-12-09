@@ -345,3 +345,14 @@ Supporting local connection, algebraic transport, conditional connection and red
 **Active master manuscript plan:** [All-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
 The requested paper will include Theorems I–V. It has not yet been created. Independent specialist review and exhaustive novelty assessment are not complete.
+
+
+## First whole-series proof-review pass — 9 December 2026
+
+- **Theorem I:** fresh internal re-derivation of support minima, convex-hull exposed face, zero-projection cases and segment length completed; no defect found. External review and numerical near-tie error bound remain open.
+- **Theorem II:** phase convention correction identified and recorded in the comparison audit; exact full-cycle novelty/priority and code-level spinor-path integration remain open.
+- **Theorem III:** internal pairwise proof exists; fresh end-to-end recheck and external specialist review remain open.
+- **Theorem IV:** internal conditional classification proof exists; fresh end-to-end recheck and external specialist review remain open. Its nonempty-path hypothesis is internally discharged by Theorem V for the same model.
+- **Theorem V:** V0–V6 internal proof dossier exists; fresh end-to-end recheck and external specialist review remain open.
+
+This pass is not a peer review or final proof certification. See [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [Theorem I recheck](research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md).
