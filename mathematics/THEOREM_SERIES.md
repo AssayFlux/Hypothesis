@@ -106,3 +106,17 @@ The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2
 
 
 **Gate 6 correction:** The finite-corner extension is proved by a piecewise-cubic time change fixing every exceptional time. The earlier product-integral proof is withdrawn. The earlier infinite-switch/Zeno flattening lemma is withdrawn because it did not control the preimage of the switch set; classification remains open. Convexity alone cannot transfer the theorem, as strictly convex bodies have singleton exposed faces. A particular second-body theorem remains open. See [the corrected Gate 6.5/6.6 audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+## Theorem V — Weak homotopy type of the hybrid support-contact path space
+
+**Statement under review.** For the specified finite-schedule, globally (C^1), instantaneous-tie-compatible hybrid support-contact path space with exact complete (SE(3)) endpoints and uniform (C^0) topology, the orientation projection to the ordinary (SO(3)) orientation path space is internally argued to be a weak homotopy equivalence. The proof records also derive nonemptiness for every complete endpoint pair, two path components, simple connectivity of each component, and (pi_2congmathbb Z) on each component.
+
+**Status:** internal proof dossier V0–V6 assembled; independent specialist verification OPEN; novelty/priority UNRESOLVED; not submission-ready. V2 is contained in §2 of the V3 steering proof. V5 is claimed only as a Serre fibration, not a Hurewicz fibration.
+
+**Model boundary:** this is the hybrid support-contact model of the oloid convex hull, not the classical simultaneous two-contact, one-degree-of-freedom rolling model.
+
+**Controlling records:**
+- [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md)
+- [Deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md)
+- [Targeted prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md)
+- [Active manuscript plan](../paper/THEOREM_V_MANUSCRIPT_PLAN.md)
