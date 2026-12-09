@@ -30,7 +30,9 @@ def legacy_formula_to_tex(line: str) -> str:
         r"\s*(?:=|>=|<=|!=|\bneq\b|\bin\b|\bsubset\b|\bcong\b|\\in|\\subset|\\cong)", s
     )
     coordinate_equation = re.match(
-        r"^[A-Za-z0-9_{}().,+*/ -]+(?:=|>=|<=)[A-Za-z0-9_{}().,+*/ -]+[,.;]?$", s
+        r"^(?:[A-Za-z](?:_[A-Za-z0-9]+|\\^[A-Za-z0-9]+)?|[A-Za-z]+_[A-Za-z0-9]+)"
+        r"(?:\\([^)]*\\))?[A-Za-z0-9_{}().,+*/ -]*(?:=|>=|<=|!=).+$",
+        s,
     )
     if not (equation_start or coordinate_equation):
         return line
