@@ -75,3 +75,12 @@ No DOI deposit, release, external submission or professor-review package is auth
 - References are consolidated into one numbered Vancouver-style bibliography. Bibliographic structural completeness does not replace field-by-field primary-source verification.
 - The thesis retains separate model boundaries for hybrid kinematics, frictionless common-restitution impact, calibrated one-coordinate rolling resistance and lumped thermal dynamics, frozen-density torque-free flight, and scale/frame covariance.
 - It is an internally assembled thesis edition. Independent specialist proof review, claim-specific novelty/priority review, and physical calibration remain open. Tests and PDF production verify software/document behaviour, not mathematical truth.
+
+
+### Final thesis build verification — 9 December 2026
+
+- Alpha build workflow run 48370758517 completed successfully and committed the final PDF.
+- Final output: manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf (32 A4 pages; 521,469 bytes).
+- Final visual checks: title page includes Md Safarujjaman and ORCID; dedication begins cleanly after the contents; figure captions have one numbering layer; all ten vector figures are embedded; the PDF text contains no Roman-number theorem labels.
+- Regression suite: 49 tests passed, including thesis metadata, numbered Vancouver references, and all ten figure links.
+- The PDF build and visual checks establish document integrity, not external proof verification, novelty, or physical-model validation. Those research gates remain as stated in the thesis.
