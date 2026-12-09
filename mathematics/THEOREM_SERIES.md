@@ -37,7 +37,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Proved necessary invariant.** Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant under every fixed-endpoint homotopy in this path space.
 
-**Candidate, not theorem.** If the path space is nonempty, the candidate classification is exactly two components, distinguished by relative orientation parity. This remains a conjecture until equal-parity injectivity is proved.
+**Theorem IV conclusion.** If the declared path space is nonempty, it has exactly two path components, distinguished by relative orientation parity. The parity map induces a bijection \\(\\pi_0(\\mathcal P^{\\mathrm{fin},C^1}_{\\mathrm{hyb}}(g_0,g_1))\\cong\\mathbb Z_2\\).
 
 **Gate status (reassigned 9 December 2026).** The complete gate map and audit are in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md):
 - **Gate 0 — definition:** complete.
@@ -46,10 +46,10 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 - **Gate 3a — translation-lift continuity:** proved conditionally for jointly continuous, tie-compatible velocity families; not implied by uniform \(C^0\) continuity alone.
 - **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
 - **Gate 4 — representation of both parities when the path space is nonempty:** proved.
-- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Gate 5.1 boundary tie-stopping is now proved by a monotone integral reparameterization that handles arbitrary finite-order isolated ties and segment-interval junctions. Gates 5.2 and 5.3 are now proved for the reduced finite-schedule boundary class: an exact-boundary orientation homotopy exists for equal parity, and relative genericity gives finite slice ties with simple/fold interior events. The remaining blockers are parameterized hybrid tie-stopping, translation lift, and exact endpoint/boundary gluing.
+- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** **PROVED**. Gates 5.1–5.6 are closed. Gate 5.4 uses a boundary-damped singular density to handle simple/fold interior ties and arbitrary-order boundary ties; Gate 5.5 proves joint angular-velocity continuity and applies Gate 3a; Gate 5.6 applies Gate 3b with endpoint-pause and connector-retrace collars.
 - **Gate 6 — comparison with other topologies:** deferred and optional; it is not required to prove Theorem IV in the already-declared uniform \(C^0\) topology.
 
-**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Gates 5.1, 5.2, and 5.3 are **PROVED**; Gates 5.4–5.6 remain open. Theorem IV remains **OPEN**.
+**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 proves equal-parity connectivity. Combined with parity invariance (Gate 1) and representation of both parities (Gate 4), this yields exactly two path components whenever the path space is nonempty. Theorem IV is **PROVED** at the stated scope.
 
 ## Later theorems
 
@@ -61,8 +61,11 @@ Theorem V and later may address generalization to other convex bodies, support-s
 2. The SABNAM expansion is the programme's broad identity; it does not assert that every subject in the expansion has already been solved.
 3. A theorem number must correspond to a complete statement with explicit hypotheses and proof.
 4. Theorem III must always retain its pairwise scope.
-5. Theorem IV remains open until both invariance and completeness are proved for the entire declared path space.
+5. Theorem IV is proved for the exact declared path space; extensions to other topologies and trajectory classes require separate theorems.
 6. Every installment must distinguish standard results, known oloid properties, model-specific derivations, and genuinely new claims.
 
 
 The proof record for Gates 5.2–5.3 is [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). It is an orientation-family result, not a completion of the hybrid equal-parity homotopy.
+
+
+The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Gates 5.2–5.3 are orientation-family lemmas; Gates 5.4–5.6 complete the admissible hybrid homotopy and exact endpoint gluing.
