@@ -47,7 +47,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 - **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
 - **Gate 4 — representation of both parities when the path space is nonempty:** proved.
 - **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** **PROVED**. Gates 5.1–5.6 are closed. Gate 5.4 uses a boundary-damped singular density to handle simple/fold interior ties and arbitrary-order boundary ties; Gate 5.5 proves joint angular-velocity continuity and applies Gate 3a; Gate 5.6 applies Gate 3b with endpoint-pause and connector-retrace collars.
-- **Gate 6 — comparison with other topologies:** deferred and optional; it is not required to prove Theorem IV in the already-declared uniform \(C^0\) topology.
+- **Gate 6 — topology and regularity extension audit:** **COMPLETED AT A BOUNDED SCOPE**. Same-set C1 and W1p (1≤p≤∞), pose-only J1, and finite-corner piecewise-C1 extensions are proved; mode-labelled J1, arbitrary infinite/Zeno schedules, and other bodies remain outside the claim.
 
 **Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 proves equal-parity connectivity. Combined with parity invariance (Gate 1) and representation of both parities (Gate 4), this yields exactly two path components whenever the path space is nonempty. Theorem IV is **PROVED** at the stated scope.
 
