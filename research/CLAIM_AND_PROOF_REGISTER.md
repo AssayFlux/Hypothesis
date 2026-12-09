@@ -23,7 +23,7 @@
 | PATH-01 | Finite-schedule globally \(C^1\) hybrid path space with positive-duration segment intervals and uniform \(C^0\) topology | Formally defined in FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md | This is one declared class, not every possible nonsmooth or infinite-switch trajectory |
 | HOM-06 | Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant for PATH-01 | Proved | Necessary invariant only; does not establish completeness |
 | HOM-07 | PATH-01 has exactly two path components when nonempty | Open conjecture | Equal-parity injectivity remains unproved; see Gate 5. Topology comparison is deferred Gate 6. |
-| HOM-08 | Arbitrary positive-duration segment intervals can be removed by fixed-endpoint admissible homotopy | Proved (canonical claim; Theorem IV Gate 2) | Complete proof is in the Gate A normal-push-off and exact-translation-correction argument; see also HOM-11 duplicate disposition |
+| HOM-08 | Arbitrary positive-duration segment intervals can be removed by fixed-endpoint admissible homotopy | Proved (canonical claim; Theorem IV Gate 2) | Complete proof is in the Gate 2 normal-push-off and exact-translation-correction argument; see also HOM-11 duplicate disposition |
 | HOM-09 | Exact translation correction works at arbitrary endpoint orientations | Proved by connector-conjugation | Uses the audited strict-chart rectangle holonomy basis and an admissible tie-stopped connector |
 
 | HOM-10 | Translation-lift map extends continuously across the tie set for jointly continuous, tie-compatible velocity families | Proved conditionally | Does not establish continuity for arbitrary (C^0)-continuous homotopies, whose derivatives need not be controlled |
