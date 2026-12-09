@@ -90,7 +90,7 @@ Here the \(\lambda_n\) may be chosen piecewise linear between the ordered switch
 
 (d) The pose projection \(\pi_G(z)=g\) is continuous from synchronized hybrid J1 to pose-only J1. Since every pose component considered here is continuous, pose-only J1 convergence is equivalent to uniform convergence. The converse implication from pose-only convergence to synchronized hybrid J1 convergence is false.
 
-(e) Let \(\mathcal A\) be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \(\delta>0\), and (iii) the pose family is relatively compact in the uniform topology, then \mathcal A is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
+(e) Let \(\mathcal A\) be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \(\delta>0\), and (iii) the pose family is relatively compact in the uniform topology, then \(\mathcal A\) is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
 
 3. PROOF OF THEOREM VI
 
