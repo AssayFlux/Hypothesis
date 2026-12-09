@@ -570,20 +570,26 @@ The Gate 2 and Gate 5 homotopy stages have jointly continuous pose derivatives, 
 \]
 so \(W^{1,p}\)-continuity with fixed endpoints implies uniform convergence. The component relation is therefore unchanged on the same underlying set.
 
-### E34. Finite-corner and nowhere-dense switch-set time changes
+### E34. Correct finite-corner time change
 
-For a finite corner/tie set \(K=\{a_1,\ldots,a_m\}\), put
-\[
-w(t)=\prod_{j=1}^m(t-a_j)^2,\qquad
-\phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
-\]
-This gives \(\phi'\geq0\), strictly increasing, with \(\phi'=0\) on \(K\); if \(K=\varnothing\), take \(\phi(t)=t\). Composition removes every finite bounded-velocity corner and stops every isolated tie/junction.
+For a finite exceptional set (J=\{a_1,\ldots,a_m\}\subset(0,1)), put (a_0=0), (a_{m+1}=1), and define on each interval ([a_i,a_{i+1}])
+[
+F(u)=3u^2-2u^3,qquad
+\phi(t)=a_i+(a_{i+1}-a_i)
+F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
+]
+Then (phi) is a strictly increasing (C^1) endpoint-fixing homeomorphism, fixes each (a_i), and satisfies (phi'(a_i)=0). Because the actual corner times are fixed, (g\circ\phi) is globally (C^1) for a finite-piecewise-(C^1) path with bounded one-sided velocities. The homotopy (phi_s=(1-s)\mathrm{id}+s\phi) preserves each schedule interval and all complete endpoints.
 
-For a closed nowhere-dense closure \(K\) containing all switches, isolated ties, segment-interval endpoints and corners (and with \(\phi=\mathrm{id}\) if \(K=\varnothing\)), the infinite-set analogue is
-\[
-w(t)=\operatorname{dist}(t,K)^2,\qquad
-\phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
-\]
-If the pose path is Lipschitz and \(C^1\) off \(K\) with uniformly bounded one-sided velocities, then \(g\circ\phi\) is globally \(C^1\) and has zero velocity on \(K\). This is a path-regularization lemma only; it does not classify infinite-schedule path components.
+**Status.** Proved — corrected finite-corner extension. The former normalized product-integral formula is withdrawn: it need not satisfy (phi^{-1}(J)=J), so it need not flatten the corners of (g\circ\phi).
 
-**Full statements and scope:** [Gate 6 topology and regularity extension audit](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md).
+### E35. Infinite exceptional-set preimage obstruction
+
+For an increasing (C^1) homeomorphism (phi) and exceptional set (K), the nonsmooth times of (g\circ\phi) lie in (phi^{-1}(K)). Thus zero derivative must be established on (phi^{-1}(K)), not merely on (K). If (K) has positive Lebesgue measure and (phi'=0) on (E=\phi^{-1}(K)), the area formula gives
+[
+|K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
+]
+a contradiction.
+
+**Status.** Proved obstruction. The earlier distance-to-(K) regularization lemma is withdrawn. Infinite-switch/Zeno regularization and classification remain open.
+
+**Full correction:** [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
