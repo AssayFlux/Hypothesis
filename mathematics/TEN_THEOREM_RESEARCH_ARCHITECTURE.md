@@ -94,54 +94,15 @@ Theorem II is not silently assumed as a logical dependency of Theorems III–V. 
 
 ## 6. Theorem VII — simultaneous impact theorem and physical extension gates
 
-Start with a rigid body of positive-definite generalized mass matrix \(M\), a single frictionless contact Jacobian \(J\), unit contact normal \(n\), and closing normal speed
-\[
-v_n^-=n^TJu^-<0.
-\]
-For Newton restitution \(e\in[0,1]\), the single-contact impulse candidate is
-\[
-\lambda=-\frac{(1+e)v_n^-}{n^TJM^{-1}J^Tn},
-\qquad
-u^+=u^-+M^{-1}J^Tn\lambda.
-\]
-The corresponding kinetic-energy loss is
-\[
-T(u^-)-T(u^+)
-=\frac{1-e^2}{2}\,
-\frac{(v_n^-)^2}{n^TJM^{-1}J^Tn}\ge0.
-\]
-
-This is a standard single-contact impact identity, not the original discovery. The research target is to derive the correct contact Jacobians and impact/reset correspondence for the specified support strata, including a mathematically justified multi-contact law on segment support. Friction, complementarity, impulse nonuniqueness, repeated impacts, and impact-induced mode schedules must be addressed explicitly. No collision result may be inserted into Theorem V without redefining its path space.
+The conditional finite-contact theorem and proof are in [Theorem VII manuscript](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) and [proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md). The declared Newton complementarity law has a unique impulse when the generalized mass matrix is positive definite and the normal contact rows are independent. For closing active contacts, the kinetic-energy jump is non-positive. This is not a universal simultaneous-impact law. Physical segment-contact validity, redundant rows, friction, compliance and repeated impacts remain open.
 
 ## 7. Theorem VIII — long-time entropy theorem and physical extension gates
 
-Choose a closed or open thermodynamic system before writing an entropy theorem. For a closed system exchanging heat \(\dot Q_k\) with reservoirs at fixed temperatures \(T_k>0\), and with internal entropy production \(\sigma\ge0\),
-\[
-\dot S_{\mathrm{sys}}=\sum_k\frac{\dot Q_k}{T_k}+\sigma.
-\]
-For a specified dissipative contact law with dissipated power \(D(t)\ge0\), if all dissipation is converted to heat at a single temperature \(T(t)\), then
-\[
-S_{\mathrm{gen}}(T)=\int_0^T\frac{D(t)}{T(t)}\,dt.
-\]
-
-A precise long-time theorem must specify the constitutive law, thermal boundary, temperature bounds, forcing, and existence of the trajectory. Infinite duration alone proves neither finite nor infinite entropy production. Open systems additionally require matter/entropy flux terms.
+The bounded-temperature integral criterion is proved in [Theorem VIII manuscript](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) and [proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md). Cumulative entropy generation is finite exactly when integrated dissipated power is finite, provided temperature is bounded above and away from zero. The rolling dissipation law, thermal coupling, temperature bounds and asymptotic power tail must still be derived for a physical oloid.
 
 ## 8. Theorem IX — density/inertia and stability theorem with physical extension gates
 
-For a fixed reference body region \(B\) and density \(\varrho(x,t)\ge0\), define
-\[
-M=\int_B\varrho\,dV,\qquad
-c=M^{-1}\int_B\varrho x\,dV,
-\]
-\[
-I_C=\int_B\varrho
-\bigl(\lVert x-c\rVert^2I_3-(x-c)(x-c)^T\bigr)\,dV.
-\]
-Mass exchange and redistribution at fixed total mass are distinct models. A derivation must include the density transport/flux law, the resulting centre-of-mass and inertia changes, and the correct open-system momentum balance. At fixed angular momentum \(L\), the first-order rotational response is
-\[
-\delta\omega=-I_C^{-1}(\delta I_C)I_C^{-1}L.
-\]
-A stability threshold is meaningful only after a dynamical system, reference solution, perturbation class and stability notion have been specified. No universal destabilization ratio follows from mass change alone.
+The first-variation identities and Lyapunov stability-persistence bound are proved in [Theorem IX manuscript](../manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) and [proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md). The sufficient stability margin is quantitative once the state-matrix sensitivity constants are known. The oloid-specific density transport, open-system momentum balance, coupled state matrix and sensitivity constants remain open; violating the sufficient bound does not prove instability.
 
 ## 9. Theorem X — scale and frame covariance
 
