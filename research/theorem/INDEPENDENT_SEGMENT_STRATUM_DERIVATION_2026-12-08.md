@@ -5,7 +5,7 @@
 **Series designation:** SABNAM Hybrid Path Classification Theorem II  
 **Audit date:** 2026-12-08  
 **Scope:** support tie geometry, segment vector field, scalar first integral, normalized period, horizontal-lift angular rate, and one positive-lobe translation integral  
-**Status:** exact identities re-derived for the stated ideal kinematic model, including four-lobe translation assembly; global hybrid classification and a code-level pathwise spinor lift remain open
+**Status:** exact identities re-derived for the stated ideal kinematic model, including four-lobe translation assembly; Theorem IV's finite-schedule hybrid classification is separately proved, while a code-level pathwise spinor lift and end-to-end implementation regression remain open
 
 ## 1. Conventions and scope
 
@@ -364,7 +364,7 @@ This closes the exact four-lobe phase assembly for the stated unit-radius prescr
 
 ## 11. Active implementation correspondence and non-implementation boundary
 
-The exact segment-stratum derivation is an analytical reduction; it must not be confused with an implemented segment-orbit integrator.
+The exact segment-stratum derivation is an analytical reduction; it must not be confused with an implemented segment-orbit integrator. The source paths named in the original implementation snapshot below are not present in this mathematics-only repository tree, so their current contents and correspondence cannot be verified from Hypothesis.
 
 | Mathematical object | Active implementation correspondence | Boundary |
 |---|---|---|
@@ -376,3 +376,8 @@ The exact segment-stratum derivation is an analytical reduction; it must not be 
 | One-cycle SU(2) lift -I | Standard spherical holonomy argument in §7 | Analytic lift under the stated horizontal-lift convention; not encoded in the finite endpoint and not accumulated by active rolling code |
 
 The spatial convention is Rdot = hat(omega_s) R, with omega_s = kappa r R d and q = R^T n. The generic transport helper uses U(r) = exp(-i r·sigma/2) and left chronological composition U_new U_old. These conventions are mathematically compatible as a chosen double-cover representation only after fixing the Pauli-to-angular-velocity sign convention; the repository has not yet added a test that feeds an integrated rolling angular-velocity path into this SU(2) helper and compares the induced SO(3) action. Therefore this mapping is documentary and exposes the remaining integration proof/test rather than claiming that it is closed.
+
+
+## Current-scope note — 9 December 2026
+
+Theorem IV's full fixed-endpoint classification was subsequently proved for the exact finite-schedule, globally C1 path space; see [the canonical proof](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). This file remains the independent segment-flow and holonomy derivation. It does not close the code-level continuous spinor integration or a production end-to-end rolling integrator. Any implementation file references in §11 are historical external correspondence and are not files in this repository.
