@@ -143,7 +143,7 @@ A strict margin larger than \(3r\delta\) certifies the same active generating ci
 \[
 a_i^T=[n^T,(r_i\times n)^T].
 \]
-Because \(r_1-r_0\perp n\) and \(r_1-r_0\ne0\), these two rows are independent. Normal velocity is affine along the segment, and every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law \(0\le p\perp AM_6^{-1}A^Tp+(1+e)g^-\ge0\), with both endpoint velocities closing and \(e\in[0,1]\), the impulse is unique and
+Because \(r_1-r_0\perp n\) and \(r_1-r_0\ne0\), these two rows are independent. Normal velocity is affine along the segment, and every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law \(0\le p\perp AM_6^{-1}A^Tp+(1+e)g^-\ge0\), with both endpoint velocities closing and \(e\in[0,1]\), the effective endpoint impulse vector and rigid-body velocity jump are unique (the distributed pressure measure itself may not be unique), and
 \[
 \Delta K=\frac{1-e}{2}p^Tg^-\le0.
 \]
