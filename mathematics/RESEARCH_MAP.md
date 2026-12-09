@@ -1,43 +1,69 @@
 # Mathematical Research Map
 
-This document is the internal navigation map for the mathematical work maintained in this repository.
+This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../RESEARCH_INDEX.md) is the repository-wide authority map and should be consulted first.
 
-## Core mathematical foundations
+## Current mathematical foundations
 
-- \`FOUNDATIONS_AND_CONVENTIONS.md\` — geometric body, support directions, point and segment contact, spatial pose conventions, exact segment orbit and admissible path definitions.
-- \`THEOREM_SERIES.md\` — authoritative theorem statements and their dependencies.
-- \`EQUATION_BY_EQUATION_PROOF_LEDGER.md\` — equation identifiers, derivations, assumptions, corrections and proof status.
-- \`PROVEN_RESULTS_CATALOG.md\` — results accepted under the declared model and hypotheses.
-- \`RESULTS_AND_OPEN_QUESTIONS.md\` — controlling summary of established results and unresolved problems.
-- \`RESEARCH_SCOPE_AND_QUESTIONS.md\` — scope boundaries and active research questions.
-- \`LOCAL_POINT_CONTACT_CONNECTION.md\` — local point-mode translational one-form, gauge potential, curvature and exact rectangle holonomy.
-- \`ALGEBRAIC_STATE_TRANSPORT.md\` — complex rotation, Pauli decomposition, \(SU(2)\) conjugation and reversible matrix transport.
+- [Foundations and conventions](FOUNDATIONS_AND_CONVENTIONS.md) — geometric body, support directions, point/segment contact, spatial pose conventions and admissible path definitions.
+- [Theorem series](THEOREM_SERIES.md) — current theorem statements and dependencies.
+- [Equation-by-equation proof ledger](EQUATION_BY_EQUATION_PROOF_LEDGER.md) — equation identifiers, derivations, assumptions, corrections and proof status.
+- [Proven-results catalogue](PROVEN_RESULTS_CATALOG.md) — accepted results and exact non-claims.
+- [Results and open questions](RESULTS_AND_OPEN_QUESTIONS.md) — established results and unresolved extensions.
+- [Research scope and questions](RESEARCH_SCOPE_AND_QUESTIONS.md) — current scope, Theorem IV disposition and active research questions.
+- [Local point-contact connection](LOCAL_POINT_CONTACT_CONNECTION.md) — local translational one-form, gauge potential, curvature and rectangle holonomy.
+- [Conditional connection transport](CONDITIONAL_CONNECTION_TRANSPORT.md) — general connection results under stated assumptions; no physical connection is selected.
+- [Algebraic state transport](ALGEBRAIC_STATE_TRANSPORT.md) — standard complex rotation, Pauli decomposition, \(SU(2)\) conjugation and reversible matrix transport.
+- [Supplementary reduced oloid Lagrangian](SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md) — separate idealized dynamics model, not part of Theorem IV.
 
-## Theorem proof records
+## Theorem IV — canonical proof chain
 
-- \`../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md\` — support minima, exposed faces and contact constraints.
-- \`../research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md\` — rigid-pose, spatial-twist and frame conventions.
-- \`../research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md\` — switching regularity and junction conditions.
-- \`../research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md\` — quaternion, twist and algebra conventions.
-- \`../research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md\` — tie geometry, segment vector field, period and horizontal lift.
-- \`../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md\` — global orbit parameterization and exact one-cycle holonomy.
-- \`../research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md\` — restricted fixed-endpoint hybrid homotopy proof.
-- \`../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md\` — full path-space definition and unresolved classification gates.
-- \`../research/theorem/SPINOR_PATH_LIFT_AND_CONTACT_POSE_TOPOLOGY_AUDIT_2026-12-08.md\` — covering-space facts and their precise limits.
+1. [Path-space specification audit / Gate 0](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
+2. [Gate reassignment audit](../research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md).
+3. [Gate 5.1 boundary tie-stopping](../research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md).
+4. [Gates 5.2–5.3 relative orientation homotopy and tie genericity](../research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
+5. [Gates 5.4–5.6 and complete classification proof](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+6. [Gate 6 topology and regularity audit](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md).
+7. [Controlling Gate 6.5–6.6 correction audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+**Theorem IV scope:** finite-schedule, globally \(C^1\) pose paths; prescribed point/segment no-slip and instantaneous tie compatibility; fixed complete \(SE(3)\) endpoints; uniform \(C^0\) topology; classification conditional on nonempty path space.
+
+**Gate 6.5:** infinite-switch/Zeno classification is open; the former distance-to-\(K\) flattening lemma is withdrawn.
+
+**Gate 6.6:** convexity-alone transfer is refuted; positive transfer to a specified second body remains open. The finite-corner extension is separately proved by the corrected piecewise-cubic time change.
+
+## Supporting derivations and audits
+
+- [Support-face and no-slip audit F1](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
+- [Kinematics and frame covariance audit F2](../research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md).
+- [Switching regularity audit F3](../research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
+- [Convention audit F0](../research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md).
+- [Independent segment-stratum derivation](../research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md).
+- [Independent cycle-holonomy proof audit](../research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+- [Baseline homotopy proof audit](../research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md).
+- [Spinor path-lift and contact-pose topology audit](../research/theorem/SPINOR_PATH_LIFT_AND_CONTACT_POSE_TOPOLOGY_AUDIT_2026-12-08.md).
+- [Segment-stratum flow and hybrid extension analysis](../research/theorem/SEGMENT_STRATUM_FLOW_AND_HYBRID_EXTENSION_ANALYSIS.md).
+- [Prior-work comparison for Theorem II](../research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md).
+- [Tie-stopping correction record](../research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
+
+These specialized audits preserve their original checkpoints. If a historical status conflicts with the current theorem series or a later controlling correction, the current theorem series and later correction govern.
 
 ## Manuscripts and references
 
-- \`../paper/SABNAM_mathematical_manuscript_draft.md\` — mathematical manuscript workspace.
-- \`../paper/SABNAM_holonomy_homotopy_article_draft.md\` — focused article draft.
-- \`../paper/references.bib\` — bibliography for mathematical claims and prior work.
+- [Integrated article draft](../paper/SABNAM_holonomy_homotopy_article_draft.md) — current full Theorem I–IV manuscript draft with Appendices A–C.
+- [Theorem III-only manuscript framework](../paper/SABNAM_mathematical_manuscript_draft.md) — archival narrower draft; it does not contain Theorem IV's full proof.
+- [Historical manuscript plan](../paper/MANUSCRIPT_PLAN.md) — Theorem III-focused planning snapshot, superseded for current full-classification coverage.
+- [References bibliography source](../paper/references.bib) — BibTeX source pool; reconcile against the integrated draft's manually numbered bibliography before typesetting.
 
 ## Research control
 
-- \`../research/CLAIM_AND_PROOF_REGISTER.md\` — claim classification and evidence.
-- \`../research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md\` — external literature comparison and novelty boundaries.
-- \`../STATUS_BOARD.md\` — authoritative theorem and research status.
-- \`../GOVERNANCE.md\` — binding repository and proof-acceptance rules.
+- [Claim-and-proof register](../research/CLAIM_AND_PROOF_REGISTER.md) — atomic claims and evidence.
+- [Claim-to-prior-art matrix](../research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md) — targeted prior-art comparison; novelty remains unresolved.
+- [Literature and novelty audit](../research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md) — source-level comparison and novelty boundaries.
+- [Formal path-space applicability audit](../research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md) — applicability of general admissible-path results.
+- [Adversarial review and manuscript hardening](../research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md) — internal audit checkpoint.
+- [Status board](../STATUS_BOARD.md) — current theorem and publication status.
+- [Governance](../GOVERNANCE.md) — proof-acceptance and repository rules.
 
-## Selection and scope rule
+## Scope rule
 
-Every formula included in the theorem series must have a declared domain, assumptions, notation and proof status. Supporting mathematical material may be retained in a separate document when it is relevant but does not belong to the current theorem. Numerical implementations, software details, experimental protocols and cryptographic claims are outside the present pure-mathematics scope unless a separate mathematical statement is explicitly approved.
+Every formula in the theorem series must have a declared domain, assumptions, notation and proof status. Supporting material may be retained separately when relevant but outside the current theorem. Numerical implementations, experiments and cryptographic claims are not part of the pure-mathematics theorem unless separately defined and proved.
