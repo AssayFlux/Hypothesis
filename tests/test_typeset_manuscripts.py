@@ -297,4 +297,4 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
-        self.assertEqual(len(re.findall(r"manuscripts/.*\\.pdf", artifact_paths)), 7)
+        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 7)
