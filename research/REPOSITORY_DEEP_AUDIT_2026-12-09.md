@@ -116,4 +116,4 @@ The repository's core Theorem IV claim and its declared scope are now consistent
 
 ## 9 December 2026 — bibliography update
 
-Theorem V prior-art work added four verified entries to `paper/references.bib`: Smale (1958), Sarychev (1991 English translation), Lerario–Mondino (2019 journal version), and Caponio–Masiello–Suhr (2025). The BibTeX file now contains 28 entries. The integrated Markdown article still requires bibliography-key reconciliation and a final typeset bibliography; no claim is made that every entry is cited in the current manuscript.
+Theorem V prior-art work added four verified entries to `paper/references.bib`: Smale (1958), Sarychev (1991 English translation), Lerario–Mondino (2019 journal version), and Caponio–Masiello–Suhr (2025). The BibTeX file now contains 30 entries after also adding Carbery–Christ–Wright (1999) for sublevel estimates and Hatcher (2002) for standard homotopy-group computations. The integrated Markdown article still requires bibliography-key reconciliation and a final typeset bibliography; no claim is made that every entry is cited in the current manuscript.
