@@ -127,3 +127,20 @@ The three analytic proof dossiers are:
 - [IX — density/inertia/stability](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md)
 
 Theorem-specific physical gates remain open. A successful regression suite verifies implementation of selected identities; it does not prove the constitutive assumptions or physical relevance.
+
+
+
+## 8. Theorem VII–IX physical closures — 9 December 2026
+
+The three extensions now have explicit physical models and separate proofs.
+
+- **VII — oloid line-contact impact:** the two tie-segment endpoint normal rows are proved independent; affine normal velocity and nonnegative line-pressure measure reduce exactly to endpoint barycentric impulses; the frictionless common-restitution rigid-body impact has a unique impulse and non-increasing kinetic energy. Material compliance, friction and repeated impacts remain open.
+- **VIII — rolling resistance and thermodynamics:** (Q_r=-c_rdot	heta), (D=c_rdot	heta^2), and (Cdot T=D-h(T-T_a)) define a measurable mechanical/thermal model. Coast-down has finite total entropy; maintained nonzero rolling speed has divergent cumulative entropy. Coefficients require calibration.
+- **IX — density and rotational stability:** the exact central-inertia expansion gives a density-mode perturbation of the principal moments. The intermediate-axis growth rate and a rigorous principal-gap no-crossing margin are proved for torque-free detached flight. This is not continuous-contact rolling stability.
+
+Controlling proofs:
+- [VII physical segment-impact closure](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md)
+- [VIII rolling-resistance/thermal closure](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md)
+- [IX density/inertia/flight-stability closure](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md)
+
+The new physical models are analytically established at these boundaries. Experimental coefficient identification, material validation, friction/compliance, spatial thermal gradients, time-dependent mass flux and support-constrained rolling stability remain separate gates.
