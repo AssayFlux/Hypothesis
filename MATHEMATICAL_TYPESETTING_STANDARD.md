@@ -62,7 +62,71 @@ The build pins Latin Modern OpenType files explicitly rather than relying on fon
 
 The legacy-source adapter may convert only unambiguous inline math fragments in prose (indexed/superscripted symbols, common spaces, simple relations, radicals, norms and named operators). It protects inline code and existing TeX math. It is not a general parser; uncertain expressions must be marked manually in the canonical `.text` source and reviewed against the mathematical argument.
 
-The canonical manuscript regression audit also rejects raw TeX commands appearing outside inline/display math delimiters or literal code. Mathematical symbols in prose must be explicitly enclosed in `\\(...\\)`; display derivations must use `\\[...\\]` or `$...$`.
+The canonical manuscript regression audit also rejects raw TeX commands appearing outside inline/display math delimiters or literal code. Mathematical symbols in prose must be explicitly enclosed in `\\(...\\)`; display derivations must use `\\[...\\]` or `$...# SABNAM Mathematical Typesetting Standard
+
+**Applies to:** every mathematical document in `AssayFlux/Hypothesis`, including theorem manuscripts, master manuscript, research audits, proof ledgers, derivations, plans, status documents, READMEs, and future appendices.
+
+**Canonical branch:** `Alpha`  
+**Author:** Md Safarujjaman  
+**Rights:** AssayFlux Licencing Terms — All Rights Reserved
+
+## 1. Purpose
+
+Mathematical content must be typeset as mathematics, not left as ASCII-like prose or approximated with ordinary text characters. The standard is designed for both GitHub Markdown rendering and print/PDF output.
+
+## 2. Source notation
+
+Use standard LaTeX math delimiters consistently:
+
+- Inline mathematics: `$...$` or `\\(...\\)`.
+- Display mathematics: `$$...$$` or `\\[...\\]`.
+- Aligned derivations: `\\begin{aligned} ... \\end{aligned}` inside display math.
+- Matrices: `\\begin{pmatrix} ... \\end{pmatrix}`, `bmatrix`, or another mathematically appropriate environment.
+- Cases: `\\begin{cases} ... \\end{cases}`.
+
+Prefer `\\(...\\)` and `\\[...\\]` in source manuscripts where delimiter ambiguity is possible. Use one display equation per logical derivation step; align equalities with `aligned` rather than spacing with repeated spaces.
+
+## 3. Mathematical typography
+
+Use semantic LaTeX commands, not improvised Unicode approximations:
+
+- Sets and spaces: `\\mathbb{R}`, `\\mathbb{S}`, `\\mathrm{SO}(3)`, `\\mathrm{SE}(3)`.
+- Greek letters: `\\alpha`, `\\beta`, `\\rho`, `\\Delta`, etc.
+- Operators: `\\operatorname{conv}`, `\\operatorname{argmin}`, `\\ker`, `\\Im`, `\\Re`.
+- Relations: `\\in`, `\\subseteq`, `\\cong`, `\\simeq`, `\\Longrightarrow`.
+- Norms and absolute values: `\\lVert x \\rVert`, `\\lvert x \\rvert`.
+- Differentials and integrals: use explicit differentials, e.g. `\\int_a^b f(t)\\,\\mathrm{d}t`.
+- Vectors, maps, and named objects must follow the notation fixed in `mathematics/FOUNDATIONS_AND_CONVENTIONS.md`.
+
+Do not replace a mathematically meaningful symbol with a visually similar character. Do not alter signs, indices, domains, quantifiers, hypotheses, or equation content during a typography-only edit.
+
+## 4. Theorem and proof structure
+
+Use consistent labelled environments or clearly marked headings for:
+
+- Definition
+- Assumption / Hypothesis
+- Lemma
+- Proposition
+- Theorem
+- Corollary
+- Proof
+- Remark
+- Example
+
+Every theorem must retain its exact scope and hypotheses. Proof-ending marks are typographical only and must not imply a proof audit has passed.
+
+## 5. PDF production
+
+The six canonical manuscript PDFs are generated from their corresponding `.text` sources using Pandoc and XeLaTeX. This replaces the previous ReportLab paragraph renderer, which treated most mathematical expressions as ordinary text and therefore did not provide book-quality equation layout.
+
+The Pandoc reader must enable `raw_tex`, `tex_math_dollars`, and `tex_math_single_backslash`. The last extension is required because the canonical manuscripts already use `\\[...\\]` and `\\(...\\)` delimiters. A build that parses these delimiters as literal punctuation is invalid even if XeLaTeX completes.
+
+The build pins Latin Modern OpenType files explicitly rather than relying on font-family discovery: `lmroman10-regular` plus its bold/italic variants under `/usr/share/texmf/fonts/opentype/public/lm/`, and `latinmodern-math` under `/usr/share/texmf/fonts/opentype/public/lm-math/`. The workflow installs the TeX Live Latin Modern font packages before building. The page layout is A4 with 11 pt body text and 25 mm margins; 10.5 pt was removed because the standard `book` class does not accept that option.
+
+The legacy-source adapter may convert only unambiguous inline math fragments in prose (indexed/superscripted symbols, common spaces, simple relations, radicals, norms and named operators). It protects inline code and existing TeX math. It is not a general parser; uncertain expressions must be marked manually in the canonical `.text` source and reviewed against the mathematical argument.
+
+. Generated TeX operator commands must be terminated safely before a following variable (for example, `\\le{}`), so the next letter cannot be absorbed into an undefined control sequence.
 
 Required PDF qualities:
 
