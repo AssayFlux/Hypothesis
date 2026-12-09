@@ -80,6 +80,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
     def test_ordinary_winding_and_bibliographic_prose_is_not_math(self):
         source = "The winding -1/winding -3 pair appears in the bibliographic discussion."
         self.assertEqual(MODULE.legacy_inline_math(source), source)
+        ordinary_sum = "The sum is taken over the finite index set."
+        self.assertEqual(MODULE.legacy_inline_math(ordinary_sum), ordinary_sum)
 
     def test_qed_inline_math_delimiter_is_preserved(self):
         slash = chr(92)
