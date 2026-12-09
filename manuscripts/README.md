@@ -56,3 +56,8 @@ The typesetting adapter is presentation-only. It must not alter mathematical sta
 - [Mathematical typesetting standard](../MATHEMATICAL_TYPESETTING_STANDARD.md)
 
 PDF generation and visual review do not certify theorem proof correctness, novelty, peer review, or publication readiness.
+
+
+## Final corrected Appendix C production — 9 December 2026
+
+The final Alpha build is [workflow run 48293994655](https://github.com/AssayFlux/Hypothesis/actions/runs/48293994655). It passed 30 typesetting regression tests and rebuilt all six PDFs (184 pages total): I 11, II 11, III 13, IV 22, V 31, master 96. The master now includes the reproducible Python code appendix and the latest seven-group numerical results. The appendix code listing was visually checked after removing unused code that had caused a near-empty trailing page. All six PDFs are A4; Latin Modern text/math and monospaced fonts are embedded. Artifact 16277518655 expires 23 December 2026.
