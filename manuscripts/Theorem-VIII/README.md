@@ -1,3 +1,16 @@
-# VIII — Entropy under indefinitely sustained rolling
+# VIII — Long-time entropy criterion for dissipative rolling
 
-**OPEN research programme; no universal entropy theorem claimed.** “Infinite rolling in space” does not define a thermodynamic system. Specify isolated/driven/bath-coupled/dissipative/open-system conditions. Ideal rigid no-slip rolling with static friction can conserve mechanical energy; it does not automatically produce contact entropy. For heat Q delivered from bath T_b, ΔS_bath=−Q/T_b and ΔS_body+ΔS_bath=S_gen≥0. Long-time entropy depends on heat capacity, forcing, constitutive losses, bath coupling and steady-state existence. Gates: freeze system boundary, derive first-law and entropy balances, prove nonnegative production from a constitutive law and establish t→∞ asymptotics. Numerical suite checks bookkeeping only.
+**Status: CONDITIONAL ANALYTIC THEOREM PROVED; CONSTITUTIVE ROLLING MODEL OPEN.**
+
+For measurable dissipated power (D(t)\ge0) and effective temperature bounded by (0<T_{\min}\le T(t)\le T_{\max}<\infty),
+[
+\frac1{T_{\max}}\int_0^tD(s)ds\le S_{\rm gen}(t)
+=\int_0^t\frac{D(s)}{T(s)}ds
+\le\frac1{T_{\min}}\int_0^tD(s)ds.
+]
+Thus cumulative internal entropy production is finite exactly when cumulative dissipated energy is finite. For (D(t)=D_0(1+t/\tau)^{-p}), the threshold is (p>1).
+
+This does not derive (D(t)) from oloid rolling. Ideal rigid no-slip rolling need not dissipate energy. The heat-conversion law, thermal boundary, temperature bounds, forcing and long-time dynamics remain physical research gates.
+
+- Full statement and proof: [Manuscript_Theorem_VIII.text](Manuscript_Theorem_VIII.text)
+- Dedicated regression: [test_theorem_viii_entropy.py](../Mathematical-Verification/test_theorem_viii_entropy.py)
