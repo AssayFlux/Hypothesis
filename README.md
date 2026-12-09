@@ -159,18 +159,6 @@ The earlier conjectural and partial-progress entries are superseded historical c
 The consolidated all-theorems paper will be stored in [`manuscripts/`](manuscripts/). The primary `.text` file and validated `.pdf` reading copy are planned but **not yet created**. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 
-## Mathematical typesetting standard
+## Mathematical typesetting
 
-**Repository-wide rule:** every mathematical document on `Alpha` must use semantic LaTeX mathematics, not ASCII approximations or plain-text formula dumps. This applies to theorem manuscripts, the master manuscript, derivations, proof ledgers, research audits, plans, status records, and mathematical README files.
-
-- [Mathematical Typesetting Standard](MATHEMATICAL_TYPESETTING_STANDARD.md) defines the required notation, environments, PDF quality, preservation rules, and review checklist.
-- The six canonical manuscript PDFs are built from their `.text` sources with Pandoc + XeLaTeX, so fractions, radicals, Greek letters, indices, matrices, and aligned derivations are rendered by a mathematical typesetting engine rather than as ordinary paragraphs.
-- The previous ReportLab paragraph-only PDF renderer has been retired because it did not typeset most mathematical expressions as equations.
-- Existing Markdown documents are subject to a staged, context-checked notation audit. No blind substitutions are permitted, and typography changes must not change theorem content or status.
-
-**Important:** improved typesetting is not mathematical verification, peer review, proof of novelty, or publication clearance.
-
-
-## Manuscript typesetting standard
-
-The six canonical theorem/master manuscripts are built with Pandoc and XeLaTeX using pinned Latin Modern text and mathematics fonts on A4 pages at 11 pt. The presentation-only adapter converts selected standalone ASCII equations, the two legacy multiline set-builder definitions, and conservative inline mathematical fragments in prose; it does not rewrite source files. Two malformed escaped proof-ending delimiters in Theorem III and the master copy were corrected directly in the `.text` sources. See [MATHEMATICAL_TYPESETTING_STANDARD.md](MATHEMATICAL_TYPESETTING_STANDARD.md) and [the manuscript production status](manuscripts/README.md). Generated PDFs are not considered verified until a successful build and visual page inspection are recorded in [STATUS_BOARD.md](STATUS_BOARD.md).
+The manuscript production pipeline uses Pandoc and XeLaTeX with semantic LaTeX mathematics and book-style typography. The canonical theorem sources remain the authoritative mathematical text; the adapter is presentation-only. The current regression suite contains 20 tests and passed in CI. The latest full PDF build remains **not verified**: Theorems I–IV compiled, while Theorem V exposed a Markdown-link/inline-math collision. That source-level issue has been corrected on `Alpha`; all six PDFs still need a successful rebuild and visual inspection. See `STATUS_BOARD.md` and `manuscripts/README.md` for the live state.
