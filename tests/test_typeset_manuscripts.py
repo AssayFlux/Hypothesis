@@ -326,3 +326,31 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
         self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 7)
+
+
+class DisplayMathIntegrityTests(unittest.TestCase):
+    def test_display_math_contains_no_nested_inline_math_delimiters(self):
+        root = Path(__file__).resolve().parents[1]
+        sources = [root / "manuscripts" / rel for rel, _ in MODULE.JOBS]
+        for source in sources:
+            body = source.read_text(encoding="utf-8")
+            in_fence = False
+            in_display = False
+            for line_number, line in enumerate(body.splitlines(), 1):
+                stripped = line.strip()
+                if stripped.startswith(("~~~", chr(96) * 3)):
+                    in_fence = not in_fence
+                    continue
+                if in_fence:
+                    continue
+                if stripped == r"\[":
+                    self.assertFalse(in_display, f"{source}:{line_number}: nested display opener")
+                    in_display = True
+                    continue
+                if stripped == r"\]":
+                    self.assertTrue(in_display, f"{source}:{line_number}: unmatched display closer")
+                    in_display = False
+                    continue
+                if in_display:
+                    self.assertNotRegex(line, r"(?<!\\)\\[()]", f"{source}:{line_number}: inline math delimiter inside display math")
+            self.assertFalse(in_display, f"{source}: unclosed display math")
