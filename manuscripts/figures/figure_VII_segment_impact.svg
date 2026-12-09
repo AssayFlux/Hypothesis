@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
+<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Oloid tie-segment impact model</text>
+<line x1="90" y1="218" x2="630" y2="218" stroke="#64748b" stroke-width="4"/>
+<line x1="180" y1="170" x2="540" y2="170" stroke="#2563eb" stroke-width="12" stroke-linecap="round"/>
+<circle cx="180" cy="170" r="11" fill="#1d4ed8"/><circle cx="540" cy="170" r="11" fill="#1d4ed8"/>
+<text x="157" y="145" font-family="sans-serif" font-size="18" fill="#1e3a8a">r₀</text><text x="532" y="145" font-family="sans-serif" font-size="18" fill="#1e3a8a">r₁</text>
+<path d="M180 255 L180 190 M540 255 L540 190" stroke="#dc6b2f" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 205 L180 187 L192 205 M528 205 L540 187 L552 205" fill="none" stroke="#dc6b2f" stroke-width="5"/>
+<text x="139" y="286" font-family="sans-serif" font-size="16" fill="#9a3412">p₀</text><text x="541" y="286" font-family="sans-serif" font-size="16" fill="#9a3412">p₁</text>
+<path d="M360 170 L360 78" stroke="#0f766e" stroke-width="4"/><path d="M349 94 L360 75 L371 94" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="375" y="92" font-family="sans-serif" font-size="17" fill="#0f766e">plane normal n</text>
+<text x="360" y="198" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#fff">s ∈ [0,1]</text>
+<text x="360" y="320" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Line pressure measure μ reduces to endpoint barycentric moments</text>
+</svg>
