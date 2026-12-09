@@ -467,4 +467,4 @@ Theorem VI equips the continuous pose and finite-state right-continuous mode sig
 
 The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The theorem does not classify components within one parity–itinerary stratum and does not settle Zeno schedules. See [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
 
-The previous Gate 6.3b statement “not transferred” remains correct for Theorem IV's full equal-parity classification. Theorem VI now proves a necessary discrete itinerary invariant; it does not establish the full component classification in hybrid J1.
+The previous Gate 6.3b statement “not transferred” remains correct for Theorem IV's full equal-parity classification. Theorem VI combines the known itinerary invariant with Theorem IV parity to give a necessary parity–itinerary label; it does not establish the full component classification in hybrid J1.

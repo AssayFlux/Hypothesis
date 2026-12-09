@@ -10,7 +10,7 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-We study the synchronized Skorokhod J1 topology on finite-schedule hybrid paths whose continuous pose component takes values in SE(3) and whose right-continuous mode component takes values in a finite discrete set. The same increasing time change is required to align both components. We prove an exact convergence criterion: a convergent sequence has, eventually, the same reduced ordered mode itinerary as its limit, with corresponding switch times matched by time changes, while the pose components converge uniformly after those same changes. Consequently, the reduced mode itinerary is locally constant and is invariant under every continuous homotopy in the hybrid J1 topology. A fold event that creates or annihilates a nonempty mode interval is therefore not continuous in this topology, even when the pose-only family remains uniformly continuous. We also prove a relative-compactness criterion under a uniform switch-count bound, a positive dwell-time bound, and relative compactness of the pose family. A shrinking-pulse example shows why the dwell-time hypothesis cannot simply be omitted. These results sharpen the earlier Gate 6 obstruction and explain exactly why Theorem IV's equal-parity classification cannot be transferred to mode-labelled J1 by the uniform-pose proof.
+We study the synchronized Skorokhod J1 topology on finite-schedule hybrid paths whose continuous pose component takes values in SE(3) and whose right-continuous mode component takes values in a finite discrete set. The same increasing time change is required to align both components. We prove an exact convergence criterion: a convergent sequence has, eventually, the same reduced ordered mode itinerary as its limit, with corresponding switch times matched by time changes, while the pose components converge uniformly after those same changes. Consequently, the reduced mode itinerary is locally constant and is invariant under every continuous homotopy in the hybrid J1 topology. A fold event that creates or annihilates a nonempty mode interval is therefore not continuous in this topology, even when the pose-only family remains uniformly continuous. We also prove a relative-compactness criterion under a uniform switch-count bound, a positive dwell-time bound, and relative compactness of the pose family. A shrinking-pulse example shows why the dwell-time hypothesis cannot simply be omitted. Combined with Theorem IV's relative orientation parity, the itinerary invariant gives a necessary parity–itinerary label on fixed-endpoint hybrid-J1 path components. This is not a complete classification and does not transfer Theorem IV's equal-parity connectivity theorem to mode-labelled J1.
 
 The theorem does not classify the connected components inside a fixed mode-itinerary stratum, does not settle infinite-switch/Zeno schedules, and does not claim that the synchronized J1 topology is a new general Skorokhod topology.
 
@@ -97,7 +97,7 @@ Here the \(\lambda_n\) may be chosen piecewise linear between the ordered switch
 \Phi:\pi_0(\mathcal P^{\mathrm{hJ1}}(g_0,g_1))\longrightarrow\mathbb Z_2\times\mathcal W(M),
 \qquad [z]\longmapsto(\varepsilon(z),\mathfrak I(m)).
 \]
-The map is well-defined but is not asserted to be injective or surjective; it is a necessary component invariant, not a classification.
+Here \(\mathcal P^{\mathrm{hJ1}}(g_0,g_1)\) denotes the Theorem IV finite-schedule globally-C1 admissible set with the same fixed complete endpoints, equipped with the hJ1 subspace topology. The map is well-defined but is not asserted to be injective or surjective; it is a necessary component invariant, not a classification.
 
 3. PROOF OF THEOREM VI
 
@@ -175,6 +175,10 @@ Pass to a further subsequence for which all switch times converge. By relative c
 \sup_t d_G(g_n(\lambda_n(t)),g(t))\to0.
 \]
 Part (b) now gives hybrid J1 convergence. Every sequence therefore has a convergent subsequence in the ambient hybrid J1 space. A closed subfamily retains its limits. This proves (e). \(\square\)
+
+3.6 Parity–itinerary refinement for fixed endpoints
+
+Let H be a continuous hybrid-J1 homotopy in \(\mathcal P^{\mathrm{hJ1}}(g_0,g_1)\). By part (c), the reduced mode itinerary is constant along H. By part (d), the pose projection of H is continuous in the uniform topology on continuous pose paths. Theorem IV's relative orientation-parity invariant is therefore constant along that projected homotopy. Both entries of \(\Phi\) are constant, so \(\Phi\) is well-defined on hybrid-J1 path components. The theorem does not show that paths with the same parity and same itinerary are connected; additional component obstructions may exist.
 
 4. NECESSITY OF THE DWELL-TIME HYPOTHESIS
 
