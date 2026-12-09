@@ -572,24 +572,24 @@ so \(W^{1,p}\)-continuity with fixed endpoints implies uniform convergence. The 
 
 ### E34. Correct finite-corner time change
 
-For a finite exceptional set (J=\{a_1,\ldots,a_m\}\subset(0,1)), put (a_0=0), (a_{m+1}=1), and define on each interval ([a_i,a_{i+1}])
-[
-F(u)=3u^2-2u^3,qquad
+For a finite exceptional set \(J=\{a_1,\ldots,a_m\}\subset(0,1)\), put \(a_0=0\), \(a_{m+1}=1\), and define on each interval \([a_i,a_{i+1}]\)
+\[
+F(u)=3u^2-2u^3,\qquad
 \phi(t)=a_i+(a_{i+1}-a_i)
 F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
-]
-Then (phi) is a strictly increasing (C^1) endpoint-fixing homeomorphism, fixes each (a_i), and satisfies (phi'(a_i)=0). Because the actual corner times are fixed, (g\circ\phi) is globally (C^1) for a finite-piecewise-(C^1) path with bounded one-sided velocities. The homotopy (phi_s=(1-s)\mathrm{id}+s\phi) preserves each schedule interval and all complete endpoints.
+\]
+Then \(\phi\) is a strictly increasing \(C^1\) endpoint-fixing homeomorphism, fixes each \(a_i\), and satisfies \(\phi'(a_i)=0\). Because the actual corner times are fixed, \(g\circ\phi\) is globally \(C^1\) for a finite-piecewise-\(C^1\) path with bounded one-sided velocities. The homotopy \(\phi_s=(1-s)\mathrm{id}+s\phi\) preserves each schedule interval and all complete endpoints.
 
-**Status.** Proved — corrected finite-corner extension. The former normalized product-integral formula is withdrawn: it need not satisfy (phi^{-1}(J)=J), so it need not flatten the corners of (g\circ\phi).
+**Status.** Proved — corrected finite-corner extension. The former normalized product-integral formula is withdrawn: it need not satisfy \(\phi^{-1}(J)=J\), so it need not flatten the corners of \(g\circ\phi\).
 
 ### E35. Infinite exceptional-set preimage obstruction
 
-For an increasing (C^1) homeomorphism (phi) and exceptional set (K), the nonsmooth times of (g\circ\phi) lie in (phi^{-1}(K)). Thus zero derivative must be established on (phi^{-1}(K)), not merely on (K). If (K) has positive Lebesgue measure and (phi'=0) on (E=\phi^{-1}(K)), the area formula gives
-[
+For an increasing \(C^1\) homeomorphism \(\phi\) and exceptional set \(K\), the nonsmooth times of \(g\circ\phi\) lie in \(\phi^{-1}(K)\). Thus zero derivative must be established on \(\phi^{-1}(K)\), not merely on \(K\). If \(K\) has positive Lebesgue measure and \(\phi'=0\) on \(E=\phi^{-1}(K)\), the area formula gives
+\[
 |K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
-]
+\]
 a contradiction.
 
-**Status.** Proved obstruction. The earlier distance-to-(K) regularization lemma is withdrawn. Infinite-switch/Zeno regularization and classification remain open.
+**Status.** Proved obstruction. The earlier distance-to-\(K\) regularization lemma is withdrawn. Infinite-switch/Zeno regularization and classification remain open.
 
 **Full correction:** [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
