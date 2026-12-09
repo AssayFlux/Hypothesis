@@ -478,4 +478,4 @@ The previous Gate 6.3b statement “not transferred” remains correct for Theor
 
 ## Mathematical regression CI — 9 December 2026
 
-<badge color="success">Passed</badge> Run 48308834756 passed the base numerical formula suite, 20,000-pair Theorem I near-tie bound regression (19,222 certified branch-stability perturbations), and 4,096-step Theorem II quaternion-lift regression. Artifact 16287197003 contains all three scripts and JSON outputs. These checks supplement, but do not replace, analytic proof or independent review.
+<badge color="success">Passed</badge> Run 48310635128 passed the base numerical formula suite, 20,000-pair Theorem I near-tie bound regression (19,222 certified branch-stability perturbations), and 4,096-step Theorem II quaternion-lift regression. Artifact 16287528419 contains all three scripts and JSON outputs. These checks supplement, but do not replace, analytic proof or independent review.

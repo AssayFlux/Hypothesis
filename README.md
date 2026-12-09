@@ -216,7 +216,7 @@ Both are supplementary numerical checks; neither replaces the analytic proofs or
 Both scripts run in the mathematical verification workflow, emit JSON results, and are uploaded with their source code. They are numerical regression checks, not substitutes for analytic proof or independent review.
 
 
-**Latest mathematical verification:** [Run 48308834756](https://github.com/AssayFlux/Hypothesis/actions/runs/48308834756) passed the base formula suite plus the new Theorem I near-tie and Theorem II quaternion-lift regressions. Artifact 16287197003 contains the test code and JSON results.
+**Latest mathematical verification:** [Run 48310635128](https://github.com/AssayFlux/Hypothesis/actions/runs/48310635128) passed the base formula suite plus the new Theorem I near-tie and Theorem II quaternion-lift regressions. Artifact 16287528419 contains the test code and JSON results.
 
 
 **Theorem II priority warning:** Dirnböck–Stachel (1997) Theorem 4 already gives the oloid's rolling pose matrix and centre path. The exact SABNAM translation vector may be derivable from their formulas; equivalence is not yet resolved. No novelty claim is made for the period, orbit, translation or SU(2) sign.

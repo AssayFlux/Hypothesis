@@ -118,4 +118,4 @@ The active series now has six theorem-specific source manuscripts plus the integ
 
 ## Theorem I–II numerical-verification addendum — 9 December 2026
 
-The near-tie support-margin bound in Theorem I and the quaternion-lift convention in Theorem II now have separate Python regression scripts. Alpha workflow run 48308834756 passed all checks; artifact 16287197003 stores the scripts and JSON results. The analytic proof remains authoritative, and the quaternion script is a reference regression rather than a production orbit integrator.
+The near-tie support-margin bound in Theorem I and the quaternion-lift convention in Theorem II now have separate Python regression scripts. Alpha workflow run 48310635128 passed all checks; artifact 16287528419 stores the scripts and JSON results. The analytic proof remains authoritative, and the quaternion script is a reference regression rather than a production orbit integrator.

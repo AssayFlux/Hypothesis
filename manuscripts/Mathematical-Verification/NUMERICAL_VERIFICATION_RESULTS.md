@@ -45,7 +45,10 @@ The complete code listing is included in Appendix C of the master manuscript and
 | Theorem I strict-branch stability | 19,222 perturbations satisfying the certified margin condition | 0 sign changes | Exact sign agreement |
 | Theorem II quaternion lift | 4,096-step RK4 integration over theta in [0, 4pi] | Support closure 2.04e-12; negative-lift error 6.98e-13; distance to positive lift 2.0; max tie residual 9.05e-14 | 1e-9 |
 
-These are supplementary deterministic regression checks. GitHub Actions run 48308834756 passed all three scripts on Alpha; artifact 16287197003 contains the three Python sources and their JSON result records. The Theorem I Lipschitz estimate and Theorem II lift endpoint remain analytically proved in their respective manuscripts. The RK4 routine is a reference test, not a production segment-orbit integrator.
+These are supplementary deterministic regression checks. GitHub Actions run 48310635128 passed all three scripts on Alpha; artifact 16287528419 contains the three Python sources and their JSON result records. The base suite recorded 84 tie-segment cases, 101 quartic/period samples, 240 support-minimum comparisons, 289 strict-branch grid points, 3 curvature points, 3 rectangle holonomy cases and 2 gauge-decomposition points. The Theorem I Lipschitz estimate and Theorem II lift endpoint remain analytically proved in their respective manuscripts. The RK4 routine is a reference test, not a production segment-orbit integrator.
 
 
-**CI verification:** [Run 48308834756](https://github.com/AssayFlux/Hypothesis/actions/runs/48308834756) — success. Artifact: sabnam-mathematical-verification (ID 16287197003). The base formula suite, 20,000-pair Theorem I support-margin test, and 4,096-step Theorem II SU(2) lift test all passed.
+**CI verification:** [Run 48310635128](https://github.com/AssayFlux/Hypothesis/actions/runs/48310635128) — success. Artifact: sabnam-mathematical-verification (ID 16287528419). The base formula suite, 20,000-pair Theorem I support-margin test, and 4,096-step Theorem II SU(2) lift test all passed.
+
+
+**Latest CI:** run 48310635128 succeeded on commit 250d2215421232c8a2f0d233145e851b79a96e70. Artifact 16287528419 contains the code and JSON outputs. The near-tie bound test reported 20,000 pairs, 19,222 certified perturbations, zero failures; the SU(2) test reported support-return error 2.04e-12, negative-lift error 6.98e-13, distance to positive lift 2.0, and maximum tie residual 9.05e-14.
