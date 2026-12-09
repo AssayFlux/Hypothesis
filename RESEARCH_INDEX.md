@@ -130,3 +130,9 @@ The initial adversarial audit is historical. The integrated Theorems I–IV draf
 - [Whole-series deep audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — canonical cross-theorem inventory, dependencies, review obligations and publication gates.
 - [Active integrated manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master roadmap for the requested self-contained plain-text paper.
 - Theorem III-focused historical manuscript plan and Theorem V proof-module plan are subordinate source documents, not the master publication roadmap.
+
+## 9. Manuscript deliverables
+
+- [Manuscripts directory](manuscripts/README.md) — location and rules for the final all-theorems `.text` manuscript and its later `.pdf` copy. Neither file has been created yet.
+- [Master manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+- [Whole-series audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
