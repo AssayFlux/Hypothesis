@@ -35,6 +35,7 @@ This audit closes documentation inconsistencies found during the 10 December rev
 4. Rechecked the thermal model's system boundary: dissipated mechanical power enters the lumped thermal node once, and body-plus-reservoir entropy production is nonnegative. The coefficients remain empirical.
 5. Rechecked the density result's distinction between a frozen density parameter and time-dependent mass transport. The inertia-gap inequality is sufficient, not an exact general destabilization threshold.
 6. Corrected the Rakshit–Chatterjee DOI in the Theorem VII physical-closure dossier to `10.1016/j.ijmecsci.2015.08.019`.
+7. Corrected the Vancouver first-citation order in the density/inertia discussion so reference 22 is introduced before reference 23; added a regression test that checks first appearance order across all 24 references.
 
 ## 3. Targeted prior-art review — 10 December 2026
 
