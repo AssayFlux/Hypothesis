@@ -177,3 +177,7 @@ This is an internal proof disposition, not peer review, exhaustive novelty confi
 The V0–V6 records give an internally complete proof argument that the orientation projection from the declared hybrid support-contact path space to the ordinary orientation path space is a weak homotopy equivalence. V5 is a Serre-fibration argument; the source draft's Hurewicz upgrade is not claimed. The internal dossier yields nonempty fibres for every complete endpoint pair and the standard \(\Omega SO(3)\) consequences.
 
 **Status boundary:** internal proof dossier complete; independent specialist verification OPEN; novelty and priority UNRESOLVED. This catalogue is not a peer-review certificate. See [Theorem V deep audit](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
+
+## Whole-series audit and manuscript control
+
+This catalogue is subordinate to the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). It records model-specific results, standard dependencies and exact non-claims; it is not a claim of external peer review. The active manuscript must include Theorems I–V under the [all-theorems plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
