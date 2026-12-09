@@ -24,6 +24,15 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         source = r"\begin{aligned}" + "\n" + r"x &= y" + "\n" + r"\end{aligned}"
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
+    def test_existing_dollar_display_math_is_not_double_wrapped(self):
+        source = "$\n" + "x = y\n" + "$"
+        self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
+
+    def test_existing_bracket_display_math_is_not_double_wrapped(self):
+        slash = chr(92)
+        source = slash + "[\n" + "x = y\n" + slash + "]"
+        self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
+
     def test_fenced_code_is_not_modified(self):
         fence = chr(96) * 3
         source = fence + "text\nB_r = conv(C_1 union C_2).\n" + fence
