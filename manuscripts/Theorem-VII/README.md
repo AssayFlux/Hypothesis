@@ -1,3 +1,17 @@
-# VII — Collision and energy exchange
+# VII — Simultaneous multi-contact impact and energy inequality
 
-**OPEN research programme; not a proved theorem.** This is a separate Newton–Euler impact model, not part of Theorems I–VI. For generalized velocity u=(v,ω), mass matrix M=diag(mI₃,I_C), contact offset r, Jacobian J=[I₃,−[r]×], unit normal n and closing speed v_n=nᵀJu⁻<0, a frictionless impulse λn gives u⁺=u⁻+M⁻¹Jᵀnλ, λ=−(1+e)v_n/(nᵀJM⁻¹Jᵀn), 0≤e≤1. The normal kinetic-energy loss is ΔT=½(1−e²)v_n²/(nᵀJM⁻¹Jᵀn)≥0. This is standard single-contact impact mechanics, not a novel oloid result. Friction, simultaneous contacts, compliance, repeated impacts and mode changes remain open. Gates: derive frame-consistent Jacobians, verify momentum/restitution, formulate multi-contact impact law and compare prior art. Numerical suite is algebraic regression only.
+**Status: CONDITIONAL ANALYTIC THEOREM PROVED FOR THE DECLARED MODEL; PHYSICAL CONTACT-LAW VALIDATION OPEN.**
+
+The manuscript now states and proves a finite-contact theorem for a rigid body with positive-definite generalized mass matrix, full-row-rank normal contact matrix, closing active contacts, and the explicitly chosen simultaneous Newton complementarity law with common restitution (e\in[0,1]).
+
+For (W=AM^{-1}A^T>0), the complementarity problem has a unique impulse. Under (g^-\le0),
+[
+T(u^+)-T(u^-)=\frac{1-e}{2}p^Tg^-\le0.
+]
+This is a conditional result about the declared law, not a universal impact law. Redundant contacts, friction, compliant patches, and real segment-contact validation remain open.
+
+- Full statement and proof: [Manuscript_Theorem_VII.text](Manuscript_Theorem_VII.text)
+- Dedicated regression: [test_theorem_vii_collision.py](../Mathematical-Verification/test_theorem_vii_collision.py)
+- Workflow: theorem-by-theorem verification on Alpha
+
+Do not claim an oloid-specific physical impact law until contact rows, rank, and the simultaneous impact law have been independently justified.
