@@ -1,3 +1,5 @@
+> **Historical checkpoint:** this adversarial review was prepared on 8 December 2026, before Theorem IV's Gate 5 completion. Any statement below that Theorem IV remains open describes that checkpoint and is superseded by the 9 December canonical proof. The critical independent-review recommendations remain active.
+
 # Adversarial proof review and manuscript-hardening record — Stage 4
 
 **Date:** 2026-12-08  
@@ -153,3 +155,8 @@ Appendix A (A.1–A.6) and the Theorem 8 statement were re-read against the curr
 No new decisive counterexample or fatal contradiction was identified in this read-through under the proof's declared hypotheses. This is an internal consistency check, not independent mathematical validation. The fold estimate, parameter dependence of the inverse reparameterization, and the exact translation-correction construction remain the highest-value points for a specialist referee to verify independently.
 
 **Proof status unchanged:** Theorem III remains proved for the specified pair in the current internal proof record; Theorem IV remains open. No novelty, peer-review or submission-readiness status is upgraded.
+
+
+## Final status supersession — 9 December 2026
+
+Theorem IV was subsequently proved at its exact declared finite-schedule, globally C1, uniform C0 scope in the integrated manuscript and canonical Gate 5 proof record. This does not resolve novelty/priority or replace independent human specialist review. Gate 6.5 infinite-switch/Zeno classification remains open; the former distance-to-K regularization lemma is withdrawn. Convexity-alone transfer is refuted, while a positive second-body theorem remains open. See [RESEARCH_INDEX.md](../RESEARCH_INDEX.md).
