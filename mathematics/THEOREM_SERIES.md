@@ -139,33 +139,34 @@ A strict margin larger than \(3r\delta\) certifies the same active generating ci
 
 ## Theorem VII — Simultaneous multi-contact impact and energy inequality
 
-**Statement.** Let (M=M^T>0), let the finite normal-contact matrix (A) have full row rank, let (g^-=Au^-\le0), and let (e\in[0,1]). For the explicitly declared simultaneous Newton complementarity law
-[
+**Statement.** Let (M=M^T>0), let (A) have full row rank, and let (g^-=Au^-\le0). For (e\in[0,1]), the declared simultaneous Newton law is
+$
 0\le p\perp AM^{-1}A^Tp+(1+e)g^-\ge0,
-qquad u^+=u^-+M^{-1}A^Tp,
-]
-the impulse exists uniquely and
-[
+\qquad u^+=u^-+M^{-1}A^Tp.
+$
+It has a unique impulse and
+$
 T(u^+)-T(u^-)=\frac{1-e}{2}p^Tg^-\le0.
-]
-
-**Status:** Conditional analytic theorem proved for this complementarity model. It is not a universal law for simultaneous physical impacts. Actual oloid contact Jacobians, segment-contact law, friction, redundant contacts and repeated impacts remain open. See [Theorem VII proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
+$
+**Status:** Conditional theorem proved for this complementarity model. Actual oloid contact rows/rank, physical segment-impact law, friction and repeated impacts remain open. [Proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
 
 ## Theorem VIII — Bounded-temperature long-time entropy criterion
 
-**Statement.** If dissipated power (D(t)\ge0) and effective temperature satisfies (0<T_{min}\le T(t)\le T_{max}<\infty), then
-[
+**Statement.** For measurable (D(t)\ge0) and (0<T_{min}\le T(t)\le T_{max}<\infty),
+$
 \frac1{T_{max}}\int_0^tD(s)ds\le\int_0^t\frac{D(s)}{T(s)}ds\le\frac1{T_{min}}\int_0^tD(s)ds.
-]
-Hence cumulative internal entropy production is finite exactly when cumulative dissipated energy is finite. For (D(t)=D_0(1+t/\tau)^{-p}), (D_0>0), the threshold is (p>1).
-
-**Status:** Conditional analytic theorem proved. Deriving the dissipation law, thermal model and temperature bounds for actual rolling remains open. Infinite duration alone implies neither finite nor divergent entropy. See [Theorem VIII proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
+$
+Cumulative internal entropy production is finite exactly when cumulative dissipated energy is finite. For (D(t)=D_0(1+t/\tau)^{-p}), (D_0>0), the threshold is (p>1).
+**Status:** Conditional theorem proved. The physical dissipation law, thermal model and temperature bounds remain open. [Proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
 
 ## Theorem IX — Density variation, inertia response and Lyapunov stability margin
 
-**Statement.** For a fixed body region and perturbation ρε=ρ0+εη, the first variations of mass, centre of mass and inertia are derived explicitly. At fixed angular momentum, δω=−I₀⁻¹(δI)I₀⁻¹L. For a specified Hurwitz matrix (A_0) with Lyapunov solution (A_0^TP+PA_0=-Q<0), a perturbed matrix (A=A_0+E) remains Hurwitz whenever (2\|P\|_2\|E\|_2<\lambda_{min}(Q)). A model-specific Lipschitz estimate converts this into a sufficient mass-property stability margin.
-
-**Status:** Conditional analytic theorem proved. The actual oloid density transport, coupled dynamics, sensitivity constants and destabilization threshold remain open; leaving the sufficient stability region does not prove instability. See [Theorem IX proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
+**Statement.** For a fixed body and density perturbation (\rho_\epsilon=\rho_0+\epsilon\eta), the first variations of mass, centre and inertia are derived explicitly. At fixed angular momentum, (\delta\omega=-I_0^{-1}(\delta I)I_0^{-1}L). If (A_0^TP+PA_0=-Q<0) with (P,Q>0), then (A=A_0+E) remains Hurwitz whenever
+$
+2\|P\|_2\|E\|_2<\lambda_{min}(Q).
+$
+A model-specific sensitivity estimate converts this to a sufficient mass-property stability margin.
+**Status:** Conditional theorem proved. The oloid-specific density/flux law, dynamics and sensitivity constants remain open. [Proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
 
 ## Theorem X — Scale and frame covariance of the hybrid path-space classification
 
