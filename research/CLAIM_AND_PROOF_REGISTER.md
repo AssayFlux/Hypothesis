@@ -87,17 +87,17 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 | HOM-28 | Theorem IV's two-component classification extends to arbitrary infinite-switch or Zeno schedules | OPEN — Gate 6.5 | The former distance-to-K flattening lemma is withdrawn; positive-measure exceptional sets obstruct that time-change strategy. No infinite-schedule component classification is claimed; see THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md |
 
 
-## Theorem V candidate claims — all open or under audit
+## Theorem V claims — current proof register
 
 | ID | Claim | Status | Required boundary / next action |
 |---|---|---|---|
 | HOM-29 | Degree-at-most-two inverse-integral time change continuously stops at all polynomial zeros | PROVED — Theorem V Gate V1 | Uniform degree-two sublevel estimate, uniform integrability, Vitali L1 convergence, inverse continuity and derivative continuity at simple/double and endpoint roots. See THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md |
-| HOM-30 | Exact rectangle loop translation is \((I-Z(\delta))W(a)\) | UNDER AUDIT | Derive from the contact-point identity and spatial equivariance of the reverse tilt |
+| HOM-30 | Exact rectangle loop translation is \((I-Z(\delta))W(a)\) | PROVED on strict charts — Theorem V Gate V2 | Contact-point derivative and spatial equivariance of the reverse tilt; see THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md |
 | HOM-31 | Uniform small-translation loops exist at every orientation, including tie orientations | PROVED — Theorem V Gate V3 | Exact cubic rectangle map, smooth divided extension, compact-side quantitative uniform IFT, strictness, continuous cutoff/connector assembly, exact target translation, finite-schedule global C1 admissibility and continuity at v=0. See THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md |
 | HOM-32 | Every pair of sufficiently close contact poses, including tie poses, admits a continuously varying paused admissible connector | PROVED — Theorem V Gate V4 | Product tubular metric, at-most-two polynomial tie roots, paused no-slip lift, continuous translation correction and exact complete endpoints. See THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md |
-| HOM-33 | Variable-endpoint admissible path endpoint map is a Hurewicz fibration in uniform \(C^0\) topology | OPEN | Verify local-to-global theorem and exact path-class closure under the proposed lifting construction |
+| HOM-33 | Variable-endpoint admissible path endpoint map is a Serre fibration in uniform \(C^0\) topology | PROVED — Theorem V Gate V5 | Contractible total path space and explicit compact-disk homotopy lifting using V4 local paused connectors. No Hurewicz upgrade claimed. See THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md |
 | HOM-34 | Orientation projection between fixed-endpoint fibres is a weak homotopy equivalence | PROVED — Theorem V Gate V6 | Natural map of endpoint Serre fibrations; base projection M→SO(3) is a homotopy equivalence; long exact sequences give all homotopy-group isomorphisms and the π0 bijection. See THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md |
-| HOM-35 | Every endpoint pair has a nonempty admissible path space and each component has \(\pi_1=0\), \(\pi_2\cong\mathbb Z\) | CONDITIONAL CONSEQUENCE ONLY | Do not state as established unless HOM-34 is proved |
+| HOM-35 | Every endpoint pair has a nonempty admissible path space and each component has \(\pi_1=0\), \(\pi_2\cong\mathbb Z\) | PROVED — Theorem V consequence | Nonempty fibres from V5; two components, simply connected components and \(\pi_2\cong\mathbb Z\) from weak equivalence with \(\Omega SO(3)\). See the V6 proof record |
 
 
 ## Theorem V current proof disposition — 9 December 2026
