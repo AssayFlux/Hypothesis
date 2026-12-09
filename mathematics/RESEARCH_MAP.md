@@ -56,6 +56,9 @@ These specialized audits preserve their original checkpoints. If a historical st
 
 ## Research control
 
+- [Repository-wide deep audit](../research/REPOSITORY_DEEP_AUDIT_2026-12-09.md) — inventory, consistency defects, Git/CI state and publication blockers.
+
+
 - [Claim-and-proof register](../research/CLAIM_AND_PROOF_REGISTER.md) — atomic claims and evidence.
 - [Claim-to-prior-art matrix](../research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md) — targeted prior-art comparison; novelty remains unresolved.
 - [Literature and novelty audit](../research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md) — source-level comparison and novelty boundaries.
