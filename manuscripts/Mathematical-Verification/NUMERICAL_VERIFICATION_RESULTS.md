@@ -1,7 +1,7 @@
 # Numerical verification results — 9 December 2026
 
 **Canonical branch:** Alpha  
-**Successful workflow:** [latest repeat verification, run 48290872665](https://github.com/AssayFlux/Hypothesis/actions/runs/48290872665); [first passing run 48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577)  
+**Successful workflow:** [expanded suite, run 48291687256](https://github.com/AssayFlux/Hypothesis/actions/runs/48291687256); [prior baseline run 48290872665](https://github.com/AssayFlux/Hypothesis/actions/runs/48290872665)  
 **Tested commit:** `9212b2e8b26975a47067fc14df0ef460ccde7f52`  
 **Python:** 3.14.4  
 **Deterministic seed:** 20261209  
@@ -9,7 +9,7 @@
 
 | Check | Sample size | Maximum absolute error | Tolerance |
 |---|---:|---:|---:|
-| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
+| Tie-segment orthogonality and length | 84 sign/parameter samples | 4.440892098500626e-16 | 2e-12 |\n| Segment-orbit quartic and elliptic-period normalization | 101 quartic samples; independent integral comparison | 9.769962616701378e-15 (period) | 2e-12 |\n| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
 | Strict support-branch dominance | 289 chart grid points | PASS | strict inequality |
 | Local curvature (F_{ac}) | 3 points | 6.477481745426061e-11 | 2e-8 |
 | Exact rectangle holonomy | 3 rectangles | 3.0005295123536335e-17 | 2e-10 |
