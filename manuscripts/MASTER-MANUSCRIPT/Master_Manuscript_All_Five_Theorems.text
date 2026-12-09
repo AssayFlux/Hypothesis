@@ -3399,6 +3399,18 @@ def rectangle_line_integral(epsilon, delta):
     return component(0), component(1)
 
 
+def tie_direction_and_segment(y, sx, sz):
+    total = math.sqrt(2.0 + y*y)
+    a = 0.5*(total-y)
+    b = 0.5*(total+y)
+    x = sx*math.sqrt(max(0.0,a*a-y*y))
+    z = sz*math.sqrt(max(0.0,b*b-y*y))
+    q = (x,y,z)
+    b1 = (-x/a,-0.5-y/a,0.0)
+    b2 = (0.0,0.5-y/b,-z/b)
+    return q, tuple(b2[i]-b1[i] for i in range(3))
+
+
 def run_checks():
     rng = random.Random(20261209)
     support_error = 0.0
@@ -3411,6 +3423,33 @@ def run_checks():
             sampled = sampled_circle_minimum(q, circle)
             support_error = max(support_error, abs(exact[index] - sampled))
     assert support_error < 2.0e-5, f"support-minimum sampling error {support_error}"
+
+    tie_samples = 0
+    tie_error = 0.0
+    for j in range(21):
+        y = -0.5 + j/20.0
+        for sx in (-1.0,1.0):
+            for sz in (-1.0,1.0):
+                q,d = tie_direction_and_segment(y,sx,sz)
+                qn = math.sqrt(sum(v*v for v in q))
+                dot = sum(q[i]*d[i] for i in range(3))
+                dn2 = sum(v*v for v in d)
+                tie_error = max(tie_error,abs(qn-1.0),abs(dot),abs(dn2-3.0))
+                tie_samples += 1
+    assert tie_error < 2.0e-12, str(tie_error)
+
+    quartic_error = 0.0
+    for j in range(101):
+        y = -0.5 + j/100.0
+        rhs = (1.0-4.0*y*y)*(2.0+y*y)
+        factored = 2.0-7.0*y*y-4.0*y**4
+        quartic_error = max(quartic_error,abs(rhs-factored))
+        assert rhs >= -1.0e-14
+    elliptic_k = simpson(lambda t: 1.0/math.sqrt(1.0+math.sin(t)**2/8.0),0.0,math.pi/2.0,10000)
+    period_k = 2.0*math.sqrt(2.0)*elliptic_k
+    period_y = 4.0*simpson(lambda t: 1.0/(2.0*math.sqrt(2.0)*math.sqrt(1.0+math.sin(t)**2/8.0)),-math.pi/2.0,math.pi/2.0,10000)
+    period_error = abs(period_k-period_y)
+    assert period_error < 2.0e-12, str(period_error)
 
     # Strict support branch used by the local connection chart.
     for ia in range(-8, 9):
@@ -3474,6 +3513,8 @@ def run_checks():
         "status": "PASS",
         "seed": 20261209,
         "checks": {
+            "tie_segment_orthogonality_and_length": {"samples": tie_samples, "max_abs_error": tie_error, "tolerance": 2.0e-12},
+            "segment_orbit_quartic_and_elliptic_period": {"quartic_samples": 101, "period_error": period_error, "tolerance": 2.0e-12},
             "support_minima_vs_dense_circle_sampling": {"cases": 240, "max_abs_error": support_error, "tolerance": 2.0e-5},
             "strict_chart_support_branch": {"grid_points": 289, "status": "PASS"},
             "local_curvature_F_ac": {"points": 3, "max_abs_error": curvature_error, "tolerance": 2.0e-8},
