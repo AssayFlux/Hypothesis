@@ -90,14 +90,14 @@ Gate 6 is not part of this implication. The theorem is a classification in the u
 
 The previous A–F numbering is superseded by Gates 0–6 above. The mathematical work already established is preserved; only its organization and the precision of the remaining obligations have changed.
 
-**Current reliable status:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a proved conditionally; Gate 3b proved pointwise with its parametric retrace-collar limitation made explicit; Gates 5.1–5.3 proved at their documented scopes (5.2–5.3 orientation-only); Gates 5.4–5.6 remain open; Gate 6 deferred. Theorem IV remains **OPEN**. The candidate exactly-two-component statement remains a conjecture.
+**Status at the time of this audit:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a conditional; Gate 3b pointwise with its retrace-collar limitation; Gates 5.1–5.3 proved at their documented scopes. The then-open Gates 5.4–5.6 were subsequently closed by the final proof addendum in §7.
 
 No claim of external specialist verification, publication readiness, novelty, or priority is made by this audit.
 
 
 ## 6. 9 December 2026 — Gate 5.2–5.3 proof record
 
-The exact proof and limitations are now recorded in [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). Gate 5.2 uses the S³ double cover to obtain a relative homotopy for equal-parity paths and relative smoothing to obtain jointly continuous t-velocity. Gate 5.3 first uses Gate 2 and Gate 5.1 on the boundary paths, then uses sign-controlled boundary collars and relative transversality/Morse projection in the interior. This does not establish the instantaneous hybrid tie rule or translation endpoint correction. Gates 5.4–5.6 remain open.
+The exact orientation-stage proof is recorded in [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). The remaining hybrid-admissibility and endpoint obligations were subsequently proved in §7.
 
 
 ## 7. 9 December 2026 — Superseding final proof disposition
