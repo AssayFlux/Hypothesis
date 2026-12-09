@@ -24,7 +24,7 @@ A constant path at a tie pose is admissible as a zero-velocity segment-mode path
 |---|---|---|
 | V0 | RECONCILED | This checkpoint and Theorem IV canonical path-space specification |
 | V1 | PROVED | [Continuous polynomial tie-stopping proof](THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md) |
-| V2 | PROVED on strict charts | [Initial derivation and strict rectangle identity](THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md), with exact formula also used in the [V3 proof](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) |
+| V2 | PROVED on strict charts | [V3 steering proof, §2](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) |
 | V3 | PROVED | [Uniform small-translation steering proof](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) |
 | V4 | PROVED | [Tie-inclusive local endpoint steering proof](THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md) |
 | V5 | PROVED as a Serre fibration | [Endpoint Serre-fibration proof](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) |
