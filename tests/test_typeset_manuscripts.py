@@ -1,0 +1,40 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "typeset_manuscripts.py"
+SPEC = importlib.util.spec_from_file_location("typeset_manuscripts", SCRIPT)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+
+class LegacyMathTypesettingTests(unittest.TestCase):
+    def test_ascii_conv_equation_becomes_display_math(self):
+        result = MODULE.legacy_formula_to_tex("B_r = conv(C_1 union C_2).")
+        self.assertTrue(result.startswith("$$\n"))
+        self.assertTrue(result.endswith("\n$$"))
+        self.assertIn(r"\operatorname{conv}", result)
+        self.assertIn(r"\cup", result)
+
+    def test_plain_prose_is_not_wrapped(self):
+        prose = "The minimizing face is the convex hull of the active subsets."
+        self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
+
+    def test_existing_display_math_is_not_double_wrapped(self):
+        source = r"\begin{aligned}" + "\n" + r"x &= y" + "\n" + r"\end{aligned}"
+        self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
+
+    def test_fenced_code_is_not_modified(self):
+        fence = chr(96) * 3
+        source = fence + "text\nB_r = conv(C_1 union C_2).\n" + fence
+        self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
+
+    def test_output_uses_real_newlines(self):
+        source = "B_r = conv(C_1 union C_2).\n\nm_1(q)=0."
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertIn("$$\n", result)
+        self.assertIn("\n\n", result)
+
+
+if __name__ == "__main__":
+    unittest.main()
