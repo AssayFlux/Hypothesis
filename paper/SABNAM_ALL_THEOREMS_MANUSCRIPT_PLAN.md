@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Six-folder architecture established. Theorem I text manuscript draft 1 created; the remaining theorem audits and manuscripts are pending.
+**Status:** Six-folder architecture established. Theorem I and II text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorems III–V remain pending.
 
 ## 1. Mandatory repository architecture
 
@@ -59,6 +59,8 @@ The internal recheck found no algebraic or logical defect in the declared model.
 ### Theorem II — Segment-stratum flow and one-cycle holonomy
 Directory: `manuscripts/Theorem-II/`
 
+**Draft 1 created:** `Manuscript_Theorem_II.text`, with a supporting proof-audit summary and prior-art register. Two internal derivations were reconciled: the angular-parameter translation integral and the independent four-lobe phase assembly. The phase correction is explicit; the reference phase is `alpha_* = alpha_0 + 2 asin(1/3)`. The oloid's classical kinematics are prior art; novelty of the residual full-cycle expressions remains unresolved. External review and code-level SU(2) regression remain open.
+
 Derive segment no-slip constraint and support-direction vector field; prove the first integral and elliptic period with fixed modulus convention; derive ruling-angle law, orientation holonomy, continuous SU(2) lift, and complete translation vector. Include independent derivations and frame/sign checks. Compare carefully with classical oloid rolling; do not assert priority for residual formulae without evidence. Reconcile E15–E23 and the independent segment/cycle audits.
 
 ### Theorem III — Restricted endpoint-preserving hybrid homotopy
@@ -97,14 +99,14 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | Gate | Work | Exit condition | Current status |
 |---|---|---|---|
 | A | Freeze global definitions and notation | One consistent model, frames, signs, path classes, tie rules | In progress across series |
-| B | Theorem I proof audit | Degeneracies and support-face proof checked | Internal recheck complete; external review open |
-| C | Theorem II derivation/prior-art audit | Equations, phases, frames, translation and overlap checked | Pending fresh audit |
+| B | Theorem I proof audit | Degeneracies and support-face proof checked | Internal recheck complete; draft 1 created; external review open |
+| C | Theorem II derivation/prior-art audit | Equations, phases, frames, translation and overlap checked | Two internal derivations reconciled; draft 1 created; novelty/external review open |
 | D | Theorem III proof audit | Pairwise homotopy and endpoint gluing checked | Pending fresh audit |
 | E | Theorem IV proof audit | Classification gates checked; nonemptiness qualification retained | Pending fresh audit |
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Pending fresh audit |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorem I draft 1 only |
+| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I and II draft 1; III–V pending |
 | J | Five individual PDFs | Each validated against its text source | Not started |
 | K | Master text and PDF | All five integrated without scope drift; formats reconciled | Not started |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
