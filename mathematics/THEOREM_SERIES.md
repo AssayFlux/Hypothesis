@@ -106,3 +106,11 @@ The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2
 
 
 **Gate 6 correction:** The finite-corner extension is proved by a piecewise-cubic time change fixing every exceptional time. The earlier product-integral proof is withdrawn. The earlier infinite-switch/Zeno flattening lemma is withdrawn because it did not control the preimage of the switch set; classification remains open. Convexity alone cannot transfer the theorem, as strictly convex bodies have singleton exposed faces. A particular second-body theorem remains open. See [the corrected Gate 6.5/6.6 audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+## Whole-series audit and active manuscript control
+
+The canonical theorem series comprises Theorems I–V. The active repository-wide review and proof obligations are in [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). The master manuscript plan is [SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+
+The five results retain their original numbers. Theorem I is the support-face result; II is the segment-stratum/holonomy result with novelty unresolved; III is one explicit pairwise homotopy; IV is the two-component classification conditional on nonemptiness; V is the weak-homotopy result with an internal V0–V6 dossier and external review still open. Supporting connection, matrix-transport, conditional-connection and Lagrangian calculations are not additional numbered theorems.
+
+The requested all-theorems paper must contain I–V, their complete hypotheses and proofs, and a theorem-by-theorem prior-art boundary. Do not create the plain-text manuscript until the proof and citation gates in the master plan pass.
