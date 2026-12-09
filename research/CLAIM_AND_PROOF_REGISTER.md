@@ -17,19 +17,19 @@
 | TOP-02 | Spinor terminal sheet is invariant under fixed-endpoint orientation homotopy | Standard covering-space fact | Not sufficient for constrained path classification |
 | HOM-01 | Winding-1 and winding-3 specified loops are endpoint-preserving hybrid homotopic | Internally audited restricted theorem | Exact hypotheses and proof are in the 2026-12-08 audit |
 | HOM-02 | Every same-spinor-parity pair is hybrid homotopic | Open conjectural possibility | Must prove completeness or find counterexample |
-| HOM-03 | Full hybrid path space has exactly two components | Open; not established | Do not write as theorem |
+| HOM-03 | PATH-01 has exactly two path components whenever nonempty | Proved — Theorem IV | Parity invariance, both-parity representation, and equal-parity injectivity; exact scope in the final Gate 5 proof record |
 | JUNC-01 | Necessary/sufficient point/segment junction classification | Open | Derive separately for each regularity class |
 | GEN-01 | Classification generalizes to broader convex support bodies | Open | Identify minimal geometric hypotheses |
 | PATH-01 | Finite-schedule globally \(C^1\) hybrid path space with positive-duration segment intervals and uniform \(C^0\) topology | Formally defined in FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md | This is one declared class, not every possible nonsmooth or infinite-switch trajectory |
 | HOM-06 | Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant for PATH-01 | Proved | Necessary invariant only; does not establish completeness |
-| HOM-07 | PATH-01 has exactly two path components when nonempty | Open conjecture | Equal-parity injectivity remains unproved; see Gate 5. Topology comparison is deferred Gate 6. |
+| HOM-07 | PATH-01 has exactly two path components when nonempty | Proved — Theorem IV | The parity map induces a bijection with Z/2Z; does not classify other topologies or trajectory classes. |
 | HOM-08 | Arbitrary positive-duration segment intervals can be removed by fixed-endpoint admissible homotopy | Proved (canonical claim; Theorem IV Gate 2) | Complete proof is in the Gate 2 normal-push-off and exact-translation-correction argument; see also HOM-11 duplicate disposition |
 | HOM-09 | Exact translation correction works at arbitrary endpoint orientations | Proved by connector-conjugation | Uses the audited strict-chart rectangle holonomy basis and an admissible tie-stopped connector |
 
 | HOM-10 | Translation-lift map extends continuously across the tie set for jointly continuous, tie-compatible velocity families | Proved conditionally | Does not establish continuity for arbitrary (C^0)-continuous homotopies, whose derivatives need not be controlled |
 
 | HOM-11 | Duplicate identifier for the same segment-interval-removal proposition as HOM-08 | WITHDRAWN as a separate claim; substantive result retained under HOM-08 | No mathematical result is deleted; use HOM-08 as the single canonical register entry. The detailed proof remains in Theorem IV Gate 2 |
-| HOM-12 | Both relative orientation parities are represented whenever PATH-01 is nonempty | Proved by inserting a zero-translation odd loop | Does not prove equal-parity injectivity or exactly two components |
+| HOM-12 | Both relative orientation parities are represented whenever PATH-01 is nonempty | Proved by inserting a zero-translation odd loop | Together with Theorem IV equal-parity injectivity, completes the two-component classification |
 
 ## Theorem IV gate reassignment (9 December 2026)
 
@@ -68,3 +68,7 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 
 | HOM-14 | Equal-relative-parity orientation paths with the same endpoints admit an exact-boundary homotopy in SO(3) with jointly continuous t-velocity | Proved — Gate 5.2 | Lift to S³, use simple connectivity, project and apply relative smoothing; orientation-only, not yet hybrid-admissible. See THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md |
 | HOM-15 | For Gate-2-reduced finite-schedule boundary paths, an exact-boundary orientation homotopy can be chosen with finite slice tie sets and only simple/fold interior tie events | Proved — Gate 5.3 | Boundary sign collars plus relative transversality and Morse projection; does not impose instantaneous segment compatibility. See THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md |
+
+| HOM-16 | A parameterized tie-stopping family exists through simple/fold interior events and arbitrary-order tie-stopped boundary paths | Proved — Gate 5.4 | Boundary-damped density `1+α(s)|f(s,u)|^{-1/4}` with `α(s)I(s)→0` at boundary parameters; see THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md |
+| HOM-17 | The stopped orientation family has jointly continuous angular velocity and a jointly continuous translation lift | Proved — Gate 5.5 | At boundary ties the time-change derivative need not converge, but the product with the vanishing boundary angular velocity does; Gate 3a then applies. Same proof record. |
+| HOM-18 | Exact translation correction can be glued continuously while retaining exact original boundary paths | Proved — Gate 5.6 | Fixed connector, bounded-family rectangle subdivision, endpoint-pause and connector-retrace insertion/removal collars. Same proof record. |
