@@ -46,7 +46,7 @@
 - Theorem I–II depict the support body and tie-stratum orbit; III–VI depict the homotopy prism, parity components, endpoint fibration and time–mode ribbon; VII–IX depict impact, thermal and inertia/stability models; X depicts positive scale and frame covariance.
 - The figures are illustrative, not substitutes for the exact mathematical definitions. Where an object is a parameter space rather than a physical body, the 3D view is explicitly schematic.
 - A new test gate checks that all ten SVG files parse as valid XML and contain the required vector gradients, marker definitions, theorem identifiers and annotations.
-- The ten figure commits and the test commit are on Alpha only. The refreshed PDFs still require a successful typesetting workflow and visual inspection before the figure upgrade can be called complete.
+- The ten figure commits and the test commit are on Alpha only. The expanded verification workflow [run 48344351508](https://github.com/AssayFlux/Hypothesis/actions/runs/48344351508) passed, including all 44 core Python tests and the new XML/annotation quality gate for all ten SVGs. The refreshed PDF workflow [run 48344563563](https://github.com/AssayFlux/Hypothesis/actions/runs/48344563563) is pending; the figure upgrade is not complete until the PDFs are rebuilt and visually inspected.
 
 ## Publication gates still open
 
