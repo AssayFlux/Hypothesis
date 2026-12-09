@@ -28,7 +28,7 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 5. [Citation record](CITATION.md)
 6. [BibTeX citation](CITATION.bib)
 7. [Theorem bibliography crosswalk](paper/theorem_bibliography_crosswalk.json)
-7. [Dedication](DEDICATION.md)
+8. [Dedication](DEDICATION.md)
 
 ## Mathematical reading order
 
