@@ -128,3 +128,8 @@ Gate 6's bounded audit is complete, but its optional extensions have mixed statu
 ## 9 December 2026 — Gate 6.5/6.6 proof correction
 
 The controlling audit is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md). The finite-corner extension is proved using a piecewise-cubic time change that fixes each finite exceptional time. The prior product-integral argument is withdrawn. The former infinite-switch/Zeno regularization lemma is withdrawn due to a time-change preimage error; Gate 6.5 remains open. Convexity-alone transfer is refuted by strictly convex bodies, while a positive transfer to a specified second body remains open. Theorem IV's original finite-schedule, globally C1 oloid classification is unchanged.
+
+
+## Theorem V — active research conjecture
+
+A separate research programme is now open for **Theorem V — Homotopy Type of the No-Slip Oloid Path Space**. Its proposed weak homotopy equivalence is conjectural and under adversarial audit; it does not replace Theorem IV. The critical uniform steering lemma is not yet verified. See the [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [targeted prior-art audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
