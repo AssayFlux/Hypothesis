@@ -137,3 +137,19 @@ A source-level bibliography pass identified and corrected two manuscript issues:
 - Dirnböck–Stachel's venue title was corrected to *Journal for Geometry and Graphics*, and the volume/issue metadata was made explicit as 1(2), 105–118, consistent with the primary PDF record.
 
 Selected DOI and primary-record metadata were cross-checked for the oloid, geometric-phase, rolling, and hybrid-control references. This is a source-level consistency pass, not a final journal-style bibliography audit: all citations, venue formatting, and target-journal reference requirements still need one final pass after a venue is selected.
+
+
+## 9 December 2026 — second Appendix A read-through
+
+Appendix A (A.1–A.6) and the Theorem 8 statement were re-read against the current manuscript after the prior-art edits. The pass specifically rechecked:
+
+- the quaternion normalization and fixed boundary values in the based orientation homotopy;
+- regularity of the support tie hypersurface and the relative transversality/Morse reduction to simple and fold zeros;
+- the (|f|^{-1/4}) density, local integrability at simple/fold zeros, the stated uniform small-neighborhood estimate, (L^1)-continuity, inverse continuity and zero derivative at ties;
+- the point-mode contact-gap derivative and the dominated-convergence argument for the translation lift;
+- the exact rectangle displacement, determinant sign/nonvanishing, bounded subdivision count and shrinking-width estimate;
+- zero-twist joins, exact full (SE(3)) endpoints, preservation of the original boundary loops, and the stated uniform-(C^0) (not (C^1)) family continuity.
+
+No new decisive counterexample or fatal contradiction was identified in this read-through under the proof's declared hypotheses. This is an internal consistency check, not independent mathematical validation. The fold estimate, parameter dependence of the inverse reparameterization, and the exact translation-correction construction remain the highest-value points for a specialist referee to verify independently.
+
+**Proof status unchanged:** Theorem III remains proved for the specified pair in the current internal proof record; Theorem IV remains open. No novelty, peer-review or submission-readiness status is upgraded.
