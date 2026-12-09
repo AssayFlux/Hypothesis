@@ -593,3 +593,7 @@ a contradiction.
 **Status.** Proved obstruction. The earlier distance-to-\(K\) regularization lemma is withdrawn. Infinite-switch/Zeno regularization and classification remain open.
 
 **Full correction:** [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+## Whole-series equation-to-theorem control
+
+The equation ledger supports the full Theorem I–V series, not Theorem V alone. Use the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) to map equations E01–E09 to Theorem I, E15–E23 to Theorem II, E30 and Appendix A to Theorem III, the Theorem IV Gate 0–6 records to Theorem IV, and V1–V6 records to Theorem V. The local point-contact connection and algebraic transport sections are supporting results, not additional numbered theorems.
