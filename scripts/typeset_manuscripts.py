@@ -132,7 +132,7 @@ def main() -> None:
         try:
             command = [
                 "pandoc", str(temp_path),
-                "--from=markdown+raw_tex+tex_math_dollars",
+                "--from=markdown+raw_tex+tex_math_dollars+tex_math_single_backslash",
                 "--pdf-engine=xelatex", "--toc", "--number-sections",
                 "--standalone", "--output", str(output),
             ]
