@@ -48,7 +48,7 @@ The canonical proof document had a sentence saying a separate check was still re
 
 The remaining equal-parity problem is not just “find an orientation homotopy.” In \(SO(3)\), equal relative parity gives the ordinary continuous relative orientation homotopy. The unresolved work is to turn that topological homotopy into a family whose every slice satisfies the hybrid finite-schedule, global-\(C^1\), instantaneous tie rule, and whose translation lift and endpoint correction vary continuously with the homotopy parameter while preserving exact boundary paths.
 
-In particular, arbitrary admissible boundary paths can have isolated tie contacts whose order of vanishing is not restricted by the current path-space definition to simple or fold zeros. The inverse-singular-density construction already audited for Theorem III assumes simple/fold tie-zero behavior and a strict boundary collar. It cannot simply be asserted for arbitrary boundary paths without a regularization lemma or a more general parameterized stopping construction.
+In particular, arbitrary admissible boundary paths can have isolated tie contacts whose order of vanishing is not restricted by the current path-space definition to simple or fold zeros. The inverse-singular-density construction audited for Theorem III still assumes simple/fold tie-zero behavior for the interior family. However, the boundary-path issue has now been resolved at the level required for tie-stopping: Gate 5.1 proves that every finite-schedule admissible boundary path can be monotonically reparameterized, through admissible fixed-endpoint paths, so its pose velocity vanishes at every isolated tie and every segment-interval junction, without any restriction on the order of vanishing of the scalar tie function. This does not by itself provide relative genericity or a parameterized interior tie-stopping construction.
 
 ## 3. Reassigned gates
 
@@ -90,6 +90,6 @@ Gate 6 is not part of this implication. The theorem is a classification in the u
 
 The previous A–F numbering is superseded by Gates 0–6 above. The mathematical work already established is preserved; only its organization and the precision of the remaining obligations have changed.
 
-**Current reliable status:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a proved conditionally; Gate 3b proved pointwise with its parametric retrace-collar limitation made explicit; Gate 5 open; Gate 6 deferred. Theorem IV remains **OPEN**. The candidate exactly-two-component statement remains a conjecture.
+**Current reliable status:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a proved conditionally; Gate 3b proved pointwise with its parametric retrace-collar limitation made explicit; Gate 5.1 proved for arbitrary finite-schedule boundary paths; Gates 5.2–5.6 remain open; Gate 6 deferred. Theorem IV remains **OPEN**. The candidate exactly-two-component statement remains a conjecture.
 
 No claim of external specialist verification, publication readiness, novelty, or priority is made by this audit.
