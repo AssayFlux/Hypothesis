@@ -42,10 +42,18 @@
 
 ## Figure and typesetting update — 9 December 2026
 
-- **Mathematical redraw audit supersedes the earlier visual-style update.** The earlier shared-template SVGs passed XML/annotation tests only; that gate did not test whether the depicted geometry followed the theorem statements. The earlier claim that all ten figures were publication-style and theorem-faithful was premature.
-- Figure I has now been replaced on Alpha with a source-derived vector plate. It explicitly shows the two generating circles in their perpendicular coordinate planes, the convex-hull definition, the support-minimum comparison, an explicit tie direction q=(1,0,1)/√2, its two support minimizers, and the segment orthogonality/length identities.
-- Figures II–X are **not yet mathematically approved**. They require individual derivation from their theorem manuscripts before being described as final.
-- The earlier XML/annotation gate and workflow run [48344351508](https://github.com/AssayFlux/Hypothesis/actions/runs/48344351508) verify syntax and repository tests only; they do not certify scientific correctness. Existing PDF workflow results do not establish that the revised Figure I has been typeset or visually inspected.
+- Figures II–X have now been individually redrawn on Alpha after reading their theorem manuscripts and physical closure sections. Figure I remains the source-derived support-geometry plate.
+- Figure II depicts the tie curve as a schematic closed curve on S², its exact vector field and quartic first integral, elliptic period, SO(3) return, SU(2) sign change and horizontal translation.
+- Figure III is explicitly only the constructed pairwise homotopy between the winding-1 and winding-3 loops; it is not a generic path-space classification.
+- Figure IV depicts the two path components as abstract path-space components distinguished by relative orientation parity, not as physical regions or 3D body pieces.
+- Figure V distinguishes the orientation path base, the hybrid path total space and the fibre over a fixed orientation path; it records the weak homotopy groups and the Serre-fibration scope.
+- Figure VI depicts the shrinking nonempty mode pulse and the eventual-itinerary matching requirement in synchronized hybrid J1. It does not claim a complete component classification within a fixed itinerary.
+- Figure VII depicts the physical tie segment in the support plane, independent endpoint normal rows, affine line-pressure moment reduction and the stated frictionless common-restitution complementarity law.
+- Figure VIII separates finite-entropy unforced coast-down from positive-rate entropy production under indefinitely driven nonzero speed, and includes the declared lumped thermal node.
+- Figure IX treats density redistribution on a fixed generic body region and torque-free detached-flight stability; it does not depict transient mass flow or continuous-contact rolling instability.
+- Figure X depicts the two explicit path-space homeomorphisms: positive radius dilation and proper rigid world-frame change.
+- These are theorem-specific explanatory SVG plates, not simulation outputs. Schematic curves are labelled as such; no figure claims experimental validation.
+- Prior XML/annotation checks establish file structure only, not mathematical correctness. PDF rebuild and visual inspection are still required before the figures can be called publication-ready.
 
 ## Publication gates still open
 
