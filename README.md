@@ -43,8 +43,11 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 15. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
 16. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
 17. [Formal path-space applicability audit — 9 December 2026](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md)
+18. [Theorem IV deep audit and reassigned proof gates — 9 December 2026](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md)
 
 The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. The endpoint-correction construction shrinks continuously to the constant path whenever the endpoint translation error vanishes, preserving the exact original boundary loops. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
+
+The 9 December deep audit reassigns Theorem IV to Gates 0–6: Gate 0 is the definition; Gates 1–5 are the core classification proof architecture; Gate 6 is an optional topology-extension audit. Gate 5, equal-parity injectivity for arbitrary admissible paths, remains open. The full dependency analysis and proof-record corrections are in [the gate reassignment audit](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md).
 
 The 9 December Theorem IV specification audit freezes the finite-schedule, globally C1, prescribed-control path space, its exact contact and junction rules, complete SE(3) endpoints, and uniform C0 homotopy topology. It explicitly distinguishes pose continuity from velocity continuity and records exclusions. This closes the preparatory path-space specification task only; it does not close equal-parity injectivity or Theorem IV.
 
