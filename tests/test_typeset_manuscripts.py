@@ -293,7 +293,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
 
-    def test_six_canonical_vector_figure_sources_exist(self):
+    def test_nine_canonical_vector_figure_sources_exist(self):
         root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"
         self.assertEqual(len(list(root.glob("figure_*.svg"))), 9)
         for svg in root.glob("figure_*.svg"):
