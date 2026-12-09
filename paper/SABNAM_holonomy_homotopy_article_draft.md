@@ -566,7 +566,7 @@ Theorem IV asks whether relative orientation parity is a complete invariant of
 \[
 \pi_0\!\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right).
 \]
-Parity invariance, removal of positive-duration segment intervals, translation correction, and representation of both parities when the space is nonempty have been established in the current proof programme. Equal-parity injectivity remains open. The conjectured two-component result must not be stated as a theorem.
+Parity invariance, removal of positive-duration segment intervals, translation correction, and representation of both parities when the space is nonempty have been established in the current proof programme. Gate 5.1 is also proved: arbitrary finite-schedule boundary paths can be reparameterized through admissible fixed-endpoint paths to stop pose velocity at isolated ties and segment-interval junctions, without assuming simple/fold tie zeros. The remaining relative orientation, interior tie-genericity, parameterized lift and endpoint-gluing obligations remain open; equal-parity injectivity is not proved. The conjectured two-component result must not be stated as a theorem.
 
 ## 7. Prior work and mathematical boundary
 
