@@ -128,7 +128,7 @@ The finite-schedule globally \(C^1\) Theorem IV classification and the finite-co
 
 ### F1. Theorem IV — proved at declared scope
 
-For the nonempty path space of finite-schedule, globally \(C^1\) pose paths obeying the declared point/segment prescribed no-slip laws and instantaneous tie compatibility, with exact complete \(SE(3)\) endpoints fixed and uniform \(C^0\) topology,
+For the finite-schedule, globally \(C^1\) pose paths obeying the declared point/segment prescribed no-slip laws and instantaneous tie compatibility, with exact complete \(SE(3)\) endpoints fixed and uniform \(C^0\) topology. The nonempty-fibre hypothesis is now proved for every endpoint pair by Theorem V Gate V5.
 \[
 \pi_0\!\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right)\cong\mathbb Z_2.
 \]
