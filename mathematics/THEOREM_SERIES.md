@@ -46,10 +46,10 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 - **Gate 3a — translation-lift continuity:** proved conditionally for jointly continuous, tie-compatible velocity families; not implied by uniform \(C^0\) continuity alone.
 - **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
 - **Gate 4 — representation of both parities when the path space is nonempty:** proved.
-- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Gate 5.1 boundary tie-stopping is now proved by a monotone integral reparameterization that handles arbitrary finite-order isolated ties and segment-interval junctions. The remaining blockers are a relative orientation homotopy, relative interior tie genericity/finite-slice control, parameterized interior tie-stopping, joint velocity continuity, and exact endpoint/boundary gluing.
+- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Gate 5.1 boundary tie-stopping is now proved by a monotone integral reparameterization that handles arbitrary finite-order isolated ties and segment-interval junctions. Gates 5.2 and 5.3 are now proved for the reduced finite-schedule boundary class: an exact-boundary orientation homotopy exists for equal parity, and relative genericity gives finite slice ties with simple/fold interior events. The remaining blockers are parameterized hybrid tie-stopping, translation lift, and exact endpoint/boundary gluing.
 - **Gate 6 — comparison with other topologies:** deferred and optional; it is not required to prove Theorem IV in the already-declared uniform \(C^0\) topology.
 
-**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Gate 5.1 is **PROVED**; Gates 5.2–5.6 remain open. Theorem IV remains **OPEN**.
+**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Gates 5.1, 5.2, and 5.3 are **PROVED**; Gates 5.4–5.6 remain open. Theorem IV remains **OPEN**.
 
 ## Later theorems
 
@@ -63,3 +63,6 @@ Theorem V and later may address generalization to other convex bodies, support-s
 4. Theorem III must always retain its pairwise scope.
 5. Theorem IV remains open until both invariance and completeness are proved for the entire declared path space.
 6. Every installment must distinguish standard results, known oloid properties, model-specific derivations, and genuinely new claims.
+
+
+The proof record for Gates 5.2–5.3 is [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). It is an orientation-family result, not a completion of the hybrid equal-parity homotopy.
