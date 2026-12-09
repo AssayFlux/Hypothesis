@@ -55,6 +55,24 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("10.1016/j.ijmecsci.2015.08.019", text)
         self.assertNotIn("10.1016/j.ijmecsci.2015.11.020", text)
 
+    def test_citations_follow_vancouver_first_appearance_order(self):
+        markers = re.findall(
+            r"(?<=\\s)\\[(\\d+(?:\\s*[,–-]\\s*\\d+)*)\\](?=[.,])",
+            self.source,
+        )
+        first_seen = []
+        for marker in markers:
+            for part in re.split(r"\\s*,\\s*", marker.strip()):
+                if "–" in part or "-" in part:
+                    start, end = map(int, re.split(r"[–-]", part))
+                    values = range(start, end + 1)
+                else:
+                    values = (int(part),)
+                for value in values:
+                    if value not in first_seen:
+                        first_seen.append(value)
+        self.assertEqual(first_seen, list(range(1, 25)))
+
     def test_vancouver_reference_numbers_are_contiguous(self):
         refs = self.source.split("# References", 1)[1].split("# Appendix A", 1)[0]
         numbers = [
