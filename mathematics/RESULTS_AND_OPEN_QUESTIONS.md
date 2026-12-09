@@ -88,7 +88,7 @@ Independent specialist review, exhaustive novelty/priority assessment and public
 
 ## Whole-series audit control
 
-The canonical series has six numbered theorems, I–V. Theorems I–VI, including the synchronized hybrid J1 mode-itinerary theorem, must all be included in the final all-theorems manuscript. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
+The canonical programme has ten numbered theorems, I–X. I–VI form the core geometric/topological programme; VII–IX are separately modelled physical extensions; X is the scale/frame covariance result. The current typeset master remains the six-result core manuscript, while VII–IX each have their own manuscript and PDF. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
 
 See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [active all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
@@ -101,12 +101,12 @@ Theorem VI proves that synchronized hybrid J1 convergence preserves the reduced 
 
 
 
-## Theorems VII–IX — conditional physical extensions
+## Theorems VII–IX — physical closures and exact boundaries
 
-**VII — Multi-contact impact.** For a finite active contact set with (M>0), full-row-rank normal matrix (A), closing pre-impact normal velocities (g^-=Au^-\le0), and the declared simultaneous Newton complementarity law, the impulse is unique and the kinetic-energy jump is non-positive. The law's physical validity for the oloid segment support, friction, redundant contacts and repeated impacts remain open. See [Theorem VII proof](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
+**VII — Oloid tie-segment impact.** The two endpoint normal rows are independent because their difference is the nonzero rotational row \(d_w\times n\). Normal velocity is affine along the tie segment; every nonnegative line-pressure impulse has the same rigid-body generalized impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law, the endpoint impulse moments and post-impact rigid-body velocity are unique and kinetic energy is non-increasing. The distributed pressure measure itself need not be unique. Material compliance, friction and repeated impacts remain outside scope. See [physical closure](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
-**VIII — Long-time entropy.** If (D(t)\ge0) and (T(t)) is bounded above and away from zero, cumulative internal entropy generation ∫D/T is finite exactly when ∫D is finite. For a power-law dissipation tail (D(t)=D_0(1+t/\tau)^{-p}), convergence occurs exactly for (p>1). The physical dissipation law and thermal model remain open. See [Theorem VIII proof](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
+**VIII — Rolling resistance and thermal entropy.** On a regular one-coordinate rolling stratum, the declared law \(Q_r=-c_r\dot\theta\) gives \(D=c_r\dot\theta^2\). With conservative potential bounded below and lumped thermal dynamics \(C\dot T=D-h(T-T_a)\), unforced coast-down has finite total entropy; indefinitely driven nonzero speed has positive asymptotic entropy-production rate and divergent cumulative entropy. The coefficients require material calibration. See [physical closure](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md).
 
-**IX — Density and stability.** The first variations of mass, centre of mass and inertia under ρε=ρ0+εη are derived. At fixed angular momentum the first-order angular-velocity change is δω=−I₀⁻¹(δI)I₀⁻¹L. For a specified Hurwitz linearization, the Lyapunov inequality gives a sufficient norm margin preserving stability under a matrix perturbation. The oloid-specific density transport, dynamics and sensitivity constants remain open. See [Theorem IX proof](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
+**IX — Density-dependent inertia and torque-free flight stability.** The exact central-inertia expansion under a frozen density mode gives principal-moment and fixed-angular-momentum spin sensitivities. The intermediate-axis growth exponent is derived, together with a rigorous principal-gap preservation bound and exact crossing values for symmetric zero-first-moment modes diagonal in the principal frame. This is a torque-free detached-flight model, not continuous-contact rolling stability or time-dependent mass transport. See [physical closure](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
 
-These are conditional analytic results. They do not yet establish a physical oloid impact law, entropy-production trajectory, or mass-induced destabilization threshold.
+These are analytically proved model-specific results, not universal laws for all materials or all rolling regimes. Their independent physical regression suites and typeset manuscripts/PDFs are indexed in [RESEARCH_INDEX](../RESEARCH_INDEX.md).
