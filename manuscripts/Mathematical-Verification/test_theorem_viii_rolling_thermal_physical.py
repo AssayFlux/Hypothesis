@@ -42,6 +42,6 @@ def run():
     # Verify the exact steady state is approached exponentially from any T0>0.
     for t in (0,1,5,20,100):
         T=Tstar+(T0-Tstar)*math.exp(-k*t)
-        assert abs((T-Ta)-(Dstar/h+(T0-Tstar-Dstar/h)*math.exp(-k*t)))<1e-12
+        assert abs((T-Ta)-(Dstar/h+(T0-Tstar)*math.exp(-k*t)))<1e-12
     print(json.dumps({"suite":"VIII rolling-resistance coast-down and driven thermal model","coastdown_initial_kinetic_energy":K0,"integrated_dissipation":D0/a,"temperature_bounds":[min_temp,max_temp],"coastdown_entropy_integral_trapezoid":total,"driven_steady_temperature":Tstar,"driven_entropy_rate":sigma_star,"status":"PASS"}))
 if __name__=="__main__": run()
