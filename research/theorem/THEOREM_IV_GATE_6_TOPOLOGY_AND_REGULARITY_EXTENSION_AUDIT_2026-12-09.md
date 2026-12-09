@@ -143,7 +143,7 @@ There is a useful one-path regularization fact, but it is not a classification t
 
 ### Lemma 6.7 — flattening a closed nowhere-dense switch set
 
-Suppose a continuous pose path is Lipschitz and is \(C^1\) off a closed nowhere-dense set \(K\subset[0,1]\), with a uniform bound \(M\) on its one-sided pose velocities. Suppose all mode switches and velocity corners lie in \(K\), and the point/segment laws hold on the complementary mode intervals. Define
+Suppose a continuous pose path is Lipschitz and is \(C^1\) off a closed nowhere-dense set \(K\subset[0,1]\), with a uniform bound \(M\) on its one-sided pose velocities. Suppose all mode switches, all isolated tie instants, all endpoints of positive-duration segment intervals, and all velocity corners lie in \(K\), and the point/segment laws hold on the complementary mode intervals. Define
 \[
 w(t)=\operatorname{dist}(t,K)^2,\qquad
 c=\int_0^1w(u)\,du>0,\qquad
@@ -155,7 +155,7 @@ Then \(\phi\) is a strictly increasing \(C^1\) endpoint-fixing homeomorphism, \(
 \[
 \frac{d(g\circ\phi)(t)}{dt}
 \]
-a limiting bound \(M\phi'(t)\to0\) as \(t\to a\); the derivative at \(a\) is zero, and the derivative extends continuously. The no-slip laws are preserved on each complementary mode interval by scalar multiplication, and the zero velocity at switches satisfies the instantaneous tie condition whenever the switch is a tie. \(\square\)
+a limiting bound \(M\phi'(t)\to0\) as \(t\to a\); the derivative at \(a\) is zero, and the derivative extends continuously. The no-slip laws are preserved on each complementary mode interval by scalar multiplication, and the zero velocity at every isolated tie and segment-interval endpoint satisfies the instantaneous tie condition. \(\square\)
 
 This includes bounded-velocity Zeno paths whose switch/corner closure is nowhere dense. It only regularizes an individual path. It does **not** connect arbitrary equal-parity infinite-schedule paths: the relative transversality/Morse step, finite-slice tie control, uniform parameter estimates, and exact schedule behavior in a two-parameter homotopy have not been proved for this class.
 
