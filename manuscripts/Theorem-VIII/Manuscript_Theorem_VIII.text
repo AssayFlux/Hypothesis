@@ -55,3 +55,65 @@ The dedicated suite tests the integral comparison, power-law convergence thresho
 9. PHYSICAL CLOSURE — COAST-DOWN AND INDEFINITELY DRIVEN ROLLING
 
 The new [rolling-resistance and thermal closure](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) specifies the effective inertia J(theta), dissipative generalized torque -c_r theta_dot, dissipated power D=c_r theta_dot^2, and lumped heat equation C T_dot=D-h(T-T_a). It proves finite total entropy for unforced coast-down and linearly divergent entropy for indefinitely driven nonzero rolling speed. Thus the infinite-duration question now has two distinct physically interpretable answers under a calibrated constitutive model. The new independent physical regression is `test_theorem_viii_rolling_thermal_physical.py`.
+
+
+
+10. PHYSICAL ROLLING-RESISTANCE AND THERMAL THEOREMS
+
+Fix a regular one-coordinate rolling stratum with pose curve \(g(\theta)\), generalized twist \(G(\theta)\dot\theta\), and effective inertia
+\[
+J(\theta)=G(\theta)^T\mathsf M G(\theta),\qquad
+0<J_{\min}\le J(\theta)\le J_{\max}.
+\]
+Let \(K=\tfrac12J(\theta)\dot\theta^2\), include a conservative potential \(V(\theta)\ge V_{\min}\), and set \(E=K+V\). Choose the measurable phenomenological rolling-resistance law
+\[
+Q_r=-c_r\dot\theta,\qquad c_r>0,\qquad D=c_r\dot\theta^2.
+\]
+The generalized equation with external drive \(\tau\) is
+\[
+\frac{d}{dt}(J\dot\theta)-\frac12J'(\theta)\dot\theta^2+V'(\theta)
+=\tau-c_r\dot\theta.
+\]
+Multiplying by \(\dot\theta\) gives
+\[
+\dot E=\tau\dot\theta-D.
+\]
+
+For a lumped body/contact thermal node with heat capacity \(C>0\), reservoir temperature \(T_a>0\), and conductance \(h>0\), take
+\[
+C\dot T=D-h(T-T_a),\qquad T(0)=T_0>0.
+\]
+The entropy rate of the body plus reservoir is
+\[
+\sigma=\frac{C\dot T}{T}+\frac{h(T-T_a)}{T_a}
+=\frac{D}{T}+\frac{h(T-T_a)^2}{TT_a}\ge0.
+\]
+
+**Theorem VIII-A — unforced coast-down.** If \(\tau=0\), then \(\dot E=-D\) and
+\[
+\int_0^\infty D(t)\,dt=E(0)-E(\infty)\le E(0)-V_{\min}<\infty.
+\]
+Since \(J\ge J_{\min}\), \(D\) is bounded; hence \(D\in L^1\cap L^\infty\subset L^2\). The thermal solution is
+\[
+T(t)-T_a=(T_0-T_a)e^{-ht/C}
++\frac1C\int_0^te^{-h(t-s)/C}D(s)\,ds.
+\]
+Therefore
+\[
+\min(T_0,T_a)\le T(t)\le
+\max(T_0,T_a)+\frac{E(0)-V_{\min}}{C}.
+\]
+The exponential convolution maps \(L^2\) to \(L^2\), so \(T-T_a\in L^2\). Both terms in \(\sigma\) are integrable: \(\int D/T<\infty\) by the positive lower temperature bound, and \(\int h(T-T_a)^2/(TT_a)<\infty\) by the \(L^2\) bound and positive temperature bounds. Total entropy production is finite even when the rolling coordinate approaches rest only asymptotically.
+
+**Theorem VIII-B — indefinitely driven rolling.** If a controller maintains \(\dot\theta=\omega_*\ne0\), it must supply
+\[
+\tau(t)=\frac12J'(\theta(t))\omega_*^2+V'(\theta(t))+c_r\omega_*.
+\]
+Then \(D_*=c_r\omega_*^2>0\), \(T(t)\to T_*=T_a+D_*/h\), and
+\[
+\sigma(t)\to\sigma_*=
+\frac{D_*}{T_*}+\frac{h(T_*-T_a)^2}{T_*T_a}>0.
+\]
+Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite duration alone is not decisive: finite-energy coast-down has finite entropy, while maintained nonzero speed with positive resistance has infinite total entropy.
+
+The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
