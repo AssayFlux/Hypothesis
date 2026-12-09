@@ -59,6 +59,8 @@ Theorem V is internally proved at its declared scope. This conclusion remains su
 
 **Cutoff check:** Connector/retrace pairs are retained even when their rectangle amplitude is zero. The degenerate side-2 connector at \(f=0\) shrinks geometrically to the constant path, so its normalized time-change parameter need not have a limit for uniform \(C^0\) continuity.
 
+The IFT uses the smooth branch formula extended to a neighbourhood of each compact side set, even at auxiliary tie-boundary parameters. This is only an analytic extension; the later strictness estimate proves every rectangle actually used stays in the physical strict chart.
+
 **Specialist check requested:** Verify the compact-parameter quantitative IFT and the uniform estimates for the full connector/rectangle family.
 
 ### V4 — tie-inclusive local endpoint section
