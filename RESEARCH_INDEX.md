@@ -35,7 +35,7 @@
 6. [Gate 6 topology and regularity audit](research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md).
 7. [Controlling Gate 6.5–6.6 correction audit](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
 
-**Theorem IV scope:** finite-schedule, globally (C^1) pose paths; prescribed point/segment no-slip laws and instantaneous tie compatibility; fixed complete (SE(3)) endpoints; uniform (C^0) topology; component classification conditional on the path space being nonempty.
+**Theorem IV scope:** finite-schedule, globally (C^1) pose paths; prescribed point/segment no-slip laws and instantaneous tie compatibility; fixed complete (SE(3)) endpoints; uniform (C^0) topology. Its original component-classification proof was conditional on nonemptiness; Theorem V Gate V5 now proves nonemptiness for every endpoint pair in this model.
 
 **Gate 6.5:** infinite-switch/Zeno classification is **OPEN**. The earlier distance-to-(K) flattening lemma is withdrawn due to the preimage error. A positive-measure obstruction to that flattening strategy is proved.
 
