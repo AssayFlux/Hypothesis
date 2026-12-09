@@ -2,13 +2,19 @@
 
 **Result:** Restricted endpoint-preserving hybrid homotopy  
 **Author:** Md Safarujjaman  
-**Status:** Manuscript not yet drafted; pairwise proof and endpoint-gluing audit must be reconciled.
+**Status:** First theorem-specific text draft created with the complete Appendix A proof. Independent specialist review and exhaustive novelty review remain open.
 
-## Deliverables
-- `Manuscript_Theorem_III.text` — canonical self-contained manuscript.
-- `Manuscript_Theorem_III.pdf` — validated reading copy generated from the audited text.
+## Manuscript deliverables
+- [`Manuscript_Theorem_III.text`](Manuscript_Theorem_III.text) — canonical text manuscript, draft 1.
+- `Manuscript_Theorem_III.pdf` — not yet produced; it will follow text stabilization and validation.
 
-## Scope and required contents
-State exactly the specified winding-1/winding-3 pair. Include the based orientation homotopy, relative tie analysis, tie-stopping, point-mode translation lift, exact local correction, and global C1 gluing. State that the point-mode law is no-slip-only and normal spin is allowed. Do not generalize this pairwise result to all paths. Explain its relationship to Theorem IV only under matching hypotheses.
+## Supporting material
+- [Proof audit summary](Supporting/Proof_Audit_Summary.md)
+- [Bibliography and prior-art register](Supporting/Bibliography_and_Prior_Art.md)
+- Detailed canonical source records remain in `paper/`, `research/theorem/`, and `mathematics/`.
 
-Supporting proof notes, calculations, references, figures, and audit records for Theorem III belong in this directory.
+## Scope
+The result concerns only the specified winding-1/winding-3 pair with identical complete SE(3) endpoints. The proof includes a based orientation homotopy, relative genericity, corrected inverse-singular-density tie stopping, point-mode translation lift, exact rectangle correction, and global C1 endpoint gluing.
+
+## Status safeguards
+The point-mode law is no-slip only and permits support-normal spin. The earlier direct-cumulative tie-stop formula is withdrawn and is not used. This is not a classification of all paths. Theorem IV later proves the broader two-component result at its own exact scope. Novelty and priority remain unresolved.
