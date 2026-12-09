@@ -29,16 +29,16 @@
 - I–VI use the prescribed kinematic support-contact model, not a force-selected rolling dynamics.
 - VII introduces an explicit impact/reset model.
 - VIII introduces a thermodynamic system and constitutive dissipation.
-- IX introduces density transport, mass properties and a specified dynamical stability problem.
+- IX introduces frozen density-profile perturbations, mass properties and torque-free detached-flight stability; time-dependent mass transport is not included.
 - X concerns geometric scaling and coordinate covariance of the base kinematic model.
 - Infinite/Zeno schedules, arbitrary convex-body transfer, and mode-labelled J1 component classification remain open.
 
 ## Verification and manuscript production
 
-- The previous conditional suites passed in run 48331713886. New independent physical-model suites have now been added for VII (720 tie-segment geometries, contact-row rank and exact line-measure reduction), VIII (coast-down energy/thermal/entropy and driven steady state), and IX (exact density-to-inertia expansion, principal-gap bound and intermediate-axis growth). The updated workflow is running on the latest Alpha commit; results are not yet claimed until GitHub Actions completes.
-- The latest completed PDF workflow remains run 48327424078, which generated the six individual PDFs I–VI plus the six-result master PDF. A newer PDF workflow run 48330989106 is still in progress; the current typesetting workflow covers I–VI and the six-result master only, not VII–IX.
+- The full updated verification passed in [run 48333807419](https://github.com/AssayFlux/Hypothesis/actions/runs/48333807419): all 12 jobs succeeded. New physical suites: VII tested 720 tie configurations, contact-row rank, affine normal velocity and exact line-measure reduction; VIII verified coast-down energy/thermal bounds and finite entropy plus the driven steady state and positive entropy rate; IX checked the exact density-to-inertia expansion, principal-gap margin, intermediate-axis growth and the new growth-rate sensitivity/crossing formula. Existing theorem I–VI, X and core I–II regressions also passed.
+- The latest PDF workflow status is tracked separately; the current typesetting workflow still targets I–VI and the six-result master only, not the new physical manuscripts VII–IX.
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
-- VII–IX now have separate physical-model theorem statements, proof dossiers, and independent physical regression scripts. VII's tie-segment geometry/rank closure, VIII's named rolling-resistance/thermal model, and IX's density-dependent torque-free flight model are analytically established at their declared scopes. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain open. X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
+- VII–IX now have separate physical-model theorem statements, proof dossiers, and independent physical regression scripts. VII's tie-segment geometry/rank closure, VIII's named rolling-resistance/thermal model, and IX's density-dependent torque-free flight model are analytically established at their declared scopes; their independent physical regression suites passed in run 48333807419. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain open. X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
 
 ## Publication gates still open
 
