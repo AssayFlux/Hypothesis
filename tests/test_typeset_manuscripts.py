@@ -77,6 +77,11 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\leq{}", result)
         self.assertIn(r"\geq{}", result)
 
+    def test_unicode_inequality_in_prose_is_semantic_math(self):
+        result = MODULE.legacy_inline_math("For every x, x ≤ y and z ≥ 0.")
+        self.assertIn(r"\\leq{}", result)
+        self.assertIn(r"\\geq{}", result)
+
     def test_ordinary_winding_and_bibliographic_prose_is_not_math(self):
         source = "The winding -1/winding -3 pair appears in the bibliographic discussion."
         self.assertEqual(MODULE.legacy_inline_math(source), source)
