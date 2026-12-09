@@ -242,7 +242,7 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Added [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md), which reviews the proof dependencies and replaces the duplicate A–F numbering with Gates 0–6.
 - The core classification now has Gate 5 as its only unresolved proof gate. The former topology-sensitivity Gate F is deferred because the theorem already fixes the uniform (C^0) topology.
 - The arbitrary-base correction's parametric boundary behavior is explicitly documented: with a fixed connector, the zero-correction loop is the connector retrace, and the normal-push-off construction must be glued to an initial retrace-insertion collar.
-- No theorem is upgraded. Theorem IV remains **OPEN**; equal-parity injectivity remains unresolved.
+- At the time of this initial gate-reassignment audit, Theorem IV remained **OPEN**. This historical status was superseded by the completed Gate 5.4–5.6 proof recorded below.
 
 
 ## 9 December 2026 — Theorem IV Gates 5.2–5.3
@@ -250,7 +250,7 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Added [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
 - Gate 5.2 is proved: equal relative parity gives an exact-boundary orientation homotopy, using the double cover S³ → SO(3), with jointly continuous t-velocity selected by relative smoothing.
 - Gate 5.3 is proved for the Gate-2-reduced finite-schedule boundary class: boundary collars resolve sign-changing ties into simple zeros and push same-side ties off; relative interior transversality and Morse projection give finite slice ties and only simple/fold interior events.
-- These are orientation-stage results only. They do not impose the instantaneous hybrid tie rule or solve translation endpoint correction. Gates 5.4–5.6 remain open; Theorem IV remains **OPEN**.
+- At this stage, Gates 5.2–5.3 were orientation-only. Their remaining hybrid-admissibility and endpoint obligations were subsequently closed by the Gate 5.4–5.6 proof below.
 
 
 ## 9 December 2026 — Theorem IV completion
