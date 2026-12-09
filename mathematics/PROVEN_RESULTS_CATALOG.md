@@ -149,3 +149,8 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 ## Equation-level proof ledger
 
 The full source-by-source derivation index is in [EQUATION_BY_EQUATION_PROOF_LEDGER.md](EQUATION_BY_EQUATION_PROOF_LEDGER.md). It separates standard results, model-specific derivations, restricted theorems and open questions. The ledger is controlling for formula status; this catalogue remains a short summary.
+
+
+## G. Theorem V — conjectural extension, not a proven result
+
+The proposed weak homotopy equivalence between the hybrid no-slip oloid path space and the ordinary orientation path space is **CONJECTURAL — PROOF UNDER ADVERSARIAL AUDIT**. It is not included in the proven-results catalogue. Its decisive uniform steering lemma, tie-inclusive local section and endpoint-fibration construction remain unverified. See [Theorem V programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [targeted prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
