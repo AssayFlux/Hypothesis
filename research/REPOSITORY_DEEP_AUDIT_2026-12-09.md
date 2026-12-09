@@ -200,3 +200,9 @@ The first PDF containing Appendix C exposed an additional typesetting defect: th
 The mathematical test program was expanded to include tie-segment orthogonality/constant length (84 parameter/sign cases) and the segment-orbit quartic/elliptic-period normalization. The expanded seven-group suite passes; see the current numerical results record. The exact code listing in master Appendix C was synchronized with the executable script.
 
 The new PDF adapter regression increases the typesetting suite from 29 to 30 tests. The final workflow build and post-build PDF inspection are still pending at this addendum's creation.
+
+
+### Code and bibliography integrity checks
+
+- The Python source in `manuscripts/Mathematical-Verification/test_sabnam_formulas.py` was compared byte-for-byte with the fenced code listing in master Appendix C: **exact match** (9,547 characters at the check point).
+- `paper/references.bib` contains 33 entries with 33 unique BibTeX keys; no duplicate keys were found. This is a structural check only. Publisher/DOI metadata validation and claim-to-reference coverage remain open.
