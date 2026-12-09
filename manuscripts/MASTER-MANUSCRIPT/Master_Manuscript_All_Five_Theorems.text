@@ -3248,7 +3248,7 @@ The repository includes a separate Python numerical-verification program at
 `manuscripts/Mathematical-Verification/test_sabnam_formulas.py`. It is executed by
 `.github/workflows/verify-sabnam-mathematics.yml`, independently of the PDF
 typesetting tests. The expanded current run is GitHub Actions run
-48291687256 on Alpha, commit 1bd47bea6b7496e05d284e04835f57bd9cc67caa
+48293406033 on Alpha, commit e7754e30f10c480f1c838ca30c715dae2e5f89f7
 (9 December 2026). The Python runtime was 3.14.4.
 
 The run passed the seven implemented check groups:
