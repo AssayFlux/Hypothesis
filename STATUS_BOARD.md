@@ -377,3 +377,13 @@ This pass is not a peer review or final proof certification. See [whole-series a
 - **Directory policy:** [manuscripts/README.md](manuscripts/README.md).
 
 Theorem I's constant sqrt(3)r generator length is established oloid geometry, not a novelty claim. External specialist review and exhaustive novelty/priority review remain open. This update does not mean the series is submission-ready, deposited on Zenodo, or submitted to the University of Calcutta.
+
+
+## Mathematical typesetting migration — 9 December 2026
+
+- **Repository-wide policy:** added [MATHEMATICAL_TYPESETTING_STANDARD.md](MATHEMATICAL_TYPESETTING_STANDARD.md). It applies to theorem manuscripts, proof records, research audits, plans, status documents, and all mathematical Markdown.
+- **Root README:** updated to make semantic LaTeX math the repository standard.
+- **PDF renderer:** the paragraph-only ReportLab workflow has been replaced by Pandoc + XeLaTeX in [the manuscript build workflow](.github/workflows/build-manuscript-pdfs.yml).
+- **Build source:** added [scripts/typeset_manuscripts.py](scripts/typeset_manuscripts.py).
+- **Current status:** <badge color="warning">Migration in progress</badge> Existing PDFs are legacy outputs. The new workflow has not yet been demonstrated by a successful run and visual page inspection. Several early manuscript sources (notably Theorems I–II and duplicated material in the master manuscript) still contain ASCII-style equation blocks that need careful LaTeX conversion. No claim of complete repo-wide conversion or publication-ready PDFs is made.
+- **Preservation constraint:** all typography-only edits must preserve equations, hypotheses, proof steps, theorem scope, and status exactly. No theorem status is upgraded by this work.
