@@ -4,7 +4,7 @@
 **Author:** Md Safarujjaman  
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
-**Disposition:** **GATE 0 COMPLETE; CLASSIFICATION OPEN**
+**Disposition:** **GATE 0 COMPLETE; HISTORICAL CLASSIFICATION-OPEN CHECKPOINT — SUPERSEDED BY FINAL GATE 5 PROOF**
 
 > **Gate 0.** This document records the definition gate only. It is not one of the classification lemmas. The reassigned proof architecture is recorded in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md); the canonical proof record is [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md).
 
@@ -208,4 +208,9 @@ The following are expressly outside the present theorem:
 
 **Reassigned proof architecture:** Gate 0 is the definition; Gates 1–5 are the core classification proof gates; Gate 6 is an optional topology-extension audit. See the gate-reassignment audit for the exact dependencies and statuses.
 
-**Theorem IV overall:** **OPEN**. The next mathematical task is Gate 5: resolve arbitrary-boundary regularization, relative tie genericity, parameterized tie-stopping, and equal-parity injectivity under this exact definition, while respecting the uniform-(C^0) topology and globally-(C^1) slices.
+**Historical disposition:** at the time this Gate 0 specification audit was frozen, Theorem IV was OPEN and Gate 5 was the next task. Gates 5.1–5.6 were subsequently proved for this exact path-space definition. Theorem IV is now proved at the declared scope; see [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+
+## Supersession notice — 9 December 2026
+
+This file remains the canonical Gate 0 definition audit. Its earlier open-classification conclusion is historical and was superseded by the completed Gate 5 proof. It must not be used as evidence that Theorem IV is currently open. The exact definition frozen here remains the theorem's scope. See [RESEARCH_INDEX.md](../../RESEARCH_INDEX.md).
