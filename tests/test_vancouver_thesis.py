@@ -1,8 +1,11 @@
 from pathlib import Path
 import re
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.typeset_manuscripts import make_markdown
 THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper"
 SOURCE = THESIS_DIR / "Thesis_Paper.text"
 
@@ -15,6 +18,13 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("Md Safarujjaman", self.source)
         self.assertIn("0009-0003-0132-332X", self.source)
         self.assertIn("To Sabnam Sultana", self.source)
+
+    def test_author_metadata_is_on_title_page_not_in_body(self):
+        rendered = make_markdown(self.source)
+        self.assertIn('author: "Md Safarujjaman (ORCID: 0009-0003-0132-332X)"', rendered)
+        self.assertNotIn("\\nAuthor: Md Safarujjaman", rendered)
+        self.assertNotIn("\\nORCID:", rendered)
+        self.assertNotIn("\\nDate:", rendered)
 
     def test_no_roman_theorem_labels_in_thesis(self):
         self.assertIsNone(re.search(
