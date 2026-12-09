@@ -256,7 +256,7 @@ Choose a smooth orientation connector \(\gamma\) from \(R_b\) to \(R_*\) whose i
 \]
 This is strictly increasing and \(C^1\), fixes the endpoints, and has \(\lambda'(t_j)=0\) at every tie preimage (and at the endpoints). Thus \(\gamma\circ\lambda\) has zero twist at each tie and at both ends. Its point-mode no-slip lift is an admissible contact path. Follow it by the local rectangle loop realizing \(v\), then follow the exact reverse of the connector. The no-slip translation differential depends on orientation and angular velocity, not on the current value of \(p\); reversing the connector therefore cancels its translation displacement exactly. The rectangle loop returns the orientation to \(R_*\) and contributes exactly \(v\). The concatenated loop is based at \(R_b\), has zero net orientation change, and has net translation \(v\). The endpoint pauses make the concatenation globally \(C^1\), and \(v\in n^\perp\) preserves the contact equation. \(\square\)
 
-Thus Gate 3b is proved pointwise for the declared model; its use in a parameterized family must retain the connector-retrace collar described below. This lemma does not by itself close Gate D: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
+Thus Gate 3b is proved pointwise for the declared model; its use in a parameterized family must retain the connector-retrace collar described below. This lemma does not by itself close Gate 5: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
 
 ### Remaining orientation-homotopy gate
 
