@@ -89,7 +89,7 @@ More generally, if \(D(t)\to D_*>0\) and the thermal state converges to a finite
 
 ## 5. What this closes and what it does not
 
-This closes the earlier missing constitutive and thermal equations for a named, measurable rolling-resistance model. It provides distinct, testable outcomes for free coast-down and externally maintained rolling. It does not assert that a perfectly rigid ideal no-slip oloid has rolling resistance: the coefficient \(c_r\) represents material/contact hysteresis or an experimentally calibrated effective resistance. It also does not model spatial temperature gradients, rate-dependent viscoelastic internal variables, wear, microslip, or a changing contact stratum. Those are refinements, not hidden assumptions in the theorem.
+This closes the earlier missing constitutive and thermal equations for a named, measurable rolling-resistance model. The constant-speed drive regression uses the constant-effective-inertia subcase; the theorem statement above covers variable J through the full required drive. It provides distinct, testable outcomes for free coast-down and externally maintained rolling. It does not assert that a perfectly rigid ideal no-slip oloid has rolling resistance: the coefficient \(c_r\) represents material/contact hysteresis or an experimentally calibrated effective resistance. It also does not model spatial temperature gradients, rate-dependent viscoelastic internal variables, wear, microslip, or a changing contact stratum. Those are refinements, not hidden assumptions in the theorem.
 
 ## 6. Prior-art boundary
 
