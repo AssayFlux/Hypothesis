@@ -1,6 +1,7 @@
 import importlib.util
 import re
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -358,3 +359,23 @@ class DisplayMathIntegrityTests(unittest.TestCase):
                 if in_display:
                     self.assertNotRegex(line, r"(?<!\\)\\[()]", f"{source}:{line_number}: inline math delimiter inside display math")
             self.assertFalse(in_display, f"{source}: unclosed display math")
+
+
+class PublicationFigureQualityTests(unittest.TestCase):
+    def test_all_ten_figures_are_well_formed_annotated_vector_plates(self):
+        figure_root = ROOT / "manuscripts" / "figures"
+        figures = sorted(figure_root.glob("figure_*.svg"))
+        self.assertEqual(len(figures), 10)
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+        for figure in figures:
+            with self.subTest(figure=figure.name):
+                root = ET.parse(figure).getroot()
+                self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+                self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 900")
+                self.assertTrue(root.findall(".//svg:linearGradient", ns), "missing 3D shading gradients")
+                self.assertTrue(root.findall(".//svg:marker", ns), "missing vector/axis marker definitions")
+                labels = root.findall(".//svg:text", ns)
+                self.assertGreaterEqual(len(labels), 10, "figure needs explicit identifications and annotations")
+                text_content = " ".join("".join(node.itertext()) for node in labels)
+                self.assertIn("THEOREM", text_content)
+                self.assertIn("ASSAYFLUX", text_content)
