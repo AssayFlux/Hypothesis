@@ -78,3 +78,18 @@ The CI run also passed the existing separate III–VI and X formula jobs and the
 | IX — density/inertia/rotation/stability | 250 finite-difference density, centre, inertia and angular-velocity checks; 320 Lyapunov perturbation checks | PASS |
 
 Theorem IX's finite-difference derivative errors were also independently reproduced locally: maximum centre derivative error (1.59\times10^{-8}), maximum inertia derivative error (1.17\times10^{-7}), and maximum angular-velocity derivative error (9.85\times10^{-9}). The Frobenius norm in the test is used only as an upper bound for the spectral norm. These are numerical checks, not replacements for the analytic proof or physical model derivation.
+
+
+## Theorem VII–IX physical closure regressions — 9 December 2026
+
+**CI run:** [48333807419](https://github.com/AssayFlux/Hypothesis/actions/runs/48333807419) — all 12 jobs succeeded on Alpha.
+
+| Physical suite | Checks and reported outputs | Result |
+|---|---|---|
+| VII — oloid tie-segment impact | 720 tie configurations; minimum endpoint-row Gram determinant 3.0000000822; maximum affine normal-velocity error (8.88\times10^{-16}); maximum line-measure reduction error (1.78\times10^{-15}) | PASS |
+| VIII — rolling resistance and thermal model | Coast-down initial kinetic energy 13.824 J; integrated dissipation 13.824 J; temperature range 295.8896–301 K; coast-down entropy integral (numerical quadrature) 0.0497181 J/K; driven steady temperature 295.4704 K; driven entropy rate 0.00119593 J/(K·s) | PASS |
+| IX — density and flight stability | Five exact density perturbation checks; maximum central-inertia expansion error (3.55\times10^{-15}); reference principal moments 10, 20, 26 (test units); intermediate-axis growth rate 1.1048843 (test units); principal-gap lower margin 5.9986151; uniform density scale factor 1.7 preserves ordering | PASS |
+
+The IX physical suite also checks the analytic logarithmic derivative of the intermediate-axis growth rate against a finite difference and the exact adjacent-gap crossing formulas for a symmetric zero-first-moment density mode. The prior 250-case density finite-difference suite and 320 Lyapunov perturbation checks also passed in the same workflow.
+
+These are deterministic model-regression results. They do not measure (c_r,C,h), validate a real material's restitution coefficient, or establish continuous-contact variable-mass rolling dynamics.
