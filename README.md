@@ -169,3 +169,8 @@ The consolidated all-theorems paper will be stored in [`manuscripts/`](manuscrip
 - Existing Markdown documents are subject to a staged, context-checked notation audit. No blind substitutions are permitted, and typography changes must not change theorem content or status.
 
 **Important:** improved typesetting is not mathematical verification, peer review, proof of novelty, or publication clearance.
+
+
+## Manuscript typesetting standard
+
+The six canonical theorem/master manuscripts are built with Pandoc and XeLaTeX using Latin Modern text and mathematics fonts. The build applies a conservative presentation-only adapter to selected standalone ASCII equation lines while leaving authoritative `.text` sources unchanged. See [MATHEMATICAL_TYPESETTING_STANDARD.md](MATHEMATICAL_TYPESETTING_STANDARD.md) and [the manuscript production status](manuscripts/README.md). Generated PDFs are not considered verified until a successful build and visual page inspection are recorded in [STATUS_BOARD.md](STATUS_BOARD.md).
