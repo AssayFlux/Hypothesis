@@ -6,6 +6,8 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 ABSTRACT
 Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove a precise equivalence between cumulative entropy production and cumulative dissipated power when the effective temperature remains bounded above and away from zero. This isolates the thermodynamic question from the kinematic path-space results.
 
+![Figure VIII. Rolling-resistance power and lumped thermal entropy balance.](../figures/figure_VIII_rolling_thermal.svg)
+
 1. SYSTEM BOUNDARY AND SIGN CONVENTIONS
 Choose a closed body-plus-contact thermal subsystem. Let D(t)>=0 be the rate at which the specified mechanical dissipation mechanism converts mechanical energy into internal heat within this subsystem. Let T(t) be the effective absolute temperature at which that heat is generated, with 0<T_min<=T(t)<=T_max<infinity for all t>=0. Other heat exchanges with reservoirs are recorded separately in the entropy balance; D is not an arbitrary fitted loss term.
 
