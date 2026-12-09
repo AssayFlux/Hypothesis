@@ -69,3 +69,6 @@ The orientation-stage proof for Gates 5.2–5.3 is [THEOREM_IV_GATES_5_2_5_3_REL
 
 
 The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Gates 5.2–5.3 are orientation-family lemmas; Gates 5.4–5.6 complete the admissible hybrid homotopy and exact endpoint gluing.
+
+
+**Gate 6 proof record:** [THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). Gate 6 is an extension audit, not a fifth theorem and not a universal rolling-body classification.
