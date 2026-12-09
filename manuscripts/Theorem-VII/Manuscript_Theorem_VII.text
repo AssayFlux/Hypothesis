@@ -18,7 +18,7 @@ This is a modelling choice. In simultaneous impacts, alternative sequential, Poi
 
 3. THEOREM VII
 Under the assumptions in Sections 1–2, the complementarity system has exactly one impulse p. The post-impact velocity u^+=u^-+M^{-1}A^T p is uniquely determined. Moreover,
-T(u^+)-T(u^-) = - (1-e)/2 * p^T g^- <= 0,
+T(u^+)-T(u^-) = (1-e)/2 * p^T g^- <= 0,
 where T(u)=1/2 u^T M u. Equality holds if e=1 or p^T g^-=0. Thus the declared impact reset is non-energy-increasing.
 
 4. PROOF
