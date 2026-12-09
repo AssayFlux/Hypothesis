@@ -60,6 +60,8 @@ The Pandoc reader must enable `raw_tex`, `tex_math_dollars`, and `tex_math_singl
 
 The build pins Latin Modern OpenType files explicitly rather than relying on font-family discovery: `lmroman10-regular` plus its bold/italic variants under `/usr/share/texmf/fonts/opentype/public/lm/`, and `latinmodern-math` under `/usr/share/texmf/fonts/opentype/public/lm-math/`. The workflow installs the TeX Live Latin Modern font packages before building. The page layout is A4 with 11 pt body text and 25 mm margins; 10.5 pt was removed because the standard `book` class does not accept that option.
 
+The legacy-source adapter may convert only unambiguous inline math fragments in prose (indexed/superscripted symbols, common spaces, simple relations, radicals, norms and named operators). It protects inline code and existing TeX math. It is not a general parser; uncertain expressions must be marked manually in the canonical `.text` source and reviewed against the mathematical argument.
+
 Required PDF qualities:
 
 - Latin Modern text and mathematics fonts (or a documented equivalent).
