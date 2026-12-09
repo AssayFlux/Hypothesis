@@ -1,29 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8eaff"/><stop offset=".48" stop-color="#75a9d7"/><stop offset="1" stop-color="#285b91"/></linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f1e9"/><stop offset=".5" stop-color="#61bdb2"/><stop offset="1" stop-color="#147c79"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e1eb" stroke-width="1"/></pattern>
-<marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#43566d"/></marker>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#1c3148}.title{font-size:31px;font-weight:750;letter-spacing:.2px}.subtitle{font-size:16px;fill:#5b6f84}.call{font-size:19px;font-weight:700;fill:#203b58}.small{font-size:16px;fill:#4d647b}.math{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;fill:#173a5b}.axis{stroke:#43566d;stroke-width:3;fill:none;marker-end:url(#arr)}.leader{stroke:#607991;stroke-width:2;fill:none;stroke-dasharray:5 4}</style>
-</defs>
-<rect width="1200" height="900" fill="url(#bg)"/><rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#d5e0ea" stroke-width="2"/><rect x="28" y="28" width="1144" height="104" rx="22" fill="#f3f7fb"/><path d="M28 110H1172" stroke="#d9e3ed" stroke-width="2"/>
-<text x="66" y="76" class="title">THEOREM II · TIE-STRATUM ORBIT</text><text x="68" y="105" class="subtitle">Body-fixed orbit, tie direction and phase return</text><rect x="62" y="150" width="1076" height="650" rx="18" fill="url(#grid)" stroke="#d8e2ec" stroke-width="1.5"/>
-
-<g>
-<path d="M175 565 C205 390 345 285 505 310 C665 335 735 470 670 590 C610 700 420 735 275 660 C205 625 165 600 175 565Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
-<path d="M175 565 C300 520 485 500 670 590 M245 405 C355 450 520 455 700 500 M290 660 C385 590 550 570 675 590" fill="none" stroke="#a5c9e9" stroke-width="2"/>
-<ellipse cx="440" cy="505" rx="225" ry="75" transform="rotate(-14 440 505)" fill="none" stroke="#e59b39" stroke-width="7" stroke-dasharray="12 8"/>
-<ellipse cx="440" cy="505" rx="225" ry="75" transform="rotate(-14 440 505)" fill="none" stroke="#fff" stroke-width="1.5"/>
-<path d="M235 565 C320 450 505 400 660 455" fill="none" stroke="#0b8b86" stroke-width="5"/>
-<path d="M642 440 l22 15 -25 7" fill="#0b8b86"/>
-<circle cx="440" cy="505" r="8" fill="#132b43"/><path d="M440 505 L575 380" stroke="#0b8b86" stroke-width="4"/>
-<text x="590" y="370" class="call">tie direction q*</text>
-<path d="M660 455 L805 350" class="leader"/><text x="810" y="345" class="call">one closed orbit</text>
-<path d="M440 505 V290" stroke="#60758b" stroke-width="2" stroke-dasharray="6 6"/><text x="452" y="285" class="small">body-fixed axis</text>
-<rect x="785" y="485" width="280" height="190" rx="16" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
-<text x="810" y="520" class="call">Orbit invariants</text><text x="810" y="555" class="math">P = 2√2 K(−1/8)</text><text x="810" y="590" class="small">SO(3) pose return</text><text x="810" y="620" class="small">SU(2) lift sign</text><text x="810" y="650" class="small">translation / phase</text>
-<path d="M130 740 H740" class="axis"/><text x="745" y="748" class="small">cycle parameter</text>
-<text x="155" y="790" class="small">Schematic orbit on the tie stratum; exact evolution is fixed by the first integral.</text>
-</g>
-<path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}.blue{stroke:#2869a2;fill:none;stroke-width:5}.teal{stroke:#07877d;fill:none;stroke-width:5}.gold{stroke:#d18a25;fill:none;stroke-width:7}</style></defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
+<text x="76" y="88" class="h">THEOREM II · SEGMENT-STRATUM FLOW & ONE-CYCLE HOLONOMY</text><text x="78" y="124" class="sub">A prescribed-control orbit on the exact support tie curve, with pose and spinor return data</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<!-- panel 1 -->
+<rect x="70" y="180" width="650" height="710" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="105" y="226" class="head">A. Tie curve on the body-frame unit sphere</text>
+<circle cx="365" cy="520" r="218" fill="#f0f6fb" stroke="#9bb3c9" stroke-width="2"/>
+<ellipse cx="365" cy="520" rx="218" ry="72" fill="none" stroke="#c3d2df" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M365 302V738M147 520H583" stroke="#a9bac9" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M365 520 C455 375 548 410 570 520 C548 630 455 665 365 520 C275 375 182 410 160 520 C182 630 275 665 365 520Z" class="gold"/>
+<path d="M365 520 C455 375 548 410 570 520" stroke="#d18a25" stroke-width="7" fill="none" marker-end="url(#arr)"/>
+<circle cx="365" cy="520" r="6" fill="#193149"/><path d="M365 520L500 445" stroke="#29445d" stroke-width="3" marker-end="url(#arr)"/>
+<text x="510" y="440" class="eq">q</text><text x="386" y="548" class="sm">origin</text>
+<text x="110" y="780" class="eq">Σ = {q ∈ S² : Δ(q)=0}</text>
+<text x="110" y="818" class="eq">Δ = B* − A − y</text>
+<text x="110" y="856" class="sm">q′ = q × d(q), d · q = 0, ‖d‖ = √3</text>
+<text x="110" y="880" class="tiny">Curve is a topological schematic on S², not a coordinate plot.</text>
+<!-- panel 2 -->
+<rect x="750" y="180" width="780" height="340" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="785" y="226" class="head">B. Exact scalar first integral and orbit period</text>
+<text x="790" y="286" class="eq">(dy/dτ)² = (1 − 4y²)(2 + y²) = 2 − 7y² − 4y⁴</text>
+<path d="M820 405H1455" stroke="#a8bacb" stroke-width="2"/><path d="M820 315V450" stroke="#a8bacb" stroke-width="2"/>
+<path d="M820 405 C870 330 920 330 970 405 S1070 480 1120 405 S1220 330 1270 405 S1370 480 1420 405" fill="none" stroke="#2869a2" stroke-width="5"/>
+<path d="M820 315H1455M820 450H1455" stroke="#cbd7e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="1460" y="320" class="sm">+1/2</text><text x="1460" y="454" class="sm">−1/2</text>
+<text x="790" y="484" class="tiny">Qualitative oscillation only; the exact motion is fixed by the quartic differential equation.</text>
+<text x="790" y="510" class="eq">P = 2√2 K(−1/8)  dα/dτ = 4y</text>
+<!-- panel 3 -->
+<rect x="750" y="550" width="780" height="340" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="785" y="596" class="head">C. One-cycle endpoint data</text>
+<rect x="790" y="630" width="210" height="105" rx="12" fill="#edf4fb" stroke="#b8cfe2"/><text x="810" y="670" class="eq">SO(3)</text><text x="810" y="708" class="sm">R(P) = R(0)</text>
+<rect x="1020" y="630" width="210" height="105" rx="12" fill="#eaf7f4" stroke="#a7d6cf"/><text x="1040" y="670" class="eq">SU(2)</text><text x="1040" y="708" class="sm">U(P) = −U(0)</text>
+<rect x="1250" y="630" width="245" height="105" rx="12" fill="#fff6e8" stroke="#ead0a5"/><text x="1270" y="670" class="eq">Δp∥</text><text x="1270" y="708" class="sm">|Δp∥| = 8√3πr/9</text>
+<text x="790" y="785" class="eq">Δp∥ = −i (8√3πr/9)eⁱᵅ*</text>
+<text x="790" y="830" class="sm">Vertical displacement = 0. The scalar control sets traversal timing; it is not a force law.</text>
+<text x="1510" y="940" text-anchor="end" class="tiny">THEOREM II · MODEL-SPECIFIC PRESCRIBED-CONTROL KINEMATICS</text></svg>
