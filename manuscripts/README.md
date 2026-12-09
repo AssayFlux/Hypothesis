@@ -1,27 +1,60 @@
-# Manuscript deliverables
+# Manuscript directory
 
-This directory is reserved for **author-approved, consolidated publication manuscripts** for the SABNAM research programme.
+This directory is organized into **five theorem-specific workspaces** and one **master-manuscript output directory**.
 
-## Planned files
+## Required directory layout
 
-| File | Purpose | Status |
-|---|---|---|
-| `SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` | Self-contained plain-text paper containing Theorems I–V, complete hypotheses and proofs, supporting results, limitations and references | **Not created — proof and citation audit still in progress** |
-| `SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.pdf` | Typeset reading copy generated from the reviewed manuscript | **Not created — depends on approved manuscript** |
+```text
+manuscripts/
+├── Theorem-I/
+│   ├── Manuscript_Theorem_I.text
+│   ├── Manuscript_Theorem_I.pdf
+│   └── supporting material, proof notes, references, figures, audits
+├── Theorem-II/
+│   ├── Manuscript_Theorem_II.text
+│   ├── Manuscript_Theorem_II.pdf
+│   └── supporting material, proof notes, references, figures, audits
+├── Theorem-III/
+│   ├── Manuscript_Theorem_III.text
+│   ├── Manuscript_Theorem_III.pdf
+│   └── supporting material, proof notes, references, figures, audits
+├── Theorem-IV/
+│   ├── Manuscript_Theorem_IV.text
+│   ├── Manuscript_Theorem_IV.pdf
+│   └── supporting material, proof notes, references, figures, audits
+├── Theorem-V/
+│   ├── Manuscript_Theorem_V.text
+│   ├── Manuscript_Theorem_V.pdf
+│   └── supporting material, proof notes, references, figures, audits
+└── MASTER-MANUSCRIPT/
+    ├── Master_Manuscript_All_Five_Theorems.text
+    └── Master_Manuscript_All_Five_Theorems.pdf
+```
+
+The five theorem workspaces have been created. Their individual `.text` and `.pdf` manuscripts are **not yet created**; they will be drafted after their theorem-specific audits. The `MASTER-MANUSCRIPT/` directory will be created only when its actual master text is ready, so it will contain exactly the master `.text` and `.pdf` files and no supporting material.
 
 ## Rules
 
-1. The canonical author name is **Md Safarujjaman**.
-2. The all-theorems paper must include Theorems I, II, III, IV and V. Do not omit earlier theorems.
-3. Preserve the exact scope and assumptions of each theorem. Mark conditional, pairwise, open, refuted and supporting results accurately.
-4. Do not claim external verification, peer review, novelty, priority or cryptographic security unless established by appropriate evidence.
-5. Keep research notes, proof audits, source Markdown drafts and bibliography development in their existing research locations. This directory is for consolidated manuscript deliverables, not scratch work.
-6. The `.text` file is the primary plain-text deliverable. A PDF may be produced only after the text is mathematically and bibliographically reconciled.
-7. No Zenodo deposit, DOI creation, GitHub release, tag, or external submission occurs without the author's explicit approval.
-8. Rights statement: **AssayFlux Licencing Terms — All Rights Reserved**.
+1. Exact author name: **Md Safarujjaman**.
+2. Each theorem folder owns that theorem's manuscript and all supporting material specific to it.
+3. Every theorem manuscript must be self-contained: definitions, hypotheses, precise statement, proof, references, limitations, and verification status.
+4. The master manuscript integrates all five results and preserves their original numbering, exact assumptions, dependencies, and scope.
+5. Do not overstate pairwise, conditional, open, refuted, supporting, novelty, priority, peer-review, or external-verification claims.
+6. Plain text is the canonical source. Each PDF must be generated from and checked against its corresponding audited text.
+7. **MASTER-MANUSCRIPT is output-only:** it may contain only `Master_Manuscript_All_Five_Theorems.text` and `Master_Manuscript_All_Five_Theorems.pdf`. No README, audit notes, references as separate files, figures, or other support files belong there.
+8. No Zenodo deposit, DOI creation, GitHub release, tag, or external submission without explicit author approval.
+9. Rights: **AssayFlux Licencing Terms — All Rights Reserved**.
+
+## Theorem workspaces
+
+- [Theorem I](Theorem-I/README.md)
+- [Theorem II](Theorem-II/README.md)
+- [Theorem III](Theorem-III/README.md)
+- [Theorem IV](Theorem-IV/README.md)
+- [Theorem V](Theorem-V/README.md)
 
 ## Controlling documents
 
 - [Whole-series deep audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md)
-- [Master manuscript plan for Theorems I–V](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md)
+- [Six-manuscript production plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md)
 - [Repository status board](../STATUS_BOARD.md)
