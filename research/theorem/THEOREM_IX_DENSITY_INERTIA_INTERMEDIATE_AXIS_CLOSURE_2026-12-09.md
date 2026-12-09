@@ -20,7 +20,7 @@ The perturbed mass is \(M_\epsilon=M_0+\epsilon\delta M\), and its centre is \(c
 \[
 I_C(\epsilon)=I_0+\epsilon\Delta I
 -\frac{\epsilon^2}{M_\epsilon}
-\left(|m_\eta|^2I_3-m_\eta m_\eta^T\right).
+\left(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\right).
 \]
 In particular, \(\dot I_C(0)=\Delta I\). The remainder norm is bounded by
 \[
