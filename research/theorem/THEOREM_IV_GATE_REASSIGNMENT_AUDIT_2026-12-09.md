@@ -108,6 +108,6 @@ The earlier OPEN disposition in §§3–5 is superseded by the completed proof r
 - **Gate 5.5 — PROVED:** the reparameterized angular velocity is jointly continuous; the translation lift is jointly continuous by Gate 3a.
 - **Gate 5.6 — PROVED:** fixed-connector correction loops, endpoint pauses, and retrace insertion/removal collars preserve exact boundary paths and complete endpoints.
 - **Gate 5 — PROVED:** equal-parity paths in the declared hybrid path space are fixed-endpoint homotopic.
-- **Theorem IV — PROVED:** if the path space is nonempty, its path-component set is in bijection with \\(\\mathbb Z_2\\), distinguished by relative orientation parity.
+- **Theorem IV — PROVED:** if the path space is nonempty, its path-component set is in bijection with \(\mathbb Z_2\), distinguished by relative orientation parity.
 
 This status is a mathematical proof claim at the exact scope of the frozen path-space definition. It is not an external specialist certification, novelty/priority opinion, or publication-readiness claim.
