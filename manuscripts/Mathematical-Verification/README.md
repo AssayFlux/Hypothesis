@@ -1,3 +1,16 @@
-# SABNAM mathematical verification
+# Mathematical verification aids
 
-Selected numerical regression/falsification aids, not proofs. Independent scripts: III spin-cover lift; IV Z/2 parity; V loop-space bookkeeping (using standard homotopy inputs); VI synchronized hybrid-J1 tests; VII single-contact impact; VIII entropy bookkeeping; IX discrete inertia and elementary linear stability; X dimensional scale estimates. CI runs each III–X script in its own matrix job. I–II and connection regressions remain in a separate job. Passing checks do not establish proof correctness, physical validity, novelty or publication readiness.
+These Python scripts are deterministic regression and falsification aids. They do not prove universal mathematical statements, certify physical models, or establish novelty.
+
+- I: support minima, tie identities and near-tie branch stability.
+- II: reference SU(2) lift convention and selected segment-flow formulas.
+- III: selected pairwise homotopy identities.
+- IV: parity bookkeeping only; not the equal-parity connectivity proof.
+- V: standard loop-space homotopy-group bookkeeping only; not the Serre-fibration proof.
+- VI: finite-mode synchronized J1 convergence and itinerary checks.
+- VII: sampled single-contact impact algebra; not an oloid multi-contact impact law.
+- VIII: entropy-balance bookkeeping; not a constitutive or infinite-time entropy theorem.
+- IX: discrete inertia examples and elementary stability checks; not a coupled variable-mass stability theorem.
+- X: radius-scaling identities; not a proof of the scale-covariance theorem.
+
+The dedicated workflow executes the theorem-specific scripts separately. Passing means the script completed its declared checks. Proof acceptance remains governed by GOVERNANCE.md and the controlling mathematical proof records.

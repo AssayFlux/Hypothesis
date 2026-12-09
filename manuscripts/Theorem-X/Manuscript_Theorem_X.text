@@ -1,30 +1,68 @@
-SABNAM — THEOREM X RESEARCH MANUSCRIPT
-Effective Oloid Models from Quantum Rotation to Cosmological and Strong-Gravity Regimes
+HYPOTHESIS — THEOREM X MANUSCRIPT
+
+Scale and Frame Covariance of the Hybrid Support-Contact Path Space
 
 Author: Md Safarujjaman
-Status: OPEN RESEARCH DRAFT — no quantum-gravity theorem or cross-scale prediction proved.
+Status: PROOF TARGET — model-specific equivariance statement; full proof and independent verification pending.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-This workstream asks what survives when the oloid is considered at very small or very large physical scales. There is no single model that can simply be rescaled from classical rolling to quantum mechanics, cosmology, and black-hole environments. Each regime needs its own degrees of freedom and approximation controls.
+We study how the fixed-endpoint hybrid support-contact path space changes when the radius of the generating body is rescaled or the world frame is changed. The candidate dilation sends a pose (R,p) for the unit body to (R,rp) for the radius-r body. Since support points and support segments scale linearly, this map is expected to preserve point no-slip, segment no-slip, the support-mode schedule, and complete endpoint correspondence. The target is a homeomorphism of the corresponding finite-schedule globally C1 path spaces in the uniform C0 topology. This theorem would show that the weak-homotopy classification is independent of the chosen positive radius normalization.
 
-1. CLASSICAL RIGID-BODY REGIME
+1. DEFINITIONS
 
-For a rigid body with positive-definite inertia tensor I, rotational kinetic energy is T_rot=½ωᵀIω. This assumes internal deformation is negligible and the body can be treated as a single rigid configuration.
+Let B_1 be the unit-radius convex support body and B_r=rB_1 for r>0. Let h^-_r(q) be its lower support function. For a pose g=(R,p), define q=R^T n and the contact-height equation
+\[
+n\cdot p+h^-_r(q)=0.
+\]
+Let P_r(g_0,g_1) be the finite-schedule, globally C1 hybrid path space for B_r, with the prescribed point/segment no-slip laws, instantaneous tie compatibility, exact complete SE(3) endpoints, and uniform C0 topology.
 
-2. QUANTUM ROTATIONAL MODEL
+2. CANDIDATE DILATION
 
-A possible isolated-rotor starting point is H=½ LᵀI⁻¹L, with angular momentum operators and a specified quantum state. The dimensionless ratio χ=ℏ/(I_*ω_*) compares a quantum angular-momentum scale with a chosen classical scale; χ≪1 may support a semiclassical approximation, but is not a universal phase boundary. A quantum model also needs material degrees of freedom, environment, state preparation, and decoherence assumptions. Classical contact paths are not quantum trajectories.
+Define
+\[
+D_r:SE(3)\to SE(3),\qquad D_r(R,p)=(R,rp).
+\]
+The target statement is that D_r restricts to a homeomorphism
+\[
+D_r:\mathcal P_1(g_0,g_1)\longrightarrow
+\mathcal P_r(D_rg_0,D_rg_1).
+\]
 
-3. LARGE-SCALE AND CAUSALITY LIMITS
+3. PROOF OBLIGATIONS
 
-A rigid constraint is an effective approximation. Stress signals propagate at finite speed, so a body whose size approaches its internal signal-crossing scale cannot be treated as instantaneously rigid. Cosmological expansion and curvature require a spacetime metric and stress-energy model; “largest object” is not a well-defined state without a mass distribution and causal boundary.
+3.1 Support geometry. Prove h^-_r(q)=r h^-_1(q), and prove that every active point and segment vector scales by r. The support discriminator scales by r, so the strict modes and tie set are unchanged.
 
-4. BLACK-HOLE REGIME
+3.2 Contact height. Show
+\[
+n\cdot(rp)+h^-_r(q)
+=r\bigl(n\cdot p+h^-_1(q)\bigr).
+\]
 
-For a nonrotating black hole of mass M_BH, the Schwarzschild radius is r_s=2GM_BH/c². In a weak-field region at distance r≫r_s, a body of length L experiences an order-of-magnitude tidal acceleration Δa≈2GM_BH L/r³. Near the horizon, use general relativity and a local orthonormal frame; the Newtonian estimate is not valid there. The outcome depends on black-hole mass, trajectory, body orientation, material strength and self-gravity.
+3.3 Point no-slip. If
+\[
+\dot p=-\omega_s\times Rb_i^{(1)}(q),
+\]
+then
+\[
+\frac{d}{dt}(rp)
+=-\omega_s\times R\bigl(rb_i^{(1)}(q)\bigr),
+\]
+which is exactly the radius-r point no-slip law.
 
-5. OPEN GATES
+3.4 Segment no-slip. If d_r=rd_1, then
+\[
+\omega_s\times R d_r=0
+\quad\Longleftrightarrow\quad
+\omega_s\times R d_1=0.
+\]
+The segment translation law scales by the same factor r. Thus segment compatibility is preserved.
 
-Quantize a specified rotor model; derive semiclassical limits; model decoherence; replace rigid-body kinematics with causal elasticity when needed; formulate the relevant curved-spacetime equations; compare tidal stress with material strength and self-gravity. No claim about quantum gravity or behaviour at a black-hole horizon follows from dimensional estimates alone.
+3.5 Path regularity and topology. D_r is linear in p and leaves R unchanged. It preserves global C1 regularity, finite mode schedules, tie times and complete endpoint correspondence. In the uniform C0 topology it is continuous, with continuous inverse D_{1/r}.
+
+3.6 Consequence. Once the preceding steps are accepted, the path spaces are homeomorphic. Hence their path components and all homotopy groups agree. Theorem IV and Theorem V therefore have the same conclusions for every positive radius after the corresponding endpoint scaling.
+
+4. STATUS AND LIMITATIONS
+
+This is a model-specific scaling result, not a new general principle of similarity covariance. It does not introduce forces, impacts, friction, mass redistribution, thermodynamics, quantum mechanics or general relativity. The proof must be checked against every endpoint and tie convention before the status is upgraded to PROVED.
