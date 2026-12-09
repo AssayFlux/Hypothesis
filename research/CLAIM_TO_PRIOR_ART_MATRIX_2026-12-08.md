@@ -1,3 +1,5 @@
+> **Status note:** this is a targeted prior-art snapshot prepared before the final Gate 5 proof. Its table entries describing Theorem IV as unproved are historical and have been superseded by the 9 December proof record. The prior-art analysis remains active; novelty and priority remain unresolved.
+
 # Claim-to-prior-art matrix — Stage 3
 
 **Date:** 2026-12-08  
@@ -105,3 +107,8 @@ The exact Lawson–Kizil definitions and theorem hypotheses, and the Boarotto–
 - Boarotto–Lerario use smooth affine control systems, bracket generation and (W^{1,p}) trajectory topology. No such representation or topology-equivalence proof has been established for SABNAM's hybrid path family and uniform-(C^0) homotopy.
 
 These facts establish a precise **no-direct-reduction-currently-shown** disposition. They do not prove universal non-applicability and do not establish novelty. Stage 3 remains completed as a targeted assessment only; global priority remains unresolved.
+
+
+## Theorem IV status update — 9 December 2026
+
+Theorem IV is now internally proved for the exact finite-schedule, globally C1, prescribed-control oloid path space with fixed complete SE(3) endpoints and uniform C0 topology. This update changes the theorem's proof status, not the novelty conclusion. The reviewed literature does not establish a priority claim; a wider MathSciNet/zbMATH, citation-network, patent, multilingual and specialist review remains outstanding. See [RESEARCH_INDEX.md](../RESEARCH_INDEX.md).
