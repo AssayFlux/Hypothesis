@@ -28,7 +28,7 @@ VII–IX now each have a physical model closure, analytic proof dossier, separat
 
 ## Manuscript figure standard
 
-All ten theorem figures I–X have been redrawn as high-resolution 1200 × 900 SVG vector plates with 3D-perspective body/path-space geometry, coordinate and contact markings, directional vectors, callouts, mathematical labels, and a consistent publication layout. The diagrams are explicitly marked schematic where a geometric rendering is not a literal physical embedding. The figure-quality test parses every SVG as XML and checks the vector-plate annotation requirements; refreshed theorem PDFs are pending the Alpha typesetting workflow.
+The figure set is undergoing a theorem-by-theorem mathematical redraw. The previous shared-template plates passed XML/annotation checks, but those checks did not establish that their geometry represented the stated theorems. They must not be treated as publication-ready. Figure I has now been replaced on Alpha with a source-derived construction showing the two perpendicular generating circles, the support minima, an explicit tie-direction example, the exposed segment, and its orthogonality/length identities. Figures II–X remain under mathematical audit and are not certified by the XML test. Refreshed PDFs must be rebuilt and visually checked only after each figure is validated against its manuscript.
 
 ## Research navigation
 
