@@ -38,14 +38,14 @@ Theorem IV is now proved at its declared scope. Positive-duration segment interv
 
 ## Open questions
 
-1. Independently verify the Gate 5.4 boundary-damped density estimates and Gate 5.6 collar gluing with an external specialist.
-2. Compare the result with \(C^1\), \(W^{1,p}\), and hybrid Skorohod topologies.
-3. Determine the classification for paths with velocity corners, infinitely many switches, or Zeno accumulation.
-4. Determine whether the classification generalizes beyond the oloid.
+1. Obtain independent specialist verification of the Gate 5.4 boundary-damped density estimates, Gate 5.6 collar gluing, and Gate 6 extensions.
+2. Determine whether parity is complete in the explicitly defined mode-labelled hybrid J1 topology; the present fold-event homotopy is not J1-continuous in the discrete mode signal.
+3. Determine the full component classification for arbitrary infinite-switch and Zeno schedules beyond the bounded-velocity nowhere-dense regularization lemma.
+4. Test the Gate 0–5 transfer hypotheses on a specified second convex body and prove or refute a corresponding classification.
 
 ## Explicit non-claims
 
-No global two-component classification, universal rolling-body theorem, force-driven reachability result, friction/impact theorem, new \(SU(2)\) connection, or cryptographic security claim is established.
+No universal two-component classification beyond the declared oloid model, force-driven reachability result, friction/impact theorem, new \(SU(2)\) connection, or cryptographic security claim is established.
 
 ## Theorem-series designation
 
