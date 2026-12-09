@@ -174,8 +174,8 @@ The current repository is structurally and typographically reconciled at the pro
 - Protocol and limitations: `manuscripts/Mathematical-Verification/README.md`.
 - Results: `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md`.
 - The exact code listing and successful result table are included in Appendix C of the master manuscript.
-- Corrected successful run: [48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577), Alpha commit `9212b2e8b26975a47067fc14df0ef460ccde7f52`, Python 3.14.4.
-- Five check groups passed: 240 support-minimum comparisons, 289 strict-chart grid points, three curvature points, three rectangle-holonomy checks, and two gauge-decomposition points.
+- Corrected baseline run: [48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577). The expanded seven-group suite passed in [run 48291687256](https://github.com/AssayFlux/Hypothesis/actions/runs/48291687256), with a repeat in [run 48291995029](https://github.com/AssayFlux/Hypothesis/actions/runs/48291995029); Python 3.14.4.
+- Seven check groups passed: 84 tie-segment orthogonality/length samples; 101 samples of the segment-orbit quartic plus elliptic-period normalization; 240 support-minimum comparisons; 289 strict-chart grid points; three curvature points; three rectangle-holonomy checks; and two gauge-decomposition points.
 - The first diagnostic run exposed a reversed derivative order in the test's implementation of (F_{ac}). It also exposed a workflow defect: `tee` masked the Python exit status because `pipefail` was absent. The formula implementation was corrected to the documented convention (F_{ac}=\partial_a A_c-\partial_c A_a); the workflow now uses `set -o pipefail`. The initial diagnostic run is explicitly recorded as superseded and invalid as a passing result. The corrected run passed with failure propagation enabled.
 - Numerical checks are supplementary falsification tests. They do not prove theorems or validate global path-space/fibration arguments.
 
@@ -190,3 +190,13 @@ The current repository is structurally and typographically reconciled at the pro
 ### Audit disposition
 
 The repository structure, canonical source/master inclusion for Theorems I–IV, Theorem V link-only integration differences, selected numerical identities, and the new verification pipeline have been checked and documented. The whole project must **not** be described as fully mathematically audited or publication-ready until the remaining proof reconstruction, bibliography, and refreshed-PDF checks above are completed.
+
+
+
+### Further typesetting audit — fenced code preservation
+
+The first PDF containing Appendix C exposed an additional typesetting defect: the numbered-heading promotion pass ran inside fenced code blocks. Python statements beginning with numeric literals (for example `0.5 * ...`) were incorrectly promoted to Markdown headings in the printed code listing. The adapter now tracks and preserves fenced code blocks during heading promotion, and a dedicated regression test was added to `tests/test_typeset_manuscripts.py`. This issue was found by extracting and inspecting the actual master PDF text, not by relying only on the unit-test suite. The final rebuilt PDF must be checked to confirm the code listing is rendered literally.
+
+The mathematical test program was expanded to include tie-segment orthogonality/constant length (84 parameter/sign cases) and the segment-orbit quartic/elliptic-period normalization. The expanded seven-group suite passes; see the current numerical results record. The exact code listing in master Appendix C was synchronized with the executable script.
+
+The new PDF adapter regression increases the typesetting suite from 29 to 30 tests. The final workflow build and post-build PDF inspection are still pending at this addendum's creation.
