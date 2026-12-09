@@ -31,12 +31,17 @@ This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../R
 
 **Gate 6.6:** convexity-alone transfer is refuted; positive transfer to a specified second body remains open. The finite-corner extension is separately proved by the corrected piecewise-cubic time change.
 
-## Theorem V — conjectural homotopy-type programme
+## Theorem V — proved homotopy type
 
-- [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — candidate weak-equivalence theorem, exact path-space reconciliation, proof gates V0–V7 and adversarial acceptance criteria.
-- [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — general path-space fibration literature, oloid-specific rolling papers and novelty limitations.
+- [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — theorem statement, V0–V6 completed proof architecture, V7 review plan and novelty boundary.
+- [Theorem V Gate V1 proof](../research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md) — continuous polynomial tie-stopping.
+- [Theorem V Gate V3 proof](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) — exact uniform small-translation steering and strict-chart rectangle identity.
+- [Theorem V Gate V4 proof](../research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md) — tie-inclusive local endpoint steering.
+- [Theorem V Gate V5 proof](../research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) — endpoint Serre fibration.
+- [Theorem V Gate V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) — weak homotopy equivalence.
+- [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — related path-space and oloid literature, with novelty limitations.
 
-**Status:** conjectural. The uniform local steering theorem is the critical unverified dependency. Theorem IV remains the current proved component-classification result at its own declared scope.
+**Status:** PROVED at the declared finite-schedule globally \(C^1\), uniform \(C^0\) scope. V7 independent specialist review and publication hardening remain outstanding. V5 is proved as a Serre fibration; no Hurewicz upgrade is claimed.
 
 ## Supporting derivations and audits
 
