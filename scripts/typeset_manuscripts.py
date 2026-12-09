@@ -193,7 +193,7 @@ def legacy_inline_math(line: str) -> str:
                 ))
         for match in relation.finditer(part):
             expression = match.group(0)
-            if not re.search(r"[_^0-9()]", expression):
+            if not re.search(r"[_^0-9()≤≥=<>]", expression):
                 continue
             allowed_words = {
                 "in", "union", "neq", "cong", "subset", "sqrt", "SO", "SE",
