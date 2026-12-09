@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09  
 **Author:** Md Safarujjaman  
-**Canonical branch:** \`Alpha\`  
+**Canonical branch:** `Alpha`  
 **Disposition:** **GATES 5.4–5.6 PROVED; THEOREM IV PROVED, CONDITIONAL ON THE DECLARED NONEMPTY PATH SPACE**
 
 ## 1. Exact scope
