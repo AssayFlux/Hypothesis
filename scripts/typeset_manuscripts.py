@@ -69,17 +69,17 @@ def typeset_legacy_ascii_math(body: str) -> str:
         if in_fence:
             output.append(line)
             continue
-        if re.search(r"\\\\begin\\s*\\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\\*?\\}", line):
+        if re.search(r"\\begin\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
             in_math_environment = True
             output.append(line)
             continue
         if in_math_environment:
             output.append(line)
-            if re.search(r"\\\\end\\s*\\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\\*?\\}", line):
+            if re.search(r"\\end\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
                 in_math_environment = False
             continue
         output.append(legacy_formula_to_tex(line))
-    return "\\n".join(output)
+    return "\n".join(output)
 
 def make_markdown(source: str) -> str:
     lines = source.splitlines()
