@@ -66,7 +66,7 @@ Likewise, for the affine Newton residual \(h(s)=g^+(s)+e g^-(s)\),
 \[
 \int_0^1h(s)\,d\mu(s)=p_0h_0+p_1h_1.
 \]
-Thus the continuum line-pressure cone has exactly the same generalized-impulse image as the nonnegative endpoint-impulse cone. Under the stated rigid-body, fixed-plane, frictionless assumptions, the continuum normal complementarity law reduces without loss at the level of rigid-body impulse and post-impact normal velocity to
+Thus the continuum line-pressure cone has exactly the same generalized-impulse image as the nonnegative endpoint-impulse cone. The two endpoint moments (and hence the rigid-body velocity jump) are unique under the LCP, but the underlying distributed pressure measure need not be unique. Under the stated rigid-body, fixed-plane, frictionless assumptions, the continuum normal complementarity law reduces without loss at the level of rigid-body impulse and post-impact normal velocity to
 \[
 0\le p_i\perp h_i\ge0,\quad i=0,1.
 \]
