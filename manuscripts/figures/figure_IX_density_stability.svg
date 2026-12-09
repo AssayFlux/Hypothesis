@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
-<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
-<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Density redistribution changes inertia and spin stability</text>
-<rect x="35" y="93" width="190" height="150" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
-<text x="130" y="128" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#5b21b6">Density mode</text>
-<text x="130" y="161" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#5b21b6">ρₑ = ρ₀ + εη</text>
-<text x="130" y="194" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#5b21b6">δM, ΔI, mη</text>
-<path d="M225 168 L295 168" stroke="#0f766e" stroke-width="4"/><path d="M280 157 L298 168 L280 179" fill="none" stroke="#0f766e" stroke-width="4"/>
-<rect x="300" y="93" width="180" height="150" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-<text x="390" y="128" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">Principal inertia</text>
-<text x="390" y="161" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#1e3a8a">I₁ &lt; I₂ &lt; I₃</text>
-<text x="390" y="194" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">gap margins g₋, g₊</text>
-<path d="M480 168 L550 168" stroke="#0f766e" stroke-width="4"/><path d="M535 157 L553 168 L535 179" fill="none" stroke="#0f766e" stroke-width="4"/>
-<rect x="555" y="93" width="130" height="150" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
-<text x="620" y="128" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#991b1b">Spin about</text>
-<text x="620" y="157" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#991b1b">I₂ axis</text>
-<text x="620" y="194" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#991b1b">growth λ</text>
-<text x="360" y="281" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#334155">λ = |Ω| √[(I₃−I₂)(I₂−I₁)/(I₁I₃)]</text>
-<text x="360" y="312" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Uniform density scaling preserves axis order; spatial redistribution can close an inertia gap</text>
-</svg>
+
+<g>
+<path d="M145 610 C170 470 280 355 440 325 C590 295 730 380 755 500 C775 600 665 685 490 710 C315 735 175 690 145 610Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
+<path d="M145 610 C280 575 495 515 755 500 M210 455 C365 495 560 445 700 420 M270 680 C390 595 580 575 740 600" fill="none" stroke="#9cc4e7" stroke-width="2"/>
+<path d="M300 390 C340 330 405 320 465 345 C520 370 535 430 500 475 C465 520 385 520 330 480 C290 450 275 420 300 390Z" fill="#f1b86a" opacity=".82" stroke="#bd7a26" stroke-width="2"/>
+<path d="M340 420 C370 380 420 375 455 400 C485 425 465 465 425 475 C385 485 345 460 340 420Z" fill="#d87542" opacity=".9"/>
+<text x="305" y="300" class="call">ρ(x) = ρ₀(x) + εη(x)</text>
+<path d="M430 445 L430 255" stroke="#0b8b86" stroke-width="4"/><path d="M418 275 L430 250 L442 275" fill="none" stroke="#0b8b86" stroke-width="4"/><text x="445" y="255" class="small">density mode</text>
+<path d="M490 500 L670 385" stroke="#e69a35" stroke-width="8" stroke-linecap="round"/><path d="M490 500 L310 650" stroke="#d65b45" stroke-width="7" stroke-linecap="round"/>
+<text x="675" y="380" class="call">I₃ axis</text><text x="205" y="675" class="call">I₁ axis</text>
+<path d="M490 500 L490 245" stroke="#0b8b86" stroke-width="5"/><text x="505" y="245" class="call">I₂ (intermediate)</text>
+<ellipse cx="490" cy="500" rx="215" ry="88" transform="rotate(-25 490 500)" fill="none" stroke="#bd7a26" stroke-width="3" stroke-dasharray="9 7"/>
+<rect x="800" y="270" width="280" height="310" rx="16" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
+<text x="825" y="310" class="call">Euler-top stability</text><text x="825" y="360" class="math">I₁ &lt; I₂ &lt; I₃</text><text x="825" y="405" class="small">rotation about I₂</text><text x="825" y="445" class="math">λ = |Ω|√</text><text x="825" y="480" class="math">(I₃−I₂)(I₂−I₁)</text><text x="825" y="515" class="math">──────────────</text><text x="825" y="550" class="math">I₁ I₃</text>
+<text x="145" y="805" class="small">Frozen density profile; principal axes and growth rate refer to torque-free detached flight.</text>
+</g>
