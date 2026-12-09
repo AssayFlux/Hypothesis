@@ -93,3 +93,8 @@ Theorem IX's finite-difference derivative errors were also independently reprodu
 The IX physical suite also checks the analytic logarithmic derivative of the intermediate-axis growth rate against a finite difference and the exact adjacent-gap crossing formulas for a symmetric zero-first-moment density mode. The prior 250-case density finite-difference suite and 320 Lyapunov perturbation checks also passed in the same workflow.
 
 These are deterministic model-regression results. They do not measure (c_r,C,h), validate a real material's restitution coefficient, or establish continuous-contact variable-mass rolling dynamics.
+
+
+## Expanded manuscript/figure integration verification — 9 December 2026
+
+**CI run:** [48334534977](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534977) — all 12 jobs succeeded. The core job passed all 43 repository unit tests. The typesetting tests now cover all nine theorem manuscripts, nine original SVG figures, the nine individual PDF build entries, and the retained six-theorem core master artifact. The separate physical VII–IX regression outputs are recorded above. The actual XeLaTeX PDF build for the expanded ten-file artifact set is tracked by the build workflow and is not inferred from these unit tests.
