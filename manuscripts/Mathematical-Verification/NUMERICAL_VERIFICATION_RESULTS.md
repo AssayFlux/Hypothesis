@@ -1,8 +1,9 @@
 # Numerical verification results — 9 December 2026
 
 **Canonical branch:** Alpha  
-**Successful workflow:** [latest expanded repeat, run 48291995029](https://github.com/AssayFlux/Hypothesis/actions/runs/48291995029); [first expanded run 48291687256](https://github.com/AssayFlux/Hypothesis/actions/runs/48291687256)  
-**Tested commit:** `9212b2e8b26975a47067fc14df0ef460ccde7f52`  
+**Successful workflow:** [latest expanded repeat, run 48292652213](https://github.com/AssayFlux/Hypothesis/actions/runs/48292652213); [first expanded run 48291687256](https://github.com/AssayFlux/Hypothesis/actions/runs/48291687256)  
+**Latest recorded workflow commit:** `43efecefff39e3be76671daf314a8ca2587b7f7e`  
+**Test-code commit:** `1bd47bea6b7496e05d284e04835f57bd9cc67caa`  
 **Python:** 3.14.4  
 **Deterministic seed:** 20261209  
 **Overall result:** PASS
