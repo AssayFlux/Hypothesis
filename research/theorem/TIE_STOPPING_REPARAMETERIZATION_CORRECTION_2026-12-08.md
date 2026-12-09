@@ -116,3 +116,8 @@ there: the difference quotient is bounded by the Lipschitz constant times
 - The repair is applied in the winding-1/winding-3 proof audit, which records the relative-transversality/Morse hypotheses, strict boundary collars, translation lift, and endpoint correction. Final independent specialist review remains advisable.
 - It does not yet solve the more general Theorem IV problem with arbitrary boundary paths that may themselves contain isolated tie times or positive-duration segment intervals.
 - This document is a correction and proof obligation record, not a novelty claim.
+
+
+## Later Theorem IV status — 9 December 2026
+
+The final bullet in §6 records the scope at the time this correction was prepared. The later Gate 5.1–5.6 construction addresses arbitrary finite-schedule boundary paths within the frozen globally C1 Theorem IV space, including boundary tie stopping, parameterized interior tie stopping and exact endpoint gluing. See [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). This does not extend the result to infinite-switch/Zeno schedules; the former distance-to-K regularization lemma is withdrawn in the Gate 6.5–6.6 correction audit.
