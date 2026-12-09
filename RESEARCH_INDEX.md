@@ -136,3 +136,11 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Manuscripts directory](manuscripts/README.md) — location and rules for the five theorem-specific `.text`/PDF pairs and the integrated all-five-theorem master `.text`/PDF pair; all twelve deliverables are present.
 - [Master manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - [Whole-series audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+
+
+## 8. Reproducible numerical verification
+
+- [Verification protocol and test directory](manuscripts/Mathematical-Verification/README.md) — scope, reproducibility and limitations.
+- [Python test code](manuscripts/Mathematical-Verification/test_sabnam_formulas.py) — independent numerical regression checks for selected explicit identities.
+- [Recorded results](manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md) — successful run 48290658577 and the corrected diagnostic history.
+- [Master manuscript Appendix C](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text) — code listing and numerical results.
