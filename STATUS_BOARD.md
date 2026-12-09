@@ -65,3 +65,13 @@
 6. A validated ten-result manuscript only after the theorem proofs and status gates are satisfied.
 
 No DOI deposit, release, external submission or professor-review package is authorized without explicit approval.
+
+
+## Integrated Vancouver-style thesis — 9 December 2026
+
+- Added the source manuscript at manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text and configured the Alpha PDF workflow to generate and commit its PDF counterpart.
+- The integrated work presents all ten research results in one continuous thesis with descriptive chapter titles; Roman-number labels have been removed from the ten figure plates.
+- Author: Md Safarujjaman; ORCID: 0009-0003-0132-332X; dedication preserved from DEDICATION.md.
+- References are consolidated into one numbered Vancouver-style bibliography. Bibliographic structural completeness does not replace field-by-field primary-source verification.
+- The thesis retains separate model boundaries for hybrid kinematics, frictionless common-restitution impact, calibrated one-coordinate rolling resistance and lumped thermal dynamics, frozen-density torque-free flight, and scale/frame covariance.
+- It is an internally assembled thesis edition. Independent specialist proof review, claim-specific novelty/priority review, and physical calibration remain open. Tests and PDF production verify software/document behaviour, not mathematical truth.
