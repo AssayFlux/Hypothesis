@@ -171,6 +171,13 @@ def legacy_inline_math(line: str) -> str:
             rendered_parts.append(part)
             continue
         candidates = []
+        for match in tuple_atom.finditer(part):
+            expression = match.group(0)
+            if re.search(r"(?:pi|sqrt|_[A-Za-z0-9]+|\^[A-Za-z0-9]+|[=+*/])", expression):
+                candidates.append((
+                    match.start(), match.end(),
+                    legacy_inline_expression_to_tex(expression),
+                ))
         for match in relation.finditer(part):
             expression = match.group(0)
             if not re.search(r"[_^0-9()]", expression):
@@ -179,20 +186,19 @@ def legacy_inline_math(line: str) -> str:
                 left = re.split(r"\s+in\s+", expression)[0].strip()
                 if len(left) > 2 and not re.search(r"[_^0-9()]", left):
                     continue
-            candidates.append((
-                match.start(), match.end(),
-                legacy_inline_expression_to_tex(expression),
-            ))
-        for pattern in (tuple_atom, sqrt_product, special_atom):
+            if not any(match.start() < end and match.end() > start
+                       for start, end, _ in candidates):
+                candidates.append((
+                    match.start(), match.end(),
+                    legacy_inline_expression_to_tex(expression),
+                ))
+        for pattern in (sqrt_product, special_atom):
             for match in pattern.finditer(part):
-                expression = match.group(0)
-                if pattern is tuple_atom and not re.search(r"(?:pi|sqrt|_[A-Za-z0-9]+|\\^[A-Za-z0-9]+|[=+*/])", expression):
-                    continue
                 if not any(match.start() < end and match.end() > start
                            for start, end, _ in candidates):
                     candidates.append((
                         match.start(), match.end(),
-                        legacy_inline_expression_to_tex(expression),
+                        legacy_inline_expression_to_tex(match.group(0)),
                     ))
         candidates.sort(key=lambda item: item[0])
         cursor = 0
