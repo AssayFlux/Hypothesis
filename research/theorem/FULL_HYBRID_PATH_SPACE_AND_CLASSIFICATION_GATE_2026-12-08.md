@@ -310,10 +310,10 @@ Compare the result in the chosen \(C^0\) topology with \(C^1\), \(W^{1,p}\), and
 | Gate 3b — arbitrary-base exact translation correction | Proved pointwise; parameterized use is relative to the fixed connector retrace |
 | Gate 4 — representation of both relative orientation parities when the space is nonempty | Proved |
 | Gate 5.1 — boundary tie-stopping by monotone integral reparameterization | Proved; arbitrary finite-order isolated ties and segment-interval junctions covered |\n| Gate 5 — equal-parity injectivity for arbitrary admissible paths | Open; relative orientation family, interior tie genericity, parameterized stopping, joint velocity lift and endpoint gluing remain |
-| Gate 6 — comparison with other path-space topologies | Deferred; not required for the uniform-\(C^0\) theorem |
+| Gate 6 — topology and regularity extension audit | Completed at bounded scope; see the 9 December 2026 Gate 6 proof record |
 | Exact number of path components | At least two when nonempty; upper bound open |
 
-**Conclusion.** Gate 0 fixes the exact path space. Gate 1 proves parity invariance. Gate 2 removes positive-duration segment intervals with fixed complete endpoints, using the explicit two-stage connector-retrace collar. Gate 3a proves translation-lift continuity only for jointly continuous, tie-compatible velocity families; Gate 3b gives exact arbitrary-base correction with its parametric retrace-collar behavior stated explicitly. Gate 4 represents both parities whenever the space is nonempty. Gate 5.1 boundary tie-stopping is proved by a monotone integral reparameterization, including arbitrary finite-order isolated ties and segment-interval junctions. Gates 5.2–5.6 and equal-parity injectivity remain open. Gate 6 is an optional comparison with other topologies and is not a prerequisite for the theorem in uniform \(C^0\). The candidate two-component classification remains a conjecture, not a theorem.
+**Historical conclusion (8 December 2026):** Gate 0 fixed the exact path space and Gates 1–4 supplied the invariant and auxiliary results. The open-gate wording in this historical paragraph was superseded by the 9 December Gate 5 completion (§12) and Gate 6 bounded extension audit (§13). Theorem IV is proved at its declared uniform-C0 scope.
 
 ## 10. Literature boundary
 
