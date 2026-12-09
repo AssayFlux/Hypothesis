@@ -10,6 +10,19 @@ def run():
         else:
             forced=(D0/C)*(math.exp(-a*t)-math.exp(-k*t))/(k-a)
         return Ta+first+forced
+    # Variable effective inertia and conservative potential: verify the full Lagrange power identity.
+    rng=__import__("random").Random(20261209)
+    for _ in range(500):
+        Jloc=rng.uniform(.2,8.0); Jprime=rng.uniform(-2,2); Vprime=rng.uniform(-5,5)
+        omega=rng.uniform(-3,3); tau=rng.uniform(-4,4); cloc=rng.uniform(.01,1.0)
+        acceleration=(tau-cloc*omega-.5*Jprime*omega*omega-Vprime)/Jloc
+        energy_rate=Jloc*omega*acceleration+.5*Jprime*omega**3+Vprime*omega
+        expected=tau*omega-cloc*omega*omega
+        assert abs(energy_rate-expected)<1e-11
+        # Constant-speed drive includes both the geometric-inertia and potential terms.
+        drive=.5*Jprime*omega*omega+Vprime+cloc*omega
+        accel_drive=(drive-cloc*omega-.5*Jprime*omega*omega-Vprime)/Jloc
+        assert abs(accel_drive)<1e-11
     # Exact coast-down energy identity and thermal solution.
     max_energy_error=0.0; min_temp=float("inf"); max_temp=0.0
     for j in range(2001):
