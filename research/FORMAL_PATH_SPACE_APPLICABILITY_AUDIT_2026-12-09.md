@@ -1,5 +1,7 @@
 # Formal path-space applicability audit — 9 December 2026
 
+> **Historical checkpoint notice (9 December 2026).** This applicability audit was drafted before the Gate 5.4–5.6 completion and records Theorem IV as open at that earlier checkpoint. Theorem IV is now proved at the exact finite-schedule, globally C1, prescribed-control, fixed-complete-endpoint, uniform-C0 scope in the canonical proof record. The applicability and prior-art analysis below remains relevant; it does not itself certify novelty or refute the proved theorem. See [the integrated proof](theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md) and [RESEARCH_INDEX](../RESEARCH_INDEX.md).
+
 **Repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
 **Author:** Md Safarujjaman  
@@ -122,9 +124,14 @@ A topology comparison alone would not establish equivalence. Uniform (C^0) conti
 **Novelty/priority:** UNRESOLVED.  
 **Submission permission:** no “first,” “novel,” “original theorem,” or priority language is authorized.  
 **Theorem III:** remains a pairwise construction only.  
-**Theorem IV:** remains OPEN.
+**Theorem IV:** proved at the exact scope in the 9 December 2026 canonical proof record; the present applicability audit does not assess proof correctness or establish novelty.
 
 ## 7. Primary references
 
 1. J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” *Journal of Dynamical and Control Systems* 23 (2017), 635–654. DOI: https://doi.org/10.1007/s10883-016-9346-3. Institutional record: https://repository.lsu.edu/mathematics_pubs/577/. Author-provided proof text: https://www.researchgate.net/publication/309622287_Homotopy_Path_Spaces_for_Families_of_Admissible_Paths.
 2. F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” *Communications in Analysis and Geometry* 25(2) (2017), 269–301. DOI: https://doi.org/10.4310/CAG.2017.v25.n2.a1. Primary PDF: https://intlpress.com/site/pub/files/_fulltext/journals/cag/2017/0025/0002/CAG-2017-0025-0002-a001.pdf.
+
+
+## Current theorem-status supersession
+
+Theorem IV's finite-schedule classification is recorded as proved in the later integrated proof. The present audit remains a targeted analysis of the cited general path-space results and their hypotheses. It should be read for the prior-art comparison, not as the current theorem status. Infinite-switch/Zeno classification remains open; convexity-alone transfer is refuted, while a positive second-body theorem remains open.
