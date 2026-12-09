@@ -1,21 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
 <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
 <rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
-<text x="76" y="88" class="h">THEOREM V · WEAK HOMOTOPY TYPE OF THE HYBRID PATH SPACE</text><text x="78" y="124" class="sub">Orientation projection, endpoint fibres and the loop-space homotopy groups</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
-<!-- total and base -->
-<rect x="100" y="230" width="600" height="410" rx="20" fill="#edf4fb" stroke="#8db4d4" stroke-width="3"/>
-<text x="145" y="285" class="head">Total space 𝒫ᵥ(g₀,g₁)</text>
-<path d="M180 410 C245 330 360 330 445 405 S580 500 630 410" fill="none" stroke="#2869a2" stroke-width="6"/>
-<path d="M180 485 C270 560 365 560 450 480 S580 390 630 485" fill="none" stroke="#5d94c0" stroke-width="5" stroke-dasharray="9 7"/>
-<text x="145" y="585" class="eq">pose paths + translation lift</text>
-<path d="M735 430H865" stroke="#d18a25" stroke-width="5" marker-end="url(#arr)"/><text x="800" y="390" text-anchor="middle" class="eq">ρ</text>
-<rect x="900" y="230" width="600" height="410" rx="20" fill="#eaf7f4" stroke="#8bc8bd" stroke-width="3"/>
-<text x="945" y="285" class="head">Base 𝒬(R₀,R₁)</text>
-<path d="M980 410 C1045 330 1160 330 1245 405 S1380 500 1430 410" fill="none" stroke="#07877d" stroke-width="6"/>
-<text x="945" y="485" class="eq">orientation paths in SO(3)</text><text x="945" y="535" class="sm">fixed orientation endpoints</text>
-<rect x="185" y="690" width="1230" height="175" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
-<text x="225" y="735" class="head">Fibre over a fixed orientation path</text>
-<text x="225" y="785" class="eq">ρ⁻¹(β) ≃ᵥ ΩSO(3)</text>
-<text x="225" y="830" class="sm">π₀ ≅ ℤ₂  π₁(each component)=0  π₂(each component) ≅ ℤ</text>
-<text x="225" y="858" class="tiny">The endpoint map is proved to be a Serre fibration; no Hurewicz-fibration claim is made.</text>
+<text x="76" y="88" class="h">THEOREM V · WEAK HOMOTOPY TYPE & ENDPOINT FIBRATION</text><text x="78" y="124" class="sub">Two distinct maps: orientation projection is a weak equivalence; endpoint evaluation is a Serre fibration</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<!-- orientation projection -->
+<rect x="80" y="185" width="1440" height="270" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="115" y="230" class="head">A. Fixed-endpoint orientation projection</text>
+<rect x="135" y="270" width="470" height="120" rx="14" fill="#edf4fb" stroke="#b8cfe2" stroke-width="2"/>
+<text x="170" y="315" class="eq">Hybrid path space 𝒫ᵥ(g₀,g₁)</text><text x="170" y="355" class="sm">complete pose paths (R,p)</text>
+<path d="M650 330H920" stroke="#d18a25" stroke-width="5" marker-end="url(#arr)"/><text x="785" y="300" text-anchor="middle" class="eq">ρ : (R,p) ↦ R</text>
+<rect x="965" y="270" width="470" height="120" rx="14" fill="#eaf7f4" stroke="#a7d6cf" stroke-width="2"/>
+<text x="1000" y="315" class="eq">Orientation path space 𝒬(R₀,R₁)</text><text x="1000" y="355" class="sm">fixed-endpoint paths in SO(3)</text>
+<text x="115" y="430" class="eq">ρ is a weak homotopy equivalence ⇒ 𝒫ᵥ(g₀,g₁) ≃ᵥ ΩSO(3)</text>
+<!-- endpoint evaluation -->
+<rect x="80" y="495" width="1440" height="355" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="115" y="540" class="head">B. Endpoint evaluation fibration (different map)</text>
+<rect x="135" y="590" width="470" height="120" rx="14" fill="#edf4fb" stroke="#b8cfe2" stroke-width="2"/>
+<text x="170" y="635" class="eq">All admissible contact paths</text><text x="170" y="675" class="sm">variable complete endpoints</text>
+<path d="M650 650H920" stroke="#07877d" stroke-width="5" marker-end="url(#arr)"/><text x="785" y="620" text-anchor="middle" class="eq">ev : γ ↦ (γ(0),γ(1))</text>
+<rect x="965" y="590" width="470" height="120" rx="14" fill="#eaf7f4" stroke="#a7d6cf" stroke-width="2"/>
+<text x="1000" y="635" class="eq">Contact-pose endpoint pairs M×M</text><text x="1000" y="675" class="sm">(g₀,g₁)</text>
+<path d="M785 710V760" stroke="#d18a25" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="405" y="770" width="760" height="65" rx="12" fill="#fff6e8" stroke="#ead0a5" stroke-width="2"/>
+<text x="435" y="812" class="eq">Fibre ev⁻¹(g₀,g₁) = 𝒫ᵥ(g₀,g₁) ≃ᵥ ΩSO(3)</text>
+<text x="115" y="890" class="sm">Each fibre: π₀ ≅ ℤ₂; each component has π₁=0 and π₂≅ℤ. Endpoint map: Serre fibration, not asserted Hurewicz.</text>
 <text x="1510" y="940" text-anchor="end" class="tiny">THEOREM V · HYBRID SUPPORT-CONTACT MODEL, NOT CLASSICAL SIMULTANEOUS TWO-CONTACT ROLLING</text></svg>
