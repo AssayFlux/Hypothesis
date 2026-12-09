@@ -23,17 +23,17 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         slash = chr(92)
         source = "For q=(a,b,c) in R^3, assume r>0 and rho_1>0."
         result = MODULE.legacy_inline_math(source)
-        self.assertIn(slash + "(q=(a,b,c) " + slash + "in " + slash + "mathbb{R}^3" + slash + ")", result)
+        self.assertIn(slash + "(q=(a,b,c) " + slash + "in{} " + slash + "mathbb{R}^3" + slash + ")", result)
         self.assertIn(slash + "(r>0" + slash + ")", result)
         self.assertIn(slash + "(\\rho_{1}>0" + slash + ")", result)
 
     def test_tex_control_words_terminate_before_adjacent_variables(self):
         slash = chr(92)
         result = MODULE.legacy_inline_math("The radicands are nonnegative exactly for -1/2<=y<=1/2.")
-        self.assertIn(slash + "le y" + slash + "le", result)
+        self.assertIn(slash + "le{}y" + slash + "le{}", result)
         self.assertNotIn(slash + "ley", result)
         membership = MODULE.legacy_inline_math("q in S^2")
-        self.assertIn(slash + "in " + slash + "mathbb{S}^2", membership)
+        self.assertIn(slash + "in{} " + slash + "mathbb{S}^2", membership)
 
     def test_inline_math_preserves_code_and_existing_tex(self):
         code = "Use `B_r` literally; the active face is C_1."
