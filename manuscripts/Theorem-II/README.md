@@ -13,6 +13,9 @@
 - [Bibliography and prior-art register](Supporting/Bibliography_and_Prior_Art.md)
 - Detailed canonical records remain in `research/theorem/` and `mathematics/`; the support summary identifies them.
 
+## Numerical regression checks
+The segment-orbit quartic first integral and elliptic-period normalization now have deterministic Python regression checks in the [Mathematical-Verification workspace](../Mathematical-Verification/README.md). The full SU(2) path integration and four-lobe translation assembly are not numerically covered by this suite; their analytic review remains open.
+
 ## Scope
 The manuscript derives the tie-set vector field, global angular parameter, quartic first integral, elliptic period, ruling-angle rate, orientation holonomy, continuous SU(2) lift, and exact full-cycle translation. It reconciles the independent segment derivation, angular-parameter proof, and four-lobe translation assembly.
 
