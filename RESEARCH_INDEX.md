@@ -41,6 +41,13 @@
 
 **Gate 6.6:** universal transfer from convexity alone is **REFUTED**. A positive theorem for a specified second body remains **OPEN**. The finite-corner extension is separately **PROVED** by the corrected piecewise-cubic time change.
 
+### Theorem V — candidate homotopy-type theorem
+
+- [Theorem V proof programme and adversarial gates](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — conjectural weak-equivalence statement, V0–V7 proof obligations, stop rules and exact acceptance criteria.
+- [Theorem V targeted prior-art and literature audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — general endpoint-fibration precedents, oloid kinematics literature, model distinctions and novelty limitations.
+
+**Theorem V status:** conjectural; uniform steering is the critical unverified step. Theorem IV remains unchanged.
+
 ## 4. Independent derivations and audits
 
 - [Support-face and no-slip audit F1](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
@@ -60,6 +67,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 ## 5. Literature, novelty and publication
 
 - [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md).
+- [Theorem V targeted prior-art audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — classical fibration/path-space precedents and oloid-specific model comparisons.
 - [Claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md).
 - [Formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
 - [Adversarial review and manuscript hardening](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md).
