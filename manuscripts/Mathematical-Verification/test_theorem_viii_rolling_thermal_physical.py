@@ -33,7 +33,7 @@ def run():
         total+=.5*(previous+current)*dt
         previous=current
     assert total>0 and math.isfinite(total)
-    assert sigma(300)<1e-25
+    assert sigma(1000)<1e-50
     # Constant-speed driven rolling: positive steady dissipation and entropy rate.
     wstar=1.4; Dstar=cr*wstar*wstar; Tstar=Ta+Dstar/h
     sigma_star=Dstar/Tstar+h*(Tstar-Ta)**2/(Tstar*Ta)
