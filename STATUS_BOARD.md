@@ -228,3 +228,12 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - No theorem status was upgraded. Theorem III remains a specified-pair result; Theorem IV remains open.
 - Stage 3 is complete only as a targeted primary-source assessment. Exhaustive priority search and independent novelty opinion remain unavailable.
 - Stage 4 remains partial because independent human specialist review and final PDF production/page-by-page inspection cannot be truthfully marked complete without those events.
+
+
+## 9 December 2026 — Theorem IV path-space specification gate
+
+- Added [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
+- The preparatory path-space specification task is **COMPLETE**: geometric/contact data, point and segment no-slip laws, instantaneous tie compatibility, finite schedules, global (C^1) regularity, exact complete (SE(3)) endpoints, and the uniform (C^0) homotopy topology are stated in one auditable definition.
+- The audit explicitly records that uniform (C^0) continuity controls poses but not derivatives, angular velocities, switching schedules, or joint velocity continuity. Any proof using joint velocity continuity must establish it separately.
+- This preparatory specification task is distinct from the canonical proof Gate A in the table above. **Canonical proof Gate A remains “remove positive-duration segment intervals” and remains PROVED.** Gates B–F are unchanged.
+- No classification claim is upgraded. Theorem IV remains **OPEN**; equal-parity injectivity remains unresolved.
