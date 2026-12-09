@@ -37,7 +37,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Proved necessary invariant.** Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant under every fixed-endpoint homotopy in this path space.
 
-**Theorem IV conclusion.** If the declared path space is nonempty, it has exactly two path components, distinguished by relative orientation parity. The parity map induces a bijection \(\\pi_0(\\mathcal P^{\\mathrm{fin},C^1}_{\\mathrm{hyb}}(g_0,g_1))\\cong\\mathbb Z_2\).
+**Theorem IV conclusion.** If the declared path space is nonempty, it has exactly two path components, distinguished by relative orientation parity. The parity map induces a bijection \(\pi_0(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1))\cong\mathbb Z_2\).
 
 **Gate status (reassigned 9 December 2026).** The complete gate map and audit are in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md):
 - **Gate 0 — definition:** complete.
