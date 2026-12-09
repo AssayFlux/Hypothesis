@@ -221,3 +221,8 @@ The cleaned numerical-test listing was rebuilt into the master PDF. The latest s
 ### Updated live inventory
 
 At the latest recursive Alpha tree inspection before the final PDF metadata rebuild, the repository contained 127 tree entries: 104 files and 23 directories (not truncated). The earlier 122-entry count remains a historical pre-verification-workspace snapshot. The live branch list still contains only Alpha.
+
+
+### Final Alpha build closure
+
+The final manuscript rebuild completed successfully in [workflow run 48293994655](https://github.com/AssayFlux/Hypothesis/actions/runs/48293994655). The run passed 30 typesetting tests and rebuilt six A4 PDFs: Theorem I 11 pages, II 11, III 13, IV 22, V 31, master 96 (184 total). The final artifact is 16277518655. The master Appendix C now records the expanded seven-group numerical suite's latest passing run and contains the exact synchronized Python source. The final code listing is visually readable, the earlier numbered-code-heading defect is fixed, and the master/end-of-appendix markers are together on the final page.
