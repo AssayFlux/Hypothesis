@@ -165,7 +165,7 @@ Unforced coast-down has finite total dissipated energy and finite total entropy.
 **Statement.** For a fixed body region and density mode \(\rho_\epsilon=\rho_0+\epsilon\eta\), the central inertia tensor has the exact expansion
 \[
 I_C(\epsilon)=I_0+\epsilon\Delta I-\frac{\epsilon^2}{M_\epsilon}
-\bigl(|m_\eta|^2I_3-m_\eta m_\eta^T\bigr).
+\bigl(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\bigr).
 \]
 For a torque-free detached rigid body with distinct ordered principal moments \(0<I_1<I_2<I_3\), spin about the intermediate axis has linear growth exponent
 \[
