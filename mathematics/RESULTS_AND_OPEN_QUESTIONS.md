@@ -85,3 +85,9 @@ The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\)
 The proof uses V1 tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration and V6 the natural long-exact-sequence comparison. The stronger Hurewicz-fibration claim is not made. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
 
 Independent specialist review, exhaustive novelty/priority assessment and publication hardening remain outstanding.
+
+## Whole-series audit control
+
+The canonical series has five numbered theorems, I–V. Theorem I (support faces), II (segment-stratum flow and holonomy), III (one specified pairwise homotopy), IV (two-component classification conditional on nonemptiness), and V (weak homotopy type) must all be included in the final all-theorems manuscript. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
+
+See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [active all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
