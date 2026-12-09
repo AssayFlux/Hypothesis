@@ -5,6 +5,7 @@ on:
     branches: [Alpha]
     paths:
       - "manuscripts/**/*.text"
+      - "manuscripts/figures/*.svg"
       - "scripts/typeset_manuscripts.py"
       - "tests/**/*.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
@@ -42,7 +43,13 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: sabnam-typeset-pdfs
-          path: manuscripts/**/*.pdf
+          path: |
+            manuscripts/Theorem-I/Manuscript_Theorem_I.pdf
+            manuscripts/Theorem-II/Manuscript_Theorem_II.pdf
+            manuscripts/Theorem-III/Manuscript_Theorem_III.pdf
+            manuscripts/Theorem-IV/Manuscript_Theorem_IV.pdf
+            manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
+            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf
           if-no-files-found: error
           retention-days: 14
 

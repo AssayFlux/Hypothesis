@@ -270,3 +270,28 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         self.assertEqual(len(list(root.glob("figure_*.svg"))), 5)
         for svg in root.glob("figure_*.svg"):
             self.assertIn("<svg", svg.read_text(encoding="utf-8"))
+
+
+class ManuscriptFigureWorkflowTests(unittest.TestCase):
+    def test_theorem_manuscripts_reference_their_own_figure(self):
+        root = Path(__file__).resolve().parents[1]
+        expected = {
+            "Theorem-I/Manuscript_Theorem_I.text": "figure_I_support_faces.svg",
+            "Theorem-II/Manuscript_Theorem_II.text": "figure_II_tie_orbit.svg",
+            "Theorem-III/Manuscript_Theorem_III.text": "figure_III_homotopy.svg",
+            "Theorem-IV/Manuscript_Theorem_IV.text": "figure_IV_components.svg",
+            "Theorem-V/Manuscript_Theorem_V.text": "figure_V_fibration.svg",
+        }
+        for source_rel, figure_name in expected.items():
+            source = root / "manuscripts" / source_rel
+            body = source.read_text(encoding="utf-8")
+            self.assertIn(figure_name, body, f"{source_rel} does not reference {figure_name}")
+            self.assertTrue((root / "manuscripts" / "figures" / figure_name).is_file())
+
+    def test_svg_changes_trigger_build_and_artifact_contains_only_six_manuscript_pdfs(self):
+        root = Path(__file__).resolve().parents[1]
+        workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
+        self.assertIn('"manuscripts/figures/*.svg"', workflow)
+        self.assertIn("manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
+        self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf", workflow)
+        self.assertNotIn("path: manuscripts/**/*.pdf", workflow)

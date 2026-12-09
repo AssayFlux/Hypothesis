@@ -226,3 +226,12 @@ At the latest recursive Alpha tree inspection before the final PDF metadata rebu
 ### Final Alpha build closure
 
 The final manuscript rebuild completed successfully in [workflow run 48293994655](https://github.com/AssayFlux/Hypothesis/actions/runs/48293994655). The run passed 30 typesetting tests and rebuilt six A4 PDFs: Theorem I 11 pages, II 11, III 13, IV 22, V 31, master 96 (184 total). The final artifact is 16277518655. The master Appendix C now records the expanded seven-group numerical suite's latest passing run and contains the exact synchronized Python source. The final code listing is visually readable, the earlier numbered-code-heading defect is fixed, and the master/end-of-appendix markers are together on the final page.
+
+
+## Figure-integrated Alpha production verification — 9 December 2026
+
+The figure-integration correction has now passed its first complete Alpha build. Workflow [48302050214](https://github.com/AssayFlux/Hypothesis/actions/runs/48302050214) completed successfully on source commit `d39bd196a74bd83aa00ef3d7cb7858dda952cb63`; the workflow-generated PDF commit is `e156a287ec18510f4a3e8012fe0b6da5f8df228f`. The run passed **32 typesetting tests**, converted the five SVG figures, built all six canonical manuscript PDFs, uploaded artifact `16283402601` (1,110,412 bytes), and committed the six manuscript PDFs directly to Alpha. Build log sizes: I 79,554 B; II 78,611 B; III 96,049 B; IV 137,593 B; V 184,248 B; master 472,793 B.
+
+The artifact upload originally matched eleven PDFs because the recursive glob also included five temporary vector-PDF figure conversions. The build workflow is being narrowed to upload exactly the six canonical manuscript PDFs. A figure-only edit also did not previously trigger the build; the workflow is being amended to watch `manuscripts/figures/*.svg`, with regression tests for both behaviours.
+
+**Verification boundary:** this run proves successful conversion, typesetting, upload, and Alpha commit. The newly figure-integrated PDFs have not yet received a fresh visual page-by-page inspection in this audit. Do not infer that visual review occurred from the artifact's existence. The previous 178/184-page contact-sheet reviews apply to earlier PDF revisions, not this figure-integrated build.
