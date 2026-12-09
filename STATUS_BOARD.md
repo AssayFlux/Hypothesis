@@ -50,10 +50,10 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 3a | Translation-lift continuity for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
 | 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
 | 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
-| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN — Gate 5.1 proved; 5.2–5.6 open** |
+| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN — Gates 5.1, 5.2, 5.3 proved; 5.4–5.6 open** |
 | 6 | Compare with (C^1), (W^{1,p}), and hybrid trajectory topologies | **DEFERRED / OPTIONAL** |
 
-**Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) construct a relative orientation homotopy retaining exact boundary paths; (5.3) control the relative tie zero set and finite-slice property; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
+**Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) relative orientation homotopy with exact boundary paths **PROVED** by the S³ lift; (5.3) relative tie genericity **PROVED** for reduced finite-schedule boundaries, with simple/fold interior events and finite slices; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
 
 **Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 would establish that equal-parity paths are connected and hence yield exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
 
@@ -243,3 +243,11 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - The core classification now has Gate 5 as its only unresolved proof gate. The former topology-sensitivity Gate F is deferred because the theorem already fixes the uniform (C^0) topology.
 - The arbitrary-base correction's parametric boundary behavior is explicitly documented: with a fixed connector, the zero-correction loop is the connector retrace, and the normal-push-off construction must be glued to an initial retrace-insertion collar.
 - No theorem is upgraded. Theorem IV remains **OPEN**; equal-parity injectivity remains unresolved.
+
+
+## 9 December 2026 — Theorem IV Gates 5.2–5.3
+
+- Added [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
+- Gate 5.2 is proved: equal relative parity gives an exact-boundary orientation homotopy, using the double cover S³ → SO(3), with jointly continuous t-velocity selected by relative smoothing.
+- Gate 5.3 is proved for the Gate-2-reduced finite-schedule boundary class: boundary collars resolve sign-changing ties into simple zeros and push same-side ties off; relative interior transversality and Morse projection give finite slice ties and only simple/fold interior events.
+- These are orientation-stage results only. They do not impose the instantaneous hybrid tie rule or solve translation endpoint correction. Gates 5.4–5.6 remain open; Theorem IV remains **OPEN**.
