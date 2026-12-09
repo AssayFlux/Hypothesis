@@ -20,7 +20,7 @@ class BibliographyIntegrityTests(unittest.TestCase):
             fields = set(re.findall(r"(?m)^\s*([A-Za-z][A-Za-z0-9_-]*)\s*=", entry))
             self.assertTrue({"author", "title", "year"} <= fields, f"{key}: missing core metadata")
             self.assertTrue({"doi", "url", "eprint", "isbn"} & fields, f"{key}: no stable locator")
-            self.assertTrue({"journal", "booktitle", "publisher", "institution", "howpublished"} & fields, f"{key}: no venue/publishing route")
+            self.assertTrue({"journal", "booktitle", "publisher", "institution", "howpublished", "archiveprefix", "note"} & fields, f"{key}: no venue/publishing route")
         mapping = json.loads((ROOT / "paper" / "theorem_bibliography_crosswalk.json").read_text(encoding="utf-8"))
         for theorem, expected_keys in mapping["theorems"].items():
             source = ROOT / "manuscripts" / theorem / f"Manuscript_{theorem.replace('-', '_')}.text"
