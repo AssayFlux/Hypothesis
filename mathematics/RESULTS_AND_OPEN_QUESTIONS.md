@@ -34,7 +34,7 @@ The winding-1/winding-3 pairwise result is the only endpoint-preserving hybrid h
 
 The finite-schedule, globally \(C^1\) path space with positive-duration segment intervals, complete \(SE(3)\) endpoints, and uniform \(C^0\) topology is now defined in research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md. Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is proved invariant under fixed-endpoint homotopy in this space.
 
-Theorem IV is now proved at its declared scope. Positive-duration segment intervals are removable; both relative orientation parities are represented whenever the path space is nonempty; and equal-parity injectivity is established by Gates 5.1–5.6. The final boundary-damped tie-stopping, joint velocity/translation lift, and exact endpoint-gluing proof is in research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md. Whenever the declared path space is nonempty, the parity map classifies exactly two path components. Remaining questions concern independent review and extensions beyond the frozen model.
+Theorem IV's internal proof argument is complete at its declared scope. Positive-duration segment intervals are removable; both relative orientation parities are represented whenever the path space is nonempty; and equal-parity injectivity is established by Gates 5.1–5.6. Theorem V internally supplies nonemptiness for every endpoint pair. Independent specialist review remains open. The final boundary-damped tie-stopping, joint velocity/translation lift, and exact endpoint-gluing proof is in research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md. Whenever the declared path space is nonempty, the parity map classifies exactly two path components. Remaining questions concern independent review and extensions beyond the frozen model.
 
 ## Open questions
 
@@ -76,9 +76,9 @@ The controlling proof correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-
 These corrections do not alter Theorem IV's original finite-schedule, globally C1 oloid statement.
 
 
-## Theorem V — proved weak homotopy type
+## Theorem V — internal proof dossier and review status
 
-The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\), point/segment hybrid no-slip oloid path space with \(\Omega SO(3)\) is **PROVED at the declared scope**, including endpoints on the tie surface. Every complete endpoint pair is joined by an admissible path; there are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
+The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\), point/segment hybrid no-slip oloid path space with \(\Omega SO(3)\) is internally argued to be a weak homotopy equivalence at the declared scope, including endpoints on the tie surface. Independent specialist verification remains OPEN. Every complete endpoint pair is joined by an admissible path; there are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull, not the classical simultaneous two-contact, one-degree-of-freedom rolling model.
 
