@@ -471,7 +471,7 @@ None of these is implied by ideal no-slip kinematics.
 - Support-face classification: internally proved for the specified convex hull; the oloid and constant generator length are prior art.
 - Segment-stratum flow, elliptic period, and cycle holonomy: model-specific derivations; priority and novelty of the full closed-cycle expressions remain unresolved.
 - Explicit endpoint-preserving homotopy: proved for one specified pair; independent specialist review remains open.
-- Fixed-endpoint component classification: internally proved at the stated finite-schedule, globally \(C^1\), uniform-\(C^0\) scope, conditional on nonemptiness.
+- Fixed-endpoint component classification: internally proved at the stated finite-schedule, globally \(C^1\), uniform-\(C^0\) scope. The earlier conditional nonemptiness hypothesis is discharged for every endpoint pair by the local-connector construction in the endpoint Serre-fibration proof.
 - Weak-homotopy result: internal six-stage proof dossier; endpoint map is Serre, not Hurewicz. Independent specialist review and exhaustive priority assessment remain open.
 - Synchronized hybrid \(J_1\): internally proved for the finite-switch model; itinerary is a necessary invariant, not a complete component classification.
 - Impact: proved for the stated frictionless common-restitution rigid-body model; material compliance, friction, and experiments remain open.
