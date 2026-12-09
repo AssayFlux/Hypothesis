@@ -16,7 +16,7 @@
 | TOP-01 | \(\mathcal C_n\cong SO(3)\times\mathbb R^2\) | Proved for unrestricted contact poses | Do not identify with constrained path space |
 | TOP-02 | Spinor terminal sheet is invariant under fixed-endpoint orientation homotopy | Standard covering-space fact | Not sufficient for constrained path classification |
 | HOM-01 | Winding-1 and winding-3 specified loops are endpoint-preserving hybrid homotopic | Internally audited restricted theorem | Exact hypotheses and proof are in the 2026-12-08 audit |
-| HOM-02 | Every same-spinor-parity pair is hybrid homotopic | Open conjectural possibility | Must prove completeness or find counterexample |
+| HOM-02 | Every same-relative-orientation-parity pair in PATH-01 is hybrid homotopic | Proved — Theorem IV | Gates 5.1–5.6; see THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md |
 | HOM-03 | PATH-01 has exactly two path components whenever nonempty | Proved — Theorem IV | Parity invariance, both-parity representation, and equal-parity injectivity; exact scope in the final Gate 5 proof record |
 | JUNC-01 | Necessary/sufficient point/segment junction classification | Open | Derive separately for each regularity class |
 | GEN-01 | Classification generalizes to broader convex support bodies | Open | Identify minimal geometric hypotheses |
@@ -33,7 +33,7 @@
 
 ## Theorem IV gate reassignment (9 December 2026)
 
-The former A–F gate labels are superseded by Gates 0–6. Gate 0 is the path-space definition; Gates 1–5 form the core classification proof architecture; Gate 6 is an optional topology-extension audit. The controlling dependency and sub-gate analysis is in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md). In particular, HOM-08 is Gate 2, HOM-10 is conditional Gate 3a, HOM-09 is Gate 3b, HOM-12 is Gate 4, and HOM-07 remains the open Gate 5 classification claim.
+The former A–F gate labels are superseded by Gates 0–6. Gate 0 is the path-space definition; Gates 1–5 form the core classification proof architecture; Gate 6 is an optional topology-extension audit. The controlling dependency and sub-gate analysis is in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md). In particular, HOM-08 is Gate 2, HOM-10 is conditional Gate 3a, HOM-09 is Gate 3b, HOM-12 is Gate 4, and HOM-02/HOM-07 record the now-proved Gate 5 equal-parity injectivity and exactly-two-component classification.
 
 ## Proof standards
 
