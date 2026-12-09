@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Five theorem-specific text manuscript draft 1 files and the integrated master text draft 1 are created, with theorem-specific supporting audit and prior-art registers. Automated PDF build workflow is configured; execution and validation are pending.
+**Status:** Five theorem-specific text manuscript draft 1 files and the integrated master text draft 1 are created, with theorem-specific supporting audit and prior-art registers. Automated PDF build completed successfully; all six PDFs are committed beside their canonical text files.
 
 ## 1. Mandatory repository architecture
 
@@ -123,7 +123,7 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` builds the five theorem PDFs and the master PDF directly from their canonical `.text` files using ReportLab, then commits each PDF beside its source on `Alpha`. It is configured but has not yet run. Trigger it through GitHub Actions → **Build SABNAM manuscript PDFs** → **Run workflow** on branch `Alpha`. Verify the resulting six files and workflow success before marking PDFs complete.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` built all five theorem PDFs and the master PDF directly from their canonical `.text` files using ReportLab, then committed each PDF beside its source on `Alpha`. The run completed successfully (run ID `48234702797`). The six PDF paths and nonzero file sizes were verified in the Alpha tree. PDFs are derived reading copies; the `.text` files remain canonical.
 
 ## 8. Production sequence
 
