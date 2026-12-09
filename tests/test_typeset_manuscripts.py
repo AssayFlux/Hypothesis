@@ -393,7 +393,7 @@ class PublicationFigureQualityTests(unittest.TestCase):
                 labels = root.findall(".//svg:text", ns)
                 self.assertGreaterEqual(len(labels), 8, "figure needs theorem-specific identifications")
                 text_content = " ".join("".join(node.itertext()) for node in labels)
-                self.assertIsNone(re.search(r"\\bTHEOREM\\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\\b", text_content, re.IGNORECASE))
+                self.assertIsNone(re.search(r"\bTHEOREM\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\\b", text_content, re.IGNORECASE))
                 self.assertTrue(text_content.strip(), "figure needs a descriptive title and mathematical labels")
                 for token in required_content[figure.name]:
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
