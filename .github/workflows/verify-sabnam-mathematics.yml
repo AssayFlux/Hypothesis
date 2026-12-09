@@ -5,6 +5,8 @@ on:
     branches: [Alpha]
     paths:
       - "manuscripts/Mathematical-Verification/**"
+      - "manuscripts/Theorem-I/Manuscript_Theorem_I.text"
+      - "manuscripts/Theorem-II/Manuscript_Theorem_II.text"
       - "mathematics/FOUNDATIONS_AND_CONVENTIONS.md"
       - "mathematics/LOCAL_POINT_CONTACT_CONNECTION.md"
       - "mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md"
@@ -34,6 +36,8 @@ jobs:
           python3 --version
           mkdir -p verification-results
           python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee verification-results/sabnam-numerical-results.json
+          python3 manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee verification-results/theorem-i-near-tie.json
+          python3 manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee verification-results/theorem-ii-su2-lift.json
 
       - name: Upload test code and recorded results
         uses: actions/upload-artifact@v4
@@ -41,6 +45,10 @@ jobs:
           name: sabnam-mathematical-verification
           path: |
             manuscripts/Mathematical-Verification/test_sabnam_formulas.py
+            manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py
+            manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
             verification-results/sabnam-numerical-results.json
+            verification-results/theorem-i-near-tie.json
+            verification-results/theorem-ii-su2-lift.json
           if-no-files-found: error
           retention-days: 90

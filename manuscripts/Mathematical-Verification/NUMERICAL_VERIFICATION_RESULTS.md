@@ -35,3 +35,14 @@ python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py
 ```
 
 The complete code listing is included in Appendix C of the master manuscript and stored as `test_sabnam_formulas.py` beside this record.
+
+
+## Additional Theorem I and II regression results — 9 December 2026
+
+| Check | Cases / method | Result | Tolerance |
+|---|---:|---:|---:|
+| Theorem I support-margin Lipschitz bound | 20,000 deterministic random unit-direction pairs, radii 0.5, 1, 2.5 | Maximum ratio 1.88781; maximum bound excess 0 | 3r Lipschitz bound, 1e-12 numerical slack |
+| Theorem I strict-branch stability | 19,222 perturbations satisfying the certified margin condition | 0 sign changes | Exact sign agreement |
+| Theorem II quaternion lift | 4,096-step RK4 integration over theta in [0, 4pi] | Support closure 2.04e-12; negative-lift error 6.98e-13; distance to positive lift 2.0; max tie residual 9.05e-14 | 1e-9 |
+
+These are supplementary deterministic regression checks. The Theorem I Lipschitz estimate and Theorem II lift endpoint remain analytically proved in their respective manuscripts. The RK4 routine is a reference test, not a production segment-orbit integrator.

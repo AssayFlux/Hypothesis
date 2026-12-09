@@ -326,7 +326,7 @@ The theorem gives a complete active-face classification for every nonzero suppor
 
 On the tie set, the segment is tangent to the support plane because d_r dot q=0, and its length is sqrt(3)r. These are geometric facts about this particular oloid model.
 
-6.3 What does not follow
+6.4 What does not follow
 
 The theorem does not determine:
 - a time-dependent angular velocity;
@@ -363,7 +363,7 @@ Review status:
 - Internal adversarial re-derivation recorded on 9 December 2026.
 - No external specialist review has been obtained.
 - No exhaustive novelty or priority review has been completed.
-- No numerical near-tie error bound is claimed.
+- The global near-tie support-margin bound is proved in §6.3; deterministic numerical regression checks are recorded in the verification directory.
 - This draft is not peer-reviewed and is not submission-ready.
 
 9. REFERENCES
@@ -386,5 +386,6 @@ Controlling mathematical records:
 - mathematics/PROVEN_RESULTS_CATALOG.md, Sections A1–A2
 - research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md
 - research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md
+- manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py
 
 END OF THEOREM I MANUSCRIPT

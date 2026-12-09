@@ -374,7 +374,7 @@ The result is therefore presented as a model-specific derivation and exact holon
 This theorem does not establish:
 - a force-driven or friction-selected rolling law;
 - existence of a production segment-orbit integrator;
-- end-to-end implementation correctness or code-level continuous SU(2) integration;
+- a production segment-orbit integrator or end-to-end deployment; the standalone quaternion-lift regression is supplementary numerical evidence only;
 - a classification of the full hybrid path space (that is the subject of Theorems III–V);
 - a theorem for other convex bodies;
 - cryptographic hardness, security, or a cryptographic application.
@@ -391,6 +391,7 @@ Internal derivation status:
 - SO(3) return and SU(2) sign: derived from standard spherical holonomy and equal-area argument.
 - One-cycle translation: derived by an angular integral and cross-checked by a separate four-lobe phase assembly.
 - Reference-pose translation: exact phase correction reconciled.
+- Standalone body-angular-velocity to quaternion-lift RK4 regression: added; the numerical endpoint is the negative initial lift, consistent with the analytic 2pi lift argument.
 
 Remaining checks:
 - External specialist review has not been obtained.
@@ -418,6 +419,7 @@ This draft is an internal mathematical presentation, not a peer-review certifica
 - research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md
 - research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md
 - research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md
+- manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
 - research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md
 
 END OF THEOREM II MANUSCRIPT
