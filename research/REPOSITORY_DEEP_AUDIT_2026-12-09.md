@@ -112,3 +112,8 @@ Stage 4 therefore remains partial pending external review and final PDF inspecti
 The repository's core Theorem IV claim and its declared scope are now consistently presented in the current summary documents. The older records are retained, with supersession notices where needed, rather than erased.
 
 **Do not mark Gate 6.5 or the positive per-body part of Gate 6.6 completed.** Their open status is an intentional mathematical boundary, not an unfinished documentation task.
+
+
+## 9 December 2026 — bibliography update
+
+Theorem V prior-art work added four verified entries to `paper/references.bib`: Smale (1958), Sarychev (1991 English translation), Lerario–Mondino (2019 journal version), and Caponio–Masiello–Suhr (2025). The BibTeX file now contains 28 entries. The integrated Markdown article still requires bibliography-key reconciliation and a final typeset bibliography; no claim is made that every entry is cited in the current manuscript.
