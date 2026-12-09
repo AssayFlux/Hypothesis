@@ -240,5 +240,15 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("\n\n", result)
 
 
+    def test_numbered_code_lines_inside_fences_are_not_promoted_to_headings(self):
+        fence = chr(96) * 3
+        source = fence + "python\n0.5 * value\n1.0 + 2.0\n" + fence
+        result = MODULE.markdownize_headings(source)
+        self.assertIn("0.5 * value", result)
+        self.assertIn("1.0 + 2.0", result)
+        self.assertNotIn("### 0.5 * value", result)
+        self.assertNotIn("### 1.0 + 2.0", result)
+
+
 if __name__ == "__main__":
     unittest.main()
