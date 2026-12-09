@@ -417,9 +417,9 @@ def prepare_figure_pdfs() -> None:
 
 
 def main() -> None:
-    prepare_figure_pdfs()
     if shutil.which("rsvg-convert") is None:
         raise RuntimeError("rsvg-convert is required (install librsvg2-bin)")
+    prepare_figure_pdfs()
     for source_rel, output_rel in JOBS:
         source = ROOT / "manuscripts" / source_rel
         output = ROOT / "manuscripts" / output_rel
