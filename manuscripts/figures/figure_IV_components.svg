@@ -22,6 +22,6 @@
 <text x="800" y="500" text-anchor="middle" class="eq">π₀ ≅ ℤ₂</text>
 <!-- invariant strip -->
 <rect x="250" y="710" width="1100" height="85" rx="14" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
-<text x="285" y="760" class="eq">Invariant: [R₀⁻¹R₁] relative lift parity in π₁(SO(3)) ≅ ℤ₂</text>
+<text x="285" y="760" class="eq">Invariant: relative orientation-path class in π₁(SO(3)) ≅ ℤ₂</text>
 <text x="105" y="870" class="tiny">Conceptual path-space components; the two regions are not physical regions of the oloid or subsets of its body.</text>
 <text x="1510" y="940" text-anchor="end" class="tiny">THEOREM IV · CONDITIONAL ON NONEMPTY PATH SPACE; THEOREM V SUPPLIES NONEMPTINESS</text></svg>
