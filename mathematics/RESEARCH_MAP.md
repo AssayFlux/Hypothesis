@@ -40,6 +40,8 @@ This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../R
 - [Theorem V Gate V5 proof](../research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) — endpoint Serre fibration.
 - [Theorem V Gate V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) — weak homotopy equivalence.
 - [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — related path-space and oloid literature, with novelty limitations.
+- [Theorem V internal hostile-reader audit](../research/theorem/THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) — internal proof-chain review; external specialist verification remains open.
+- [Theorem V manuscript plan](../paper/THEOREM_V_MANUSCRIPT_PLAN.md) — publication structure and remaining gates.
 
 **Status:** PROVED at the declared finite-schedule globally \(C^1\), uniform \(C^0\) scope. V7 independent specialist review and publication hardening remain outstanding. V5 is proved as a Serre fibration; no Hurewicz upgrade is claimed.
 
