@@ -1,4 +1,4 @@
-# Theorem V — Initial adversarial audit checkpoint
+# Theorem V — Initial adversarial audit checkpoint (weak homotopy type)
 
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
