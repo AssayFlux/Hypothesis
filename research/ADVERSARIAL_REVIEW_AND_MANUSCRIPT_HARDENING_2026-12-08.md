@@ -128,3 +128,12 @@ A formal primary-text applicability audit has been added at [FORMAL_PATH_SPACE_A
 **Internal source-level review status:** the theorem-level prior-art objection has been made precise and is no longer described merely as an unexplained “closure issue.” **It is not resolved in the stronger sense of proving a valid reduction or proving universal non-applicability.** This distinction is now explicit in the manuscript and research record.
 
 No new proof claim has been added. Theorem III remains pairwise; Theorem IV remains open. Independent human specialist review and final typeset-PDF page inspection remain outstanding, so Stage 4 remains **PARTIALLY COMPLETED**.
+
+
+## 9 December 2026 — bibliography consistency check
+
+A source-level bibliography pass identified and corrected two manuscript issues:
+- The Boarotto–Lerario (2017) entry appeared twice; the duplicate was removed and subsequent list numbers were corrected.
+- Dirnböck–Stachel's venue title was corrected to *Journal for Geometry and Graphics*, and the volume/issue metadata was made explicit as 1(2), 105–118, consistent with the primary PDF record.
+
+Selected DOI and primary-record metadata were cross-checked for the oloid, geometric-phase, rolling, and hybrid-control references. This is a source-level consistency pass, not a final journal-style bibliography audit: all citations, venue formatting, and target-journal reference requirements still need one final pass after a venue is selected.
