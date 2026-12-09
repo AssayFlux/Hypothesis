@@ -139,10 +139,15 @@ def legacy_inline_math(line: str) -> str:
         return line
 
     tick = chr(96)
-    parts = re.split(r"(" + tick + r"[^" + tick + r"]*" + tick + r")", line)
+    protected = (
+        r"\[[^\]]+\]\([^)]+\)"
+        r"|(?<![A-Za-z0-9_])[A-Za-z0-9_./-]+\.(?:md|pdf|text)(?![A-Za-z0-9_])"
+    )
+    protected_segment = r"(" + tick + r"[^" + tick + r"]*" + tick + r"|" + protected + r")"
+    parts = re.split(protected_segment, line)
     atom = (
         r"(?:[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)?(?:\([^()]*\))?"
-        r"|[A-Za-z]+(?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)"
+        r"|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma)_[A-Za-z0-9]+"
         r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
         r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
         r"|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
@@ -154,7 +159,7 @@ def legacy_inline_math(line: str) -> str:
     )
     special_atom = re.compile(
         r"(?<![A-Za-z0-9\\])(?:"
-        r"[A-Za-z]+(?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?"
+        r"[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma)_[A-Za-z0-9]+"
         r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
         r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
         r"|\|\|[^|]+\|\|"
@@ -169,7 +174,7 @@ def legacy_inline_math(line: str) -> str:
 
     rendered_parts = []
     for part in parts:
-        if part.startswith(tick) and part.endswith(tick):
+        if re.fullmatch(protected_segment, part):
             rendered_parts.append(part)
             continue
         candidates = []
