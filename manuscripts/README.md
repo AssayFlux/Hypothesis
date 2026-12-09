@@ -1,3 +1,5 @@
-# Manuscript workspaces
+# Integrated manuscript workspace
 
-Theorem I–VI are the existing manuscripts; the master remains the integrated six-theorem document. Theorem VII–X are separate OPEN research programmes, not yet additions to the proved theorem series: VII collision/energy; VIII entropy/indefinite rolling; IX variable mass/density/inertia/stability; X quantum/cosmological/strong-gravity scales. Each has a README defining scope and proof obligations. Numerical checks are sanity tests, not proofs. The master will not be silently expanded before proof acceptance.
+The repository retains the ten individual research manuscripts and their detailed proof and verification dossiers. This directory also contains an integrated Vancouver-style thesis that presents all ten results as one continuous work, using descriptive chapter titles rather than the original Roman-number labels.
+
+The integrated thesis is a synthesis, not a replacement for the individual proof records. It preserves the distinction between prescribed hybrid kinematics and the separate impact, thermal, and detached-flight physical models. Its status statements retain independent-review, novelty, and material-calibration gates. Numerical checks are regression aids, not proofs.
