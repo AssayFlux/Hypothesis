@@ -155,7 +155,7 @@ def legacy_inline_math(line: str) -> str:
         r"(?:[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)?(?:\([^()]*\))?"
         r"|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma|sum|min)_[A-Za-z0-9]+"
         r"|(?:SO|SE|sqrt|conv|min)\([^()]*\)"
-        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho|sum|min)"
+        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
         r"|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
     )
     relation = re.compile(
