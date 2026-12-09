@@ -35,8 +35,8 @@
 
 ## Verification and manuscript production
 
-- The latest theorem-verification workflow passed on commit 86ab94b604ce838304d4f5cfa403c33699fdd16b: core I–II regressions and separate III–X formula scripts all exited successfully.
-- The latest PDF workflow also passed on that commit and generated the six individual PDFs I–VI plus the six-result master PDF.
+- The latest theorem-verification workflow passed on commit e131a2df81e6ae6e769cf8ff3f9a42e2ac8cf45a (run 48328102036): core I–II regressions and separate III–X formula scripts all exited successfully, including the expanded scale/frame covariance regression.
+- The latest completed PDF workflow passed on commit 57fcb8c775a377496790f95edd5dd406bea4af22 (run 48327424078) and generated the six individual PDFs I–VI plus the six-result master PDF. A subsequent PDF build for the current Theorem X text is still running; the typesetting workflow intentionally covers only I–VI and the six-result master.
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
 - VII–IX are text-only open drafts; X is being re-scoped as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
 
