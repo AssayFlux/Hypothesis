@@ -76,7 +76,7 @@ for either component (c). These are conditional consequences, not current result
 | V0 | Freeze the exact path space and contact-pose manifold | Reconcile every definition with Theorem IV, including support-height, tie and constant-path conventions | RECONCILED (normalized model) |
 | V1 | Continuous tie-stopping lemma for degree-(le2) polynomials | Prove uniform integrability, inverse continuity, endpoint/multiple-root behavior and joint continuity of ((P,t)mapsto(	heta_P,	heta'_P)) | UNDER AUDIT |
 | V2 | Exact rectangle displacement identity | Derive the formula from the spatial/body frame conventions and no-slip equations, including the reverse-tilt symmetry | UNDER AUDIT |
-| V3 | Uniform small-translation steering loops at every orientation | Prove the divided map extends smoothly at (m=0); uniform IFT on compact side charts; all cutoff transitions; strict-mode inequalities; continuity at (v=0) | PARTIAL — analytic rectangle core and uniform local IFT established; global assembly open |
+| V3 | Uniform small-translation steering loops at every orientation | Prove the divided map extends smoothly at (m=0); uniform IFT on compact side charts; all cutoff transitions; strict-mode inequalities; continuity at (v=0) | PROVED — see Gate V3 proof record |
 | V4 | Continuous local endpoint steering, including tie poses | Prove the tubular metric construction, local geodesic containment, exact quadratic tie discriminator, admissible lift and continuous translation correction | NOT VERIFIED |
 | V5 | Hurewicz fibration of the variable-endpoint admissible path space | Prove the local-to-global criterion applies and the explicit lifting formula preserves the exact path class and is continuous | NOT VERIFIED |
 | V6 | Weak equivalence of fibres | Verify the map of fibrations, nonempty fibres, base homotopy equivalence, all basepoints and the (pi_0) part of the long exact sequence | NOT VERIFIED |
@@ -86,7 +86,7 @@ A gate closes only when its written proof passes an adversarial check and its hy
 
 ## 5. Initial adversarial audit: known proof obligations
 
-**Updated 9 December 2026:** V0 is reconciled with the canonical Theorem IV path space after radius and world-frame normalization. V1 is proved in the initial adversarial audit; V2 is proved on a strict support chart. The exact cubic rectangle steering core and compact-side local IFT for V3 are established, but the cutoff/connector assembly and full admissibility checks remain open. See [THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md](THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).
+**Updated 9 December 2026:** V0 is reconciled with the canonical Theorem IV path space after radius and world-frame normalization. V1 and V2 are proved in the initial audit. V3 is now proved, including quantitative uniform IFT bounds, strictness, cutoff/connector assembly, exact translation, finite-schedule admissibility and continuity at zero. See [THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md](THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) and [THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
 
 ### V1 — inverse-integral tie stopping
 
@@ -96,7 +96,7 @@ For a nonzero polynomial (P) of degree at most two, the proposed density (|P|^{-
 
 The argument relies on the contact-point variable (X=p+Rb), the fact that a spin about (n) fixes (q), and equivariance of the reversed tilt under spatial rotation (Z(delta)). The exact multiplication order and frame convention must be written out. The asserted formula is not accepted solely from the word “symmetry”.
 
-### V3 — uniform steering is the decisive gate
+### V3 — uniform steering is the decisive gate (now proved; historical obligation list)
 
 The formal leading-order expression is
 [
@@ -165,3 +165,8 @@ A targeted web search on 2026-12-09 found the above close precedents but did not
 ## 9. Immediate next task
 
 Begin with V0 and V3 in parallel only where logically safe: freeze the model first, then independently reconstruct the exact rectangle displacement map and its uniform Taylor/IFT estimates. V3 is the critical bottleneck. Do not spend effort polishing the main theorem statement until the steering lemma survives this audit.
+
+
+## 9 December 2026 — Gate V3 completion
+
+The controlling proof is [THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md). It proves exact small horizontal translation steering at every orientation in the finite-schedule globally C1 path class. The quantitative IFT supplies the stronger parameter bounds needed for |a_i|<m; the proof also retains nonconstant connector/retrace pairs at zero rectangle amplitude. V3 is **PROVED**. V4 tie-inclusive local steering, V5 fibration, and V6 weak equivalence remain open.
