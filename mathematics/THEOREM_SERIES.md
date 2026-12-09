@@ -46,10 +46,10 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 - **Gate 3a — translation-lift continuity:** proved conditionally for jointly continuous, tie-compatible velocity families; not implied by uniform \(C^0\) continuity alone.
 - **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
 - **Gate 4 — representation of both parities when the path space is nonempty:** proved.
-- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Its blockers are arbitrary boundary-path regularization, relative tie genericity, parameterized tie-stopping, joint velocity continuity, and exact endpoint/boundary gluing.
+- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Gate 5.1 boundary tie-stopping is now proved by a monotone integral reparameterization that handles arbitrary finite-order isolated ties and segment-interval junctions. The remaining blockers are a relative orientation homotopy, relative interior tie genericity/finite-slice control, parameterized interior tie-stopping, joint velocity continuity, and exact endpoint/boundary gluing.
 - **Gate 6 — comparison with other topologies:** deferred and optional; it is not required to prove Theorem IV in the already-declared uniform \(C^0\) topology.
 
-**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Theorem IV remains **OPEN**.
+**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Gate 5.1 is **PROVED**; Gates 5.2–5.6 remain open. Theorem IV remains **OPEN**.
 
 ## Later theorems
 
