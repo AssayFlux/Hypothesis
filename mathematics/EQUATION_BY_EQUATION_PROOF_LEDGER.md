@@ -579,7 +579,7 @@ w(t)=\prod_{j=1}^m(t-a_j)^2,\qquad
 \]
 This gives \(\phi'\geq0\), strictly increasing, with \(\phi'=0\) on \(K\); if \(K=\varnothing\), take \(\phi(t)=t\). Composition removes every finite bounded-velocity corner and stops every isolated tie/junction.
 
-For a closed nowhere-dense switch/corner closure \(K\), the infinite-set analogue is
+For a closed nowhere-dense closure \(K\) containing all switches, isolated ties, segment-interval endpoints and corners (and with \(\phi=\mathrm{id}\) if \(K=\varnothing\)), the infinite-set analogue is
 \[
 w(t)=\operatorname{dist}(t,K)^2,\qquad
 \phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
