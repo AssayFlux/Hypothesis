@@ -62,6 +62,25 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         path = "- research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md"
         self.assertEqual(MODULE.legacy_inline_math(path), path)
 
+    def test_indexed_greek_and_sum_symbols_use_semantic_tex(self):
+        slash = chr(92)
+        source = "where w=sum_j lambda_j s_j and min_j rho_j <= 1."
+        result = MODULE.legacy_inline_math(source)
+        self.assertIn(slash + "(\\\\sum_{j}" , result)
+        self.assertIn(slash + "(\\\\lambda_{j}" , result)
+        self.assertIn(slash + "min" , result)
+        self.assertNotIn("sum_j", result)
+        self.assertNotIn("lambda_j", result)
+
+    def test_unicode_inequalities_are_converted_to_tex(self):
+        result = MODULE.legacy_inline_expression_to_tex("x ≤ y and z ≥ 0")
+        self.assertIn(r"\\leq{}", result)
+        self.assertIn(r"\\geq{}", result)
+
+    def test_ordinary_winding_and_bibliographic_prose_is_not_math(self):
+        source = "The winding -1/winding -3 pair appears in the bibliographic discussion."
+        self.assertEqual(MODULE.legacy_inline_math(source), source)
+
     def test_qed_inline_math_delimiter_is_preserved(self):
         slash = chr(92)
         source = "This proves the result. " + slash + "(" + slash + "square" + slash + ")"
