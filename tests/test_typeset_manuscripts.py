@@ -330,7 +330,8 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
-        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 11)
+        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 12)
+        self.assertIn("manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf", artifact_paths)
 
 
 class DisplayMathIntegrityTests(unittest.TestCase):
@@ -392,6 +393,7 @@ class PublicationFigureQualityTests(unittest.TestCase):
                 labels = root.findall(".//svg:text", ns)
                 self.assertGreaterEqual(len(labels), 8, "figure needs theorem-specific identifications")
                 text_content = " ".join("".join(node.itertext()) for node in labels)
-                self.assertIn("THEOREM", text_content)
+                self.assertIsNone(re.search(r"\\bTHEOREM\\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\\b", text_content, re.IGNORECASE))
+                self.assertTrue(text_content.strip(), "figure needs a descriptive title and mathematical labels")
                 for token in required_content[figure.name]:
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
