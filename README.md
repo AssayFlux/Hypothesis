@@ -168,3 +168,8 @@ The manuscript production pipeline uses Pandoc and XeLaTeX with semantic LaTeX m
 ## Reproducible mathematical checks
 
 A separate Python numerical-regression suite is maintained in [manuscripts/Mathematical-Verification](manuscripts/Mathematical-Verification/README.md). Its code is included in Appendix C of the master manuscript; the latest recorded result is [PASS, latest expanded run 48293406033](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577). These finite checks supplement, but do not replace, analytical proofs.
+
+
+## Manuscript figure integration — 9 December 2026
+
+Five theorem-specific, explicitly schematic SVG figures now accompany Theorems I–V and are referenced by all six canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.

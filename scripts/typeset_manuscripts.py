@@ -2,6 +2,7 @@
 """Build the six canonical SABNAM manuscripts with Pandoc + XeLaTeX."""
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 
@@ -402,15 +403,31 @@ def make_markdown(source: str) -> str:
     return metadata + body + "\n"
 
 
+def prepare_figure_pdfs() -> None:
+    """Convert canonical SVG figures to vector PDFs before Pandoc includes them."""
+    figure_dir = ROOT / "manuscripts" / "figures"
+    for svg in sorted(figure_dir.glob("*.svg")):
+        target = svg.with_suffix(".pdf")
+        subprocess.run(
+            ["rsvg-convert", "-f", "pdf", "-o", str(target), str(svg)],
+            check=True,
+        )
+        if not target.is_file() or target.stat().st_size < 1000:
+            raise RuntimeError(f"SVG conversion failed: {svg}")
+
+
 def main() -> None:
+    prepare_figure_pdfs()
+    if shutil.which("rsvg-convert") is None:
+        raise RuntimeError("rsvg-convert is required (install librsvg2-bin)")
     for source_rel, output_rel in JOBS:
         source = ROOT / "manuscripts" / source_rel
         output = ROOT / "manuscripts" / output_rel
         if not source.is_file():
             raise FileNotFoundError(source)
         content = source.read_text(encoding="utf-8")
-        with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False) as tmp:
-            tmp.write(make_markdown(content))
+        with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False, dir=source.parent) as tmp:
+            tmp.write(make_markdown(re.sub(r"\\.svg\\)", ".pdf)", content)))
             temp_path = Path(tmp.name)
         try:
             command = [
@@ -419,7 +436,7 @@ def main() -> None:
                 "--pdf-engine=xelatex", "--toc",
                 "--standalone", "--output", str(output),
             ]
-            subprocess.run(command, check=True, cwd=ROOT)
+            subprocess.run(command, check=True, cwd=source.parent)
         finally:
             temp_path.unlink(missing_ok=True)
         if not output.is_file() or output.stat().st_size < 5000:

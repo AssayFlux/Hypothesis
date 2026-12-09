@@ -430,3 +430,8 @@ The first diagnostic attempt exposed a reversed curvature derivative in the test
 - Six A4 PDFs rebuilt: I 11 pp, II 11 pp, III 13 pp, IV 22 pp, V 31 pp, master 96 pp (184 total).
 - Master Appendix C contains the executable numerical test code and recorded seven-group results. The final code listing is synchronized with the executable file and no trailing near-empty page remains.
 - This confirms document production and selected numerical checks only; it does not certify all theorem proofs, novelty, peer review, or publication readiness.
+
+
+## Manuscript figure integration — 9 December 2026
+
+Five theorem-specific, explicitly schematic SVG figures now accompany Theorems I–V and are referenced by all six canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.

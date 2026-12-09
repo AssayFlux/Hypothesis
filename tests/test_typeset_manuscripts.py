@@ -252,3 +252,21 @@ class LegacyMathTypesettingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ManuscriptFigureIntegrationTests(unittest.TestCase):
+    def test_all_six_manuscripts_reference_existing_svg_figures(self):
+        root = Path(__file__).resolve().parents[1]
+        for source_rel, _output_rel in MODULE.JOBS:
+            source = root / "manuscripts" / source_rel
+            body = source.read_text(encoding="utf-8")
+            refs = re.findall(r"!\\[[^\\]]*\\]\\(([^)]+\\.svg)\\)", body)
+            self.assertTrue(refs, f"No figure references in {source_rel}")
+            for ref in refs:
+                self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
+
+    def test_five_canonical_vector_figure_sources_exist(self):
+        root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"
+        self.assertEqual(len(list(root.glob("figure_*.svg"))), 5)
+        for svg in root.glob("figure_*.svg"):
+            self.assertIn("<svg", svg.read_text(encoding="utf-8"))
