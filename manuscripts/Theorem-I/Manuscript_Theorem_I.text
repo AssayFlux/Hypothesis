@@ -1,0 +1,372 @@
+SABNAM — THEOREM I MANUSCRIPT
+Point-or-Segment Support-Face Classification for the Oloid Convex Hull
+
+Author: Md Safarujjaman
+Research programme: SABNAM
+Repository: AssayFlux/Hypothesis
+Manuscript status: First theorem-specific draft, based on the internal recheck dated 9 December 2026. Not externally reviewed and not submission-ready.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+Let B_r be the convex hull of two equal-radius circles in perpendicular planes, with the centre of each circle lying on the other circle. This manuscript determines the exposed face selected by every nonzero linear support direction. The support minimum is the smaller of two explicit circle minima. If the two minima are unequal, the exposed face is a single point on the uniquely active circle. If they are equal, both circles have unique active points and the exposed face is the closed segment joining them. The proof includes the cases in which one projected support direction vanishes; in those cases the corresponding whole circle is not active. On the tie set, the segment is orthogonal to the support direction and has length sqrt(3) r. The constant segment length is a classical oloid property and is included as a consistency result, not claimed as new. The main contribution of this manuscript is a complete support-face classification for the stated coordinate model, with all degeneracies made explicit.
+
+KEYWORDS
+
+Oloid; convex hull; support function; exposed face; support minimizer; tie set; convex geometry.
+
+1. PURPOSE AND SCOPE
+
+The purpose is to state and prove the support-face structure needed by the later SABNAM kinematic and hybrid path-space results. This is a theorem about a fixed convex body. It is not a theorem about force-driven rolling, friction, impact, or dynamic reachability.
+
+The geometric body is the classical oloid convex hull. The result below is model-specific. The proof uses elementary support minimization on two circles and the exposed-face structure of a convex hull. Neither the existence of the oloid nor the constant length of its straight generators is claimed as a discovery.
+
+2. GEOMETRIC MODEL AND NOTATION
+
+Fix r>0. Define
+
+C_1 = { (X,Y,Z) in R^3 :
+        X^2 + (Y+r/2)^2 = r^2, Z=0 },
+
+C_2 = { (X,Y,Z) in R^3 :
+        X=0, (Y-r/2)^2 + Z^2 = r^2 },
+
+and
+
+B_r = conv(C_1 union C_2).
+
+The two circles lie in perpendicular coordinate planes. Their centres are
+c_1=(0,-r/2,0) and c_2=(0,r/2,0), respectively. Each centre lies on the other circle.
+
+For a vector q=(a,b,c) in R^3, define the linear functional
+L_q(X,Y,Z)=aX+bY+cZ.
+
+The exposed minimizing face of B_r in direction q is
+
+F_r(q) = { w in B_r : L_q(w)=min_{v in B_r} L_q(v) }.
+
+Only q neq 0 is considered in the theorem. For q=0, every point of B_r minimizes L_q, so the exposed minimizing face is the whole body.
+
+Set
+
+rho_1 = sqrt(a^2+b^2),
+rho_2 = sqrt(b^2+c^2).
+
+When rho_1>0 and rho_2>0, define
+
+b_1(q)=(-r a/rho_1, -r/2-r b/rho_1, 0),
+
+b_2(q)=(0, r/2-r b/rho_2, -r c/rho_2).
+
+These are the unique minimizers on C_1 and C_2, respectively, when the corresponding projected radius is nonzero.
+
+For a unit direction q=(x,y,z) in S^2, the notation simplifies to
+A=sqrt(x^2+y^2), B=sqrt(y^2+z^2). The support minima are then
+m_1=-y/2-A and m_2=y/2-B.
+
+3. MAIN THEOREM
+
+THEOREM I — POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION
+
+For every nonzero q=(a,b,c) in R^3, the exposed minimizing face F_r(q) of B_r is exactly one of the following:
+
+(i) a singleton, consisting of the unique minimizer on C_1, if the minimum on C_1 is strictly smaller than the minimum on C_2;
+
+(ii) a singleton, consisting of the unique minimizer on C_2, if the minimum on C_2 is strictly smaller than the minimum on C_1;
+
+(iii) the closed segment [b_1(q),b_2(q)], if the two circle minima are equal.
+
+In case (iii), both rho_1 and rho_2 are positive, so both endpoint formulae are defined. No nonzero support direction exposes an entire generating circle. The zero vector is excluded.
+
+For a unit support direction q=(x,y,z), the two minima are
+
+m_1(q)=-r(y/2+A),
+m_2(q)= r(y/2-B),
+
+where A=sqrt(x^2+y^2), B=sqrt(y^2+z^2). Thus the tie set is
+B-A-y=0.
+
+On the tie set, the segment vector d_r=b_2-b_1 satisfies
+
+d_r dot q=0,
+||d_r||=sqrt(3) r.
+
+4. PROOF OF THEOREM I
+
+4.1 Minimization on the first circle
+
+Every point of C_1 can be written as
+
+w_1=(0,-r/2,0)+r(u,v,0),
+where u^2+v^2=1.
+
+Then
+
+L_q(w_1)=-rb/2+r(au+bv).
+
+If rho_1>0, Cauchy–Schwarz gives
+au+bv >= -sqrt(a^2+b^2)=-rho_1,
+with equality if and only if
+(u,v)=(-a/rho_1,-b/rho_1).
+
+Consequently the minimum on C_1 is
+
+m_1(q)=-rb/2-rho_1,
+
+and its unique minimizer is
+
+b_1(q)=(-ra/rho_1,-r/2-rb/rho_1,0).
+
+If rho_1=0, then a=b=0. The functional is identically zero on C_1, so its minimum there is zero and every point of C_1 is a minimizer on that circle.
+
+4.2 Minimization on the second circle
+
+Every point of C_2 can be written as
+
+w_2=(0,r/2,0)+r(0,u,v),
+where u^2+v^2=1.
+
+Then
+
+L_q(w_2)=rb/2+r(bu+cv).
+
+If rho_2>0, Cauchy–Schwarz gives
+bu+cv >= -sqrt(b^2+c^2)=-rho_2,
+with equality if and only if
+(u,v)=(-b/rho_2,-c/rho_2).
+
+Thus
+
+m_2(q)=rb/2-rho_2,
+
+and the unique minimizer is
+
+b_2(q)=(0,r/2-rb/rho_2,-rc/rho_2).
+
+If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimum there is zero and every point of C_2 minimizes on that circle.
+
+4.3 Passing from the generating union to its convex hull
+
+Let S=C_1 union C_2. Since B_r=conv(S), every point w in B_r is a finite convex combination
+w=sum_j lambda_j s_j, where s_j in S, lambda_j>=0 and sum_j lambda_j=1.
+
+Linearity gives
+L_q(w)=sum_j lambda_j L_q(s_j) >= min_{s in S} L_q(s).
+
+Conversely, S is contained in B_r, so the minimum over B_r cannot exceed the minimum over S. Hence
+
+min_{w in B_r} L_q(w)
+=min{m_1(q),m_2(q)}.
+
+Moreover, equality in the convex-combination inequality can hold only when every s_j with lambda_j>0 is itself a minimizer on S. Therefore the minimizing face of B_r is the convex hull of the minimizing subsets of the generating union.
+
+This observation reduces the classification to the comparison of m_1 and m_2, provided the zero-projection cases are treated correctly.
+
+4.4 The zero-projection cases
+
+Suppose rho_1=0. Then a=b=0. Since q neq 0, c neq 0, and therefore rho_2=|c|>0. We have
+
+m_1(q)=0,
+m_2(q)=-|c|<0.
+
+Thus C_1 is strictly inactive. The unique minimizer on C_2 is the unique minimizer on B_r. The fact that L_q is constant on C_1 does not create an exposed circular face of B_r.
+
+Suppose rho_2=0. Then b=c=0. Since q neq 0, a neq 0, and rho_1=|a|>0. We have
+
+m_2(q)=0,
+m_1(q)=-|a|<0.
+
+Thus C_2 is strictly inactive, and the unique minimizer on C_1 is the unique minimizer on B_r.
+
+The two projected radii cannot both vanish for q neq 0: rho_1=rho_2=0 would imply a=b=c=0.
+
+It follows that whenever a projected radius vanishes, the corresponding circle is inactive and the global exposed face is a singleton on the other circle.
+
+4.5 Strict comparison and the tie case
+
+If rho_1,rho_2>0, each generating circle has exactly one minimizer.
+
+If m_1(q)<m_2(q), only b_1(q) minimizes over the generating union, and the convex-hull argument in §4.3 gives F_r(q)={b_1(q)}.
+
+If m_2(q)<m_1(q), the same argument gives F_r(q)={b_2(q)}.
+
+If m_1(q)=m_2(q), both b_1(q) and b_2(q) are minimizers. The minimizing face is their convex hull, hence the closed segment [b_1(q),b_2(q)].
+
+The endpoints are distinct. Indeed, if b_1=b_2, comparison of their first and third coordinates gives a=c=0. Since q neq 0, b neq 0. But then rho_1=rho_2=|b| and the equality m_1=m_2 would imply -rb/2-r|b|=rb/2-r|b|, hence b=0, a contradiction.
+
+Thus the tie face is a nondegenerate segment. The zero-projection cases have already been shown not to be tie cases. This proves the point-or-segment classification and the assertion that no nonzero direction exposes an entire generating circle.
+
+4.6 Unit-sphere tie identities
+
+Now let q=(x,y,z) be a unit vector. Set
+
+A=sqrt(x^2+y^2),
+B=sqrt(y^2+z^2).
+
+The tie equation m_1=m_2 is
+
+-r y/2-r A = r y/2-r B,
+
+equivalently
+
+B-A=y.                                               (4.1)
+
+Also
+
+A^2+B^2=x^2+z^2+2y^2=1+y^2.                         (4.2)
+
+Since B=A+y, substitution into (4.2) gives
+
+A^2+(A+y)^2=1+y^2,
+2A(A+y)=1.
+
+Therefore
+
+AB=1/2.                                               (4.3)
+
+In particular A and B are strictly positive on the tie set. The formulae for b_1 and b_2 are therefore valid everywhere on the tie set.
+
+4.7 Orthogonality of the tie segment
+
+For unit radius, write d=b_2-b_1. Direct subtraction gives
+
+d=(x/A, 1+y/A-y/B, -z/B).
+
+Using x^2+y^2=A^2 and y^2+z^2=B^2,
+
+d dot q
+=x^2/A+y+y^2/A-y^2/B-z^2/B
+=A-B+y
+=0,
+
+where (4.1) was used in the final equality. For radius r, the segment vector is r d, so it remains orthogonal to q.
+
+4.8 Constant length of the tie segment
+
+Again take r=1 initially. From (4.1) and (4.3),
+
+1/A-1/B=(B-A)/(AB)=2y.
+
+Hence the second coordinate of d is
+
+1+y(1/A-1/B)=1+2y^2.
+
+Furthermore,
+
+x^2/A^2=1-y^2/A^2,
+z^2/B^2=1-y^2/B^2.
+
+Thus
+
+||d||^2
+=2-y^2(1/A^2+1/B^2)+(1+2y^2)^2.
+
+But
+
+1/A^2+1/B^2
+=(A^2+B^2)/(A^2B^2)
+=(1+y^2)/(1/4)
+=4(1+y^2).
+
+Substitution yields
+
+||d||^2
+=2-4y^2(1+y^2)+1+4y^2+4y^4
+=3.
+
+Scaling both circles by r scales the endpoint difference by r. Therefore
+
+||d_r||=sqrt(3) r.
+
+This completes the proof. QED.
+
+5. SUPPORT DISCRIMINATOR AND ACTIVE-STRATUM CONVENTION
+
+For unit q=(x,y,z), define
+
+Delta(q)=m_1(q)-m_2(q)=B-A-y.
+
+Then:
+- Delta<0: C_1 supplies the unique active support point.
+- Delta>0: C_2 supplies the unique active support point.
+- Delta=0: the exposed face is the segment [b_1,b_2].
+
+The sign convention is fixed here and must be preserved in later manuscripts. The support function for the minimum convention is
+h^-_{B_r}(q)=min_{w in B_r} q dot w.
+It is positively homogeneous:
+h^-_{B_r}(lambda q)=lambda h^-_{B_r}(q) for lambda>0.
+The support face itself depends only on the positive ray through q.
+
+6. CONSEQUENCES AND MODEL BOUNDARIES
+
+6.1 Exact support geometry
+
+The theorem gives a complete active-face classification for every nonzero support direction, including the exceptional directions for which one projected coefficient pair vanishes.
+
+6.2 Segment geometry
+
+On the tie set, the segment is tangent to the support plane because d_r dot q=0, and its length is sqrt(3)r. These are geometric facts about this particular oloid model.
+
+6.3 What does not follow
+
+The theorem does not determine:
+- a time-dependent angular velocity;
+- a friction force or friction law;
+- force-driven or dynamically selected rolling;
+- impact or compliant-contact behavior;
+- admissible path-space components or homotopy groups;
+- a classification for other convex bodies;
+- any cryptographic property.
+
+The later segment-stratum and hybrid path-space theorems require additional hypotheses and independent proofs. The support-face theorem alone does not establish them.
+
+7. RELATION TO PRIOR WORK AND NOVELTY BOUNDARY
+
+The body B_r is the classical oloid. Dirnböck and Stachel define the oloid as the convex hull of two unit circles in perpendicular planes, use the same coordinate equations, and prove that the generators of the bounding torse have constant length sqrt(3) (Journal for Geometry and Graphics 1 (1997), 105–118). Their result makes clear that the constant segment-length identity in this manuscript is established prior geometry, not a new discovery.
+
+Kuleshov, Hubbard, Peterson, and Gede study the oloid as the convex hull of two equal-radius disks in perpendicular planes and analyze its no-slip motion on a horizontal plane (Russian Journal of Nonlinear Dynamics 7 (2011), no. 4, 825–835, DOI 10.20537/nd1104006). Bäsel (2018) studies integral-geometric properties of the same convex body.
+
+The precise statement proved here is the support-minimizer classification in the declared coordinate model, with explicit treatment of zero projected radii and the tie-face convex hull. The present literature check confirms substantial prior work on the underlying oloid geometry and its constant-length generators. It does not establish a novelty or priority claim for this support-face formulation. Any such claim would require a broader search of convex-geometry and oloid literature, including older sources and non-English publications.
+
+8. VERIFICATION STATUS AND OPEN CHECKS
+
+Internal mathematical status:
+- Circle support minima: re-derived exactly.
+- Convex-hull minimization step: proved directly by linearity and convex combinations.
+- Strict-side active point: proved.
+- Tie-side exposed segment: proved.
+- Zero-projection cases: explicitly handled.
+- Distinctness of tie endpoints: proved.
+- Tie-segment orthogonality: proved.
+- Constant tie-segment length: re-derived exactly.
+
+Review status:
+- Internal adversarial re-derivation recorded on 9 December 2026.
+- No external specialist review has been obtained.
+- No exhaustive novelty or priority review has been completed.
+- No numerical near-tie error bound is claimed.
+- This draft is not peer-reviewed and is not submission-ready.
+
+9. REFERENCES
+
+[1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
+
+[2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
+
+[3] U. Bäsel, “The Mean Width and Integral Geometric Properties of the Oloid,” Journal for Geometry and Graphics, vol. 22, no. 2, 2018, pp. 149–161.
+
+[4] H. H. Busemann, Convex Surfaces, Interscience Publishers, 1958. (General convex-surface background; cite only for claims actually used in any expanded version.)
+
+Bibliographic verification note: publication details for [1]–[3] were checked against publisher/journal or bibliographic records available during the 9 December 2026 literature pass. A full citation-chain and historical-priority search remains open.
+
+10. REPOSITORY RECORDS
+
+Controlling mathematical records:
+- mathematics/FOUNDATIONS_AND_CONVENTIONS.md
+- mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md, E01–E09
+- mathematics/THEOREM_SERIES.md, Theorem I
+- mathematics/PROVEN_RESULTS_CATALOG.md, Sections A1–A2
+- research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md
+- research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md
+
+END OF THEOREM I MANUSCRIPT
