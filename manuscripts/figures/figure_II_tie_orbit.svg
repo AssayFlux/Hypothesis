@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
 <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}.blue{stroke:#2869a2;fill:none;stroke-width:5}.teal{stroke:#07877d;fill:none;stroke-width:5}.gold{stroke:#d18a25;fill:none;stroke-width:7}</style></defs>
 <rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
-<text x="76" y="88" class="h">THEOREM II · SEGMENT-STRATUM FLOW &amp; ONE-CYCLE HOLONOMY</text><text x="78" y="124" class="sub">A prescribed-control orbit on the exact support tie curve, with pose and spinor return data</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<text x="76" y="88" class="h">SEGMENT-STRATUM FLOW &amp; ONE-CYCLE HOLONOMY</text><text x="78" y="124" class="sub">A prescribed-control orbit on the exact support tie curve, with pose and spinor return data</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
 <!-- panel 1 -->
 <rect x="70" y="180" width="650" height="710" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
 <text x="105" y="226" class="head">A. Tie curve on the body-frame unit sphere</text>
@@ -34,4 +34,4 @@
 <rect x="1250" y="630" width="245" height="105" rx="12" fill="#fff6e8" stroke="#ead0a5"/><text x="1270" y="670" class="eq">Δp∥</text><text x="1270" y="708" class="sm">|Δp∥| = 8√3πr/9</text>
 <text x="790" y="785" class="eq">Δp∥ = −i (8√3πr/9)eⁱᵅ*</text>
 <text x="790" y="830" class="sm">Vertical displacement = 0. The scalar control sets traversal timing; it is not a force law.</text>
-<text x="1510" y="940" text-anchor="end" class="tiny">THEOREM II · MODEL-SPECIFIC PRESCRIBED-CONTROL KINEMATICS</text></svg>
+<text x="1510" y="940" text-anchor="end" class="tiny">MODEL-SPECIFIC PRESCRIBED-CONTROL KINEMATICS</text></svg>
