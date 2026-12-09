@@ -131,3 +131,16 @@ Until those checks are complete, the only defensible statement is:
 > “We investigate the weak homotopy type of a specified finite-schedule hybrid no-slip path space for the oloid convex hull. The endpoint-fibration strategy is classical. A targeted literature search did not locate the exact hybrid point/segment theorem, but priority and novelty remain unresolved.”
 
 Do not write “first proof”, “first classification”, “no one has studied this”, or equivalent language.
+
+
+## 8. Additional citation-chain results found in the extended search
+
+The follow-up search located several further works that should be included in the eventual bibliography and specialist comparison:
+
+- Antonio Lerario and Andrea Mondino, “Homotopy properties of horizontal loop spaces and applications to closed sub-Riemannian geodesics,” *Transactions of the American Mathematical Society, Series B* 6 (2019), 187–214, DOI: 10.1090/btran/33. They prove a Hurewicz-fibration property for the base-point map on a horizontal free-loop space in the (W^{1,2}) topology and compare its homotopy with the ordinary free-loop space. This is relevant adjacent precedent for the general fibration architecture, though it concerns free loops and a smooth horizontal distribution rather than the proposed fixed-endpoint hybrid oloid class. https://doi.org/10.1090/btran/33
+- Andrei A. Agrachev, Francesco Boarotto and Antonio Lerario, “Homotopically invisible singular curves,” *Calculus of Variations and Partial Differential Equations* 56 (2017), article 105, DOI: 10.1007/s00526-017-1203-z. It studies how singular curves affect the topology of horizontal path spaces for totally nonholonomic distributions of rank at least three. This is relevant because Theorem V must not assume that endpoint-map singularities are harmless without proof. https://doi.org/10.1007/s00526-017-1203-z
+- Erasmo Caponio, Miguel Ángel Javaloyes and Antonio Masiello, “Multiple connecting geodesics of a Randers–Kropina metric via homotopy theory for solutions of an affine control system,” *Topological Methods in Nonlinear Analysis* 61 (2023), no. 1, 527–547, DOI: 10.12775/TMNA.2022.066. This is another application of homotopy methods for affine control systems; it is not an oloid path-space classification. https://doi.org/10.12775/TMNA.2022.066
+
+### Consequence for the proof strategy
+
+Theorem V should be positioned as a model-specific theorem about a hybrid admissible class, not as a new endpoint-fibration principle. The literature also makes it important to investigate singular/abnormal trajectories and to verify whether a smooth bracket-generating distribution model can genuinely encode the strict point modes without changing the finite-schedule, tie and uniform-(C^0) requirements. No such reduction has yet been proved.
