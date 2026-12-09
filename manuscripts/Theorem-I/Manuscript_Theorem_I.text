@@ -55,17 +55,17 @@ Only q neq 0 is considered in the theorem. For q=0, every point of B_r minimizes
 Set
 
 \[
-rho_1 = sqrt(a^2+b^2),
+\rho_1=\sqrt{a^2+b^2},
 \]
 \[
-rho_2 = sqrt(b^2+c^2).
+\rho_2=\sqrt{b^2+c^2}.
 \]
 
 When rho_1>0 and rho_2>0, define
 
-b_1(q)=(-r a/rho_1, -r/2-r b/rho_1, 0),
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
 
-b_2(q)=(0, r/2-r b/rho_2, -r c/rho_2).
+b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
 
 These are the unique minimizers on C_1 and C_2, respectively, when the corresponding projected radius is nonzero.
 
@@ -97,7 +97,7 @@ For a unit support direction q=(x,y,z), the two minima are
 m_1(q)=-r(y/2+A),
 m_2(q)= r(y/2-B),
 
-where A=sqrt(x^2+y^2), B=sqrt(y^2+z^2). Thus the tie set is
+where \(A=\sqrt{x^2+y^2}\) and \(B=\sqrt{y^2+z^2}\). Thus the tie set is
 B-A-y=0.
 
 On the tie set, the segment vector d_r=b_2-b_1 satisfies
@@ -116,22 +116,22 @@ where u^2+v^2=1.
 
 Then
 
-L_q(w_1)=-rb/2+r(au+bv).
+L_q(w_1)=-\frac{rb}{2}+r(au+bv).
 
 If rho_1>0, Cauchy–Schwarz gives
 \[
-au+bv >= -sqrt(a^2+b^2)=-rho_1,
+au+bv\ge-\sqrt{a^2+b^2}=-\rho_1,
 \]
 with equality if and only if
-(u,v)=(-a/rho_1,-b/rho_1).
+(u,v)=(-a/\rho_1,-b/\rho_1).
 
 Consequently the minimum on C_1 is
 
-m_1(q)=-rb/2-rho_1,
+m_1(q)=-\frac{rb}{2}-\rho_1,
 
 and its unique minimizer is
 
-b_1(q)=(-ra/rho_1,-r/2-rb/rho_1,0).
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right).
 
 If rho_1=0, then a=b=0. The functional is identically zero on C_1, so its minimum there is zero and every point of C_1 is a minimizer on that circle.
 
@@ -144,22 +144,22 @@ where u^2+v^2=1.
 
 Then
 
-L_q(w_2)=rb/2+r(bu+cv).
+L_q(w_2)=\frac{rb}{2}+r(bu+cv).
 
 If rho_2>0, Cauchy–Schwarz gives
 \[
-bu+cv >= -sqrt(b^2+c^2)=-rho_2,
+bu+cv\ge-\sqrt{b^2+c^2}=-\rho_2,
 \]
 with equality if and only if
-(u,v)=(-b/rho_2,-c/rho_2).
+(u,v)=(-b/\rho_2,-c/\rho_2).
 
 Thus
 
-m_2(q)=rb/2-rho_2,
+m_2(q)=\frac{rb}{2}-\rho_2,
 
 and the unique minimizer is
 
-b_2(q)=(0,r/2-rb/rho_2,-rc/rho_2).
+b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
 
 If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimum there is zero and every point of C_2 minimizes on that circle.
 
@@ -228,7 +228,7 @@ Thus the tie face is a nondegenerate segment. The zero-projection cases have alr
 Now let q=(x,y,z) be a unit vector. Set
 
 \[
-A=sqrt(x^2+y^2),
+A=\sqrt{x^2+y^2},
 \]
 \[
 B=sqrt(y^2+z^2).
@@ -240,7 +240,7 @@ The tie equation m_1=m_2 is
 
 equivalently
 
-B-A=y.                                               (4.1)
+B-A=y. \qquad (4.1)
 
 Also
 
@@ -253,7 +253,7 @@ A^2+(A+y)^2=1+y^2,
 
 Therefore
 
-AB=1/2.                                               (4.3)
+AB=\frac12. \qquad (4.3)
 
 In particular A and B are strictly positive on the tie set. The formulae for b_1 and b_2 are therefore valid everywhere on the tie set.
 
@@ -276,7 +276,7 @@ where (4.1) was used in the final equality. For radius r, the segment vector is 
 
 Again take r=1 initially. From (4.1) and (4.3),
 
-1/A-1/B=(B-A)/(AB)=2y.
+\frac1A-\frac1B=\frac{B-A}{AB}=2y.
 
 Hence the second coordinate of d is
 
@@ -318,9 +318,9 @@ For unit q=(x,y,z), define
 Delta(q)=m_1(q)-m_2(q)=B-A-y.
 
 Then:
-- Delta<0: C_1 supplies the unique active support point.
-- Delta>0: C_2 supplies the unique active support point.
-- Delta=0: the exposed face is the segment [b_1,b_2].
+- \(\Delta<0\): \(C_1\) supplies the unique active support point.
+- \(\Delta>0\): \(C_2\) supplies the unique active support point.
+- \(\Delta=0\): the exposed face is the segment \([b_1,b_2]\).
 
 The sign convention is fixed here and must be preserved in later manuscripts. The support function for the minimum convention is
 h^-_{B_r}(q)=min_{w in B_r} q dot w.

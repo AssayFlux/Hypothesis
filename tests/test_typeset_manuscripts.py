@@ -270,6 +270,17 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             self.assertNotIn("U -> -U", text, source.name)
             self.assertNotIn("40 pi/27", text, source.name)
             self.assertNotIn("8 sqrt(3) pi", text, source.name)
+            prose = []
+            in_fence = False
+            for line in text.splitlines():
+                if line.strip().startswith(("~~~", "```")):
+                    in_fence = not in_fence
+                    continue
+                if not in_fence:
+                    prose.append(line)
+            prose_text = "\n".join(prose)
+            self.assertNotRegex(prose_text, r"(?<!\\)\bsqrt\(", source.name)
+            self.assertNotRegex(prose_text, r"(?<!\\)\bpi/", source.name)
             self.assertNotIn("\\\\(", text, source.name)
 
     def test_all_seven_manuscripts_reference_existing_svg_figures(self):

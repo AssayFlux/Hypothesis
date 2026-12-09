@@ -124,17 +124,17 @@ Only q neq 0 is considered in the theorem. For q=0, every point of B_r minimizes
 Set
 
 \[
-rho_1 = sqrt(a^2+b^2),
+\rho_1=\sqrt{a^2+b^2},
 \]
 \[
-rho_2 = sqrt(b^2+c^2).
+\rho_2=\sqrt{b^2+c^2}.
 \]
 
 When rho_1>0 and rho_2>0, define
 
-b_1(q)=(-r a/rho_1, -r/2-r b/rho_1, 0),
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
 
-b_2(q)=(0, r/2-r b/rho_2, -r c/rho_2).
+b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
 
 These are the unique minimizers on C_1 and C_2, respectively, when the corresponding projected radius is nonzero.
 
@@ -166,7 +166,7 @@ For a unit support direction q=(x,y,z), the two minima are
 m_1(q)=-r(y/2+A),
 m_2(q)= r(y/2-B),
 
-where A=sqrt(x^2+y^2), B=sqrt(y^2+z^2). Thus the tie set is
+where \(A=\sqrt{x^2+y^2}\) and \(B=\sqrt{y^2+z^2}\). Thus the tie set is
 B-A-y=0.
 
 On the tie set, the segment vector d_r=b_2-b_1 satisfies
@@ -185,22 +185,22 @@ where u^2+v^2=1.
 
 Then
 
-L_q(w_1)=-rb/2+r(au+bv).
+L_q(w_1)=-\frac{rb}{2}+r(au+bv).
 
 If rho_1>0, Cauchy–Schwarz gives
 \[
-au+bv >= -sqrt(a^2+b^2)=-rho_1,
+au+bv\ge-\sqrt{a^2+b^2}=-\rho_1,
 \]
 with equality if and only if
-(u,v)=(-a/rho_1,-b/rho_1).
+(u,v)=(-a/\rho_1,-b/\rho_1).
 
 Consequently the minimum on C_1 is
 
-m_1(q)=-rb/2-rho_1,
+m_1(q)=-\frac{rb}{2}-\rho_1,
 
 and its unique minimizer is
 
-b_1(q)=(-ra/rho_1,-r/2-rb/rho_1,0).
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right).
 
 If rho_1=0, then a=b=0. The functional is identically zero on C_1, so its minimum there is zero and every point of C_1 is a minimizer on that circle.
 
@@ -213,22 +213,22 @@ where u^2+v^2=1.
 
 Then
 
-L_q(w_2)=rb/2+r(bu+cv).
+L_q(w_2)=\frac{rb}{2}+r(bu+cv).
 
 If rho_2>0, Cauchy–Schwarz gives
 \[
-bu+cv >= -sqrt(b^2+c^2)=-rho_2,
+bu+cv\ge-\sqrt{b^2+c^2}=-\rho_2,
 \]
 with equality if and only if
-(u,v)=(-b/rho_2,-c/rho_2).
+(u,v)=(-b/\rho_2,-c/\rho_2).
 
 Thus
 
-m_2(q)=rb/2-rho_2,
+m_2(q)=\frac{rb}{2}-\rho_2,
 
 and the unique minimizer is
 
-b_2(q)=(0,r/2-rb/rho_2,-rc/rho_2).
+b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
 
 If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimum there is zero and every point of C_2 minimizes on that circle.
 
@@ -297,7 +297,7 @@ Thus the tie face is a nondegenerate segment. The zero-projection cases have alr
 Now let q=(x,y,z) be a unit vector. Set
 
 \[
-A=sqrt(x^2+y^2),
+A=\sqrt{x^2+y^2},
 \]
 \[
 B=sqrt(y^2+z^2).
@@ -309,7 +309,7 @@ The tie equation m_1=m_2 is
 
 equivalently
 
-B-A=y.                                               (4.1)
+B-A=y. \qquad (4.1)
 
 Also
 
@@ -322,7 +322,7 @@ A^2+(A+y)^2=1+y^2,
 
 Therefore
 
-AB=1/2.                                               (4.3)
+AB=\frac12. \qquad (4.3)
 
 In particular A and B are strictly positive on the tie set. The formulae for b_1 and b_2 are therefore valid everywhere on the tie set.
 
@@ -345,7 +345,7 @@ where (4.1) was used in the final equality. For radius r, the segment vector is 
 
 Again take r=1 initially. From (4.1) and (4.3),
 
-1/A-1/B=(B-A)/(AB)=2y.
+\frac1A-\frac1B=\frac{B-A}{AB}=2y.
 
 Hence the second coordinate of d is
 
@@ -387,9 +387,9 @@ For unit q=(x,y,z), define
 Delta(q)=m_1(q)-m_2(q)=B-A-y.
 
 Then:
-- Delta<0: C_1 supplies the unique active support point.
-- Delta>0: C_2 supplies the unique active support point.
-- Delta=0: the exposed face is the segment [b_1,b_2].
+- \(\Delta<0\): \(C_1\) supplies the unique active support point.
+- \(\Delta>0\): \(C_2\) supplies the unique active support point.
+- \(\Delta=0\): the exposed face is the segment \([b_1,b_2]\).
 
 The sign convention is fixed here and must be preserved in later manuscripts. The support function for the minimum convention is
 h^-_{B_r}(q)=min_{w in B_r} q dot w.
@@ -530,9 +530,9 @@ q=R^T n=(x,y,z) in S^2.
 Set
 
 \[
-A=sqrt(x^2+y^2),
+A=\sqrt{x^2+y^2},
 \]
-B_*=sqrt(y^2+z^2).
+B_*=\sqrt{y^2+z^2}.
 
 To avoid confusion between the body B and the scalar B_*, the latter is used throughout. The two support minima are
 
@@ -541,14 +541,14 @@ m_2= y/2-B_*.
 
 The tie set is
 
-Sigma={q in S^2 : m_1(q)=m_2(q)}.
+\Sigma=\{q\in S^2:m_1(q)=m_2(q)\}.
 
 On Sigma,
 
 B_*-A=y,
 A B_*=1/2,
 \[
-A+B_*=sqrt(2+y^2).
+A+B_*=\sqrt{2+y^2}.
 \]
 
 The active support points at unit radius are
@@ -558,9 +558,9 @@ b_2=(0,1/2-y/B_*,-z/B_*),
 
 and the segment vector is d=b_2-b_1. The identities
 
-d dot q=0,
+d\cdot q=0,
 \[
-||d||=sqrt(3)
+\|d\|=\sqrt{3}
 \]
 
 hold on Sigma. For physical radius r the body-frame segment vector is r d.
@@ -586,7 +586,7 @@ THEOREM II
 
 For the unit-radius oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
 
-tau(t)=r integral_{t_0}^t kappa(s) ds.
+\tau(t)=r\int_{t_0}^t\kappa(s)\,ds.
 
 Then, wherever tau is used as an increasing orbit parameter, the support direction satisfies
 
@@ -600,7 +600,7 @@ One complete forward traversal has normalized period
 
 \(P=2\sqrt{2}K(-1/8)\),
 
-where K(m)=integral_0^(pi/2) (1-m sin^2(theta))^(-1/2) dtheta uses the elliptic parameter m.
+where \(K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\,d\theta\) uses the elliptic parameter \(m\).
 
 If e=R d is the world segment direction and alpha is its oriented angle in the fixed support plane, then
 
@@ -609,22 +609,22 @@ d alpha/dtau=4y.
 One complete traversal returns the orientation to its initial value in \(\mathrm{SO}(3)\), while its continuous \(\mathrm{SU}(2)\) lift changes sign. The horizontal translation after one complete traversal has magnitude \(8\sqrt{3}\pi r/9\). More precisely, if theta is the global tie-curve parameter defined below and alpha_* is the phase constant in
 
 \[
-alpha(theta)=alpha_*-2 arcsin(cos(theta)/3),
+\alpha(\theta)=\alpha_*-2\arcsin\left(\frac{\cos\theta}{3}\right),
 \]
 
 then the horizontal displacement, in complex coordinates in the oriented support plane, is
 
 \[
-Delta p_parallel = -i (8 sqrt(3) pi r/9) exp(i alpha_*).
+\Delta p_{\parallel}=-i\frac{8\sqrt3\pi r}{9}e^{i\alpha_*}.
 \]
 
 The vertical displacement is zero. For the reference initial data
 \[
-q_0=(1,0,1)/sqrt(2), R_0=R_y(-pi/4), the translation is
+q_0=\frac1{\sqrt2}(1,0,1),\qquad R_0=R_y\left(-\frac\pi4\right),\qquad \text{the translation is}
 \]
 
 \[
-Delta p_parallel=(40 pi r/27, -8 sqrt(2) pi r/27, 0).
+\Delta p_{\parallel}=\left(\frac{40\pi r}{27},-\frac{8\sqrt2\pi r}{27},0\right).
 \]
 
 All statements are for the prescribed-control ideal segment-contact model. No force law, friction-selection rule, or general-body result is asserted.
@@ -660,7 +660,7 @@ dDelta/dtau=grad Delta dot(q cross d)=0.
 The gradient is nonzero on Sigma, so Sigma is a regular one-dimensional submanifold. Since d is perpendicular to q and has length sqrt(3),
 
 \[
-||X(q)||=||q cross d||=sqrt(3).
+\|X(q)\|=\|q\times d\|=\sqrt3.
 \]
 
 Thus the vector field has no zero on Sigma. The scalar control changes only the speed and orientation of traversal; kappa=0 pauses the motion, and reversing the sign reverses traversal.
@@ -675,61 +675,61 @@ A B_*=1/2.
 It follows that
 
 \[
-A+B_*=sqrt(2+y^2)=:S,
+A+B_*=\sqrt{2+y^2}=:S,
 \]
 \[
-A=(S-y)/2,
+A=\frac{S-y}{2},
 \]
 B_*=(S+y)/2.
 
 The remaining coordinates are
 
 \[
-x=epsilon_x sqrt(A^2-y^2),
+x=\varepsilon_x\sqrt{A^2-y^2},
 \]
 \[
-z=epsilon_z sqrt(B_*^2-y^2).
+z=\varepsilon_z\sqrt{B_*^2-y^2}.
 \]
 
 The radicands are nonnegative exactly for -1/2<=y<=1/2. The four sign choices form four arcs. At y=1/2, x=0 and adjacent arcs join by changing epsilon_x. At y=-1/2, z=0 and adjacent arcs join by changing epsilon_z. Their interiors are disjoint. Hence the tie set is one simple closed curve.
 
 A global angular parameter is defined by
 
-y=(1/2) sin(theta),
-xz=(1/2) cos(theta).
+y=\frac12\sin\theta,
+xz=\frac12\cos\theta.
 
 The second component of q'=q cross d is
 
 \[
-y'=xz(1/A+1/B_*)=2xz(A+B_*)=2xz S.
+y'=xz\left(\frac1A+\frac1{B_*}\right)=2xz(A+B_*)=2xzS.
 \]
 
 Consequently
 
 \[
-y'=cos(theta) sqrt(2+y^2),
+y'=\cos\theta\sqrt{2+y^2},
 \]
 
 and, by continuity at the turning points,
 
 \[
-theta'=2 sqrt(2+y^2)=sqrt(8+sin^2(theta)).
+\theta'=2\sqrt{2+y^2}=\sqrt{8+\sin^2\theta}.
 \]
 
 The four sign arcs close only after theta traverses 4 pi. Therefore
 
 \[
-P=integral_0^(4pi) dtheta/sqrt(8+sin^2(theta))
+P=\int_0^{4\pi}\frac{d\theta}{\sqrt{8+\sin^2\theta}}
 \]
 \[
-=8 integral_0^(pi/2) dtheta/sqrt(8+sin^2(theta))
+=8\int_0^{\pi/2}\frac{d\theta}{\sqrt{8+\sin^2\theta}}
 \]
 \[
-=2 sqrt(2) K(-1/8).
+=2\sqrt2K\left(-\frac18\right).
 \]
 
 Here the parameter convention is explicit:
-K(m)=integral_0^(pi/2) (1-m sin^2(theta))^(-1/2) dtheta.
+K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\,d\theta.
 Thus -1/8 is the elliptic parameter, not the modulus.
 
 Equivalently, the scalar first integral is
@@ -751,7 +751,7 @@ e'=R d'.
 Also e is horizontal, perpendicular to n, and has constant norm sqrt(3). Write
 
 \[
-e=sqrt(3)(cos(alpha),sin(alpha),0)
+e=\sqrt3(\cos\alpha,\sin\alpha,0)
 \]
 
 in an oriented orthonormal coordinate system in the support plane. Then
@@ -791,13 +791,13 @@ d alpha/dtau=4y.
 Using y=(1/2)sin(theta) and theta'=sqrt(8+sin^2(theta)) gives
 
 \[
-d alpha/dtheta=2 sin(theta)/sqrt(9-cos^2(theta)).
+\frac{d\alpha}{d\theta}=\frac{2\sin\theta}{\sqrt{9-\cos^2\theta}}.
 \]
 
 Integration yields
 
 \[
-alpha(theta)=alpha_*-2 arcsin(cos(theta)/3),
+\alpha(\theta)=\alpha_*-2\arcsin\left(\frac{\cos\theta}{3}\right),
 \]
 
 where alpha_* is constant along the orbit. This formula is continuous through all four sign arcs and returns alpha to its initial value after theta advances by 4 pi.
@@ -823,7 +823,7 @@ This is the standard nontrivial loop in \(\mathrm{SO}(3)\) and its lift to the d
 On the tie set the common support value is
 
 \[
-h=q dot b_1=-A-y/2=-1/2 sqrt(2+y^2).
+h=q\cdot b_1=-A-\frac y2=-\frac12\sqrt{2+y^2}.
 \]
 
 Write b_1=hq+t with t perpendicular to q. Both d and t lie in q-perp, so d cross t is parallel to q. From the point no-slip translation equation,
@@ -832,53 +832,53 @@ p'=-R(d cross b_1)
 
 in normalized time (unit radius). Its horizontal projection is
 
-Pi_(n-perp) p'=h R(q cross d)=h(n cross e).
+\Pi_{n^\perp}p'=hR(q\times d)=h(n\times e).
 
 In complex coordinates in the oriented support plane, this is
 
 \[
-i sqrt(3) h exp(i alpha) d tau.
+i\sqrt3\,h e^{i\alpha}\,d\tau.
 \]
 
 From theta'=2 sqrt(2+y^2), one has
 
-h=-theta'/4,
-h d tau=-dtheta/4.
+h=-\frac{\theta'}4,
+h\,d\tau=-\frac{d\theta}{4}.
 
 Therefore the full-cycle horizontal displacement is
 
 \[
-Delta p_parallel=-(i sqrt(3)/4) integral_0^(4pi) exp(i alpha(theta)) dtheta.
+\Delta p_{\parallel}=-\frac{i\sqrt3}{4}\int_0^{4\pi}e^{i\alpha(\theta)}\,d\theta.
 \]
 
 Substitute the angle formula:
 
 \[
-exp(i alpha(theta))
+e^{i\alpha(\theta)}
 \]
-=exp(i alpha_*) exp(-2i arcsin(cos(theta)/3)).
+=e^{i\alpha_*}e^{-2i\arcsin(\cos\theta/3)}.
 
 Using
 
 \[
-exp(-2i arcsin(u))=1-2u^2-2iu sqrt(1-u^2),
+e^{-2i\arcsin u}=1-2u^2-2iu\sqrt{1-u^2},
 \]
 
 the odd-in-cos(theta) term integrates to zero over 0<=theta<=4pi. The remaining integral is
 
-integral_0^(4pi) (1-2 cos^2(theta)/9) dtheta
-=32 pi/9.
+\int_0^{4\pi}\left(1-\frac29\cos^2\theta\right)\,d\theta
+=\frac{32\pi}{9}.
 
 Thus
 
 \[
-Delta p_parallel=-i (8 sqrt(3) pi/9) exp(i alpha_*)
+\Delta p_{\parallel}=-i\frac{8\sqrt3\pi}{9}e^{i\alpha_*}
 \]
 
 for unit radius. Scaling the geometry by r scales the segment vector and translation linearly, so
 
 \[
-Delta p_parallel=-i (8 sqrt(3) pi r/9) exp(i alpha_*).
+\Delta p_{\parallel}=-i\frac{8\sqrt3\pi r}{9}e^{i\alpha_*}.
 \]
 
 Its magnitude is \(8\sqrt{3}\pi r/9\).
@@ -888,30 +888,30 @@ The vertical displacement vanishes: the support gap is maintained at zero and th
 For the reference pose
 
 \[
-q_0=(1,0,1)/sqrt(2),
+q_0=\frac1{\sqrt2}(1,0,1),
 \]
-R_0=R_y(-pi/4),
+R_0=R_y\left(-\frac\pi4\right),
 
-the initial world segment direction is e_0=(sqrt(2),1,0), with alpha_0=arctan(1/sqrt(2)). At theta=0,
+the initial world segment direction is \\(e_0=(\\sqrt2,1,0)\\), with \\(\\alpha_0=\\arctan(1/\\sqrt2)\\). At \\(\\theta=0\\),
 
-alpha_*=alpha_0+2 arcsin(1/3).
+\alpha_*=\alpha_0+2\arcsin(1/3).
 
 Exact trigonometry gives
 
 \[
-sin(alpha_*)=5sqrt(3)/9,
+\sin\alpha_*=\frac{5\sqrt3}{9},
 \]
 \[
-cos(alpha_*)=sqrt(6)/9.
+\cos\alpha_*=\frac{\sqrt6}{9}.
 \]
 
-Since -i exp(i alpha_*)=sin(alpha_*)-i cos(alpha_*), the reference displacement is
+Since \(-ie^{i\alpha_*}=\sin\alpha_*-i\cos\alpha_*\), the reference displacement is
 
 \[
-Delta p_parallel=(40 pi/27,-8 sqrt(2) pi/27,0)
+\Delta p_{\parallel}=\left(\frac{40\pi}{27},-\frac{8\sqrt2\pi}{27},0\right)
 \]
 
-for unit radius, and the stated vector multiplied by r for radius r.
+for unit radius, and the stated vector multiplied by \(r\) for radius \(r\).
 
 9. PRIOR WORK AND NOVELTY BOUNDARY
 
