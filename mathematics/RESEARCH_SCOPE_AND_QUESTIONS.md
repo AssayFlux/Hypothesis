@@ -11,6 +11,8 @@
 
 Theorem IV is **PROVED** for the declared finite-schedule, globally \(C^1\), prescribed-control oloid hybrid path space, with exact complete endpoints and uniform \(C^0\) topology. Theorem V now strengthens this result: the orientation projection is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints. Consequently every endpoint fibre is nonempty, has exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
 
+**Model boundary:** Theorem V is the hybrid support-contact model of the oloid convex hull (one active support point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model of Kuleshov et al. (2011). See the [prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+
 Theorem V's proof uses V1–V6: continuous polynomial tie-stopping, strict-chart rectangle displacement, uniform small-translation steering, tie-inclusive local endpoint steering, an endpoint Serre fibration, and the natural long-exact-sequence comparison. The source draft's stronger Hurewicz-fibration assertion is not claimed. Controlling records:
 - [Theorem series](THEOREM_SERIES.md)
 - [Theorem IV path-space specification](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md)
