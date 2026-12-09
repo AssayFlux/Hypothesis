@@ -392,3 +392,8 @@ Theorem I's constant sqrt(3)r generator length is established oloid geometry, no
 ## Manuscript mathematical typesetting — 9 December 2026
 
 The six-manuscript Pandoc/XeLaTeX pipeline now includes a conservative presentation adapter for clearly equation-shaped standalone ASCII lines. The canonical `.text` sources are unchanged. The adapter covers only a limited subset of legacy notation; it is not a general mathematical parser and does not replace manual review of multiline formulas, prose-embedded expressions, or ambiguous syntax. GitHub Actions run `48237376482` was observed as **pending** after the latest script commit. Until that run succeeds and the six generated PDFs are inspected page by page, the existing PDFs remain legacy outputs and the typesetting migration is **in progress**. No claim of final PDF verification is made.
+
+
+## Manuscript typesetting engineering update — 9 December 2026
+
+The first CI attempt exposed a Pandoc delimiter failure: the adapter emitted `\\[` delimiters while the selected Markdown extensions did not parse them as display math. The adapter now emits Pandoc-supported `$$ ... $$` display blocks, preserves existing TeX math environments and fenced code, and has regression tests covering conversion, prose preservation, existing math, code fences and real newline handling. The workflow now runs those tests before attempting the six PDFs. The previous run failed before producing PDFs; the corrected workflow has not yet been executed. The migration therefore remains **IN PROGRESS / NOT VERIFIED**.
