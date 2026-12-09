@@ -125,8 +125,8 @@ def legacy_inline_expression_to_tex(expression: str) -> str:
         lambda m: chr(92) + m.group(1) + "_{" + m.group(2) + "}",
         tex,
     )
-    tex = re.sub(r"\bSO\(", r"\mathrm{SO}(", tex)
-    tex = re.sub(r"\bSE\(", r"\mathrm{SE}(", tex)
+    tex = re.sub(r"\bSO\(", lambda _m: r"\mathrm{SO}(", tex)
+    tex = re.sub(r"\bSE\(", lambda _m: r"\mathrm{SE}(", tex)
     tex = re.sub(
         r"\|\|([^|]+)\|\|",
         lambda m: r"\lVert " + m.group(1) + r" \rVert",
