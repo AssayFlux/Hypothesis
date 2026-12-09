@@ -38,8 +38,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         source = dollars + "x = y" + dollars + "\n\nB_r = conv(C_1 union C_2)."
         result = MODULE.typeset_legacy_ascii_math(source)
         self.assertTrue(result.endswith("\n" + dollars))
-        self.assertIn(r"\\operatorname{conv}", result)
-        self.assertIn(r"\\cup", result)
+        self.assertIn(chr(92) + "operatorname{conv}", result)
+        self.assertIn(chr(92) + "cup", result)
         self.assertEqual(result.count(dollars), 4)
 
     def test_single_line_bracket_display_math_does_not_capture_following_equations(self):
