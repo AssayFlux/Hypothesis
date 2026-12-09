@@ -136,9 +136,9 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         result = MODULE.legacy_formula_to_tex(
             "w=sum_j lambda_j s_j, where s_j in S, lambda_j>=0 and sum_j lambda_j=1."
         )
-        self.assertIn(r"\\sum_{j}", result)
-        self.assertIn(r"\\lambda_{j}", result)
-        self.assertIn(r"\\min", MODULE.legacy_formula_to_tex("m=min_j rho_j."))
+        self.assertIn(r"\sum_{j}", result)
+        self.assertIn(r"\lambda_{j}", result)
+        self.assertIn(r"\min", MODULE.legacy_formula_to_tex("m=min_j rho_j."))
 
     def test_ascii_membership_and_inequality_are_detected(self):
         membership = MODULE.legacy_formula_to_tex("q in S")
