@@ -377,37 +377,54 @@ def make_markdown(source: str) -> str:
         raise ValueError("Manuscript must contain a title and subtitle line")
     title = lines[0].replace('"', '\\"')
     subtitle = lines[1].replace('"', '\\"')
-    body = typeset_legacy_ascii_math("\n".join(lines[2:]))
+    author = "Md Safarujjaman"
+    date = "9 December 2026"
+    orcid = ""
+    body_lines = []
+    for line in lines[2:]:
+        if line.startswith("Author:"):
+            author = line.split(":", 1)[1].strip()
+        elif line.startswith("ORCID:"):
+            orcid = line.split(":", 1)[1].strip().rstrip("/")
+        elif line.startswith("Date:"):
+            date = line.split(":", 1)[1].strip()
+        else:
+            body_lines.append(line)
+    if orcid:
+        author = f"{author} (ORCID: {orcid.rsplit('/', 1)[-1]})"
+    author = author.replace('"', '\\"')
+    date = date.replace('"', '\\"')
+    body = typeset_legacy_ascii_math("\\n".join(body_lines))
     body = markdownize_headings(body)
     metadata = (
-        "---\n"
-        f'title: "{title}"\n'
-        f'subtitle: "{subtitle}"\n'
-        'author: "Md Safarujjaman"\n'
-        'date: "9 December 2026"\n'
-        'lang: en\n'
-        'documentclass: book\n'
-        'classoption: [oneside, openany]\n'
-        'geometry: margin=25mm\n'
-        'fontsize: 11pt\n'
-        'papersize: a4\n'
-        'mainfont: "lmroman10-regular"\n'
-        'mainfontoptions:\n'
-        '  - "Path=/usr/share/texmf/fonts/opentype/public/lm/"\n'
-        '  - "Extension=.otf"\n'
-        '  - "BoldFont=lmroman10-bold"\n'
-        '  - "ItalicFont=lmroman10-italic"\n'
-        '  - "BoldItalicFont=lmroman10-bolditalic"\n'
-        'mathfont: "latinmodern-math"\n'
-        'mathfontoptions:\n'
-        '  - "Path=/usr/share/texmf/fonts/opentype/public/lm-math/"\n'
-        '  - "Extension=.otf"\n'
-        'colorlinks: true\n'
-        'linkcolor: black\n'
-        'urlcolor: blue\n'
-        '---\n\n'
+        "---\\n"
+        f'title: "{title}"\\n'
+        f'subtitle: "{subtitle}"\\n'
+        f'author: "{author}"\\n'
+        f'date: "{date}"\\n'
+        'lang: en\\n'
+        'documentclass: book\\n'
+        'classoption: [oneside, openany]\\n'
+        'geometry: margin=25mm\\n'
+        'fontsize: 11pt\\n'
+        'papersize: a4\\n'
+        'mainfont: "lmroman10-regular"\\n'
+        'mainfontoptions:\\n'
+        '  - "Path=/usr/share/texmf/fonts/opentype/public/lm/"\\n'
+        '  - "Extension=.otf"\\n'
+        '  - "BoldFont=lmroman10-bold"\\n'
+        '  - "ItalicFont=lmroman10-italic"\\n'
+        '  - "BoldItalicFont=lmroman10-bolditalic"\\n'
+        'mathfont: "latinmodern-math"\\n'
+        'mathfontoptions:\\n'
+        '  - "Path=/usr/share/texmf/fonts/opentype/public/lm-math/"\\n'
+        '  - "Extension=.otf"\\n'
+        'colorlinks: true\\n'
+        'linkcolor: black\\n'
+        'urlcolor: blue\\n'
+        '---\\n\\n'
     )
-    return metadata + body + "\n"
+    return metadata + body + "\\n"
 
 
 def prepare_figure_pdfs() -> None:
