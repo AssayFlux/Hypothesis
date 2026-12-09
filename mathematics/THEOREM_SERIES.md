@@ -28,7 +28,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 ## Theorem IV — Full fixed-endpoint hybrid path classification
 
-**Defined path space.** The current target is the finite-schedule, globally C¹, prescribed-control no-slip path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\), with point and positive-duration segment intervals, the instantaneous segment constraint at every tie time, complete endpoints fixed in SE(3), and the uniform C⁰ topology. Its canonical definition is in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md), with the 9 December formal consistency audit in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md). The audit retains the canonical notation \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\) and makes explicit that uniform \(C^0\) continuity does not control slice derivatives or switching schedules.
+**Defined path space.** The target is the finite-schedule, globally \(C^1\), prescribed-control no-slip path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\), with point and positive-duration segment intervals, instantaneous segment compatibility at every tie, complete endpoints fixed in \(SE(3)\), and the uniform \(C^0\) topology. Its canonical definition is in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md), and the Gate 0 consistency audit is in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
 
 **Target.** Determine
 \[
@@ -37,9 +37,19 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Proved necessary invariant.** Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant under every fixed-endpoint homotopy in this path space.
 
-**Candidate, not theorem.** The path space may have exactly two components when nonempty and when both parities are represented. This is a conjecture only; no completeness result is claimed.
+**Candidate, not theorem.** If the path space is nonempty, the candidate classification is exactly two components, distinguished by relative orientation parity. This remains a conjecture until equal-parity injectivity is proved.
 
-**Specification status:** The preparatory path-space definition and consistency audit are **COMPLETE** (2026-12-09). This is not a proof of path-component classification and does not change the canonical proof-gate numbering.\n\n**Status:** Open. Positive-duration segment intervals can now be removed by a fixed-complete-endpoint normal push-off homotopy (Gate A); arbitrary-base exact translation correction (Gate C), representation of both relative orientation parities when the space is nonempty (Gate E), and conditional translation-lift continuity for jointly continuous tie-compatible velocity families (Gate B) are proved. Remaining work: construct a relative orientation homotopy for arbitrary same-parity boundary paths with the required regularity; prove equal-parity injectivity; and compare path-space topologies. Thus the path space has at least two components when nonempty, but no upper bound is yet proved.
+**Gate status (reassigned 9 December 2026).** The complete gate map and audit are in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md):
+- **Gate 0 — definition:** complete.
+- **Gate 1 — parity invariance:** proved.
+- **Gate 2 — removal of positive-duration segment intervals:** proved with explicit two-stage connector-retrace boundary-collar gluing.
+- **Gate 3a — translation-lift continuity:** proved conditionally for jointly continuous, tie-compatible velocity families; not implied by uniform \(C^0\) continuity alone.
+- **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
+- **Gate 4 — representation of both parities when the path space is nonempty:** proved.
+- **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** open. Its blockers are arbitrary boundary-path regularization, relative tie genericity, parameterized tie-stopping, joint velocity continuity, and exact endpoint/boundary gluing.
+- **Gate 6 — comparison with other topologies:** deferred and optional; it is not required to prove Theorem IV in the already-declared uniform \(C^0\) topology.
+
+**Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 would establish that equal-parity paths are connected, giving exactly two components. No upper bound is proved yet. Theorem IV remains **OPEN**.
 
 ## Later theorems
 
