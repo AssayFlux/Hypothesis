@@ -1,30 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8eaff"/><stop offset=".48" stop-color="#75a9d7"/><stop offset="1" stop-color="#285b91"/></linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f1e9"/><stop offset=".5" stop-color="#61bdb2"/><stop offset="1" stop-color="#147c79"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e1eb" stroke-width="1"/></pattern>
-<marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#43566d"/></marker>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#1c3148}.title{font-size:31px;font-weight:750;letter-spacing:.2px}.subtitle{font-size:16px;fill:#5b6f84}.call{font-size:19px;font-weight:700;fill:#203b58}.small{font-size:16px;fill:#4d647b}.math{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;fill:#173a5b}.axis{stroke:#43566d;stroke-width:3;fill:none;marker-end:url(#arr)}.leader{stroke:#607991;stroke-width:2;fill:none;stroke-dasharray:5 4}</style>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#eef3f8"/></linearGradient>
+ <linearGradient id="plane1" x2="1" y2="1"><stop stop-color="#4d91cf" stop-opacity=".20"/><stop offset="1" stop-color="#245a91" stop-opacity=".04"/></linearGradient>
+ <linearGradient id="plane2" x2="1" y2="1"><stop stop-color="#25a89b" stop-opacity=".20"/><stop offset="1" stop-color="#08796f" stop-opacity=".04"/></linearGradient>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#263f58"/></marker>
+ <marker id="gold" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#d18a25"/></marker>
+ <style>
+ text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750;letter-spacing:.3px}.sub{font-size:18px;fill:#536b81}.lab{font-size:20px;font-weight:650}.sm{font-size:17px;fill:#4e657b}.eq{font-family:Georgia,'Times New Roman',serif;font-size:22px;fill:#183b5a}.tiny{font-size:15px;fill:#60768b}.axis{stroke:#263f58;stroke-width:3;fill:none;marker-end:url(#arrow)}.guide{stroke:#7a90a5;stroke-width:2;stroke-dasharray:7 7;fill:none}.circ1{stroke:#2467a2;stroke-width:6;fill:none}.circ2{stroke:#07877d;stroke-width:6;fill:none}
+ </style>
 </defs>
-<rect width="1200" height="900" fill="url(#bg)"/><rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#d5e0ea" stroke-width="2"/><rect x="28" y="28" width="1144" height="104" rx="22" fill="#f3f7fb"/><path d="M28 110H1172" stroke="#d9e3ed" stroke-width="2"/>
-<text x="66" y="76" class="title">THEOREM I · SUPPORT-FACE GEOMETRY</text><text x="68" y="105" class="subtitle">Convex hull of the two generating arcs · exposed face at a tie direction</text><rect x="62" y="150" width="1076" height="650" rx="18" fill="url(#grid)" stroke="#d8e2ec" stroke-width="1.5"/>
-
-<g>
-<path d="M180 590 C150 480 245 330 420 300 C560 275 660 365 675 475 C688 570 575 650 420 670 C285 688 205 650 180 590Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
-<path d="M180 590 C220 520 320 480 450 465 C555 450 635 465 675 475" fill="none" stroke="#9fc8ec" stroke-width="2"/>
-<path d="M220 520 C280 420 430 365 575 390 M260 615 C365 565 535 540 650 560" fill="none" stroke="#8db7dd" stroke-width="2"/>
-<path d="M300 510 C310 390 390 270 505 225 C600 188 685 235 720 325 C755 415 700 515 610 570 C525 625 410 620 330 575Z" fill="url(#teal)" stroke="#087f82" stroke-width="3" opacity=".93"/>
-<path d="M300 510 C390 520 500 495 610 440 C680 405 715 360 720 325" fill="none" stroke="#9be0d8" stroke-width="2"/>
-<path d="M340 570 C430 560 545 515 650 455" fill="none" stroke="#8ad1c9" stroke-width="2"/>
-<path d="M442 420 L660 350" stroke="#e69a35" stroke-width="10" stroke-linecap="round"/>
-<circle cx="442" cy="420" r="9" fill="#fff" stroke="#c47a1d" stroke-width="4"/><circle cx="660" cy="350" r="9" fill="#fff" stroke="#c47a1d" stroke-width="4"/>
-<path d="M550 385 L740 275" stroke="#c47a1d" stroke-width="2" stroke-dasharray="7 6"/>
-<text x="745" y="270" class="call">exposed tie segment</text><text x="745" y="296" class="math">F(q) = [b₁(q), b₂(q)]</text>
-<path d="M430 420 L300 280" class="leader"/><text x="170" y="250" class="call">support minimizer b₁</text>
-<path d="M660 350 L790 420" class="leader"/><text x="790" y="445" class="call">support minimizer b₂</text>
-<path d="M165 730 H870" class="axis"/><path d="M165 730 l18 -8 v16z" fill="#43566d"/><text x="875" y="738" class="small">x</text>
-<path d="M165 730 V620" class="axis"/><path d="M165 620 l-8 18 h16z" fill="#43566d"/><text x="145" y="610" class="small">z</text>
-<text x="190" y="785" class="small">C₁ and C₂ are the generating circular arcs; the convex hull is the body.</text>
-</g>
-<path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
+<rect width="1600" height="1100" fill="url(#paper)"/>
+<rect x="34" y="30" width="1532" height="1040" rx="24" fill="#fff" stroke="#d5e0e9" stroke-width="2"/>
+<text x="78" y="92" class="h">THEOREM I · EXACT SUPPORT-FACE GEOMETRY</text>
+<text x="80" y="126" class="sub">Two perpendicular generating circles · convex-hull minimization · point/segment dichotomy</text>
+<path d="M70 155H1530" stroke="#d9e2eb" stroke-width="2"/>
+<!-- 3D generator construction -->
+<rect x="72" y="184" width="900" height="690" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="105" y="230" class="lab">A. Generating circles in their actual perpendicular planes</text>
+<!-- projected plane patches -->
+<path d="M170 500 L780 500 L780 780 L170 780Z" fill="url(#plane1)" stroke="#9abbd7" stroke-width="2"/>
+<path d="M500 260 L820 390 L820 790 L500 660Z" fill="url(#plane2)" stroke="#8bc9c2" stroke-width="2"/>
+<!-- C1 ellipse: projection of x-y circle at z=0 -->
+<ellipse cx="485" cy="610" rx="250" ry="160" transform="rotate(-10 485 610)" class="circ1"/>
+<!-- C2 ellipse: projection of y-z circle at x=0 -->
+<ellipse cx="610" cy="470" rx="115" ry="205" transform="rotate(-28 610 470)" class="circ2"/>
+<!-- circle centres -->
+<circle cx="485" cy="610" r="6" fill="#2467a2"/><circle cx="610" cy="470" r="6" fill="#07877d"/>
+<text x="195" y="785" class="eq">C₁ ⊂ {z = 0}</text><text x="195" y="817" class="sm">x² + (y + 1/2)² = 1</text>
+<text x="665" y="300" class="eq">C₂ ⊂ {x = 0}</text><text x="665" y="332" class="sm">(y − 1/2)² + z² = 1</text>
+<!-- axes -->
+<path d="M485 610 L835 610" class="axis"/><text x="845" y="617" class="sm">x</text>
+<path d="M485 610 L485 300" class="axis"/><text x="470" y="286" class="sm">−y projection</text>
+<path d="M485 610 L330 745" class="axis"/><text x="300" y="765" class="sm">z</text>
+<!-- exact tie example q=(1/sqrt2,0,1/sqrt2), b1=(-1,-.5,0), b2=(0,.5,-1) -->
+<path d="M325 700 L725 380" stroke="#d18a25" stroke-width="10" stroke-linecap="round"/>
+<circle cx="325" cy="700" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
+<circle cx="725" cy="380" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
+<text x="150" y="690" class="lab">b₁(q)</text><path d="M220 690L310 700" class="guide"/>
+<text x="742" y="370" class="lab">b₂(q)</text><path d="M735 375L742 370" class="guide"/>
+<text x="465" y="505" class="lab" fill="#a96c18">tie face [b₁,b₂]</text>
+<text x="465" y="535" class="eq">‖b₂ − b₁‖ = √3</text>
+<!-- support normal arrow -->
+<path d="M530 575 L665 455" stroke="#263f58" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="670" y="450" class="lab">q</text>
+<text x="105" y="850" class="tiny">Projected 3D construction; the circles lie in z=0 and x=0 respectively. The tie example is q=(1,0,1)/√2.</text>
+<!-- right exact support analysis -->
+<rect x="1000" y="184" width="525" height="690" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="1035" y="230" class="lab">B. The support comparison</text>
+<text x="1035" y="282" class="eq">B = conv(C₁ ∪ C₂)</text>
+<text x="1035" y="330" class="sm">For q = (x,y,z) ∈ S²:</text>
+<text x="1035" y="378" class="eq">A = √(x² + y²)</text>
+<text x="1035" y="418" class="eq">B = √(y² + z²)</text>
+<rect x="1030" y="450" width="455" height="145" rx="12" fill="#edf4fb" stroke="#b8cfe2"/>
+<text x="1055" y="492" class="eq">m₁(q) = −y/2 − A</text>
+<text x="1055" y="540" class="eq">m₂(q) =  y/2 − B</text>
+<text x="1035" y="640" class="lab">Active face selected by Δ(q)</text>
+<text x="1035" y="682" class="eq">Δ(q) = m₁ − m₂ = B − A − y</text>
+<circle cx="1050" cy="735" r="8" fill="#2467a2"/><text x="1070" y="742" class="sm">Δ &lt; 0 : singleton on C₁</text>
+<circle cx="1050" cy="780" r="8" fill="#07877d"/><text x="1070" y="787" class="sm">Δ &gt; 0 : singleton on C₂</text>
+<circle cx="1050" cy="825" r="8" fill="#d18a25"/><text x="1070" y="832" class="sm">Δ = 0 : segment [b₁,b₂]</text>
+<!-- footer theorem identities -->
+<path d="M75 910H1525" stroke="#d9e2eb" stroke-width="2"/>
+<text x="90" y="955" class="lab">Tie-set identities</text>
+<text x="90" y="995" class="eq">q · (b₂ − b₁) = 0</text>
+<text x="500" y="995" class="eq">‖b₂ − b₁‖ = √3 r  (radius r)</text>
+<text x="1510" y="1035" text-anchor="end" class="tiny">THEOREM I · MODEL-SPECIFIC SUPPORT GEOMETRY · NOT A FORCE-DRIVEN ROLLING LAW</text>
+</svg>
