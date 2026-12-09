@@ -3,7 +3,7 @@
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** Alpha  
-**Disposition:** **V3 PROVED for the stated finite-schedule globally \(C^1\) model.** This closes only the small-loop steering gate; V4–V6 are treated in their separate proof records.
+**Disposition:** **V3 INTERNALLY PROVED; INDEPENDENT SPECIALIST REVIEW OPEN** for the stated finite-schedule globally \(C^1\) model. This closes only the small-loop steering gate; V4–V6 are treated in their separate proof records.
 
 ## 1. Statement
 
