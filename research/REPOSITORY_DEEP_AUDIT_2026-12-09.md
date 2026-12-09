@@ -206,3 +206,8 @@ The new PDF adapter regression increases the typesetting suite from 29 to 30 tes
 
 - The Python source in `manuscripts/Mathematical-Verification/test_sabnam_formulas.py` was compared byte-for-byte with the fenced code listing in master Appendix C: **exact match** (9,547 characters at the check point).
 - `paper/references.bib` contains 33 entries with 33 unique BibTeX keys; no duplicate keys were found. This is a structural check only. Publisher/DOI metadata validation and claim-to-reference coverage remain open.
+
+
+### Appendix C table and final-build correction
+
+The first 30-test PDF rebuild attempt (run 48292030962) correctly failed at the canonical-source lint: the new results table contained literal backslash-n text instead of actual Markdown line breaks. This was a documentation-generation error, not a mathematical test failure. The two affected tables in the master source and numerical results record were corrected to use real newlines. The independent seven-group numerical workflow passed again in run 48292652213. The subsequent PDF build is being rerun against the corrected master source; no stale PDF is to be treated as final.
