@@ -124,3 +124,9 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — active plan for a self-contained manuscript and the requested plain-text `.text` output.
 
 The initial adversarial audit is historical. The older integrated Theorems I–IV article is not the active Theorem V submission manuscript.
+
+## Whole-series audit — Theorems I–V
+
+- [Whole-series deep audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — canonical cross-theorem inventory, dependencies, review obligations and publication gates.
+- [Active integrated manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master roadmap for the requested self-contained plain-text paper.
+- Theorem III-focused historical manuscript plan and Theorem V proof-module plan are subordinate source documents, not the master publication roadmap.
