@@ -306,7 +306,7 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 - V1 / HOM-29 is proved using a uniform degree-two sublevel estimate, Vitali L1 convergence, uniform convergence of inverse distribution maps, and uniform convergence of their derivatives, including double and endpoint roots.
 - V2 / HOM-30 is proved for rectangles contained in a strict support chart by differentiating the world contact point and using spatial rotation equivariance.
 - **Historical checkpoint (superseded by the final Gate V3 proof):** the V3 analytic core had been established while cutoff/connector assembly remained open. The controlling final V3 proof closes that work; see the V3 proof record.
-- V4–V6 remain open/conjectural. Theorem V's weak-equivalence claim and its homotopy-group consequences remain conjectural. Theorem IV and Gate 6.5/6.6 statuses are unchanged.
+- **Historical checkpoint (superseded by the final V0–V6 proof dossier):** at this stage V4–V6 and the main theorem were still open. This is not the current status.
 
 
 ## 9 December 2026 — Theorem V Gate V3 completion
@@ -315,14 +315,14 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 - Gate V3 / HOM-31 is **PROVED**: every orientation admits continuously varying exact small horizontal translation loops, including tie orientations, in the canonical finite-schedule globally C1 path class.
 - The proof establishes the exact rectangle displacement, cubic leading map, smooth divided extension, compact-side quantitative uniform IFT, strictness of both rectangle families, connector/retrace cutoff assembly, finite-schedule tie stopping, exact total translation, and continuity at zero translation.
 - A source-draft estimate was corrected: |rho|,|sigma|≤1 does not imply |a_i|≤m. The proof obtains the stronger |rho|,|sigma|<1/2.
-- V0–V3 are now reconciled/proved. V4 tie-inclusive local endpoint steering remains the next gate; V5 fibration and V6 weak equivalence remain open. Theorem V itself remains conjectural.
+- **Historical checkpoint (superseded by the final V0–V6 proof dossier):** V0–V3 had closed while V4–V6 remained open. This is not the current status.
 
 
 ## 9 December 2026 — Theorem V completion (Gates V0–V6)
 
 - Added the controlling proofs: [V1 tie-stopping](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3 uniform steering](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4 tie-inclusive local steering](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5 endpoint Serre fibration](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6 weak homotopy equivalence](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V0 is reconciled and V2 is proved in the linked steering record.
-- **Theorem V's internal proof dossier is complete at the declared scope:** for every pair of complete contact poses, including tie endpoints, the orientation projection from the finite-schedule globally C1 hybrid path space (uniform C0 topology) to the ordinary orientation path space is a weak homotopy equivalence.
+- **Theorem V's internal proof dossier is complete at the declared scope:** for every pair of complete contact poses, including tie endpoints, the orientation projection from the finite-schedule globally C1 hybrid path space (uniform C0 topology) to the ordinary orientation path space is internally argued to be a weak homotopy equivalence. Independent specialist verification remains open.
 - Every endpoint fibre is nonempty; there are exactly two path components; each component is simply connected and has second homotopy group Z.
 - V5 is established as a **Serre fibration**, not a Hurewicz fibration. The compact-disk homotopy lifting proof is sufficient for the long exact sequence used in V6.
-- Theorem IV remains at its original declared scope; its nonempty-fibre condition is now discharged for every endpoint pair by Theorem V.
+- Theorem IV remains at its original declared scope; its nonempty-fibre condition is internally discharged for every endpoint pair by Theorem V. See the [Theorem V deep audit](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
 - V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and publication hardening remain open. No release, DOI, tag or submission has been created.
