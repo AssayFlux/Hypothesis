@@ -28,7 +28,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 ## Theorem IV — Full fixed-endpoint hybrid path classification
 
-**Defined path space.** The current target is the finite-schedule, globally C¹, prescribed-control no-slip path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\), with point and positive-duration segment intervals, the instantaneous segment constraint at every tie time, complete endpoints fixed in SE(3), and the uniform C⁰ topology. Its full definition is in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md).
+**Defined path space.** The current target is the finite-schedule, globally C¹, prescribed-control no-slip path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\), with point and positive-duration segment intervals, the instantaneous segment constraint at every tie time, complete endpoints fixed in SE(3), and the uniform C⁰ topology. Its canonical definition is in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md), with the 9 December formal consistency audit in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md). The audit retains the canonical notation \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\) and makes explicit that uniform \(C^0\) continuity does not control slice derivatives or switching schedules.
 
 **Target.** Determine
 \[
@@ -39,7 +39,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Candidate, not theorem.** The path space may have exactly two components when nonempty and when both parities are represented. This is a conjecture only; no completeness result is claimed.
 
-**Status:** Open. Positive-duration segment intervals can now be removed by a fixed-complete-endpoint normal push-off homotopy (Gate A); arbitrary-base exact translation correction (Gate C), representation of both relative orientation parities when the space is nonempty (Gate E), and conditional translation-lift continuity for jointly continuous tie-compatible velocity families (Gate B) are proved. Remaining work: construct a relative orientation homotopy for arbitrary same-parity boundary paths with the required regularity; prove equal-parity injectivity; and compare path-space topologies. Thus the path space has at least two components when nonempty, but no upper bound is yet proved.
+**Specification status:** The preparatory path-space definition and consistency audit are **COMPLETE** (2026-12-09). This is not a proof of path-component classification and does not change the canonical proof-gate numbering.\n\n**Status:** Open. Positive-duration segment intervals can now be removed by a fixed-complete-endpoint normal push-off homotopy (Gate A); arbitrary-base exact translation correction (Gate C), representation of both relative orientation parities when the space is nonempty (Gate E), and conditional translation-lift continuity for jointly continuous tie-compatible velocity families (Gate B) are proved. Remaining work: construct a relative orientation homotopy for arbitrary same-parity boundary paths with the required regularity; prove equal-parity injectivity; and compare path-space topologies. Thus the path space has at least two components when nonempty, but no upper bound is yet proved.
 
 ## Later theorems
 
