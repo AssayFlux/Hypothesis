@@ -595,7 +595,7 @@ The oloid geometry, its known ruling length, ordinary \\(SO(3)/SU(2)\\) covering
 
 ## Appendix B — Full proof of Theorem IV
 
-The complete proof below is integrated from the canonical proof record. Its hypotheses and exclusions are exactly those of the frozen finite-schedule, globally C1, uniform C0 path space. The independent specialist review and publication checks remain outstanding.
+The complete proof below is integrated from the canonical proof record. Its hypotheses and exclusions are exactly those of the frozen finite-schedule, globally C1, uniform C0 path space. Independent specialist review and publication checks remain outstanding.
 
 ### B.1 Exact scope
 
