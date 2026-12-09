@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Six-folder architecture established. Theorem I–IV text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorem V remains pending.
+**Status:** Five theorem-specific text manuscript draft 1 files and the integrated master text draft 1 are created, with theorem-specific supporting audit and prior-art registers. Automated PDF build workflow is configured; execution and validation are pending.
 
 ## 1. Mandatory repository architecture
 
@@ -54,7 +54,7 @@ Directory: `manuscripts/Theorem-I/`
 
 **Draft 1 created:** `Manuscript_Theorem_I.text`. It defines the exact convex hull, derives the support minima, proves the point/segment exposed-face classification, treats zero-projection cases, proves tie-segment orthogonality and length, and states the prior-art boundary. Supporting proof-audit and bibliography files are in `Supporting/`.
 
-The internal recheck found no algebraic or logical defect in the declared model. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: stabilize the text, perform a further symbol/notation check against the full source ledger, expand the literature search, and later produce/validate the PDF.
+The internal recheck found no algebraic or logical defect in the declared model. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: stabilize the text, perform a further symbol/notation check against the full source ledger, expand the literature search, and validate the generated PDF.
 
 ### Theorem II — Segment-stratum flow and one-cycle holonomy
 Directory: `manuscripts/Theorem-II/`
@@ -121,7 +121,11 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
 
-## 7. Production sequence
+## 7. PDF production workflow
+
+The workflow `.github/workflows/build-manuscript-pdfs.yml` builds the five theorem PDFs and the master PDF directly from their canonical `.text` files using ReportLab, then commits each PDF beside its source on `Alpha`. It is configured but has not yet run. Trigger it through GitHub Actions → **Build SABNAM manuscript PDFs** → **Run workflow** on branch `Alpha`. Verify the resulting six files and workflow success before marking PDFs complete.
+
+## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
