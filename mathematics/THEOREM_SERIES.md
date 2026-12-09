@@ -78,6 +78,8 @@ is a weak homotopy equivalence.
 - [Theorem V proof programme and gate register](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).
 - [Theorem V targeted prior-art and literature audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
+**Model boundary:** Theorem V is for the hybrid support-contact model of the oloid convex hull: generic orientations have one active support point, while the tie surface has a segment support face. It is not the classical simultaneous two-contact, one-degree-of-freedom rolling model studied by Kuleshov et al. (2011). This distinction is essential to the theorem's scope; see the [prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+
 **Review boundary:** this is an internally completed proof, not independent peer review or proof of novelty. Independent specialist verification, exhaustive priority assessment, bibliography reconciliation and publication hardening remain outstanding.
 
 ## Later theorems
