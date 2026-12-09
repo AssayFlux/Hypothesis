@@ -9,6 +9,13 @@ SPEC.loader.exec_module(MODULE)
 
 
 class LegacyMathTypesettingTests(unittest.TestCase):
+    def test_pdf_metadata_pins_latin_modern_font_files(self):
+        markdown = MODULE.make_markdown("Title\nSubtitle\nBody")
+        self.assertIn("mainfont: \\\"lmroman10-regular\\\"", markdown)
+        self.assertIn("mathfont: \\\"latinmodern-math\\\"", markdown)
+        self.assertIn("/usr/share/texmf/fonts/opentype/public/lm/", markdown)
+        self.assertIn("/usr/share/texmf/fonts/opentype/public/lm-math/", markdown)
+
     def test_pandoc_input_enables_single_backslash_math_delimiters(self):
         self.assertIn("tex_math_single_backslash", MODULE.PANDOC_FROM)
 
