@@ -40,6 +40,14 @@
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
 - VII–IX now have separate physical-model theorem statements, proof dossiers, and independent physical regression scripts. VII's tie-segment geometry/rank closure, VIII's named rolling-resistance/thermal model, and IX's density-dependent torque-free flight model are analytically established at their declared scopes; their independent physical regression suites passed in run 48336588203. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain open. X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet; the ten individual theorem PDFs and six-result core master are typeset, but the combined ten-theorem master has not been authored or validated.
 
+## Figure and typesetting update — 9 December 2026
+
+- All ten canonical SVG figures I–X have been replaced with annotated 3D-perspective vector plates. The new design system uses a consistent 1200 × 900 plate, gradient-shaded surfaces, perspective planes, axis/vector markings, endpoint/contact labels, equation callouts and publication-style typography.
+- Theorem I–II depict the support body and tie-stratum orbit; III–VI depict the homotopy prism, parity components, endpoint fibration and time–mode ribbon; VII–IX depict impact, thermal and inertia/stability models; X depicts positive scale and frame covariance.
+- The figures are illustrative, not substitutes for the exact mathematical definitions. Where an object is a parameter space rather than a physical body, the 3D view is explicitly schematic.
+- A new test gate checks that all ten SVG files parse as valid XML and contain the required vector gradients, marker definitions, theorem identifiers and annotations.
+- The ten figure commits and the test commit are on Alpha only. The refreshed PDFs still require a successful typesetting workflow and visual inspection before the figure upgrade can be called complete.
+
 ## Publication gates still open
 
 1. Fresh end-to-end adversarial proof audits of III–V.
