@@ -194,4 +194,4 @@ The three additions were checked against the journal's primary PDF/catalogue, th
 
 ## Theorem VI — synchronized hybrid J1
 
-The new [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) establish mode-itinerary rigidity and a dwell-time compactness criterion for finite-switch synchronized hybrid J1 paths. They do not claim a full component classification inside each itinerary stratum or resolve Zeno schedules.
+The new [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) establish mode-itinerary rigidity and a dwell-time compactness criterion for finite-switch synchronized hybrid J1 paths. Combined with Theorem IV's parity invariant, they give a necessary parity–itinerary label for hybrid-J1 path components. They do not claim a full classification inside each parity–itinerary stratum or resolve Zeno schedules.

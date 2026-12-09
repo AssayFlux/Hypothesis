@@ -182,3 +182,6 @@ This catalogue is subordinate to the [whole-series audit](../research/WHOLE_SERI
 For finite-switch hybrid paths with continuous pose and finite discrete right-continuous mode signal, the synchronized J1 metric forces exact mode matching after a small common time change. The reduced ordered mode itinerary is therefore locally constant and invariant under continuous homotopy. A positive dwell-time lower bound, a uniform switch-count bound, and relative compactness of the pose family imply relative compactness in the ambient hybrid J1 path space.
 
 **Boundary:** the result does not classify components within a fixed itinerary, does not imply that Theorem IV's equal-parity classification transfers to hybrid J1, and does not settle Zeno schedules. The compactness result for an admissible subset requires that subset to be closed in the ambient hybrid J1 space. See the [Theorem VI proof dossier](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
+
+
+**Fixed-endpoint refinement:** Theorem IV's parity invariant remains invariant under hybrid-J1 homotopy because the pose projection is continuous to uniform topology on continuous pose paths. Together with the mode itinerary, it defines a necessary map from hybrid-J1 path components to the product of relative parity and finite mode words. No completeness or injectivity is claimed.

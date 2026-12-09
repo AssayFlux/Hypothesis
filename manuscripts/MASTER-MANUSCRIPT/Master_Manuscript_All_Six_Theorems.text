@@ -3526,7 +3526,7 @@ The complete self-contained statement and proof are in [Theorem VI](../Theorem-V
 
 ![Figure VI. A shrinking mode interval cannot disappear in synchronized hybrid J1.](../figures/figure_VI_mode_itinerary.svg)
 
-Theorem VI is not a proof that Theorem IV's equal-parity classification transfers to hybrid J1. It gives a further necessary homotopy invariant: the reduced mode itinerary. A full classification within each itinerary stratum and the infinite-switch/Zeno case remain open.
+Theorem VI is not a proof that Theorem IV's equal-parity classification transfers to hybrid J1. It gives a further necessary homotopy invariant: the reduced mode itinerary. Combined with Theorem IV's relative orientation parity, this defines a necessary parity–itinerary label on hybrid-J1 path components. A full classification within each parity–itinerary stratum and the infinite-switch/Zeno case remain open.
 
 
 END OF MASTER MANUSCRIPT — THEOREMS I–VI

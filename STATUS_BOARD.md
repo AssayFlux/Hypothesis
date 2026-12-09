@@ -461,9 +461,10 @@ Theorem VI equips the continuous pose and finite-state right-continuous mode sig
 - hybrid J1 convergence forces eventual exact agreement of the reduced ordered mode itinerary;
 - switch times converge and can be matched by piecewise-linear time changes;
 - the mode itinerary is locally constant and invariant under every continuous hybrid-J1 homotopy;
+- combined with Theorem IV's relative orientation parity, it gives a necessary parity–itinerary label on fixed-endpoint hybrid-J1 path components;
 - pose projection is continuous, but pose-only J1 convergence does not imply hybrid J1 convergence;
 - bounded switch count, positive dwell time, and relative compactness of poses imply relative compactness in the ambient hybrid J1 space.
 
-The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The theorem does not classify components within one itinerary stratum and does not settle Zeno schedules. See [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
+The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The theorem does not classify components within one parity–itinerary stratum and does not settle Zeno schedules. See [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
 
 The previous Gate 6.3b statement “not transferred” remains correct for Theorem IV's full equal-parity classification. Theorem VI now proves a necessary discrete itinerary invariant; it does not establish the full component classification in hybrid J1.

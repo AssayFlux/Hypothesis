@@ -112,3 +112,5 @@ The atomic claim register supports all six numbered theorems. Its theorem-level 
 | HOM-36 | Synchronized hybrid J1 convergence forces eventual exact reduced mode-itinerary agreement and convergent matched switch times | INTERNAL PROOF COMPLETE — Theorem VI | Finite-switch càdlàg mode signals in finite discrete alphabet; same time change acts on pose and mode. |
 | HOM-37 | Reduced mode itinerary is invariant under continuous synchronized hybrid-J1 homotopy | INTERNAL PROOF COMPLETE — Theorem VI | Local constancy from discrete mode metric; not a complete component invariant. |
 | HOM-38 | Bounded switch count, positive dwell time and relatively compact pose family imply ambient hybrid-J1 relative compactness | INTERNAL PROOF COMPLETE — Theorem VI | Closed admissible subfamilies inherit compactness only if closed in ambient hybrid J1. |
+
+| HOM-39 | Theorem IV relative parity combined with Theorem VI mode itinerary defines a well-defined necessary label on fixed-endpoint hybrid-J1 path components | INTERNAL COROLLARY COMPLETE — Theorem VI | Pose projection sends hybrid-J1 homotopies to uniform pose homotopies; the product label is not claimed complete. |
