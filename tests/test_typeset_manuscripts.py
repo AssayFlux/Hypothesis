@@ -63,8 +63,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
                         in_display = True
                     continue
                 cleaned = re.sub(r"`[^`]*`", "", line)
-                cleaned = re.sub(r"\\\\\\(.*?\\\\\\)", "", cleaned)
-                raw_commands = re.findall(r"(?<!\\\\)\\\\[A-Za-z]+", cleaned)
+                cleaned = re.sub(r"\\\(.*?\\\)", "", cleaned)
+                raw_commands = re.findall(r"(?<!\\)\\[A-Za-z]+", cleaned)
                 if raw_commands:
                     problems.append(f"{source_rel}:{line_number}: {raw_commands}")
         self.assertEqual(problems, [])
