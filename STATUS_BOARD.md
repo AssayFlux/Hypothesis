@@ -326,3 +326,22 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 - V5 is established as a **Serre fibration**, not a Hurewicz fibration. The compact-disk homotopy lifting proof is sufficient for the long exact sequence used in V6.
 - Theorem IV remains at its original declared scope; its nonempty-fibre condition is internally discharged for every endpoint pair by Theorem V. See the [Theorem V deep audit](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
 - V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and publication hardening remain open. No release, DOI, tag or submission has been created.
+
+## Series-wide theorem review and publication control
+
+The canonical numbered series contains Theorems I–V.
+
+| Theorem | Subject | Internal disposition | Remaining publication gate |
+|---|---|---|---|
+| I | Point-or-segment support-face classification | Proof recorded for the specified convex-hull model | Degeneracy review and known-oloid prior-art wording |
+| II | Segment-stratum flow, period and one-cycle holonomy | Model-specific derivation and independent internal cross-checks recorded | Full phase/frame/translation check and novelty/priority review |
+| III | One specified winding-1/winding-3 endpoint-preserving homotopy | Proof recorded for that pair | Independent specialist review; retain pairwise scope |
+| IV | Full fixed-endpoint hybrid path-component classification | Internally proved conditional on nonemptiness | Independent specialist review; Theorem V internally supplies nonemptiness in the same model |
+| V | Weak homotopy type of hybrid support-contact path space | V0–V6 internal proof dossier assembled | Independent specialist review, complete prior-art review and manuscript hardening |
+
+Supporting local connection, algebraic transport, conditional connection and reduced Lagrangian results are separate supporting models, not additional numbered theorems. Gate 6 remains a mixed extension audit: Zeno classification and positive transfer to a second body are open; convexity-alone transfer is refuted.
+
+**Active master audit:** [Whole-series deep audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).  
+**Active master manuscript plan:** [All-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+
+The requested paper will include Theorems I–V. It has not yet been created. Independent specialist review and exhaustive novelty assessment are not complete.
