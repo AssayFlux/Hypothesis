@@ -151,3 +151,6 @@ A separate research programme is now open for **Theorem V — Homotopy Type of t
 
 
 **Model scope clarification:** Theorem V concerns the hybrid support-contact path space of the oloid convex hull (one active support point off the tie set, segment support face on the tie set). It does not classify the classical simultaneous two-contact, one-degree-of-freedom rolling model. See the [prior-art and model-comparison audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+
+
+**Theorem V publication plan:** [THEOREM_V_MANUSCRIPT_PLAN.md](paper/THEOREM_V_MANUSCRIPT_PLAN.md) records the referee-ready article structure, model-scope wording, proof checks, appendices and publication gates. The manuscript is not yet typeset or submitted.
