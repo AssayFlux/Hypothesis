@@ -1,5 +1,7 @@
 # Manuscript plan
 
+> **Document status — historical planning snapshot.** This plan was written when Theorem IV was still open and the intended paper was focused on Theorem III. Theorem IV was subsequently proved at its declared finite-schedule, globally (C^1), uniform-(C^0) scope. The current integrated manuscript is [SABNAM_holonomy_homotopy_article_draft.md](SABNAM_holonomy_homotopy_article_draft.md), and the canonical document map is [RESEARCH_INDEX.md](../RESEARCH_INDEX.md). This plan remains useful only for a narrower Theorem III-focused article; its old "Theorem IV remains open" statements are historical.
+
 **Research version:** `v0.1.0`
 
 ## Proposed title
@@ -39,3 +41,8 @@ Author: Md Safarujjaman.
 Series title: SABNAM Hybrid Path Classification Theorem. Current manuscript installment: I. Research author: Md Safarujjaman. Dedicated to Sabnam Sultana (SABNAM).
 
 The manuscript must distinguish the author's name, research programme name, theorem problem, restricted theorem already proved, and any eventual global theorem.
+
+
+## Supersession note — 9 December 2026
+
+Theorem IV is no longer an open conjecture. Its exact finite-schedule, globally C1, prescribed-control hybrid path-space classification is proved in the integrated article's Appendix B and the canonical Gates 5.4–5.6 proof record. This file is retained as the earlier Theorem III-focused plan, not as the current publication roadmap. Gate 6.5 (infinite-switch/Zeno classification) and the positive per-body part of Gate 6.6 remain open; convexity-alone transfer is refuted. See [RESEARCH_INDEX.md](../RESEARCH_INDEX.md).
