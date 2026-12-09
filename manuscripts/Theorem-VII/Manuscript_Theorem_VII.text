@@ -1,6 +1,6 @@
 THEOREM VII — SIMULTANEOUS MULTI-CONTACT IMPACT AND ENERGY INEQUALITY
 Author: Md Safarujjaman
-Status: CONDITIONAL THEOREM PROVED FOR THE DECLARED COMPLEMENTARITY MODEL; PHYSICAL CONTACT-LAW VALIDATION OPEN.
+Status: RIGID-BODY FRICTIONLESS OLOID LINE-CONTACT CLOSURE PROVED UNDER THE DECLARED COMMON-RESTITUTION MODEL; MATERIAL VALIDATION OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
@@ -34,17 +34,22 @@ Delta T = (1-e)/2 p^Tg^-.
 By the componentwise closing-contact hypothesis, g^-<=0. Since p>=0, p^Tg^-<=0 and therefore Delta T<=0. This completes the proof.
 
 5. OLOID POINT/SEGMENT APPLICATION
-For a strict point-support event, k=1 and A is the normal contact row. At a segment-support event, the two exposed endpoints may be represented by two contact rows only if both are physically active and the contact law is valid for that pair. The rank condition must be checked; redundant rows make W singular and uniqueness is not supplied by this theorem. A continuous contact patch requires a measure-valued or discretized contact law and is outside the finite-k theorem.
+For a strict point-support event, k=1 and A is the normal contact row. At a tie event, the support face is the non-degenerate segment from Theorem I. The two endpoint normal rows are independent: their difference has zero translational block and rotational block d_w×n, which is nonzero because d_w is nonzero and perpendicular to n. The two-row Delassus matrix is therefore positive definite for every positive-definite rigid-body mass matrix. Moreover, normal velocity is affine along the segment. Every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. The continuum frictionless normal impact law therefore reduces exactly to the two-endpoint complementarity system at the rigid-body impulse level. Full proof: [physical segment-impact closure](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
 6. CONSERVATION AND LIMITS
 The impulse update changes generalized momentum by A^T p. Tangential momentum components are unaffected only under the stated frictionless fixed-obstacle model. e=1 yields zero kinetic-energy jump under this simultaneous law; e=0 gives the maximal loss permitted by this law. This theorem does not model heat partition, frictional torque, impact duration, elastic waves, wear, or post-impact mode selection.
 
-7. PROOF GATES STILL OPEN
-(A) Derive the actual active contact rows from the oloid support geometry and confirm rank/nonredundancy.
-(B) Validate or replace the simultaneous Newton law against a physically justified segment-contact law.
-(C) Add friction only with a stated friction cone and a well-posed impulse-selection rule.
-(D) Study repeated impacts, grazing, Zeno accumulation and impact-induced hybrid schedules.
-(E) Compare the exact claim and model with the impact-mechanics literature before any novelty claim.
+7. REMAINING PHYSICAL LIMITS
+(A) The oloid tie-segment endpoint rows and rank are now derived and proved.
+(B) The frictionless common-restitution Newton law is an explicit model selection, not a universal material law; calibrate restitution experimentally or derive it from compliance.
+(C) Friction requires a stated friction cone and a well-posed tangential impulse-selection rule.
+(D) Repeated impacts, grazing, Zeno accumulation and impact-induced hybrid schedules remain open.
+(E) Finite deformation, wave propagation, unequal local restitution and impulsive external couples are outside this rigid-body theorem.
 
 8. VERIFICATION
 The dedicated Python suite checks SPD Delassus matrices, complementarity solutions, uniqueness under active-set enumeration, restitution residuals and the energy inequality on deterministic generated cases. Computation is regression evidence, not a proof of physical validity.
+
+
+9. PHYSICAL CLOSURE — OLOID TIE-SEGMENT IMPACT
+
+The contact-rank and exact line-pressure reduction arguments are now established in [THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md). This closes the earlier geometric/rank gate for the frictionless rigid-body line-contact model. The remaining uncertainty is material-model selection and validation, not the endpoint rank calculation. The new independent physical regression is `test_theorem_vii_segment_physical.py`.
