@@ -129,6 +129,9 @@ Before manuscript drafting:
 
 ## 8. Intended deliverables
 
+The `manuscripts/` directory is reserved for consolidated final deliverables: the primary `.text` manuscript and its validated `.pdf` reading copy. Its README records file status and publication rules.
+
+
 1. `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` — the self-contained paper.
 2. `manuscripts/` will hold the final `.text` paper and, after typesetting and validation, its `.pdf` counterpart. The directory README defines naming and status rules.
 2. A theorem/proof dependency map.
