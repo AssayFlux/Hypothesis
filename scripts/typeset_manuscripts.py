@@ -31,7 +31,7 @@ def legacy_formula_to_tex(line: str) -> str:
     )
     coordinate_equation = re.match(
         r"^(?:[A-Za-z](?:_[A-Za-z0-9]+|\\^[A-Za-z0-9]+)?|[A-Za-z]+_[A-Za-z0-9]+)"
-        r"(?:\\([^)]*\\))?[A-Za-z0-9_{}().,+*/ -]*(?:=|>=|<=|!=).+$",
+        r"(?:\\([^)]*\\))?\\s*(?:=|>=|<=|!=|[+*/-].*(?:=|>=|<=|!=)).+$",
         s,
     )
     if not (equation_start or coordinate_equation):
