@@ -73,10 +73,10 @@ for either component (c). These are conditional consequences, not current result
 
 | Gate | Required result | Acceptance test | Current status |
 |---|---|---|---|
-| V0 | Freeze the exact path space and contact-pose manifold | Reconcile every definition with Theorem IV, including support-height, tie and constant-path conventions | OPEN |
+| V0 | Freeze the exact path space and contact-pose manifold | Reconcile every definition with Theorem IV, including support-height, tie and constant-path conventions | RECONCILED (normalized model) |
 | V1 | Continuous tie-stopping lemma for degree-(le2) polynomials | Prove uniform integrability, inverse continuity, endpoint/multiple-root behavior and joint continuity of ((P,t)mapsto(	heta_P,	heta'_P)) | UNDER AUDIT |
 | V2 | Exact rectangle displacement identity | Derive the formula from the spatial/body frame conventions and no-slip equations, including the reverse-tilt symmetry | UNDER AUDIT |
-| V3 | Uniform small-translation steering loops at every orientation | Prove the divided map extends smoothly at (m=0); uniform IFT on compact side charts; all cutoff transitions; strict-mode inequalities; continuity at (v=0) | CRITICAL — NOT VERIFIED |
+| V3 | Uniform small-translation steering loops at every orientation | Prove the divided map extends smoothly at (m=0); uniform IFT on compact side charts; all cutoff transitions; strict-mode inequalities; continuity at (v=0) | PARTIAL — analytic rectangle core and uniform local IFT established; global assembly open |
 | V4 | Continuous local endpoint steering, including tie poses | Prove the tubular metric construction, local geodesic containment, exact quadratic tie discriminator, admissible lift and continuous translation correction | NOT VERIFIED |
 | V5 | Hurewicz fibration of the variable-endpoint admissible path space | Prove the local-to-global criterion applies and the explicit lifting formula preserves the exact path class and is continuous | NOT VERIFIED |
 | V6 | Weak equivalence of fibres | Verify the map of fibrations, nonempty fibres, base homotopy equivalence, all basepoints and the (pi_0) part of the long exact sequence | NOT VERIFIED |
@@ -85,6 +85,8 @@ for either component (c). These are conditional consequences, not current result
 A gate closes only when its written proof passes an adversarial check and its hypotheses are reconciled with the canonical model. A numerical experiment may find a counterexample or guide a proof; it cannot close a gate.
 
 ## 5. Initial adversarial audit: known proof obligations
+
+**Updated 9 December 2026:** V0 is reconciled with the canonical Theorem IV path space after radius and world-frame normalization. V1 is proved in the initial adversarial audit; V2 is proved on a strict support chart. The exact cubic rectangle steering core and compact-side local IFT for V3 are established, but the cutoff/connector assembly and full admissibility checks remain open. See [THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md](THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).
 
 ### V1 — inverse-integral tie stopping
 
