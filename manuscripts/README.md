@@ -64,6 +64,7 @@ The `MASTER-MANUSCRIPT/` directory now contains only `Master_Manuscript_All_Five
 
 ## Controlling documents
 
+- [Manuscript cross-document consistency audit](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md)
 - [Whole-series deep audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md)
 - [Six-manuscript production plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md)
 - [Repository status board](../STATUS_BOARD.md)
