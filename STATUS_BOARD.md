@@ -6,7 +6,7 @@
 **Canonical branch:** `Alpha`  
 **Research title:** SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
 **Author:** Md Safarujjaman  
-**Last reviewed:** 2026-12-08  
+**Last reviewed:** 2026-12-09  
 **Controlling policy:** [GOVERNANCE.md](GOVERNANCE.md)
 
 This board is the authoritative high-level status. A result's status is limited to the exact model, hypotheses, path space and examples stated in its proof record. Every status below is controlled by the corresponding mathematical definitions and proof audits in this repository.
@@ -130,7 +130,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - No priority claim exceeds the search evidence.
 - A plausible journal scope and suitable target venues are identified without claiming acceptance.
 
-**Status:** **COMPLETED — TARGETED ASSESSMENT ONLY** — 2026-12-08. The primary-source comparison and claim-to-prior-art matrix are recorded in [CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md), with the literature audit updated. Classical oloid geometry/kinematics, geometric phase, rolling controllability, horizontal path-space topology, admissible-path frameworks, and stratified/hybrid control are explicitly separated from the model-specific Theorem III construction. The defensible contribution statement is pairwise only. A provisional journal-scope shortlist is recorded in the claim-to-prior-art matrix (Journal of Dynamical and Control Systems; Journal of Geometry and Physics; Nonlinear Analysis: Hybrid Systems), with no venue selected. The full author proof of Lawson–Kizil (2017) was inspected: Definitions 2.2–2.3, Theorem 3.5, Proposition 3.7 and Theorem 6.15 are direct theorem-level comparators. SABNAM's globally C1 path family is not shown to satisfy their concatenation-closure axiom, and its tie-stratified constraint is not represented by one smooth bracket-generating distribution; a reduction or proof of non-applicability is still required. **Novelty and priority remain UNRESOLVED**; the search was targeted, not exhaustive, and no human specialist novelty opinion was obtained.
+**Status:** **COMPLETED — TARGETED PRIMARY-SOURCE ASSESSMENT** — 2026-12-09. The claim-to-prior-art matrix and literature audit have been updated, and [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md) records theorem-level hypotheses for Lawson–Kizil (2017) and Boarotto–Lerario (2017). Lawson–Kizil Definition 2.2 closure requirements, Theorem 3.5 global-selection hypothesis, Proposition 3.7 partial-selection hypothesis, Theorem 3.8 product/selection requirements, and Theorem 6.15 smooth completely-nonholonomic-system hypothesis were checked. An explicit example shows why the all-globally-C1 family is not closed under arbitrary concatenation; endpoint-flatness alone does not fix restriction closure. Boarotto–Lerario's smooth affine-control, bracket-generation and W1p assumptions are not established for the tie-stratified SABNAM model. The disposition is **NO DIRECT REDUCTION CURRENTLY SHOWN**, not universal non-applicability. The contribution statement remains pairwise only. The journal shortlist remains provisional; no venue is selected. **Novelty and priority remain UNRESOLVED** because the search is targeted rather than exhaustive and no independent specialist novelty opinion has been obtained.
 
 ### Stage 4 — Adversarial review and manuscript hardening
 
@@ -155,7 +155,7 @@ The candidate two-component classification remains a conjecture. Do not report T
 - The manuscript, proof audit, theorem series and status board agree.
 - Any external review is accurately described; if unavailable, the manuscript says no external review has yet occurred.
 
-**Status:** **PARTIALLY COMPLETED** — 2026-12-08. The internal hostile-reader audit and source-level manuscript hardening are recorded in [ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md). The manuscript prior-work section and bibliography now include the main horizontal-path, admissible-path, stratified/hybrid-control comparators, the exact Lawson–Kizil theorem-level threat, and the uniform-C0-versus-slice-C1 distinction. The adversarial report additionally records a critical path-family closure/reformulation task. **Full Stage 4 exit criteria are not met:** independent human specialist review has not occurred, and the manuscript has not been typeset as a final PDF and inspected page by page. Do not describe this as external peer review or submission-ready.
+**Status:** **PARTIALLY COMPLETED — INTERNAL AUDIT/HARDENING DONE; EXTERNAL AND PRODUCTION GATES OPEN** — 2026-12-09. The hostile-reader audit, source-level hardening, and theorem-level prior-art objection analysis are recorded in [ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md) and [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). The current closure issue is now mathematically explicit: global C1 is not concatenation-closed; endpoint-flatness alone is not restriction-closed; piecewise-C1 enlargement requires a separate mode/topology/equivalence proof. The manuscript's prior-work section and bibliography include the main horizontal-path, admissible-path, stratified/hybrid-control comparators and the uniform-C0-family-versus-slice-C1 distinction. **Full Stage 4 exit criteria are not met:** no independent human specialist has reviewed the proof; no final typeset PDF has been produced and inspected page by page; final venue-level bibliography and submission-policy reconciliation remain open. Internal AI-assisted review is not external peer review. Do not describe the manuscript as submission-ready.
 
 ### Stage 5 — Publication release gate
 
@@ -219,3 +219,12 @@ The candidate two-component classification remains a conjecture. Do not report T
 - **WITHDRAWN:** removed from active claim counting with reason/history retained; underlying mathematical work is not deleted.
 
 If this board conflicts with a detailed proof audit, stop and reconcile the documents before further theorem work.
+
+
+## 9 December 2026 — Stage 3/4 execution update
+
+- Added [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
+- Updated the claim-to-prior-art matrix, literature/novelty audit and adversarial review record with the exact closure, selection, smooth-system and topology hypotheses.
+- No theorem status was upgraded. Theorem III remains a specified-pair result; Theorem IV remains open.
+- Stage 3 is complete only as a targeted primary-source assessment. Exhaustive priority search and independent novelty opinion remain unavailable.
+- Stage 4 remains partial because independent human specialist review and final PDF production/page-by-page inspection cannot be truthfully marked complete without those events.
