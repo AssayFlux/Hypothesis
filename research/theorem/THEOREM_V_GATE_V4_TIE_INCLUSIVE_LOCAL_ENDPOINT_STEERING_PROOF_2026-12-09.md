@@ -3,7 +3,7 @@
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** Alpha  
-**Disposition:** **V4 PROVED**, using V1, V3 and the canonical Theorem IV translation-lift result. V5 is proved separately as a Serre fibration; V6 remains open.
+**Disposition:** **V4 INTERNALLY PROVED; INDEPENDENT SPECIALIST REVIEW OPEN**, using V1, V3 and the canonical Theorem IV translation-lift result. V5 and V6 have separate proof records; no external specialist verification has yet been obtained.
 
 ## 1. Statement
 
