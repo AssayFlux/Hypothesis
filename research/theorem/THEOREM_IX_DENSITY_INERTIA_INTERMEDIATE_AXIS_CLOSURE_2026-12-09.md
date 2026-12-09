@@ -82,7 +82,7 @@ For a specified density mode \(\eta\), the exact critical perturbation is the fi
 
 ## 5. Physical boundary
 
-The result applies to a rigid body during a torque-free detached interval. It is relevant to a rolling body's collision/flight phase but does not derive the contact-constrained oloid rolling linearization. During mass exchange, \(L\) need not remain constant: angular-momentum flux and relative-mass velocity terms must be included. During continuous rolling, the support reaction and any friction torque must also enter Euler's equations. Those cases are not silently folded into this theorem.
+The result compares frozen density profiles (a parameterized family of rigid bodies) and applies to each such body's torque-free detached flight interval. It is not a time-dependent internal-flow solution for a body whose density changes during flight. It is relevant to a rolling body's collision/flight phase but does not derive the contact-constrained oloid rolling linearization. During mass exchange, \(L\) need not remain constant: angular-momentum flux and relative-mass velocity terms must be included. During continuous rolling, the support reaction and any friction torque must also enter Euler's equations. Those cases are not silently folded into this theorem.
 
 ## 6. Prior-art boundary
 
