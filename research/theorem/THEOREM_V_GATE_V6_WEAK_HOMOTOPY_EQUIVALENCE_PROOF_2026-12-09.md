@@ -3,7 +3,7 @@
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** Alpha  
-**Disposition:** **V6 PROVED**, conditional on the controlling V0–V5 proof records. This establishes the proposed weak homotopy equivalence for the exact finite-schedule globally \(C^1\) path space and uniform \(C^0\) topology.
+**Disposition:** **V6 INTERNALLY PROVED CONDITIONAL ON V0–V5; INDEPENDENT SPECIALIST REVIEW OPEN.** This establishes the proposed weak homotopy equivalence for the exact finite-schedule globally \(C^1\) path space and uniform \(C^0\) topology.
 
 ## 1. The two endpoint fibrations
 
