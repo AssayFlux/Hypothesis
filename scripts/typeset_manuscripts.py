@@ -195,6 +195,15 @@ def legacy_inline_math(line: str) -> str:
             expression = match.group(0)
             if not re.search(r"[_^0-9()]", expression):
                 continue
+            allowed_words = {
+                "in", "union", "neq", "cong", "subset", "sqrt", "SO", "SE",
+                "conv", "dot", "cross", "integral", "sum", "min",
+                "rho", "theta", "omega", "alpha", "beta", "gamma",
+                "lambda", "epsilon", "pi", "Delta", "Sigma",
+            }
+            words = re.findall(r"[A-Za-z]+", expression)
+            if any(len(word) > 1 and word not in allowed_words for word in words):
+                continue
             if re.search(r"\s+in\s+", expression):
                 left = re.split(r"\s+in\s+", expression)[0].strip()
                 if len(left) > 2 and not re.search(r"[_^0-9()]", left):
