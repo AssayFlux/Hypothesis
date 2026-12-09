@@ -62,7 +62,7 @@ The contact-rank and exact line-pressure reduction arguments are now established
 
 Let \(b_0,b_1\) be the body-frame endpoints of the exposed tie segment, \(c\) the body-frame centre of mass, \(r_i=R(b_i-c)\), and \(n\) the fixed plane normal. The body-frame tie direction \(q=R^Tn\) gives
 \[
-d_w=r_1-r_0=R(b_1-b_0),\qquad d_w\cdot n=0,\qquad |d_w|>0.
+d_w=r_1-r_0=R(b_1-b_0),\qquad d_w\cdot n=0,\qquad |d_w|=\sqrt3\,r>0.
 \]
 For centre-of-mass twist \(u=(v_C,\omega)\), the endpoint normal rows are
 \[
