@@ -1,0 +1,34 @@
+SABNAM — THEOREM IX RESEARCH MANUSCRIPT
+Mass Redistribution, Density Evolution and Stability of an Oloid
+
+Author: Md Safarujjaman
+Status: OPEN RESEARCH DRAFT — no universal mass-destabilization theorem proved.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+This workstream studies how mass, density, centre of mass, inertia, speed, and stability are related. It separates mass exchange from density redistribution at fixed mass. A numerical mass change is not itself a stability criterion; stability is a property of a specified dynamical system and equilibrium or trajectory.
+
+1. CONTINUUM MASS PROPERTIES
+
+For a body region B with density ρ(x,t)≥0,
+M(t)=∫_Bρ(x,t)dV,
+c(t)=M(t)⁻¹∫_Bρ(x,t)x dV,
+I_C(t)=∫_Bρ(x,t)(|x−c|²I₃−(x−c)(x−c)ᵀ)dV.
+These define total mass, centre of mass and the full inertia tensor. If total mass is fixed, redistribution can still change c and all principal moments. If ρ is multiplied everywhere by a constant while geometry is fixed, M and I scale by that constant but c is unchanged.
+
+2. OPEN-SYSTEM MOMENTUM
+
+For an open control volume, momentum carried by incoming and outgoing mass must be included. A reduced expression Mv̇=F_ext+u_rel Ṁ depends on the sign convention and on the relative velocity of the flux; it is not a universal variable-mass law without the control-volume derivation.
+
+3. STABILITY DEFINITION
+
+After specifying the dynamical state x and equilibrium x*, linearize ẋ=f(x,μ) as δẋ=A(μ)δx. In continuous time, asymptotic linear stability requires every eigenvalue of A to have negative real part. A stability boundary is reached when the spectral condition fails. For conservative systems, energy Hessians and constrained modes may be more appropriate. The choice must be justified for the actual rolling/contact model.
+
+4. REQUIRED QUANTITATIVE ANSWER
+
+A complete result must state the source of mass change, amount and spatial distribution, resulting Δc and ΔI, change in angular speed under the applied torque/constraints, and a proved stability margin or bifurcation threshold. No universal “mass change versus destabilization” ratio exists independently of geometry, constitutive laws and forcing.
+
+5. OPEN GATES
+
+Derive continuum balances; choose a material/flux model; derive coupled Newton–Euler/contact equations; identify equilibria or reference trajectories; calculate and validate stability thresholds; compare analytical predictions with convergent numerical simulations.

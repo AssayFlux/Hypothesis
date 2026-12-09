@@ -1,0 +1,37 @@
+SABNAM — THEOREM VII RESEARCH MANUSCRIPT
+Collision Maps and Energy Exchange for an Oloid Under an Explicit Impact Law
+
+Author: Md Safarujjaman
+Status: OPEN RESEARCH DRAFT — candidate model and identities only; no oloid-specific theorem proved.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+This workstream asks how collision changes translational and rotational motion and where kinetic energy is transferred or dissipated. It deliberately separates impact dynamics from the prescribed-control kinematics in Theorems I–VI. The first model is a single frictionless impact of a rigid body against a fixed plane. It is a standard mechanics model used as a baseline, not a novelty claim.
+
+1. MODEL AND CONVENTIONS
+
+Let the centre-of-mass twist be u=(v,ω)∈R⁶, mass m>0, positive-definite body inertia I_C, and generalized mass matrix M=diag(mI₃,I_C) in a frame where I_C is expressed. Let r be the vector from centre of mass to the contact point, n a unit normal, and [r]× the skew matrix satisfying [r]×x=r×x. The contact-point velocity is Ju, with J=[I₃,−[r]×]. Assume a fixed obstacle, a closing normal speed v_n=nᵀJu⁻<0, a single active contact, no tangential impulse, and a Newton coefficient of restitution e∈[0,1].
+
+2. CANDIDATE IMPACT IDENTITY
+
+The impulse is j=λn and the generalized update is
+u⁺=u⁻+M⁻¹Jᵀnλ,
+λ=−(1+e)v_n/(nᵀJM⁻¹Jᵀn).
+The denominator is positive for a nondegenerate finite-mass body. Substitution gives nᵀJu⁺=−e nᵀJu⁻.
+
+The kinetic energy is T(u)=½uᵀMu. The loss is
+T(u⁻)−T(u⁺)=½(1−e²)v_n²/(nᵀJM⁻¹Jᵀn)≥0.
+The limits e=1 and e=0 correspond to elastic and perfectly inelastic normal restitution.
+
+3. WHAT THIS DOES NOT ANSWER
+
+This does not determine frictional impulse, simultaneous contact impulses, compliant deformation, wear, thermal conversion, collision-induced mode schedules, or stability after repeated impacts. A real oloid impact may involve a contact patch and multiple simultaneous geometric contacts; applying independent point impulses without a complementarity or compliance model is unjustified.
+
+4. VERIFICATION
+
+The dedicated deterministic suite checks restitution and nonnegative loss for sampled diagonal inertia examples. It is a falsification aid for this algebra only, not a proof of a physical oloid impact law.
+
+5. OPEN PROOF AND RESEARCH GATES
+
+Derive the correct contact geometry and Jacobian for each active oloid contact; select a friction law; formulate simultaneous-contact complementarity; prove existence/uniqueness or characterize nonuniqueness; derive energy and angular-momentum balances; compare with established impact mechanics literature.

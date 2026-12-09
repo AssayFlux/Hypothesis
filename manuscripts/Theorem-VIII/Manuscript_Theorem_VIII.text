@@ -1,0 +1,32 @@
+SABNAM — THEOREM VIII RESEARCH MANUSCRIPT
+Entropy Balance and Long-Time Thermodynamic Behaviour of Rolling Oloids
+
+Author: Md Safarujjaman
+Status: OPEN RESEARCH DRAFT — no universal entropy theorem proved.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+This workstream investigates whether indefinitely sustained rolling produces entropy, whether the total entropy production remains finite, and how those answers depend on driving and dissipation. Infinite duration alone does not imply infinite entropy production. The answer depends on the system boundary, heat exchange, constitutive losses, and asymptotic state.
+
+1. SYSTEM BOUNDARY
+
+Specify body, contact substrate, ambient fluid, and heat bath as either inside or outside the thermodynamic system. Let E be stored internal plus mechanical energy, Q̇_k heat entering the selected system from reservoir k at temperature T_k, Ẇ external work input, and σ̇ internal entropy production. The first-law balance is
+Ė=Ẇ+Σ_k Q̇_k.
+The entropy balance is
+Ṡ_sys=Σ_k Q̇_k/T_k+σ̇,     σ̇≥0.
+The sign convention is heat entering the system positive. For an isolated total system, the total entropy cannot decrease.
+
+2. IDEAL AND DISSIPATIVE LIMITS
+
+In an ideal rigid no-slip model, static friction at a stationary contact point does no work at that point. This idealization can conserve mechanical energy and does not itself imply positive entropy production. Real rolling losses require a constitutive mechanism such as viscoelastic hysteresis, microslip, wear, fluid drag, or plastic deformation.
+
+For an illustrative viscous slip law with coefficient γ≥0 and slip speed v_s, dissipated power is P_d=γ|v_s|² and, if converted to heat at temperature T>0, the associated entropy-production rate is σ̇=P_d/T≥0. This is only an example law; it is not a measured oloid law.
+
+3. INFINITE-TIME QUESTION
+
+The cumulative production is S_gen(∞)=∫₀^∞σ̇(t)dt. It is finite exactly when this integral converges. Constant positive σ̇ yields divergence; exponentially decaying σ̇ may yield a finite integral. Neither behaviour follows from rolling geometry alone.
+
+4. OPEN GATES
+
+Choose and justify constitutive laws; derive energy balance from contact forces and torques; account for thermal storage and radiation; establish global existence and long-time bounds; prove whether σ̇ is integrable or not for each specified forcing regime. Numerical entropy bookkeeping is not a physical proof.

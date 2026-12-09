@@ -1,0 +1,30 @@
+SABNAM — THEOREM X RESEARCH MANUSCRIPT
+Effective Oloid Models from Quantum Rotation to Cosmological and Strong-Gravity Regimes
+
+Author: Md Safarujjaman
+Status: OPEN RESEARCH DRAFT — no quantum-gravity theorem or cross-scale prediction proved.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+This workstream asks what survives when the oloid is considered at very small or very large physical scales. There is no single model that can simply be rescaled from classical rolling to quantum mechanics, cosmology, and black-hole environments. Each regime needs its own degrees of freedom and approximation controls.
+
+1. CLASSICAL RIGID-BODY REGIME
+
+For a rigid body with positive-definite inertia tensor I, rotational kinetic energy is T_rot=½ωᵀIω. This assumes internal deformation is negligible and the body can be treated as a single rigid configuration.
+
+2. QUANTUM ROTATIONAL MODEL
+
+A possible isolated-rotor starting point is H=½ LᵀI⁻¹L, with angular momentum operators and a specified quantum state. The dimensionless ratio χ=ℏ/(I_*ω_*) compares a quantum angular-momentum scale with a chosen classical scale; χ≪1 may support a semiclassical approximation, but is not a universal phase boundary. A quantum model also needs material degrees of freedom, environment, state preparation, and decoherence assumptions. Classical contact paths are not quantum trajectories.
+
+3. LARGE-SCALE AND CAUSALITY LIMITS
+
+A rigid constraint is an effective approximation. Stress signals propagate at finite speed, so a body whose size approaches its internal signal-crossing scale cannot be treated as instantaneously rigid. Cosmological expansion and curvature require a spacetime metric and stress-energy model; “largest object” is not a well-defined state without a mass distribution and causal boundary.
+
+4. BLACK-HOLE REGIME
+
+For a nonrotating black hole of mass M_BH, the Schwarzschild radius is r_s=2GM_BH/c². In a weak-field region at distance r≫r_s, a body of length L experiences an order-of-magnitude tidal acceleration Δa≈2GM_BH L/r³. Near the horizon, use general relativity and a local orthonormal frame; the Newtonian estimate is not valid there. The outcome depends on black-hole mass, trajectory, body orientation, material strength and self-gravity.
+
+5. OPEN GATES
+
+Quantize a specified rotor model; derive semiclassical limits; model decoherence; replace rigid-body kinematics with causal elasticity when needed; formulate the relevant curved-spacetime equations; compare tidal stress with material strength and self-gravity. No claim about quantum gravity or behaviour at a black-hole horizon follows from dimensional estimates alone.
