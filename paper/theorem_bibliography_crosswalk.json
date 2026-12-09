@@ -1,0 +1,54 @@
+{
+  "description": "Maps the numbered REFERENCES entries in each canonical theorem manuscript to paper/references.bib keys. Number order follows each manuscript bibliography.",
+  "theorems": {
+    "Theorem-I": [
+      "DirnboeckStachel1997",
+      "KuleshovEtAl2011Oloid",
+      "Baesel2018OloidMeanWidth"
+    ],
+    "Theorem-II": [
+      "DirnboeckStachel1997",
+      "KuleshovEtAl2011Oloid",
+      "Levi1993GeometricPhases"
+    ],
+    "Theorem-III": [
+      "DirnboeckStachel1997",
+      "KuleshovEtAl2011Oloid",
+      "BoarottoLerario2017HorizontalPaths",
+      "BaeselDirnboeck2015ExtendedOloid",
+      "Levi1993GeometricPhases",
+      "Moghadasi2004RollingPlaneSphere",
+      "QianJungMahadevan2025RollingTransitions",
+      "LawsonKizil2017AdmissiblePaths",
+      "GoodwineBurdick2001Stratified",
+      "Collins2005HybridTrajectorySpaces",
+      "DavorenEpstein2008HybridPaths",
+      "BarberoLinanEtAl2020HybridControl",
+      "CostaVillegasGarciaNaranjo2025AffineRolling"
+    ],
+    "Theorem-IV": [
+      "DirnboeckStachel1997",
+      "KuleshovEtAl2011Oloid",
+      "BoarottoLerario2017HorizontalPaths",
+      "Levi1993GeometricPhases",
+      "Moghadasi2004RollingPlaneSphere",
+      "LawsonKizil2017AdmissiblePaths",
+      "GoodwineBurdick2001Stratified",
+      "Collins2005HybridTrajectorySpaces",
+      "DavorenEpstein2008HybridPaths",
+      "BarberoLinanEtAl2020HybridControl",
+      "CostaVillegasGarciaNaranjo2025AffineRolling"
+    ],
+    "Theorem-V": [
+      "Smale1958RegularCurves",
+      "Sarychev1991NonholonomicTrajectories",
+      "BoarottoLerario2017HorizontalPaths",
+      "CaponioMasielloSuhr2025DifferentialInclusions",
+      "DirnboeckStachel1997",
+      "KuleshovEtAl2011Oloid",
+      "CostaVillegasGarciaNaranjo2025AffineRolling",
+      "BorisovMamaevBizyaev2013RubberRolling",
+      "Hatcher2002AlgebraicTopology"
+    ]
+  }
+}
