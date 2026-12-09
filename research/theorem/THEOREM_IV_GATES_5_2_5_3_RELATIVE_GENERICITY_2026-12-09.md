@@ -154,3 +154,8 @@ The following are **not** proved here:
 - that equal-parity paths are therefore connected in the full hybrid path space.
 
 Accordingly, **Gates 5.2 and 5.3 are closed, but Gate 5 and Theorem IV remain OPEN**. The exactly-two-components statement remains a conjecture.
+
+
+## 6. Final status supersession — 9 December 2026
+
+The historical OPEN disposition above was superseded by [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Gates 5.4–5.6 are now proved at the exact scope described there, equal-parity injectivity is established, and Theorem IV is proved whenever the declared path space is nonempty. This document remains the proof record for the orientation-only Gates 5.2–5.3.
