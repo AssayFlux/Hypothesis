@@ -365,7 +365,7 @@ The oloid's geometric definition and its classical rolling motion are establishe
 
 Dirnböck and Stachel (1997) define the oloid using the same two perpendicular unit circles, describe the common tangent plane and its ruling generators, prove the generator length sqrt(3), and derive an explicit rolling development. Kuleshov, Hubbard, Peterson, and Gede (2011) define the oloid as the convex hull of two equal-radius disks in perpendicular planes and analyze its no-slip motion on a horizontal plane. Levi (1993) develops geometric-phase methods for rigid-body motion.
 
-The equation-level comparison in the internal prior-work audit identifies the support geometry, constant ruling length, segment no-slip axis, tie-orbit parameterization, and ruling-angle law as established mechanics or reparameterizations of classical formulas. The elliptic period is a convenient closed normalized-time expression; it does not represent a new physical orbit. The exact full-cycle translation vector and the explicit SO(3)/SU(2) endpoint extraction are not stated explicitly in the two oloid papers checked, but their priority remains unresolved. Absence from two sources is not evidence of first discovery.
+The standalone reference RK4 quaternion-lift regression is in manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py. The equation-level comparison in the internal prior-work audit identifies the support geometry, constant ruling length, segment no-slip axis, tie-orbit parameterization, and ruling-angle law as established mechanics or reparameterizations of classical formulas. The elliptic period is a convenient closed normalized-time expression; it does not represent a new physical orbit. The exact full-cycle translation vector and the explicit SO(3)/SU(2) endpoint extraction are not stated explicitly in the two oloid papers checked, but their priority remains unresolved. Absence from two sources is not evidence of first discovery.
 
 The result is therefore presented as a model-specific derivation and exact holonomy calculation, with conservative novelty language. No “first”, “novel theory”, or priority claim is made.
 
@@ -389,6 +389,7 @@ Internal derivation status:
 - Quartic first integral and elliptic period: re-derived.
 - Ruling-angle differential equation: independently checked in two derivations.
 - SO(3) return and SU(2) sign: derived from standard spherical holonomy and equal-area argument.
+- Standalone 4,096-step RK4 lift regression: support direction returns and the quaternion lift ends at the negative initial lift within 1e-9; this checks the body-angular-velocity/quaternion convention, not the analytic proof.
 - One-cycle translation: derived by an angular integral and cross-checked by a separate four-lobe phase assembly.
 - Reference-pose translation: exact phase correction reconciled.
 - Standalone body-angular-velocity to quaternion-lift RK4 regression: added; the numerical endpoint is the negative initial lift, consistent with the analytic 2pi lift argument.

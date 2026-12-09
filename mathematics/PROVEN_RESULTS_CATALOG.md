@@ -185,3 +185,12 @@ For finite-switch hybrid paths with continuous pose and finite discrete right-co
 
 
 **Fixed-endpoint refinement:** Theorem IV's parity invariant remains invariant under hybrid-J1 homotopy because the pose projection is continuous to uniform topology on continuous pose paths. Together with the mode itinerary, it defines a necessary map from hybrid-J1 path components to the product of relative parity and finite mode words. No completeness or injectivity is claimed.
+
+
+### A.3 Quantitative near-tie support margin (Theorem I)
+
+The support-minimum gap is \(3r\)-Lipschitz in the support direction:
+\[
+|\Delta_r(q)-\Delta_r(q')|\le3r\|q-q'\|_2.
+\]
+Hence a margin \(|\Delta_r(q)|>3r\delta\) certifies the same strict active circle for every unit direction within distance \(\delta\). This is valid even when a projected radius vanishes; it does not control the active point coordinates there.

@@ -612,3 +612,17 @@ d_{\mathrm{hJ1}}(z,\tilde z)=\inf_{\lambda\in\Lambda}
 \sup_t d_E(z(\lambda(t)),\tilde z(t))\right).
 \]
 If \(d_{\mathrm{hJ1}}(z_n,z)\to0\), then eventually the reduced mode words agree exactly and corresponding jump times converge. The converse holds when the same words agree and the pose components converge uniformly after the piecewise-linear switch-matching time changes. The proof is in [Theorem VI](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). This is a topological theorem; finite regression tests are consistency checks only.
+
+
+## E10. Theorem I near-tie support-margin stability
+
+With \(\Delta_r(q)=r(B(q)-A(q)-y)\), the reverse triangle inequality for the two coordinate projections and the scalar coordinate \(y\) gives
+\[
+|\Delta_r(q)-\Delta_r(q')|\le 3r\|q-q'\|_2.
+\]
+Thus \(|\Delta_r(q)|>3r\delta\) certifies that every unit direction within chordal distance \(\delta\) has the same strict active circle. This remains valid at zero projected-radius cases, but it bounds branch identity rather than active-point coordinates. The proof is in Theorem I §6.3; deterministic regression source is test_theorem_i_near_tie.py.
+
+
+## E28. Theorem II SU(2) lift convention regression
+
+For the body-angular-velocity convention \(R'=R\widehat d\), the scalar-first quaternion lift obeys \(U'=\tfrac12 U(0,d)\). A standalone RK4 regression integrates the tie-direction ODE and this lift over \(\theta\in[0,4\pi]\), checking support return and \(U(P)=-U(0)\). The script is supplementary numerical verification, not a production integrator or a substitute for the analytic holonomy proof.

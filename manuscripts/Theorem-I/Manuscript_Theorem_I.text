@@ -326,6 +326,22 @@ The theorem gives a complete active-face classification for every nonzero suppor
 
 On the tie set, the segment is tangent to the support plane because d_r dot q=0, and its length is sqrt(3)r. These are geometric facts about this particular oloid model.
 
+6.3 Quantitative near-tie branch stability
+
+Define the support-minimum gap for radius \(r>0\) by
+\[
+\Delta_r(q)=m_1(q)-m_2(q)=r(B(q)-A(q)-y),
+\quad
+A(q)=\sqrt{x^2+y^2},\quad B(q)=\sqrt{y^2+z^2}.
+\]
+For any unit directions \(q,q'\in S^2\),
+\[
+|\Delta_r(q)-\Delta_r(q')|\le 3r\|q-q'\|_2.
+\]
+Indeed, \(A\) and \(B\) are norms of orthogonal coordinate projections and are each 1-Lipschitz; the coordinate function \(y\) is also 1-Lipschitz. The triangle inequality gives the stated bound.
+
+Consequently, if \(|\Delta_r(q)|>3r\delta\), then every unit direction \(q'\) with \(\|q-q'\|_2\le\delta\) has the same strict sign of \(\Delta_r\), and therefore the same active generating circle. Positive \(\Delta_r\) means circle 2 is active; negative \(\Delta_r\) means circle 1 is active. This estimate remains valid when \(A=0\) or \(B=0\), since the projection norms remain Lipschitz. It controls branch identity and support-minimum margin only; it does not assert a uniform Lipschitz bound for the active point coordinates near a zero projection.
+
 6.4 What does not follow
 
 The theorem does not determine:

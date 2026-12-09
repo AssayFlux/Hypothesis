@@ -114,3 +114,7 @@ The atomic claim register supports all six numbered theorems. Its theorem-level 
 | HOM-38 | Bounded switch count, positive dwell time and relatively compact pose family imply ambient hybrid-J1 relative compactness | INTERNAL PROOF COMPLETE — Theorem VI | Closed admissible subfamilies inherit compactness only if closed in ambient hybrid J1. |
 
 | HOM-39 | Theorem IV relative parity combined with Theorem VI mode itinerary defines a well-defined necessary label on fixed-endpoint hybrid-J1 path components | INTERNAL COROLLARY COMPLETE — Theorem VI | Pose projection sends hybrid-J1 homotopies to uniform pose homotopies; the product label is not claimed complete. |
+
+
+| TH-I-10 | Quantitative near-tie support-margin bound and strict active-branch stability | ANALYTIC PROOF COMPLETE; DETERMINISTIC REGRESSION ADDED | Global 3r-Lipschitz estimate; zero-projection cases included for branch identity, not point-coordinate stability. |
+| TH-II-19 | Numerical quaternion integration of the Theorem II body-angular-velocity path confirms the negative SU(2) endpoint lift | REGRESSION ADDED; ANALYTIC HOLONOMY PROOF REMAINS PRIMARY | 4,096-step RK4, support closure and lift-sign checks at 1e-9; not a production orbit integrator. |

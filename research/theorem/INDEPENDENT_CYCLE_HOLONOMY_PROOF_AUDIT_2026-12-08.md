@@ -224,3 +224,8 @@ The following are not established by this result:
 - novelty of the oloid, its ruling length, or ordinary spherical holonomy.
 
 The oloid geometry and rolling motion must be compared equation by equation with the cited prior literature before any novelty claim is made. The potential separate contribution is the exact treatment of the specified hybrid path-space homotopy, not the classical oloid geometry itself.
+
+
+## Standalone SU(2) path-lift regression — 9 December 2026
+
+A standard-library RK4 reference test now integrates the support-direction ODE and the quaternion lift for the body-angular-velocity convention \(R'=R\widehat d\), using \(U'=\tfrac12 U(0,d)\). At 4,096 steps over \(\theta\in[0,4\pi]\), the local preflight produced support-return error \(2.04\times10^{-12}\), negative-lift error \(6.98\times10^{-13}\), distance to the positive lift \(2.0\), and maximum tie residual \(9.05\times10^{-14}\). This checks the sign and frame convention numerically; it does not prove the analytic holonomy result and is not a production orbit integrator. Source: manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py.

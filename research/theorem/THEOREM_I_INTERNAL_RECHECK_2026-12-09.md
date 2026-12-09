@@ -67,3 +67,9 @@ Thus the segment length is r sqrt(3). This is an established oloid geometric pro
 - `mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md`, E01–E09
 - `mathematics/FOUNDATIONS_AND_CONVENTIONS.md`
 - `mathematics/THEOREM_SERIES.md`, Theorem I
+
+## Quantitative near-tie branch stability — 9 December 2026
+
+For \(\Delta_r(q)=r(B-A-y)\), the functions \(A(q)=\|\pi_1q\|\), \(B(q)=\|\pi_2q\|\), and \(y\) are each 1-Lipschitz on \(S^2\). Therefore \(\Delta_r\) is \(3r\)-Lipschitz. If \(|\Delta_r(q)|>3r\delta\), the active circle is unchanged for every \(q'\in S^2\) with \(\|q-q'\|\le\delta\). The proof remains valid at \(A=0\) or \(B=0\), but it certifies only the active branch, not the location of the active minimizer.
+
+The standalone deterministic regression checks 20,000 direction pairs and 19,222 perturbations satisfying the margin condition, with no bound or sign failures. Source: manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py.
