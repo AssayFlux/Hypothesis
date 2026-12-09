@@ -52,3 +52,16 @@ These are supplementary deterministic regression checks. GitHub Actions run 4831
 
 
 **Latest CI:** run 48310635128 succeeded on commit 250d2215421232c8a2f0d233145e851b79a96e70. Artifact 16287528419 contains the code and JSON outputs. The near-tie bound test reported 20,000 pairs, 19,222 certified perturbations, zero failures; the SU(2) test reported support-return error 2.04e-12, negative-lift error 6.98e-13, distance to positive lift 2.0, and maximum tie residual 9.05e-14.
+
+
+## Theorems VII–IX conditional theorem regression — 9 December 2026
+
+**CI run:** [48330451262](https://github.com/AssayFlux/Hypothesis/actions/runs/48330451262) — all 9 jobs succeeded on Alpha, source commit `d780b5a868258105b89ded2b934ad11915f6a021`.
+
+| Suite | Deterministic checks | Result |
+|---|---:|---|
+| VII — SPD multi-contact complementarity and energy | 2,160 cases across 1–3 contacts and four restitution values | PASS |
+| VIII — bounded-temperature entropy criterion and power-law tails | 144 parameter cases plus zero/positive dissipation checks | PASS |
+| IX — density first variation and Lyapunov margin | 250 density perturbations plus 320 Lyapunov perturbations | PASS |
+
+The CI run also passed the existing separate III–VI and X formula jobs and the core I–II regression job. These tests verify the implemented algebra and numerical inequalities only. They do not validate the selected physical impact law, derive a real rolling dissipation function, or establish an oloid-specific stability threshold. The corresponding analytic proofs and exact assumptions are in the three theorem dossiers.
