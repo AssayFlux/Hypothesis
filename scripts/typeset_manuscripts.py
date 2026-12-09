@@ -325,10 +325,18 @@ def typeset_legacy_ascii_math(body: str) -> str:
 
 
 def markdownize_headings(body: str) -> str:
-    """Promote plainly numbered manuscript section titles to Markdown headings."""
+    """Promote plainly numbered manuscript section titles outside code fences."""
     output = []
+    in_fence = False
     for line in body.splitlines():
         stripped = line.strip()
+        if stripped.startswith("~~~") or stripped.startswith(chr(96) * 3):
+            in_fence = not in_fence
+            output.append(line)
+            continue
+        if in_fence:
+            output.append(line)
+            continue
         if not stripped or stripped.startswith("#"):
             output.append(line)
             continue
