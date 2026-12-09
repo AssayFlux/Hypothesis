@@ -117,3 +117,6 @@ The requested all-theorems paper must contain I–V, their complete hypotheses a
 
 
 **Whole-series audit:** Theorem I received a fresh internal recheck on 9 December 2026; no defect was found in the support-face argument. See [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](../research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). The phase-convention correction for Theorem II is recorded in the prior-work comparison. Theorem III–V still require fresh end-to-end adversarial rechecks and independent specialist review. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+
+
+**Logical hierarchy for the integrated paper:** Theorem III is a specified pairwise instance subsumed by Theorem IV's equal-parity connectivity (with matching hypotheses); retain it as an explicit constructive result, not as a full classification. Theorem V strengthens IV and implies its nonempty two-component conclusion if V is accepted. Theorem II remains a separate segment-stratum holonomy result, not an assumed dependency of the path-space theorems. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
