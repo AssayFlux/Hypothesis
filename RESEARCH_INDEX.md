@@ -1,0 +1,94 @@
+# SABNAM research index and document authority map
+
+**Author:** Md Safarujjaman  
+**Canonical repository:** `AssayFlux/Hypothesis`  
+**Canonical branch:** `Alpha`  
+**Research version:** `v0.1.0`  
+**Document purpose:** navigation, authority order, status control and publication workflow.
+
+## 1. Start here
+
+1. [README](README.md) — public-facing overview and current theorem summary.
+2. [Status board](STATUS_BOARD.md) — operational status, theorem gates, publication stages and history.
+3. [Research scope and questions](mathematics/RESEARCH_SCOPE_AND_QUESTIONS.md) — current mathematical boundaries and open work.
+4. [Theorem series](mathematics/THEOREM_SERIES.md) — authoritative statements and theorem dependencies.
+5. [Proven-results catalogue](mathematics/PROVEN_RESULTS_CATALOG.md) — accepted internal results and non-claims.
+6. [Results and open questions](mathematics/RESULTS_AND_OPEN_QUESTIONS.md) — concise mathematical disposition.
+7. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md) — equation IDs, derivations, assumptions, corrections and statuses.
+8. [Claim-and-proof register](research/CLAIM_AND_PROOF_REGISTER.md) — atomic claims and their proof references.
+
+## 2. Mathematical foundations and models
+
+- [Foundations and conventions](mathematics/FOUNDATIONS_AND_CONVENTIONS.md) — convex body, support geometry, contact laws, frames and path-space definitions.
+- [Local point-contact connection](mathematics/LOCAL_POINT_CONTACT_CONNECTION.md) — local one-form, gauge potential, curvature and rectangle holonomy; global continuation remains open.
+- [Conditional connection transport](mathematics/CONDITIONAL_CONNECTION_TRANSPORT.md) — general (\mathfrak{su}(2))-connection results under stated assumptions; no physical connection selected.
+- [Algebraic state transport](mathematics/ALGEBRAIC_STATE_TRANSPORT.md) — standard complex and Pauli-matrix transport; no novelty or cryptographic claim.
+- [Supplementary reduced oloid Lagrangian](mathematics/SUPPLEMENTARY_MODELS/REDUCED_OLOID_LAGRANGIAN.md) — separate idealized dynamics model, not part of Theorem IV.
+
+## 3. Theorem IV — canonical proof chain
+
+1. [Path-space specification audit / Gate 0](research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
+2. [Gate reassignment audit](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md).
+3. [Gate 5.1 boundary tie-stopping](research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md).
+4. [Gates 5.2–5.3 relative orientation homotopy and tie genericity](research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
+5. [Gates 5.4–5.6 and complete classification proof](research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+6. [Gate 6 topology and regularity audit](research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md).
+7. [Controlling Gate 6.5–6.6 correction audit](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+**Theorem IV scope:** finite-schedule, globally (C^1) pose paths; prescribed point/segment no-slip laws and instantaneous tie compatibility; fixed complete (SE(3)) endpoints; uniform (C^0) topology; component classification conditional on the path space being nonempty.
+
+**Gate 6.5:** infinite-switch/Zeno classification is **OPEN**. The earlier distance-to-(K) flattening lemma is withdrawn due to the preimage error. A positive-measure obstruction to that flattening strategy is proved.
+
+**Gate 6.6:** universal transfer from convexity alone is **REFUTED**. A positive theorem for a specified second body remains **OPEN**. The finite-corner extension is separately **PROVED** by the corrected piecewise-cubic time change.
+
+## 4. Independent derivations and audits
+
+- [Support-face and no-slip audit F1](research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
+- [Kinematics and frame covariance audit F2](research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md).
+- [Switching regularity audit F3](research/theorem/SWITCHING_REGULARITY_AUDIT_F3_2026-12-08.md).
+- [Convention audit F0](research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md).
+- [Independent segment-stratum derivation](research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md).
+- [Independent cycle-holonomy proof audit](research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md).
+- [Baseline homotopy proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md).
+- [Spinor path-lift and contact-pose topology audit](research/theorem/SPINOR_PATH_LIFT_AND_CONTACT_POSE_TOPOLOGY_AUDIT_2026-12-08.md).
+- [Segment-stratum flow and hybrid extension analysis](research/theorem/SEGMENT_STRATUM_FLOW_AND_HYBRID_EXTENSION_ANALYSIS.md).
+- [Prior-work comparison for Theorem II](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md).
+- [Tie-stopping correction record](research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md).
+
+These records are specialized audits and may preserve historical checkpoints. Where a historical theorem status conflicts with the current theorem series or controlling correction audit, the current status board and later controlling proof/correction record govern.
+
+## 5. Literature, novelty and publication
+
+- [Literature and novelty audit](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md).
+- [Claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md).
+- [Formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
+- [Adversarial review and manuscript hardening](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md).
+- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — current full Theorem I–IV draft with Appendices A–C.
+- [Theorem III-only manuscript framework](paper/SABNAM_mathematical_manuscript_draft.md) — archival/narrower draft; not the integrated full-classification manuscript.
+- [Historical manuscript plan](paper/MANUSCRIPT_PLAN.md) — planning snapshot, superseded by the integrated draft for current Theorem IV coverage.
+- [References bibliography source](paper/references.bib) — BibTeX source pool; the integrated Markdown draft currently carries a manually numbered bibliography, so reconcile them before typesetting.
+- [Citation instructions](CITATION.md) and [BibTeX repository citation](CITATION.bib).
+
+## 6. Governance, licence and contribution controls
+
+- [Governance rules](GOVERNANCE.md) — proof acceptance, status vocabulary, scope and stop conditions.
+- [AssayFlux Licencing Terms](LICENSE) — proprietary/all-rights-reserved terms; not an OSI open-source licence.
+- [Contribution rules](CONTRIBUTING.md) — correction protocol and direct-to-Alpha commit policy.
+- [Dedication](DEDICATION.md) — dedication is not authorship.
+
+## 7. Current publication blockers
+
+The internal proof record does not equal peer review. Still outstanding:
+- independent human specialist review of Theorems I–IV and the critical analytic/topological steps;
+- exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
+- bibliography reconciliation, source verification and target-venue citation/style/policy checks;
+- production and page-by-page inspection of the final typeset PDF;
+- explicit author approval before any release, tag, DOI action or submission.
+
+## 8. Repository organization policy
+
+- `Alpha` is the only canonical branch; no branches or pull requests are to be created without explicit approval.
+- Preserve historical audits, but label them as historical when their status has been superseded.
+- Do not duplicate theorem statements across documents without linking them to the canonical theorem series and proof record.
+- Every correction must update the equation ledger, claim register, theorem series, results/open questions, status board, README and manuscript wherever affected.
+- Never mark an extension proved unless its exact hypotheses and proof are recorded.
