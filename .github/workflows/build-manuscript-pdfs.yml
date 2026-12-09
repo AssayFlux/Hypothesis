@@ -67,3 +67,4 @@ jobs:
           fi
 
 # Validation trigger: rerun the typesetting pipeline after inline-math filename protection.
+# Validation trigger: verify protection of Markdown links and manuscript filenames.
