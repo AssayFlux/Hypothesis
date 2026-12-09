@@ -66,7 +66,7 @@ On a strict point interval with active support point b_{i,r}(q), impose point no
 \[
 \dot p=-\omega\times Rb_{i,r}(q).
 \]
-No additional no-spin condition \omega dot n=0 is imposed. Support-normal spin is allowed in point mode.
+No additional no-spin condition \(\omega\cdot n=0\) is imposed. Support-normal spin is allowed in point mode.
 
 On a positive-duration segment interval, impose
 \[
@@ -1000,7 +1000,7 @@ The weak equivalence gives the homotopy groups of each component from those of S
 \[
 \pi_k((\Omega SO(3))^{(c)})\cong\pi_{k+1}(SO(3)),\quad k\ge1.
 \]
-In particular, \pi_1=0 and \pi_2=Z for each component. The component set is the Z2 torsor corresponding to \pi_1(SO(3)).
+In particular, \(\pi_1=0\) and \(\pi_2\cong\mathbb{Z}\) for each component. The component set is the \(\mathbb{Z}_2\) torsor corresponding to \(\pi_1(\mathrm{SO}(3))\).
 
 The theorem does not cover infinite-switch or Zeno schedules, velocity-corner paths, merely-W1p trajectories, mode-labelled hybrid J1 topology, force-driven or friction-selected rolling, no-slip-and-no-spin point rolling, or the classical two-contact rolling path space. It does not assert ordinary homotopy equivalence, only weak homotopy equivalence. It does not establish cryptographic security.
 
