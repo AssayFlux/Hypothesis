@@ -192,3 +192,6 @@ The detailed correction in [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md]
 ## Theorem VI follow-up — 9 December 2026
 
 The former Proposition 6.5 fold-excursion obstruction is now strengthened by Theorem VI. The synchronized hybrid J1 convergence criterion forces eventual exact agreement of the reduced finite mode itinerary; hence itinerary is locally constant and invariant under every continuous hybrid-J1 homotopy. The theorem also gives a dwell-time compactness criterion and a shrinking-pulse noncompactness example. This closes the topological mechanism behind the fold obstruction, but **does not** classify the components inside each fixed itinerary stratum or transfer Theorem IV's parity classification to hybrid J1. The exact proof and hypotheses are in [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
+
+
+Theorem VI now supplies the finite-switch synchronized hybrid-J1 result described in [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). The full component classification in this topology remains open.

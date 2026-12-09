@@ -18,8 +18,8 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 
 ## Repository control documents
 
-- [Whole-series theorem audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — covers Theorems I–V, supporting results, proof dependencies and publication gates.
-- [Active all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master plan for the single requested paper covering Theorems I–V.
+- [Whole-series theorem audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — covers Theorems I–VI, supporting results, proof dependencies and publication gates.
+- [Active all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master plan for the single requested paper covering Theorems I–VI.
 
 1. [Hard research and repository rules](GOVERNANCE.md)
 2. [Live theorem and research status board](STATUS_BOARD.md)

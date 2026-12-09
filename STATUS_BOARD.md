@@ -69,7 +69,7 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 6.1 | Induced C1 topology on the same finite-schedule globally C1 path set | **PROVED** |
 | 6.2 | Induced W1p topology, 1≤p≤∞, on that same underlying set | **PROVED**; not a merely-W1p enlarged class |
 | 6.3a | Pose-only Skorohod J1 on continuous pose paths | **PROVED** equivalent to uniform topology |
-| 6.3b | Mode-labelled hybrid J1 | **NOT TRANSFERRED**; fold-excursion obstruction |
+| 6.3b | Mode-labelled hybrid J1 | **PARTIALLY CLOSED BY THEOREM VI**; itinerary invariant proved, full classification remains open |
 | 6.4 | Finite-corner finite-schedule piecewise-C1 enlargement | **PROVED** by corrected piecewise-cubic time change |
 | 6.5 | Infinite-switch/Zeno regularization and component classification | **OPEN**; former distance-to-K lemma withdrawn |
 | 6.6 | Other convex rolling bodies | Convexity-alone transfer **REFUTED**; positive transfer to a specified second body **OPEN** |

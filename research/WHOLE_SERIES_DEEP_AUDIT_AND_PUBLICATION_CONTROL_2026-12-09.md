@@ -30,7 +30,7 @@ Theorem III, IV and V form a hierarchy, not three unrelated novelty claims:
 
 ## 2. Supporting results outside the numbered theorem series
 
-These items must remain visible in the research dossier but must not be silently promoted to Theorems VI, VII, etc.
+These items must remain visible in the research dossier but must not be silently promoted to Theorems VII, VIII, etc.
 
 | Item | Current disposition | Boundary |
 |---|---|---|

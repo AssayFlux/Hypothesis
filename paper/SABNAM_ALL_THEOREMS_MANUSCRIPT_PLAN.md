@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Five theorem-specific text manuscript draft 1 files and the integrated master text draft 1 are created, with theorem-specific supporting audit and prior-art registers. Automated PDF build completed successfully; all six PDFs are committed beside their canonical text files.
+**Status:** Six theorem-specific text manuscripts and the integrated six-theorem master source are present. The seven-PDF build is configured; the new build must pass and be visually checked before production completion.
 
 ## 1. Mandatory repository architecture
 
@@ -30,9 +30,12 @@ manuscripts/
 │   ├── Manuscript_Theorem_V.text
 │   ├── Manuscript_Theorem_V.pdf
 │   └── Supporting/ — theorem-V material
+├── Theorem-VI/
+│   ├── Manuscript_Theorem_VI.text
+│   └── Supporting/ — theorem-VI proof dossier
 └── MASTER-MANUSCRIPT/
-    ├── Master_Manuscript_All_Five_Theorems.text
-    └── Master_Manuscript_All_Five_Theorems.pdf
+    ├── Master_Manuscript_All_Six_Theorems.text
+    └── Master_Manuscript_All_Six_Theorems.pdf
 ```
 
 Each theorem folder owns its own manuscript and supporting documents. The master folder is output-only and contains exactly the integrated master text and PDF; no README or supporting material belongs there. Plain text is canonical; PDFs are derived and must be checked against their matching text.

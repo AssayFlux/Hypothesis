@@ -174,7 +174,7 @@ This is an internal proof disposition, not peer review, exhaustive novelty confi
 
 ## Whole-series audit and manuscript control
 
-This catalogue is subordinate to the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). It records model-specific results, standard dependencies and exact non-claims; it is not a claim of external peer review. The active manuscript must include Theorems I–V under the [all-theorems plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+This catalogue is subordinate to the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). It records model-specific results, standard dependencies and exact non-claims; it is not a claim of external peer review. The active manuscript must include Theorems I–VI under the [all-theorems plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
 
 ## H. Theorem VI — synchronized hybrid J1

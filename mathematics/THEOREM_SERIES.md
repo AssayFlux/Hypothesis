@@ -77,11 +77,11 @@ is a weak homotopy equivalence.
 
 **Model boundary:** Theorem V is for the hybrid support-contact model of the oloid convex hull: generic orientations have one active support point, while the tie surface has a segment support face. It is not the classical simultaneous two-contact, one-degree-of-freedom rolling model studied by Kuleshov et al. (2011). This distinction is essential to the theorem's scope; see the [prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
-**Review boundary:** the proof argument is internally complete, but independent specialist verification has not been obtained. The result is not peer-reviewed or submission-ready; exhaustive priority assessment and final bibliography reconciliation remain outstanding. Theorem V is only one part of the five-result series. The master paper must also contain Theorems I–IV; see [the all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) and [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). See the [deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
+**Review boundary:** the proof argument is internally complete, but independent specialist verification has not been obtained. The result is not peer-reviewed or submission-ready; exhaustive priority assessment and final bibliography reconciliation remain outstanding. Theorem V is only one part of the six-result series. The master paper must also contain Theorems I–IV; see [the all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) and [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). See the [deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
 
 ## Later theorems
 
-Theorem V and later may address generalization to other convex bodies, support-stratum geometries, or higher-dimensional settings. They require separate precise statements and proofs.
+Theorem VII and later may address generalization to other convex bodies, support-stratum geometries, or higher-dimensional settings. They require separate precise statements and proofs.
 
 ## Publication and naming safeguards
 
@@ -106,14 +106,14 @@ The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2
 
 ## Whole-series audit and active manuscript control
 
-The canonical theorem series comprises Theorems I–V. The active repository-wide review and proof obligations are in [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). The master manuscript plan is [SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+The canonical theorem series comprises Theorems I–VI. The active repository-wide review and proof obligations are in [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). The master manuscript plan is [SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
-The five results retain their original numbers. Theorem I is the support-face result; II is the segment-stratum/holonomy result with novelty unresolved; III is one explicit pairwise homotopy; IV is the two-component classification conditional on nonemptiness; V is the weak-homotopy result with an internal V0–V6 dossier and external review still open. Supporting connection, matrix-transport, conditional-connection and Lagrangian calculations are not additional numbered theorems.
+The six results retain their original numbers. Theorem I is the support-face result; II is the segment-stratum/holonomy result with novelty unresolved; III is one explicit pairwise homotopy; IV is the two-component classification conditional on nonemptiness; V is the weak-homotopy result with an internal V0–V6 dossier and external review still open. Supporting connection, matrix-transport, conditional-connection and Lagrangian calculations are not additional numbered theorems.
 
-The requested all-theorems paper must contain I–V, their complete hypotheses and proofs, and a theorem-by-theorem prior-art boundary. Do not create the plain-text manuscript until the proof and citation gates in the master plan pass.
+The requested all-theorems paper must contain I–VI, their complete hypotheses and proofs, and a theorem-by-theorem prior-art boundary. Do not create the plain-text manuscript until the proof and citation gates in the master plan pass.
 
 
-**Whole-series audit:** Theorem I received a fresh internal recheck on 9 December 2026; no defect was found in the support-face argument. See [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](../research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). The phase-convention correction for Theorem II is recorded in the prior-work comparison. Theorem III–V still require fresh end-to-end adversarial rechecks and independent specialist review. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+**Whole-series audit:** Theorem I received a fresh internal recheck on 9 December 2026; no defect was found in the support-face argument. See [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](../research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). The phase-convention correction for Theorem II is recorded in the prior-work comparison. Theorem III–V still require fresh end-to-end adversarial rechecks; Theorem VI has its own finite-mode proof dossier and independent specialist review. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 
 **Logical hierarchy for the integrated paper:** Theorem III is a specified pairwise instance subsumed by Theorem IV's equal-parity connectivity (with matching hypotheses); retain it as an explicit constructive result, not as a full classification. Theorem V strengthens IV and implies its nonempty two-component conclusion if V is accepted. Theorem II remains a separate segment-stratum holonomy result, not an assumed dependency of the path-space theorems. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).

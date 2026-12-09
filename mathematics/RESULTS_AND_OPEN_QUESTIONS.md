@@ -88,7 +88,7 @@ Independent specialist review, exhaustive novelty/priority assessment and public
 
 ## Whole-series audit control
 
-The canonical series has five numbered theorems, I–V. Theorem I (support faces), II (segment-stratum flow and holonomy), III (one specified pairwise homotopy), IV (two-component classification conditional on nonemptiness), and V (weak homotopy type) must all be included in the final all-theorems manuscript. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
+The canonical series has six numbered theorems, I–V. Theorems I–VI, including the synchronized hybrid J1 mode-itinerary theorem, must all be included in the final all-theorems manuscript. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
 
 See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [active all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 

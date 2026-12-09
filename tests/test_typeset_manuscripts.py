@@ -289,10 +289,12 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
             self.assertIn(figure_name, body, f"{source_rel} does not reference {figure_name}")
             self.assertTrue((root / "manuscripts" / "figures" / figure_name).is_file())
 
-    def test_svg_changes_trigger_build_and_artifact_contains_only_six_manuscript_pdfs(self):
+    def test_svg_changes_trigger_build_and_artifact_contains_only_seven_manuscript_pdfs(self):
         root = Path(__file__).resolve().parents[1]
         workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
         self.assertIn('"manuscripts/figures/*.svg"', workflow)
         self.assertIn("manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
         self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
+        artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
+        self.assertEqual(len(re.findall(r"manuscripts/.*\\.pdf", artifact_paths)), 7)

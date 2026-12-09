@@ -64,7 +64,7 @@ jobs:
           git add manuscripts/Theorem-IV/Manuscript_Theorem_IV.pdf
           git add manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
           git add manuscripts/Theorem-VI/Manuscript_Theorem_VI.pdf
-          git add manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf
+          git add manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf
           if git diff --cached --quiet; then
             echo "Typeset PDFs are already current."
           else

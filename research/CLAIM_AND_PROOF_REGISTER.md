@@ -106,7 +106,7 @@ HOM-29 through HOM-35 have internal proof records at the exact finite-schedule g
 
 ## Whole-series review control
 
-The atomic claim register supports all five numbered theorems. Its theorem-level proof status must be read together with [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). Internal proof records are not external specialist verification. The active publication target is the all-theorems manuscript in paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md.
+The atomic claim register supports all six numbered theorems. Its theorem-level proof status must be read together with [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). Internal proof records are not external specialist verification. The active publication target is the all-theorems manuscript in paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md.
 
 
 | HOM-36 | Synchronized hybrid J1 convergence forces eventual exact reduced mode-itinerary agreement and convergent matched switch times | INTERNAL PROOF COMPLETE — Theorem VI | Finite-switch càdlàg mode signals in finite discrete alphabet; same time change acts on pose and mode. |
