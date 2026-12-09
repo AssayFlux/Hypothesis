@@ -111,7 +111,7 @@ This rule excludes transversal tie crossings with nonzero tie-normal velocity. I
 
 Fix two complete poses (g_0=(R_0,p_0)) and (g_1=(R_1,p_1)) in the contact set (\mathcal C_{n,r}). Define
 [
-\mathcal P_{n,r}^{\mathrm{fin},C^1}(g_0,g_1)
+\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)
 ]
 to be the set of all maps (g=(R,p):[0,1]\to SE(3)) satisfying Conditions (P1)–(P6).
 
@@ -153,14 +153,14 @@ d_0(g,\widetilde g)=
 ]
 Thus convergence controls pose uniformly, but does not by itself control derivatives, angular velocities, switching times, or the number of schedule intervals.
 
-Two paths (g^{(0)},g^{(1)}\in\mathcal P_{n,r}^{\mathrm{fin},C^1}(g_0,g_1)) are equivalent if there exists a continuous map
+Two paths (g^{(0)},g^{(1)}\in\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)) are equivalent if there exists a continuous map
 [
 H:[0,1]\times[0,1]\to SE(3)
 ]
 such that:
 1. (H(0,t)=g^{(0)}(t)) and (H(1,t)=g^{(1)}(t));
 2. (H(s,0)=g_0) and (H(s,1)=g_1) for every (s);
-3. for each fixed (s), the slice (t\mapsto H(s,t)) belongs to (\mathcal P_{n,r}^{\mathrm{fin},C^1}(g_0,g_1)).
+3. for each fixed (s), the slice (t\mapsto H(s,t)) belongs to (\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)).
 
 Equivalently, (s\mapsto H(s,\cdot)) is continuous as a map into the uniform-(C^0) path-space topology. The definition does **not** require ((s,t)\mapsto\partial_t H(s,t)) to be jointly continuous. Whenever a later proof uses joint continuity of velocities, it must state and prove that stronger property for the particular homotopy being constructed.
 
@@ -185,7 +185,7 @@ The following checks are part of the specification, not classification theorems.
 
 It establishes one precise candidate domain for Theorem IV:
 [
-\pi_0\!\left(\mathcal P_{n,r}^{\mathrm{fin},C^1}(g_0,g_1)\right).
+\pi_0\!\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right).
 ]
 It does not establish that this set has exactly two components. The relative orientation parity in (\pi_1(SO(3))\cong\mathbb Z_2) remains a necessary invariant already proved in the existing path-space record. Equal-parity injectivity remains open.
 
