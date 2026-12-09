@@ -154,3 +154,39 @@ The second corrected build completed successfully on Alpha.
 - Visual checks: contact sheets reviewed across all 178 pages; targeted full-size inspection checked Theorem I's equation/prose separation and the master contents/body transition. Theorem I/II TOCs are populated, manual numbering is retained, and the master no longer duplicates the generated TOC with a second hand-written list.
 
 The current repository is structurally and typographically reconciled at the production level. It is not mathematically referee-certified. Fresh end-to-end re-derivation of all theorem proofs, independent specialist review, novelty/priority assessment, and complete bibliography-to-claim reconciliation remain open.
+
+
+
+## Mathematical verification and cross-document audit addendum — 9 December 2026
+
+### Live branch and source reconciliation
+
+- The live branch listing was checked again: **Alpha is the only branch**; default branch is Alpha. All changes in this pass were committed directly to Alpha. No branch, pull request, tag, release, DOI, or external submission was created.
+- The five individual theorem manuscript sources were compared with the integrated master source. Theorem I, II, III and IV each occur exactly once as exact source substrings in the master. Theorem V differs in exactly two link-formatting lines (plain paths versus Markdown links); the chapter line counts differ by one because of this formatting. No mathematical prose difference was found in the line-by-line comparison performed.
+- Theorem IV's master-manuscript status line was clarified: its component-classification proof was originally conditional on nonemptiness, and Theorem V Gate V5 supplies nonemptiness for every complete endpoint pair in the same declared model.
+- A duplicated second Theorem V section heading/content block (both labelled section G) was removed from `mathematics/PROVEN_RESULTS_CATALOG.md`; the controlling Theorem V scope and review caveats remain in the first section.
+- The new numerical-verification workspace is a sibling of `MASTER-MANUSCRIPT`, preserving the rule that the master output directory contains only its .text and .pdf files.
+
+### New numerical test suite and its audit trail
+
+- Executable code: `manuscripts/Mathematical-Verification/test_sabnam_formulas.py`.
+- Separate workflow: `.github/workflows/verify-sabnam-mathematics.yml`.
+- Protocol and limitations: `manuscripts/Mathematical-Verification/README.md`.
+- Results: `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md`.
+- The exact code listing and successful result table are included in Appendix C of the master manuscript.
+- Corrected successful run: [48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577), Alpha commit `9212b2e8b26975a47067fc14df0ef460ccde7f52`, Python 3.14.4.
+- Five check groups passed: 240 support-minimum comparisons, 289 strict-chart grid points, three curvature points, three rectangle-holonomy checks, and two gauge-decomposition points.
+- The first diagnostic run exposed a reversed derivative order in the test's implementation of (F_{ac}). It also exposed a workflow defect: `tee` masked the Python exit status because `pipefail` was absent. The formula implementation was corrected to the documented convention (F_{ac}=\partial_a A_c-\partial_c A_a); the workflow now uses `set -o pipefail`. The initial diagnostic run is explicitly recorded as superseded and invalid as a passing result. The corrected run passed with failure propagation enabled.
+- Numerical checks are supplementary falsification tests. They do not prove theorems or validate global path-space/fibration arguments.
+
+### Remaining audit findings and blockers
+
+1. **Mathematical referee audit:** the code checks only selected support and local-connection identities. It does not independently reconstruct every step in Theorems II–V, particularly the segment-cycle holonomy and Theorem IV/V parameterized homotopy/fibration arguments. Those remain subject to a dedicated equation-by-equation hostile review.
+2. **Bibliography reconciliation:** `paper/references.bib` is present and populated, and `CITATION.bib` / `CITATION.md` consistently identify the repository record without inventing a DOI. However, every bibliography entry has not yet been checked against publisher/DOI metadata and every theorem claim/citation has not yet been mapped to a supporting source. This remains open.
+3. **Master PDF refresh:** Appendix C has been added to the canonical master .text source. The existing master PDF from run 48273918125 predates Appendix C and is therefore stale until the PDF workflow rebuilds it and the resulting pages are visually checked.
+4. **Visual verification scope:** the prior 178-page production received contact-sheet review and targeted full-size checks. That is not equivalent to a fresh page-by-page mathematical symbol comparison of every PDF page against the canonical text; this stricter check remains open after the new appendix is typeset.
+5. **External review and novelty:** no independent specialist referee report, exhaustive priority determination, or venue acceptance exists. No publication-readiness claim is made.
+
+### Audit disposition
+
+The repository structure, canonical source/master inclusion for Theorems I–IV, Theorem V link-only integration differences, selected numerical identities, and the new verification pipeline have been checked and documented. The whole project must **not** be described as fully mathematically audited or publication-ready until the remaining proof reconstruction, bibliography, and refreshed-PDF checks above are completed.
