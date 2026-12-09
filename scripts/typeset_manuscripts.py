@@ -85,6 +85,118 @@ def legacy_multiline_set_to_tex(lines: list[str], start: int):
     return dollars + "\n" + formula + "\n" + dollars, index
 
 
+def legacy_inline_expression_to_tex(expression: str) -> str:
+    """Convert a recognized legacy inline expression to semantic TeX."""
+    tex = re.sub(
+        r"sqrt\(([^()]*)\)",
+        lambda m: r"\sqrt{" + m.group(1) + "}",
+        expression,
+    )
+    replacements = [
+        (r"\bR\^3\b", r"\mathbb{R}^3"),
+        (r"\bS\^2\b", r"\mathbb{S}^2"),
+        (r"\bDelta\b", r"\Delta"),
+        (r"\bSigma\b", r"\Sigma"),
+        (r"\btheta\b", r"\theta"),
+        (r"\balpha\b", r"\alpha"),
+        (r"\bbeta\b", r"\beta"),
+        (r"\bgamma\b", r"\gamma"),
+        (r"\bomega\b", r"\omega"),
+        (r"\blambda\b", r"\lambda"),
+        (r"\bepsilon\b", r"\epsilon"),
+        (r"\bpi\b", r"\pi"),
+        (r"\bin\b", r"\in"),
+        (r"\bneq\b", r"\ne"),
+        (r"\bunion\b", r"\cup"),
+        (r"\bintersect\b", r"\cap"),
+        (r"\bconv\b", r"\operatorname{conv}"),
+        (r"\bdot\b", r"\cdot"),
+        (r"\bcross\b", r"\times"),
+        (r">=", r"\ge"),
+        (r"<=", r"\le"),
+        (r"!=", r"\ne"),
+    ]
+    for pattern, replacement in replacements:
+        tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
+    tex = re.sub(
+        r"\brho_([0-9]+)\b",
+        lambda m: r"\rho_{" + m.group(1) + "}",
+        tex,
+    )
+    tex = re.sub(
+        r"\|\|([^|]+)\|\|",
+        lambda m: r"\lVert " + m.group(1) + r" \rVert",
+        tex,
+    )
+    return chr(92) + "(" + tex + chr(92) + ")"
+
+
+def legacy_inline_math(line: str) -> str:
+    """Typeset conservative legacy math fragments embedded in prose."""
+    if not line.strip() or any(token in line for token in (r"\(", r"\)", r"\[", r"\]", "$")):
+        return line
+
+    tick = chr(96)
+    parts = re.split(r"(" + tick + r"[^" + tick + r"]*" + tick + r")", line)
+    atom = (
+        r"(?:[A-Za-z][A-Za-z0-9]*(?:_[A-Za-z0-9]+|\^[0-9]+)?"
+        r"(?:\([^()]*\))?|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
+    )
+    relation = re.compile(
+        rf"(?<![A-Za-z0-9\\]){atom}"
+        rf"(?:\s*(?:>=|<=|!=|=|>|<|neq|in|union|cong|subset|[+*/])\s*{atom})+"
+        rf"(?![A-Za-z0-9])"
+    )
+    special_atom = re.compile(
+        r"(?<![A-Za-z0-9\\])(?:"
+        r"[A-Za-z][A-Za-z0-9]*(?:_[A-Za-z0-9]+|\^[0-9]+)(?:\([^()]*\))?"
+        r"|(?:SO|SE)\([0-9]+\)|sqrt\([^()]*\)|\|\|[^|]+\|\|"
+        r")(?![A-Za-z0-9])"
+    )
+    sqrt_product = re.compile(
+        r"(?<![A-Za-z0-9\\])sqrt\([^()]*\)\s+[A-Za-z](?:_[A-Za-z0-9]+)?"
+    )
+
+    rendered_parts = []
+    for part in parts:
+        if part.startswith(tick) and part.endswith(tick):
+            rendered_parts.append(part)
+            continue
+        candidates = []
+        for match in relation.finditer(part):
+            expression = match.group(0)
+            if not re.search(r"[_^0-9()]", expression):
+                continue
+            if re.search(r"\s+in\s+", expression):
+                left = re.split(r"\s+in\s+", expression)[0].strip()
+                if len(left) > 2 and not re.search(r"[_^0-9()]", left):
+                    continue
+            candidates.append((
+                match.start(), match.end(),
+                legacy_inline_expression_to_tex(expression),
+            ))
+        for pattern in (sqrt_product, special_atom):
+            for match in pattern.finditer(part):
+                if not any(match.start() < end and match.end() > start
+                           for start, end, _ in candidates):
+                    candidates.append((
+                        match.start(), match.end(),
+                        legacy_inline_expression_to_tex(match.group(0)),
+                    ))
+        candidates.sort(key=lambda item: item[0])
+        cursor = 0
+        output = []
+        for start, end, replacement in candidates:
+            if start < cursor:
+                continue
+            output.append(part[cursor:start])
+            output.append(replacement)
+            cursor = end
+        output.append(part[cursor:])
+        rendered_parts.append("".join(output))
+    return "".join(rendered_parts)
+
+
 def typeset_legacy_ascii_math(body: str) -> str:
     """Convert selected naked equations while preserving code and existing math."""
     output = []
@@ -153,7 +265,10 @@ def typeset_legacy_ascii_math(body: str) -> str:
             index = next_index
             continue
 
-        output.append(legacy_formula_to_tex(line))
+        converted = legacy_formula_to_tex(line)
+        if converted == line:
+            converted = legacy_inline_math(line)
+        output.append(converted)
         index += 1
 
     return "\n".join(output)
