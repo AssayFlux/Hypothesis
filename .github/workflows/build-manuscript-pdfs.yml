@@ -31,6 +31,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
 
+      - name: Test mathematical typesetting adapter
+        run: python3 -m unittest discover -s tests -v
+
       - name: Build all six PDFs with mathematical typesetting
         run: python3 scripts/typeset_manuscripts.py
 
