@@ -2280,7 +2280,7 @@ The endpoint map used in the proof is proved to be a Serre fibration. No Hurewic
 
 V0 freezes the exact model and path class. V1 proves continuous tie-stopping for nonzero real polynomials of degree at most two, including degree drops, simple/double roots, and endpoint roots. V2 gives the exact strict-chart rectangle displacement identity. V3 uses a uniform quantitative implicit-function argument to steer any sufficiently small horizontal translation at every orientation. V4 constructs a continuous local endpoint connector through tie poses, paused at both endpoints and equal to the constant path on the diagonal. V5 proves the variable-endpoint evaluation map is a Serre fibration with contractible total space and nonempty fibres. V6 compares the endpoint fibrations and derives the weak homotopy equivalence.
 
-The V3 quantitative correction is important: the source draft's bound |rho|,|sigma|≤1 did not imply the required strict tilt margin. The controlling proof supplies |rho|,|sigma|<1/2. The stronger Hurewicz-fibration assertion in the source proposal is also withdrawn; Serre is sufficient.
+The V3 quantitative correction is important: the source draft's bound \(|\rho|,|\sigma|\leq 1\) did not imply the required strict tilt margin. The controlling proof supplies |rho|,|sigma|<1/2. The stronger Hurewicz-fibration assertion in the source proposal is also withdrawn; Serre is sufficient.
 
 4. TRANSLATION-LIFT CONTINUITY USED BY V4
 
