@@ -93,3 +93,15 @@ These are not merely adjacent keywords: they directly concern the classification
 | **Nonlinear Analysis: Hybrid Systems** (Elsevier / IFAC) | Mathematical concepts, tools and techniques for modelling, analysis and design of hybrid dynamical systems; the journal description encourages theory papers with relevant applications. Official description: https://shop.elsevier.com/journals/nonlinear-analysis-hybrid-systems/1751-570X | **Conditional candidate only.** The point/segment contact strata and switching rules are hybrid in form, but the present manuscript is an ideal geometric prescribed-control model with no applied case study. The journal's application expectations may make it a less natural first target. |
 
 This is a scope-based shortlist, not a ranking by acceptance probability, impact, fees or prestige. No journal has been selected and no author instructions, page limits, fees, AI policies or submission checklist have yet been audited. Final choice belongs to the author after novelty and Stage 4 blockers are resolved.
+
+
+## 9 December 2026 — formal theorem-level applicability addendum
+
+The exact Lawson–Kizil definitions and theorem hypotheses, and the Boarotto–Lerario control-system hypotheses, are now compared in [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). In particular:
+
+- Lawson–Kizil Definition 2.2 requires closure under concatenation, proper affine reparameterization and restriction. The family of all globally (C^1) curves is not closed under arbitrary concatenation; endpoint-flatness alone does not repair the restriction axiom.
+- Lawson–Kizil Theorem 3.5 additionally requires a continuous global selection, which SABNAM has not constructed. Proposition 3.7 and Theorem 3.8 require partial-selection/product data not currently supplied.
+- Lawson–Kizil Theorem 6.15 concerns trajectories of a completely nonholonomic smooth differential system. No single smooth bracket-generating module has been constructed for the point/segment tie-stratified SABNAM velocity rule.
+- Boarotto–Lerario use smooth affine control systems, bracket generation and (W^{1,p}) trajectory topology. No such representation or topology-equivalence proof has been established for SABNAM's hybrid path family and uniform-(C^0) homotopy.
+
+These facts establish a precise **no-direct-reduction-currently-shown** disposition. They do not prove universal non-applicability and do not establish novelty. Stage 3 remains completed as a targeted assessment only; global priority remains unresolved.
