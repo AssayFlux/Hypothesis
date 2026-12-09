@@ -76,7 +76,7 @@ The controlling proof correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-
 These corrections do not alter Theorem IV's original finite-schedule, globally C1 oloid statement.
 
 
-## Theorem V — proved homotopy type
+## Theorem V — proved weak homotopy type
 
 The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\), point/segment hybrid no-slip oloid path space with \(\Omega SO(3)\) is **PROVED at the declared scope**, including endpoints on the tie surface. Every complete endpoint pair is joined by an admissible path; there are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
 
