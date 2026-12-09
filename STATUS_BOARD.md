@@ -387,3 +387,8 @@ Theorem I's constant sqrt(3)r generator length is established oloid geometry, no
 - **Build source:** added [scripts/typeset_manuscripts.py](scripts/typeset_manuscripts.py).
 - **Current status:** <badge color="warning">Migration in progress</badge> Existing PDFs are legacy outputs. The new workflow has not yet been demonstrated by a successful run and visual page inspection. Several early manuscript sources (notably Theorems I–II and duplicated material in the master manuscript) still contain ASCII-style equation blocks that need careful LaTeX conversion. No claim of complete repo-wide conversion or publication-ready PDFs is made.
 - **Preservation constraint:** all typography-only edits must preserve equations, hypotheses, proof steps, theorem scope, and status exactly. No theorem status is upgraded by this work.
+
+
+## Manuscript mathematical typesetting — 9 December 2026
+
+The six-manuscript Pandoc/XeLaTeX pipeline now includes a conservative presentation adapter for clearly equation-shaped standalone ASCII lines. The canonical `.text` sources are unchanged. The adapter covers only a limited subset of legacy notation; it is not a general mathematical parser and does not replace manual review of multiline formulas, prose-embedded expressions, or ambiguous syntax. GitHub Actions run `48237376482` was observed as **pending** after the latest script commit. Until that run succeeds and the six generated PDFs are inspected page by page, the existing PDFs remain legacy outputs and the typesetting migration is **in progress**. No claim of final PDF verification is made.
