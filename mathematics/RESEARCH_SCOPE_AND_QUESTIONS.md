@@ -113,34 +113,17 @@ For every extension, record the exact path space, topology, admissibility law, r
 
 
 
-## 7. Theorems VII–IX — conditional results and physical research boundary
+## 7. Theorems VII–IX — physical closures and exact boundaries
 
-Theorem VII proves uniqueness and non-increase of kinetic energy for a finite-contact simultaneous Newton complementarity law under positive-definite mass matrix, independent normal contact rows, closing active contacts and common restitution. Its actual applicability to the oloid segment face is not yet established.
+The three extensions now have explicit physical models and separate analytic proofs.
 
-Theorem VIII proves the bounded-temperature criterion (S_{gen}(\infty)<\infty\iff\int_0^\infty D(t)dt<\infty). It does not derive (D(t)) from rolling geometry or prove a temperature bound.
-
-Theorem IX proves density first variations and a Lyapunov sufficient condition for stability persistence under a bounded linearization perturbation. It does not yet derive the physical oloid state matrix, density flux, or a necessary destabilization threshold.
-
-The three analytic proof dossiers are:
-- [VII — multi-contact impact](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md)
-- [VIII — long-time entropy](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md)
-- [IX — density/inertia/stability](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md)
-
-Theorem-specific physical gates remain open. A successful regression suite verifies implementation of selected identities; it does not prove the constitutive assumptions or physical relevance.
-
-
-
-## 8. Theorem VII–IX physical closures — 9 December 2026
-
-The three extensions now have explicit physical models and separate proofs.
-
-- **VII — oloid line-contact impact:** the two tie-segment endpoint normal rows are proved independent; affine normal velocity and nonnegative line-pressure measure reduce exactly to endpoint barycentric impulses; the frictionless common-restitution rigid-body impact has a unique impulse and non-increasing kinetic energy. Material compliance, friction and repeated impacts remain open.
-- **VIII — rolling resistance and thermodynamics:** (Q_r=-c_rdot	heta), (D=c_rdot	heta^2), and (Cdot T=D-h(T-T_a)) define a measurable mechanical/thermal model. Coast-down has finite total entropy; maintained nonzero rolling speed has divergent cumulative entropy. Coefficients require calibration.
-- **IX — density and rotational stability:** the exact central-inertia expansion gives a density-mode perturbation of the principal moments. The intermediate-axis growth rate and a rigorous principal-gap no-crossing margin are proved for torque-free detached flight. This is not continuous-contact rolling stability.
+- **VII — oloid tie-segment impact:** the two tie-segment endpoint normal rows are independent because their difference has nonzero rotational block \(d_w\times n\). Normal velocity is affine along the segment. Every nonnegative distributed line-normal impulse has exactly the same generalized rigid-body impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law, the endpoint impulse moments and post-impact velocity are unique and kinetic energy is non-increasing. The distributed pressure measure itself may be nonunique. Material compliance, tangential friction and repeated impacts remain open.
+- **VIII — rolling resistance and thermodynamics:** on a regular one-coordinate rolling stratum, \(Q_r=-c_r\dot\theta\) gives \(D=c_r\dot\theta^2\). With a conservative potential bounded below and the lumped thermal model \(C\dot T=D-h(T-T_a)\), unforced coast-down has finite total entropy; indefinitely driven nonzero speed has a positive limiting entropy-production rate and divergent cumulative entropy. Coefficients require calibration for the actual material/substrate pair.
+- **IX — density and rotational stability:** the exact central-inertia expansion gives density-mode changes in principal moments and fixed-angular-momentum spin. The torque-free intermediate-axis growth exponent, logarithmic growth-rate sensitivity, general principal-gap preservation bound and exact symmetric-mode crossing values are proved. This is a frozen-density-profile detached-flight model, not time-dependent mass transport or continuous-contact rolling stability.
 
 Controlling proofs:
 - [VII physical segment-impact closure](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md)
 - [VIII rolling-resistance/thermal closure](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md)
 - [IX density/inertia/flight-stability closure](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md)
 
-The new physical models are analytically established at these boundaries. Experimental coefficient identification, material validation, friction/compliance, spatial thermal gradients, time-dependent mass flux and support-constrained rolling stability remain separate gates.
+The models are analytically established at these boundaries. Experimental coefficient identification, restitution calibration, friction/compliance, spatial thermal gradients, time-dependent mass flux and support-constrained rolling stability remain separate research/validation gates. Regression success is not a substitute for physical experiments or independent specialist review.
