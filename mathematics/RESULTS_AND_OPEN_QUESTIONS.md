@@ -80,6 +80,8 @@ These corrections do not alter Theorem IV's original finite-schedule, globally C
 
 The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\), point/segment hybrid no-slip oloid path space with \(\Omega SO(3)\) is **PROVED at the declared scope**, including endpoints on the tie surface. Every complete endpoint pair is joined by an admissible path; there are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
 
+**Model boundary:** this is the hybrid support-contact model of the oloid convex hull, not the classical simultaneous two-contact, one-degree-of-freedom rolling model.
+
 The proof uses V1 tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration and V6 the natural long-exact-sequence comparison. The stronger Hurewicz-fibration claim is not made. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
 
 Independent specialist review, exhaustive novelty/priority assessment and publication hardening remain outstanding.
