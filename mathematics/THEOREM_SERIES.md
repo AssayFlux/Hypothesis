@@ -60,7 +60,8 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 **Conditional consequences if proved:** every endpoint fibre is nonempty and weakly equivalent to (Omega SO(3)); hence two path components, with (pi_1=0) and (pi_2congmathbb Z) on each component. These are conjectural consequences, not current results.
 
 **Canonical programme:** [Theorem V proof programme and adversarial gate plan](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).  
-**Initial adversarial audit:** [V0–V2 and the V3 analytic steering core](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).  
+**Initial adversarial audit:** [V0–V2 and the initial V3 derivation](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).  
+**Gate V3 proof:** [Uniform small-translation steering](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).  
 **Prior art:** [Theorem V targeted literature and novelty audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
 ## Later theorems
