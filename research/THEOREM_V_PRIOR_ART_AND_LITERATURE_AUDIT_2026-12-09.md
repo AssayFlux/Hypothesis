@@ -149,3 +149,43 @@ Theorem V should be positioned as a model-specific theorem about a hybrid admiss
 ## Status update — 9 December 2026
 
 Theorem V has since been proved internally at the exact finite-schedule globally C1 and uniform C0 scope; see the [V6 proof](theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) and the [completed proof programme](theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). This does not change the literature audit's novelty conclusion: the endpoint-fibration method is classical, and the exact hybrid oloid result was not located in the targeted search, but exhaustive priority remains unresolved pending MathSciNet/zbMATH, citation-chain, thesis and non-English searches plus specialist opinion.
+
+
+## 9 December 2026 — deeper model-comparison and citation-chain update
+
+### A. Critical oloid-model distinction: Kuleshov et al. (2011)
+
+The full text of Kuleshov, Hubbard, Peterson and Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics 7(4) (2011), 825–835, DOI [10.20537/nd1104006](https://doi.org/10.20537/nd1104006), has now been inspected.
+
+The paper explicitly assumes that the rigid oloid has **two simultaneous contact points** \(A,B\) with the plane at every instant and that both contact-point velocities vanish. It states that this rolling system has one degree of freedom. Its abstract describes the no-slip constraints as integrable/essentially holonomic. This is materially different from the path space in Theorem V.
+
+Theorem V uses the support face of the convex hull for **every orientation**:
+- \(F<0\): one active point \(b_1\);
+- \(F>0\): one active point \(b_2\);
+- \(F=0\): the full segment \([b_1,b_2]\), with simultaneous no-slip compatibility at that tie.
+
+Thus \(M\cong SO(3)\times\mathbb R^2\) is the full support-contact pose manifold, and generic orientations have a single active point. The classical two-contact rolling model imposes the additional condition that both circle boundaries contact simultaneously; it is a lower-dimensional, one-degree-of-freedom kinematic model. Theorem V does **not** classify that classical two-contact trajectory space and must not be advertised as doing so.
+
+This distinction is a central scope statement, not a minor technical caveat. The paper title may remain “Homotopy Type of the No-Slip Oloid Path Space,” but its abstract and introduction must identify it explicitly as the **hybrid support-contact model of the oloid convex hull**, not the conventional two-contact physical rolling model.
+
+### B. Closely related path-space topology
+
+1. Boarotto–Lerario (2017), DOI [10.4310/CAG.2017.v25.n2.a1](https://doi.org/10.4310/CAG.2017.v25.n2.a1), prove Hurewicz-fibration results for endpoint maps of certain affine control systems in \(W^{1,p}\) topologies and homotopy-equivalence results for horizontal path spaces in the sub-Riemannian case. This establishes that the endpoint-fibration architecture is classical. Theorem V's path class and topology are different: finite-schedule globally \(C^1\) hybrid paths with uniform \(C^0\) topology.
+2. Lerario–Mondino (2019), DOI [10.1090/btran/33](https://doi.org/10.1090/btran/33), study homotopy properties of horizontal loop spaces and applications to closed sub-Riemannian geodesics. This is another relevant general path-space precedent.
+3. Caponio–Masiello–Suhr (2025), DOI [10.1051/cocv/2024094](https://doi.org/10.1051/cocv/2024094), prove loop-space homotopy results for a class of differential inclusions defined by open half-spaces under a step-2 nonholonomicity hypothesis, in \(W^{1,p}\) topology. The hypotheses are not the hybrid oloid support-contact laws.
+
+### C. Revised novelty wording
+
+Safe wording:
+
+> “We prove a weak-homotopy classification for a specified finite-schedule hybrid support-contact path space associated with the oloid convex hull. The result is distinct from the classical one-degree-of-freedom, simultaneous two-contact rolling model and from existing \(W^{1,p}\) horizontal-path and differential-inclusion theorems.”
+
+Do not claim:
+- a new general endpoint-fibration method;
+- the first topology result for any oloid rolling model;
+- classification of the classical two-contact physical rolling system;
+- exhaustive novelty or priority.
+
+### D. Remaining literature work
+
+The targeted searches have not found the exact Theorem V statement for this precise hybrid support-contact class. This remains a provisional negative search result. Complete MathSciNet and zbMATH searches, full citation-chain review for the works above, theses, patents, non-English sources, and specialist confirmation remain required before any priority claim.
