@@ -340,3 +340,8 @@ Therefore equal-parity paths are connected in the declared path space. Gates 1 a
 \pi_0(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1))\cong\mathbb Z_2.
 \]
 No extension to other topologies, infinite schedules, force-driven models, or cryptographic security is claimed.
+
+
+## 13. 9 December 2026 — Gate 6 bounded extension audit (superseding the deferred label)
+
+Gate 6 is completed as a bounded audit in [THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md](THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). The same-underlying-set C1 and W1p (1≤p≤∞) topology results, pose-only J1 equivalence, and finite-corner piecewise-C1 extension are proved there. The audit also proves a bounded-velocity nowhere-dense switch-set regularization lemma. It does not classify mode-labelled hybrid J1, arbitrary infinite-switch/Zeno path spaces, merely-W1p trajectories, or any second convex body. The old statement that Gate 6 is wholly deferred is superseded; the remaining items are explicit future problems, not hidden parts of Theorem IV.
