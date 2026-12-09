@@ -87,6 +87,9 @@ The internal proof record does not equal peer review. Still outstanding:
 
 ## 8. Repository organization policy
 
+- [Repository-wide deep audit — 9 December 2026](research/REPOSITORY_DEEP_AUDIT_2026-12-09.md) — repository inventory, consistency corrections, Git/CI state and publication blockers.
+
+
 - `Alpha` is the only canonical branch; no branches or pull requests are to be created without explicit approval.
 - Preserve historical audits, but label them as historical when their status has been superseded.
 - Do not duplicate theorem statements across documents without linking them to the canonical theorem series and proof record.
