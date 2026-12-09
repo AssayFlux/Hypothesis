@@ -159,6 +159,8 @@ For the canonical finite-schedule, globally \(C^1\), point/segment no-slip path 
 \]
 Every endpoint fibre is nonempty; there are exactly two path components; each component has \(\pi_1=0\) and \(\pi_2\cong\mathbb Z\).
 
+**Model boundary:** this is the hybrid support-contact model of the oloid convex hull, with one active support point off the tie surface and a segment support face on the tie surface. It is not the classical simultaneous two-contact one-degree-of-freedom rolling model.
+
 The proof dependencies are V1 continuous polynomial tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration, and V6 naturality of the long exact homotopy sequences. The V5 result is a Serre fibration; no Hurewicz upgrade is claimed.
 
 Controlling proof records:
