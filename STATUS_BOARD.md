@@ -415,7 +415,7 @@ The live audit found and corrected two Theorem I equation-led prose lines being 
 
 | Item | Status | Record |
 |---|---|---|
-| Independent Python formula checks | **PASS** | [Workflow latest expanded run 48291995029 (run 8); see seven-group result record](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577) |
+| Independent Python formula checks | **PASS** | [Workflow latest expanded run 48293406033 (run 8); see seven-group result record](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577) |
 | Executable code | **RECORDED** | `manuscripts/Mathematical-Verification/test_sabnam_formulas.py`; reproduced in master manuscript Appendix C |
 | Numerical results | **RECORDED** | `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md` |
 | Scope | **LIMITED** | Support minima, local chart dominance, local curvature, rectangle holonomy, gauge identity; no theorem proof certification |
