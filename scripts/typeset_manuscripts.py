@@ -159,7 +159,7 @@ def legacy_inline_math(line: str) -> str:
         r")(?![A-Za-z0-9])"
     )
     tuple_atom = re.compile(
-        r"(?<![A-Za-z0-9\\])\([^()]*?(?:pi|sqrt|_[A-Za-z0-9]+|\^[A-Za-z0-9]+|[=+*/])[^()]*\)(?![A-Za-z0-9])"
+        r"(?<![A-Za-z0-9\\])\((?:[^()]|\([^()]*\))*\)(?![A-Za-z0-9])"
     )
     sqrt_product = re.compile(
         r"(?<![A-Za-z0-9\\])sqrt\([^()]*\)\s+[A-Za-z](?:_[A-Za-z0-9]+)?"
@@ -185,11 +185,14 @@ def legacy_inline_math(line: str) -> str:
             ))
         for pattern in (tuple_atom, sqrt_product, special_atom):
             for match in pattern.finditer(part):
+                expression = match.group(0)
+                if pattern is tuple_atom and not re.search(r"(?:pi|sqrt|_[A-Za-z0-9]+|\\^[A-Za-z0-9]+|[=+*/])", expression):
+                    continue
                 if not any(match.start() < end and match.end() > start
                            for start, end, _ in candidates):
                     candidates.append((
                         match.start(), match.end(),
-                        legacy_inline_expression_to_tex(match.group(0)),
+                        legacy_inline_expression_to_tex(expression),
                     ))
         candidates.sort(key=lambda item: item[0])
         cursor = 0
