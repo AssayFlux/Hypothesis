@@ -154,3 +154,6 @@ A separate research programme is now open for **Theorem V — Homotopy Type of t
 
 
 **Theorem V publication plan:** [THEOREM_V_MANUSCRIPT_PLAN.md](paper/THEOREM_V_MANUSCRIPT_PLAN.md) records the referee-ready article structure, model-scope wording, proof checks, appendices and publication gates. The manuscript is not yet typeset or submitted.
+
+
+**Theorem V internal audit:** [THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md](research/theorem/THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) records the internal adversarial review. External specialist verification remains outstanding.
