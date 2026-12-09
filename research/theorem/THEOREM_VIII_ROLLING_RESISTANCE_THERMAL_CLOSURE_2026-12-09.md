@@ -10,7 +10,7 @@ Fix one regular rolling stratum and one admissible one-dimensional rolling coord
 \[
 J(\theta)=G(\theta)^T\mathsf M G(\theta).
 \]
-Assume \(J\) is \(C^1\) and \(0<J_{\min}\le J(\theta)\le J_{\max}<\infty\) on the considered rolling arc. The kinetic energy is \(K=\tfrac12J(\theta)\dot\theta^2\).
+Assume \(J\) is \(C^1\) and \(0<J_{\min}\le J(\theta)\le J_{\max}<\infty\) on the considered rolling arc. The kinetic energy is \(K=\tfrac12J(\theta)\dot\theta^2\). Include a conservative potential \(V(\theta)\) (in particular, gravitational potential); assume it is bounded below by \(V_{\min}\) on the considered rolling domain. Set \(E=K+V\).
 
 Choose a linear rolling-resistance couple law
 \[
@@ -44,9 +44,9 @@ This includes both irreversible rolling-resistance conversion and finite-tempera
 
 Set \(\tau=0\). Then \(\dot K=-D\), so
 \[
-\int_0^\infty D(t)\,dt=K(0)-K(\infty)\le K(0)<\infty.
+\int_0^\infty D(t)\,dt=E(0)-E(\infty)\le E(0)-V_{\min}<\infty.
 \]
-Since \(J\ge J_{\min}\), \(\dot\theta^2\le2K(0)/J_{\min}\), and hence \(D\in L^\infty\). Thus \(D\in L^1\cap L^\infty\subset L^2\).
+Since \(J\ge J_{\min}\), \(\dot\theta^2\le2(E(0)-V_{\min})/J_{\min}\), and hence \(D\in L^\infty\). Thus \(D\in L^1\cap L^\infty\subset L^2\).
 
 The thermal ODE has the explicit variation-of-constants solution
 \[
@@ -56,7 +56,7 @@ T(t)-T_a=(T_0-T_a)e^{-ht/C}
 It follows that
 \[
 \min(T_0,T_a)\le T(t)\le
-\max(T_0,T_a)+K(0)/C.
+\max(T_0,T_a)+(E(0)-V_{\min})/C.
 \]
 The lower bound follows from the positive convolution representation; the upper bound follows from \(\int D\le K(0)\). The exponential convolution maps \(L^2\) to \(L^2\), so \(T-T_a\in L^2\). The temperature bounds and \(D\in L^1\) imply
 \[
@@ -67,7 +67,7 @@ Therefore total entropy production is finite for unforced coast-down, even if th
 
 ## 4. Theorem VIII-B — indefinitely driven rolling
 
-Suppose a controller maintains \(\dot\theta(t)=\omega_*\ne0\). The required generalized drive is \(\tau(t)=\tfrac12J'(\theta(t))\omega_*^2+c_r\omega_*\), including the inertial/geometric term when \(J\) varies. Then
+Suppose a controller maintains \(\dot\theta(t)=\omega_*\ne0\). The required generalized drive is \(\tau(t)=\tfrac12J'(\theta(t))\omega_*^2+V'(\theta(t))+c_r\omega_*\), including the inertial/geometric and conservative-potential terms. Then
 \[
 D_*=c_r\omega_*^2>0,\qquad
 T(t)\longrightarrow T_*=T_a+D_*/h.
@@ -89,7 +89,7 @@ More generally, if \(D(t)\to D_*>0\) and the thermal state converges to a finite
 
 ## 5. What this closes and what it does not
 
-This closes the earlier missing constitutive and thermal equations for a named, measurable rolling-resistance model. The constant-speed drive regression uses the constant-effective-inertia subcase; the theorem statement above covers variable J through the full required drive. It provides distinct, testable outcomes for free coast-down and externally maintained rolling. It does not assert that a perfectly rigid ideal no-slip oloid has rolling resistance: the coefficient \(c_r\) represents material/contact hysteresis or an experimentally calibrated effective resistance. It also does not model spatial temperature gradients, rate-dependent viscoelastic internal variables, wear, microslip, or a changing contact stratum. Those are refinements, not hidden assumptions in the theorem.
+This closes the earlier missing constitutive and thermal equations for a named, measurable rolling-resistance model. The constant-speed drive regression uses the constant-effective-inertia, constant-potential subcase; the theorem statement above covers variable J and conservative V through the full required drive. It provides distinct, testable outcomes for free coast-down and externally maintained rolling. It does not assert that a perfectly rigid ideal no-slip oloid has rolling resistance: the coefficient \(c_r\) represents material/contact hysteresis or an experimentally calibrated effective resistance. It also does not model spatial temperature gradients, rate-dependent viscoelastic internal variables, wear, microslip, or a changing contact stratum. Those are refinements, not hidden assumptions in the theorem.
 
 ## 6. Prior-art boundary
 
