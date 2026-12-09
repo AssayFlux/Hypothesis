@@ -1023,23 +1023,25 @@ Independent specialist verification has not been obtained. The literature search
 
 9. REFERENCES
 
-[1] N. Smale, “On the topology of algorithms,” *Journal of Complexity* (1958). (General topology background; exact bibliographic record to be completed after source verification.)
+[1] S. Smale, “Regular Curves on Riemannian Manifolds,” Transactions of the American Mathematical Society, vol. 87, 1958, pp. 492–512. DOI: 10.2307/1993113.
 
-[2] A. A. Sarychev, “The index of the second variation of a control system,” *Mathematics of the USSR Sbornik* (1991). (Control/path-space background; exact source record to be checked.)
+[2] A. V. Sarychev, “On homotopy properties of the space of trajectories of a completely nonholonomic differential system,” Doklady Mathematics, vol. 42, no. 2, 1991, pp. 674–678 (Russian original: Doklady Akademii Nauk SSSR, vol. 314, no. 6, 1990, pp. 1336–1340).
 
-[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” *Communications in Analysis and Geometry*, vol. 25, 2017, pp. 269–301.
+[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, no. 2, 2017, pp. 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
-[4] A. Caponio, A. Masiello, and S. Suhr, “On the topology of the space of trajectories of a control system,” 2025. (See the prior-art register for the checked publication record and exact scope.)
+[4] E. Caponio, A. Masiello, and S. Suhr, “On homotopy properties of solutions of some differential inclusions in the (W1,p)-topology,” ESAIM: Control, Optimisation and Calculus of Variations, vol. 31, 2025, article 13. DOI: 10.1051/cocv/2024094.
 
-[5] H. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics*, vol. 1, no. 2, 1997, pp. 105–118.
+[5] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
 
-[6] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” *Russian Journal of Nonlinear Dynamics*, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
+[6] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
 
-[7] M. Levi, “Geometric phases in the motion of rigid bodies,” *Archive for Rational Mechanics and Analysis*, vol. 122, no. 3, 1993, pp. 213–229. DOI: 10.1007/BF00380255.
+[7] M. Costa-Villegas and L. C. García-Naranjo, “Affine Generalizations of the Nonholonomic Problem of a Convex Body Rolling without Slipping on the Plane,” Regular and Chaotic Dynamics, vol. 30, no. 3, 2025, pp. 354–381. DOI: 10.1134/S1560354725510021.
 
-[8] U. Bäsel, “The Mean Width and Integral Geometric Properties of the Oloid,” *Journal for Geometry and Graphics*, vol. 22, no. 2, 2018, pp. 149–161.
+[8] A. V. Borisov, I. S. Mamaev, and I. A. Bizyaev, “The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere,” Russian Journal of Nonlinear Dynamics, vol. 9, no. 2, 2013, pp. 141–202.
 
-Bibliographic note: the full prior-art register in Supporting/Bibliography_and_Prior_Art.md records the expanded search, exact citations, model distinctions, and remaining source-verification actions. References [1], [2], and [4] require exact bibliographic metadata verification before submission; they are not treated as final citation records in this draft.
+[9] A. Hatcher, Algebraic Topology, Cambridge University Press, 2002.
+
+Bibliographic verification note: the expanded prior-art register is maintained in Supporting/Bibliography_and_Prior_Art.md. Citation-chain and exhaustive priority checks remain open.
 
 10. CONTROLLING PROOF RECORDS
 
