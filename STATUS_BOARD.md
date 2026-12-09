@@ -360,7 +360,7 @@ This pass is not a peer review or final proof certification. See [whole-series a
 ## Manuscript deliverables — theorem workspaces established
 
 - **Directory:** [`manuscripts/`](manuscripts/)
-- **PDF production:** `.github/workflows/build-manuscript-pdfs.yml` is configured to generate all six reading-copy PDFs from the canonical text files and commit them beside their sources. Workflow execution is pending; do not mark PDFs complete until a successful run and tree verification.
+- **PDF production:** <badge color="success">Completed</badge> `.github/workflows/build-manuscript-pdfs.yml` successfully generated and committed all six PDFs from the canonical `.text` files. Workflow run: `48234702797`; all six nonzero PDF files were verified in the Alpha tree.
 - **Theorem I:** [`Manuscript_Theorem_I.text`](manuscripts/Theorem-I/Manuscript_Theorem_I.text) — **draft 1 created**; internal support-face recheck found no defect. Supporting audit and prior-art files are in `manuscripts/Theorem-I/Supporting/`.
 - **Theorem I PDF:** not yet produced; it will follow text stabilization and validation.
 - **Theorem II:** [`Manuscript_Theorem_II.text`](manuscripts/Theorem-II/Manuscript_Theorem_II.text) — **draft 1 created**, with two internal derivations reconciled and a prior-art register. Novelty/priority remains unresolved.
