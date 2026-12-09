@@ -15,6 +15,13 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn('mathfont: "latinmodern-math"', markdown)
         self.assertIn("/usr/share/texmf/fonts/opentype/public/lm/", markdown)
         self.assertIn("/usr/share/texmf/fonts/opentype/public/lm-math/", markdown)
+        self.assertIn("fontsize: 11pt", markdown)
+        self.assertIn("papersize: a4", markdown)
+
+    def test_qed_inline_math_delimiter_is_preserved(self):
+        slash = chr(92)
+        source = "This proves the result. " + slash + "(" + slash + "square" + slash + ")"
+        self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
     def test_pandoc_input_enables_single_backslash_math_delimiters(self):
         self.assertIn("tex_math_single_backslash", MODULE.PANDOC_FROM)
