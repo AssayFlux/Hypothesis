@@ -221,6 +221,12 @@ def typeset_legacy_ascii_math(body: str) -> str:
             index += 1
             continue
 
+        if in_display_math:
+            output.append(line)
+            if stripped.endswith(dollars) or stripped.endswith(chr(92) + "]"):
+                in_display_math = False
+            index += 1
+            continue
         if stripped.startswith(dollars) or stripped.startswith(chr(92) + "["):
             if stripped.startswith(dollars):
                 in_display_math = not stripped.endswith(dollars) or stripped == dollars
@@ -229,12 +235,6 @@ def typeset_legacy_ascii_math(body: str) -> str:
                 closer = chr(92) + "]"
                 in_display_math = not stripped.endswith(closer) or stripped == opener
             output.append(line)
-            index += 1
-            continue
-        if in_display_math:
-            output.append(line)
-            if stripped.endswith(dollars) or stripped.endswith(chr(92) + "]"):
-                in_display_math = False
             index += 1
             continue
 
