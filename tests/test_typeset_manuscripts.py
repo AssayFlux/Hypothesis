@@ -106,6 +106,13 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\in", membership)
         self.assertIn(r"\ne", inequality)
 
+    def test_coordinate_equation_detection_handles_superscripts_but_not_prose(self):
+        formula = MODULE.legacy_formula_to_tex("X^2 + (Y+r/2)^2 = r^2, Z=0")
+        self.assertTrue(formula.startswith(chr(36) * 2 + "\n"))
+        self.assertIn("X^2", formula)
+        prose = "The period is P=2 sqrt(2) K(-1/8)."
+        self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
+
     def test_plain_prose_is_not_wrapped(self):
         prose = "The minimizing face is the convex hull of the active subsets."
         self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
