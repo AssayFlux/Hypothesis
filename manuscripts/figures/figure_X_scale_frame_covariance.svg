@@ -20,6 +20,6 @@
 <path d="M350 200 L350 105 M350 200 L435 160 M350 200 L280 145" stroke="#526b83" stroke-width="3"/><text x="355" y="95" class="small">z</text><text x="445" y="160" class="small">x</text><text x="255" y="140" class="small">y</text>
 <path d="M965 230 L965 135 M965 230 L1050 190 M965 230 L895 175" stroke="#16847e" stroke-width="3"/><text x="970" y="125" class="small">z′</text><text x="1060" y="190" class="small">x′</text><text x="870" y="170" class="small">y′</text>
 <rect x="340" y="730" width="470" height="80" rx="14" fill="#fff" stroke="#cbd7e3" stroke-width="2"/><text x="370" y="765" class="math">Dᵣ(R,p) = (R,rp)</text><text x="370" y="795" class="small">support mode, no-slip and homotopy class preserved</text>
-<text x="145" y="855" class="small">Positive scale dilation and proper frame action; schematic bodies, exact map given above.</text>
+<text x="145" y="815" class="small">Positive scale dilation and proper frame action; schematic bodies, exact map given above.</text>
 </g>
 <path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
