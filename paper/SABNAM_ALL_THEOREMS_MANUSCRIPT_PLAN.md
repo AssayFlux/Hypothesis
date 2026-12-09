@@ -130,9 +130,9 @@ The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all six theore
 
 ## 8. Production sequence
 
-**Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
+**Cross-document consistency pass:** an internal structural pass over all six theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The five theorem-specific text manuscripts and the integrated master text are present, and all seven matching PDFs have been rebuilt and visually inspected. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
+The six theorem-specific text manuscripts and the integrated master text are present, and all seven matching PDFs have been built; the final-source visual inspection is pending. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
 

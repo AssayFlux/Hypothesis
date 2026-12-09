@@ -197,7 +197,7 @@ Cautions:
 
 ## 5. Cross-cutting mathematical consistency checks
 
-These checks apply to all five theorems:
+These checks apply to all six theorems:
 - One canonical definition of the convex body, radius normalization, support normal, contact points and tie set.
 - One spatial/body-frame convention and one sign convention for \(\dot R\), \(\omega\), translation and cross products.
 - A complete symbol table; no symbol silently changes meaning between the theorem series, ledger and manuscripts.
@@ -211,7 +211,7 @@ These checks apply to all five theorems:
 
 ## 6. Active manuscript policy — all six theorems
 
-The active publication roadmap is a **single integrated SABNAM manuscript covering Theorems I–VI**, with clearly separated model sections and proof appendices. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
+The active publication roadmap is a **single integrated SABNAM manuscript covering Theorems I–VII**, with clearly separated model sections and proof appendices. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
 
 Proposed manuscript architecture:
 1. Abstract and precise contribution summary.
@@ -284,7 +284,7 @@ Theorem II is a separate segment-stratum dynamics/holonomy result; its full-cycl
 
 ## Current production addendum — 9 December 2026
 
-The all-five-theorem master text and its PDF are now present. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.
+The all-six-theorem master text and its PDF are now present. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.
 
 
 ## Theorem VI addition — 9 December 2026
