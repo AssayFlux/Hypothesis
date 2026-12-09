@@ -30,3 +30,14 @@ The structural test passes only if every entry has the required fields and a sta
 Run: python -m unittest tests.test_bibliography_integrity
 
 The test is also part of the Alpha manuscript/typesetting workflow.
+
+
+
+## Additional VII–IX physical-model references
+
+- Stronge, W. J. (2000). *Impact Mechanics*. Cambridge University Press. DOI: 10.1017/CBO9780511626432. Used for the rigid-body impact approximation and Newton restitution context.
+- Johansson, L. (2001). A Newton method for rigid body frictional impact with multiple simultaneous impact points. *Computer Methods in Applied Mechanics and Engineering*, 191, 239–254. DOI: 10.1016/S0045-7825(01)00272-9. Relevant prior art for simultaneous multiple-contact impact and the nonuniqueness of contact impulse distributions.
+- Hyttinen, J. et al. (2024). A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity. *Mechanics of Time-Dependent Materials*, 28, 895–916. DOI: 10.1007/s11043-023-09650-8. Relevant prior art for viscoelastic rolling resistance and temperature-coupled dissipation.
+- *Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation* (2021). *Multibody System Dynamics*. DOI: 10.1007/s11044-021-09792-y. Relevant prior art for torque-free rigid-body principal-axis stability.
+
+These are established source areas, not novelty claims. The model-specific proofs and exact assumptions are recorded in the VII–IX physical closure dossiers.
