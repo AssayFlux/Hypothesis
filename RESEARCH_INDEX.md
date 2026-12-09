@@ -156,3 +156,11 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity classification to synchronized hybrid J1.
 
 - [Theorem VI hybrid-J1 prior-art correction](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md#theorem-vi--hybrid-skorokhod-topology-priority-correction-9-december-2026) — Broucke–Arapostathis (2002), Collins (2005), Davoren (2009), Kern (2024), and Freeman–Swart.
+
+
+## Theorems VII–IX — conditional physical extensions
+
+- [Theorem VII manuscript](manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) and [proof dossier](research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md) — simultaneous finite-contact Newton complementarity, uniqueness under full row rank, and the kinetic-energy inequality.
+- [Theorem VIII manuscript](manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) and [proof dossier](research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md) — bounded-temperature criterion for finite/divergent cumulative internal entropy production.
+- [Theorem IX manuscript](manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) and [proof dossier](research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md) — density first variations, fixed-angular-momentum response and a Lyapunov stability-preservation margin.
+- [VII–IX regression suites](manuscripts/Mathematical-Verification/) — separate workflow scripts; these test algebraic consequences, not physical model validity.
