@@ -63,3 +63,14 @@ Gate 5.2–5.3 proof: research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERIC
 
 
 **Gate 6 audit completed (9 December 2026).** Same-set C1/W1p and pose-only J1 comparisons, plus finite-corner extension, are proved in [the Gate 6 record](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). The remaining open questions concern genuinely different hybrid-mode or infinite-schedule spaces and new geometries.
+
+
+## Gate 6.5/6.6 correction (9 December 2026)
+
+The controlling proof correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
+
+- **Finite corners:** proved by a piecewise-cubic increasing time change that fixes every finite corner/tie/junction time and has zero derivative there. The earlier normalized product-integral formula is withdrawn because it need not fix those times.
+- **Infinite switches/Zeno:** open. The earlier distance-to-K formula is withdrawn: its derivative vanishes on K, but the corners of the composition occur on the preimage of K. A positive-measure closed nowhere-dense set obstructs any C1 time change with zero derivative on that preimage.
+- **Other convex bodies:** universal transfer from convexity alone is refuted by strict convexity (a ball has singleton exposed faces). Transfer to a specified second body remains open and requires all seven model-specific checks.
+
+These corrections do not alter Theorem IV's original finite-schedule, globally C1 oloid statement.
