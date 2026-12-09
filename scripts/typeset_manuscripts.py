@@ -44,11 +44,11 @@ def legacy_formula_to_tex(line: str) -> str:
         (r"\bbeta\b", r"\beta{}"), (r"\bgamma\b", r"\gamma{}"),
         (r"\bomega\b", r"\omega{}"), (r"\blambda\b", r"\lambda{}"),
         (r"\bepsilon\b", r"\epsilon{}"), (r"\bpi\b", r"\pi{}"),
-        (r"\bintegral\b", r"\int{}"), (r"\bsum\b", r"\sum{}"),
+        (r"\bintegral\b", r"\int{}"), (r"\bsum\b", r"\sum{}"), (r"\bmin\b", r"\min{}"),
         (r"\bunion\b", r"\cup{}"), (r"\bintersect\b", r"\cap{}"),
         (r"\bconv\b", r"\operatorname{conv}"), (r"\bdot\b", r"\cdot{}"),
         (r"\bcross\b", r"\times{}"), (r"\bin\b", r"\in{}"),
-        (r"\bneq\b", r"\ne{}"), (r">=", r"\ge{}"), (r"<=", r"\le{}"),
+        (r"\bneq\b", r"\ne{}"), (r">=", r"\ge{}"), (r"<=", r"\le{}"), (r"≤", r"\leq{}"), (r"≥", r"\geq{}"),
         (r"!=", r"\ne{}"),
     ]
     for pattern, replacement in replacements:
@@ -107,6 +107,10 @@ def legacy_inline_expression_to_tex(expression: str) -> str:
         (r"\blambda\b", r"\lambda{}"),
         (r"\bepsilon\b", r"\epsilon{}"),
         (r"\bpi\b", r"\pi{}"),
+        (r"\bsum\b", r"\sum{}"),
+        (r"\bmin\b", r"\min{}"),
+        (r"≤", r"\leq{}"),
+        (r"≥", r"\geq{}"),
         (r"\bin\b", r"\in{}"),
         (r"\bneq\b", r"\ne{}"),
         (r"\bunion\b", r"\cup{}"),
@@ -121,7 +125,7 @@ def legacy_inline_expression_to_tex(expression: str) -> str:
     for pattern, replacement in replacements:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
     tex = re.sub(
-        r"\b(pi|rho|theta|omega|alpha|beta|gamma|lambda|epsilon|Delta|Sigma)_([0-9]+)\b",
+        r"\b(pi|rho|theta|omega|alpha|beta|gamma|lambda|epsilon|Delta|Sigma|sum|min)_([A-Za-z0-9]+)\b",
         lambda m: chr(92) + m.group(1) + "_{" + m.group(2) + "}",
         tex,
     )
@@ -150,7 +154,7 @@ def legacy_inline_math(line: str) -> str:
     atom = (
         r"(?:[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)?(?:\([^()]*\))?"
         r"|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma|sum|min)_[A-Za-z0-9]+"
-        r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
+        r"|(?:SO|SE|sqrt|conv|min)\([^()]*\)"
         r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho|sum|min)"
         r"|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
     )
@@ -161,9 +165,9 @@ def legacy_inline_math(line: str) -> str:
     )
     special_atom = re.compile(
         r"(?<![A-Za-z0-9\\])(?:"
-        r"[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma)_[A-Za-z0-9]+"
+        r"[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma|sum|min)_[A-Za-z0-9]+"
         r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
-        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
+        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho|sum|min)"
         r"|\|\|[^|]+\|\|"
         r")(?![A-Za-z0-9])"
     )
