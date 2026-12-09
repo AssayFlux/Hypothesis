@@ -101,7 +101,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 ## 7. Current publication blockers
 
 The internal proof record does not equal peer review. Still outstanding:
-- independent human specialist review of Theorems I–IV and the critical analytic/topological steps;
+- independent human specialist review of Theorems I–V and the critical analytic/topological steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
 - production and page-by-page inspection of the final typeset PDF;
@@ -118,12 +118,12 @@ The internal proof record does not equal peer review. Still outstanding:
 - Every correction must update the equation ledger, claim register, theorem series, results/open questions, status board, README and manuscript wherever affected.
 - Never mark an extension proved unless its exact hypotheses and proof are recorded.
 
-## Theorem V — deep audit and publication preparation
+## Theorem V — proof module within the whole-series paper
 
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
-- [Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — active plan for a self-contained manuscript and the requested plain-text `.text` output.
+- [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The older integrated Theorems I–IV article is not the active Theorem V submission manuscript.
+The initial adversarial audit is historical. The integrated Theorems I–IV draft is a source module to be reconciled into the active Theorems I–V manuscript.
 
 ## Whole-series audit — Theorems I–V
 
