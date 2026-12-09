@@ -1,3 +1,17 @@
-# IX — Variable mass, density, inertia and stability
+# IX — Density perturbation, inertia response and robust stability margin
 
-**OPEN research programme; no universal destabilization threshold claimed.** Separate mass exchange, redistribution at fixed mass, and volume/material change. For density ρ, M=∫ρdV, c=M⁻¹∫ρx dV, I=∫ρ(|x−c|²I₃−(x−c)(x−c)ᵀ)dV. Open-system momentum balance must include momentum flux; Mv̇=F_ext+u_rel Ṁ is convention-dependent. Stability needs a defined dynamical system and spectral criterion; mass change alone does not imply destabilization. Gates: derive M,c,I, couple to rolling dynamics, define stability metric and prove quantitative threshold. Numerical suite checks discrete tensors and simple linear systems only.
+**Status: CONDITIONAL ANALYTIC THEOREM PROVED; COUPLED OLOID DYNAMICS OPEN.**
+
+For ρε=ρ0+εη on a fixed body region, the manuscript derives first variations of total mass, centre of mass and inertia. At fixed angular momentum,
+[
+\delta\omega=-I_0^{-1}(\delta I)I_0^{-1}L.
+]
+For a specified linearized system (A_0) with Lyapunov matrix (P>0), a perturbation (E=A-A_0) preserves asymptotic stability whenever
+[
+2\|P\|_2\|E\|_2<\lambda_{\min}(Q),
+quad A_0^TP+PA_0=-Q<0.
+]
+If (\|E\|_2\le K\|\delta\mu\|\), this gives a computable sufficient parameter margin. It is not a universal mass-change threshold; the actual oloid matrix and sensitivity constants must be derived.
+
+- Full statement and proof: [Manuscript_Theorem_IX.text](Manuscript_Theorem_IX.text)
+- Dedicated regression: [test_theorem_ix_mass_stability.py](../Mathematical-Verification/test_theorem_ix_mass_stability.py)
