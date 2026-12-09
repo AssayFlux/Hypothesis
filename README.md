@@ -1,5 +1,7 @@
 # SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology
 
+> **Repository navigation:** see [RESEARCH_INDEX.md](RESEARCH_INDEX.md) for the canonical document map, authority order, proof chain, current Gate 6.5/6.6 status, and publication blockers.
+
 **Repository:** AssayFlux/Hypothesis — the independent mathematical research record
 
 **Canonical repository:** `AssayFlux/Hypothesis`  
