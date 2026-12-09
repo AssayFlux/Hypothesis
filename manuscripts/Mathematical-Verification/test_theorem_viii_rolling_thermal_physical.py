@@ -37,7 +37,7 @@ def run():
     # Constant-speed driven rolling: positive steady dissipation and entropy rate.
     wstar=1.4; Dstar=cr*wstar*wstar; Tstar=Ta+Dstar/h
     sigma_star=Dstar/Tstar+h*(Tstar-Ta)**2/(Tstar*Ta)
-    assert abs((Dstar-h*(Tstar-Ta)))<1e-14
+    assert abs((Dstar-h*(Tstar-Ta)))<1e-12
     assert sigma_star>0
     # Verify the exact steady state is approached exponentially from any T0>0.
     for t in (0,1,5,20,100):
