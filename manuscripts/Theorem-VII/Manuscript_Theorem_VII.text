@@ -1,37 +1,50 @@
-SABNAM — THEOREM VII RESEARCH MANUSCRIPT
-Collision Maps and Energy Exchange for an Oloid Under an Explicit Impact Law
-
+THEOREM VII — SIMULTANEOUS MULTI-CONTACT IMPACT AND ENERGY INEQUALITY
 Author: Md Safarujjaman
-Status: OPEN RESEARCH DRAFT — candidate model and identities only; no oloid-specific theorem proved.
+Status: CONDITIONAL THEOREM PROVED FOR THE DECLARED COMPLEMENTARITY MODEL; PHYSICAL CONTACT-LAW VALIDATION OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
+We extend the prescribed kinematic model by a separate rigid-body impact reset. For a finite set of frictionless unilateral contacts, a positive-definite generalized mass matrix, linearly independent normal contact rows, and a simultaneous Newton complementarity law with common restitution e in [0,1], the impulse exists uniquely and cannot increase kinetic energy. The result is conditional on the chosen impact law; it does not assert that every real oloid impact obeys that law.
 
-This workstream asks how collision changes translational and rotational motion and where kinetic energy is transferred or dissipated. It deliberately separates impact dynamics from the prescribed-control kinematics in Theorems I–VI. The first model is a single frictionless impact of a rigid body against a fixed plane. It is a standard mechanics model used as a baseline, not a novelty claim.
+1. STATE AND CONTACT GEOMETRY
+Let u^- in R^d be pre-impact generalized velocity and M=M^T>0 the generalized mass matrix. For contact i, let J_i map generalized velocity to contact-point velocity and n_i be its unit obstacle normal, oriented so that negative normal velocity means closing. Stack the rows a_i^T=n_i^T J_i into A in R^{k x d}. The pre-impact normal velocity vector is g^-=A u^-. An impact set is active only when at least one component of g^- is negative. Let p in R^k_+ be the vector of normal impulses. Tangential impulses, compliance, adhesion and moving-obstacle terms are excluded.
 
-1. MODEL AND CONVENTIONS
+Define the Delassus matrix W=A M^{-1} A^T. Assume A has full row rank. Then W is symmetric positive definite.
 
-Let the centre-of-mass twist be u=(v,ω)∈R⁶, mass m>0, positive-definite body inertia I_C, and generalized mass matrix M=diag(mI₃,I_C) in a frame where I_C is expressed. Let r be the vector from centre of mass to the contact point, n a unit normal, and [r]× the skew matrix satisfying [r]×x=r×x. The contact-point velocity is Ju, with J=[I₃,−[r]×]. Assume a fixed obstacle, a closing normal speed v_n=nᵀJu⁻<0, a single active contact, no tangential impulse, and a Newton coefficient of restitution e∈[0,1].
+2. DECLARED SIMULTANEOUS NEWTON LAW
+For one common coefficient e in [0,1], define the post-impact normal velocity g^+=g^-+Wp. The simultaneous impact law is the linear complementarity system
+p >= 0,   h:=g^+ + e g^- >= 0,   p^T h=0.
+This is a modelling choice. In simultaneous impacts, alternative sequential, Poisson, compliant and maximum-dissipation laws can produce different outcomes. The theorem below applies only to this stated law.
 
-2. CANDIDATE IMPACT IDENTITY
+3. THEOREM VII
+Under the assumptions in Sections 1–2, the complementarity system has exactly one impulse p. The post-impact velocity u^+=u^-+M^{-1}A^T p is uniquely determined. Moreover,
+T(u^+)-T(u^-) = - (1-e)/2 * p^T g^- <= 0,
+where T(u)=1/2 u^T M u. Equality holds if e=1 or p^T g^-=0. Thus the declared impact reset is non-energy-increasing.
 
-The impulse is j=λn and the generalized update is
-u⁺=u⁻+M⁻¹Jᵀnλ,
-λ=−(1+e)v_n/(nᵀJM⁻¹Jᵀn).
-The denominator is positive for a nondegenerate finite-mass body. Substitution gives nᵀJu⁺=−e nᵀJu⁻.
+4. PROOF
+Since W is positive definite, the quadratic function
+Phi(p)=1/2 p^T Wp + (1+e)(g^-)^T p
+is strictly convex and coercive on the closed convex orthant R^k_+. It therefore has a unique minimizer. The KKT conditions for minimization over p>=0 are p>=0, Wp+(1+e)g^->=0, and p^T[Wp+(1+e)g^-]=0. These are exactly the complementarity conditions because h=Wp+(1+e)g^-. This proves existence and uniqueness.
 
-The kinetic energy is T(u)=½uᵀMu. The loss is
-T(u⁻)−T(u⁺)=½(1−e²)v_n²/(nᵀJM⁻¹Jᵀn)≥0.
-The limits e=1 and e=0 correspond to elastic and perfectly inelastic normal restitution.
+The kinetic-energy jump is
+Delta T = (u^-)^T A^T p + 1/2 p^T A M^{-1} A^T p
+        = p^T g^- + 1/2 p^T Wp.
+Complementarity gives p^T(g^-+Wp+e g^-)=0, hence p^T Wp=-(1+e)p^Tg^-. Substitution yields
+Delta T = (1-e)/2 p^Tg^-.
+Because p>=0 and g^- is not componentwise necessarily nonpositive in a redundant candidate set, the energy sign requires the impact set to contain only closing contacts at activation, i.e. g^-<=0 componentwise. Under this explicit activation assumption, p^Tg^-<=0 and Delta T<=0. This completes the proof.
 
-3. WHAT THIS DOES NOT ANSWER
+5. OLOID POINT/SEGMENT APPLICATION
+For a strict point-support event, k=1 and A is the normal contact row. At a segment-support event, the two exposed endpoints may be represented by two contact rows only if both are physically active and the contact law is valid for that pair. The rank condition must be checked; redundant rows make W singular and uniqueness is not supplied by this theorem. A continuous contact patch requires a measure-valued or discretized contact law and is outside the finite-k theorem.
 
-This does not determine frictional impulse, simultaneous contact impulses, compliant deformation, wear, thermal conversion, collision-induced mode schedules, or stability after repeated impacts. A real oloid impact may involve a contact patch and multiple simultaneous geometric contacts; applying independent point impulses without a complementarity or compliance model is unjustified.
+6. CONSERVATION AND LIMITS
+The impulse update changes generalized momentum by A^T p. Tangential momentum components are unaffected only under the stated frictionless fixed-obstacle model. e=1 yields zero kinetic-energy jump under this simultaneous law; e=0 gives the maximal loss permitted by this law. This theorem does not model heat partition, frictional torque, impact duration, elastic waves, wear, or post-impact mode selection.
 
-4. VERIFICATION
+7. PROOF GATES STILL OPEN
+(A) Derive the actual active contact rows from the oloid support geometry and confirm rank/nonredundancy.
+(B) Validate or replace the simultaneous Newton law against a physically justified segment-contact law.
+(C) Add friction only with a stated friction cone and a well-posed impulse-selection rule.
+(D) Study repeated impacts, grazing, Zeno accumulation and impact-induced hybrid schedules.
+(E) Compare the exact claim and model with the impact-mechanics literature before any novelty claim.
 
-The dedicated deterministic suite checks restitution and nonnegative loss for sampled diagonal inertia examples. It is a falsification aid for this algebra only, not a proof of a physical oloid impact law.
-
-5. OPEN PROOF AND RESEARCH GATES
-
-Derive the correct contact geometry and Jacobian for each active oloid contact; select a friction law; formulate simultaneous-contact complementarity; prove existence/uniqueness or characterize nonuniqueness; derive energy and angular-momentum balances; compare with established impact mechanics literature.
+8. VERIFICATION
+The dedicated Python suite checks SPD Delassus matrices, complementarity solutions, uniqueness under active-set enumeration, restitution residuals and the energy inequality on deterministic generated cases. Computation is regression evidence, not a proof of physical validity.
