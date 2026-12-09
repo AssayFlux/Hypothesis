@@ -65,3 +65,16 @@ These are supplementary deterministic regression checks. GitHub Actions run 4831
 | IX — density first variation and Lyapunov margin | 250 density perturbations plus 320 Lyapunov perturbations | PASS |
 
 The CI run also passed the existing separate III–VI and X formula jobs and the core I–II regression job. These tests verify the implemented algebra and numerical inequalities only. They do not validate the selected physical impact law, derive a real rolling dissipation function, or establish an oloid-specific stability threshold. The corresponding analytic proofs and exact assumptions are in the three theorem dossiers.
+
+
+## Strengthened Theorem VII–IX regression suites — 9 December 2026
+
+**CI run:** [48331535033](https://github.com/AssayFlux/Hypothesis/actions/runs/48331535033) — all 9 jobs succeeded on Alpha, test-source commit `d1af925dc450735a30ddfd25271e4f4dfabbb166`.
+
+| Suite | Expanded checks | Result |
+|---|---:|---|
+| VII — SPD multi-contact complementarity | 2,160 cases; 1–3 contacts; four restitution values; active-set solution agreement, complementarity and energy jump | PASS |
+| VIII — entropy criterion | 144 power-law/temperature cases; 500 piecewise-constant bounded-temperature integral comparisons; 3 dissipation limits | PASS |
+| IX — density/inertia/rotation/stability | 250 finite-difference density, centre, inertia and angular-velocity checks; 320 Lyapunov perturbation checks | PASS |
+
+Theorem IX's finite-difference derivative errors were also independently reproduced locally: maximum centre derivative error (1.59\times10^{-8}), maximum inertia derivative error (1.17\times10^{-7}), and maximum angular-velocity derivative error (9.85\times10^{-9}). The Frobenius norm in the test is used only as an upper bound for the spectral norm. These are numerical checks, not replacements for the analytic proof or physical model derivation.
