@@ -36,7 +36,7 @@ manuscripts/
 | Workspace | Text manuscript | PDF | Supporting material |
 |---|---|---|---|
 | Theorem-I | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
-| Theorem-II | Not created — audit pending | Not created | Workspace instructions only |
+| Theorem-II | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
 | Theorem-III | Not created — audit pending | Not created | Workspace instructions only |
 | Theorem-IV | Not created — audit pending | Not created | Workspace instructions only |
 | Theorem-V | Not created — audit pending | Not created | Workspace instructions only |
@@ -59,7 +59,6 @@ The `MASTER-MANUSCRIPT/` directory will be created only when its actual master t
 ## Theorem workspaces
 
 - [Theorem I](Theorem-I/README.md) — first text draft and supporting audit created.
-- [Theorem II](Theorem-II/README.md)
 - [Theorem III](Theorem-III/README.md)
 - [Theorem IV](Theorem-IV/README.md)
 - [Theorem V](Theorem-V/README.md)
