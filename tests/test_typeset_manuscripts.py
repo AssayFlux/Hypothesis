@@ -1,4 +1,5 @@
 import importlib.util
+import re
 import unittest
 from pathlib import Path
 
@@ -38,6 +39,35 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         slash = chr(92)
         source = "This proves the result. " + slash + "(" + slash + "square" + slash + ")"
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
+
+    def test_canonical_manuscripts_have_no_raw_tex_commands_outside_math(self):
+        root = Path(__file__).resolve().parents[1]
+        problems = []
+        for source_rel, _output_rel in MODULE.JOBS:
+            source = (root / "manuscripts" / source_rel).read_text(encoding="utf-8")
+            in_fence = False
+            in_display = False
+            for line_number, line in enumerate(source.splitlines(), start=1):
+                stripped = line.strip()
+                if stripped.startswith(chr(96) * 3) or stripped.startswith("~~~"):
+                    in_fence = not in_fence
+                    continue
+                if in_fence:
+                    continue
+                if in_display:
+                    if stripped.endswith(chr(92) + "]"):
+                        in_display = False
+                    continue
+                if stripped.startswith(chr(92) + "["):
+                    if not stripped.endswith(chr(92) + "]"):
+                        in_display = True
+                    continue
+                cleaned = re.sub(r"`[^`]*`", "", line)
+                cleaned = re.sub(r"\\\\\\(.*?\\\\\\)", "", cleaned)
+                raw_commands = re.findall(r"(?<!\\\\)\\\\[A-Za-z]+", cleaned)
+                if raw_commands:
+                    problems.append(f"{source_rel}:{line_number}: {raw_commands}")
+        self.assertEqual(problems, [])
 
     def test_pandoc_input_enables_single_backslash_math_delimiters(self):
         self.assertIn("tex_math_single_backslash", MODULE.PANDOC_FROM)
