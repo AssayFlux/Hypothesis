@@ -113,3 +113,18 @@ The declared globally C1 finite-schedule path family is not automatically an adm
 **Full Stage 4 exit criteria:** NOT YET SATISFIED. External specialist review and page-by-page final PDF inspection are still required. No submission-ready or peer-reviewed claim is made.
 
 **No mathematical status change:** Theorem I remains proved under its model; Theorem II remains derived with novelty unresolved; Theorem III remains proved for one specified pair pending external specialist review; Theorem IV remains open.
+
+
+## 9 December 2026 — follow-up adversarial disposition
+
+A formal primary-text applicability audit has been added at [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). It resolves the previous vague “closure/reformulation” note into explicit mathematical obligations:
+
+1. The all-globally-(C^1) path family is not closed under arbitrary concatenation, as shown by an explicit matching-endpoint example with unequal one-sided derivatives.
+2. Endpoint-flatness is insufficient by itself because the class is not stable under restriction to interior subintervals.
+3. A piecewise-(C^1) enlargement is a plausible admissible-family candidate, but its exact mode/junction rules, topology, time-reversal properties and relation to the globally-(C^1) fixed-endpoint space must be proved; no equivalence is assumed.
+4. Lawson–Kizil Theorem 3.5 requires a continuous global selection; their Theorem 6.15 requires a completely nonholonomic smooth differential system. Neither hypothesis has been supplied.
+5. Boarotto–Lerario's result requires a smooth affine control system with bracket generation and (W^{1,p}) topology; no SABNAM reduction or topology comparison is proved.
+
+**Internal source-level review status:** the theorem-level prior-art objection has been made precise and is no longer described merely as an unexplained “closure issue.” **It is not resolved in the stronger sense of proving a valid reduction or proving universal non-applicability.** This distinction is now explicit in the manuscript and research record.
+
+No new proof claim has been added. Theorem III remains pairwise; Theorem IV remains open. Independent human specialist review and final typeset-PDF page inspection remain outstanding, so Stage 4 remains **PARTIALLY COMPLETED**.
