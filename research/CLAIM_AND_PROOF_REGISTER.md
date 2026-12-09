@@ -93,7 +93,7 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 |---|---|---|---|
 | HOM-29 | Degree-at-most-two inverse-integral time change continuously stops at all polynomial zeros | PROVED — Theorem V initial audit | Uniform L^(3/2) bound for normalized densities, Vitali L1 convergence, uniform inverse convergence and uniform derivative convergence; includes degree drops, double roots and endpoint roots. See THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md |
 | HOM-30 | Exact rectangle loop translation is \((I-Z(\delta))W(a)\) | UNDER AUDIT | Derive from the contact-point identity and spatial equivariance of the reverse tilt |
-| HOM-31 | Uniform small-translation loops exist at every orientation, including tie orientations | PARTIAL — analytic core proved; global lemma OPEN | Exact cubic rectangle map, smooth divided extension and compact-side uniform local IFT are established. Cutoff/connector continuity, strictness and full finite-schedule admissibility remain. See THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md |
+| HOM-31 | Uniform small-translation loops exist at every orientation, including tie orientations | PROVED — Theorem V Gate V3 | Exact cubic rectangle map, smooth divided extension, compact-side quantitative uniform IFT, strictness, continuous cutoff/connector assembly, exact target translation, finite-schedule global C1 admissibility and continuity at v=0. See THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md |
 | HOM-32 | Every pair of sufficiently close contact poses, including tie poses, admits a continuously varying paused admissible connector | OPEN | Prove tubular metric construction, tie-root handling, admissible no-slip lift and continuous correction |
 | HOM-33 | Variable-endpoint admissible path endpoint map is a Hurewicz fibration in uniform \(C^0\) topology | OPEN | Verify local-to-global theorem and exact path-class closure under the proposed lifting construction |
 | HOM-34 | Orientation projection between fixed-endpoint fibres is a weak homotopy equivalence | CONJECTURAL | Depends on HOM-29–33 and exact path-space reconciliation; prove via a map of fibrations |
@@ -103,3 +103,6 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 ## Theorem V initial audit update — 9 December 2026
 
 HOM-29 is proved in the initial adversarial audit, subject to citing or including the degree-two Remez/sublevel estimate in the final paper. HOM-30 is proved for rectangles wholly inside a strict support chart. HOM-31 is partially established: the exact cubic leading map, smooth divided extension and compact-side local uniform IFT are proved; the complete cutoff/connector construction remains open. Theorem V as a whole remains conjectural.
+
+
+**HOM-31 completion — 9 December 2026:** Gate V3 is proved. The source draft's implication from |rho|,|sigma|≤1 to |a_i|≤m was invalid; the quantitative IFT proof supplies |rho|,|sigma|<1/2 instead. The connector/retrace remains in the family when its rectangle amplitude is zero. See the controlling V3 proof record.
