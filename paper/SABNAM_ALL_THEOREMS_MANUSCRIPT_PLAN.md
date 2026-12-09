@@ -80,6 +80,8 @@ Define the finite-schedule, globally C1, prescribed-control path space; instanta
 ### Theorem V — Weak homotopy type
 Directory: `manuscripts/Theorem-V/`
 
+**Draft 1 created:** `Manuscript_Theorem_V.text`, containing V0–V6 proof appendices, a Serre-only endpoint fibration statement, separate pi_0 comparison, and the explicit hybrid-vs-classical oloid model boundary. Supporting gate-audit and prior-art files are included. External specialist review and exhaustive novelty/priority review remain open.
+
 Define the hybrid support-contact model, admissible paths, complete fixed endpoints, and orientation projection. Include V1 tie-stopping, V2 rectangle identity, V3 uniform steering, V4 tie-inclusive local endpoint section, V5 endpoint Serre fibration, and V6 weak-homotopy comparison with a separate pi_0 argument. Claim **Serre fibration only**, not Hurewicz. State consequences only as proved. Explicitly distinguish the hybrid support-contact model from classical simultaneous two-contact rolling.
 
 Every individual manuscript must include its own title, author, abstract, keywords, motivation, definitions, hypotheses, theorem statement, complete proof, examples/consequences where justified, prior-art discussion, limitations/open questions, references, and explicit verification status. Include dependency lemmas needed to make it independently readable.
@@ -107,10 +109,10 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | C | Theorem II derivation/prior-art audit | Equations, phases, frames, translation and overlap checked | Two internal derivations reconciled; draft 1 created; novelty/external review open |
 | D | Theorem III proof audit | Pairwise homotopy and endpoint gluing checked | Internal dossier reconciled; draft 1 created; external review open |
 | E | Theorem IV proof audit | Classification gates checked; nonemptiness qualification retained | Internal Gate 0–5.6 dossier reconciled; draft 1 created; external review open |
-| F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Pending fresh audit |
+| F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Internal V0–V6 dossier reconciled; draft 1 created; external review open |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I–IV draft 1; V pending |
+| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | All five draft 1 files created; text audits continue |
 | J | Five individual PDFs | Each validated against its text source | Not started |
 | K | Master text and PDF | All five integrated without scope drift; formats reconciled | Not started |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
