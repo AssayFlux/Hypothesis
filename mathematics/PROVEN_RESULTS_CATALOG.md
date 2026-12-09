@@ -151,6 +151,21 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 The full source-by-source derivation index is in [EQUATION_BY_EQUATION_PROOF_LEDGER.md](EQUATION_BY_EQUATION_PROOF_LEDGER.md). It separates standard results, model-specific derivations, restricted theorems and open questions. The ledger is controlling for formula status; this catalogue remains a short summary.
 
 
-## G. Theorem V — conjectural extension, not a proven result
+## G. Theorem V — proved at the declared scope
 
-The proposed weak homotopy equivalence between the hybrid no-slip oloid path space and the ordinary orientation path space is **CONJECTURAL — PROOF UNDER ADVERSARIAL AUDIT** and is not a proven result. The initial audit proves the polynomial tie-stopping lemma (HOM-29) and strict-chart rectangle displacement identity (HOM-30). Gate V3 / HOM-31 is now proved: exact cubic rectangle steering, compact-side quantitative uniform IFT, strictness, cutoff/connector assembly and finite-schedule admissibility. The tie-inclusive local section and endpoint-fibration construction remain open. See [Theorem V programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md), [initial adversarial audit](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md), [Gate V3 proof](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) and [targeted prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+For the canonical finite-schedule, globally \(C^1\), point/segment no-slip path space with instantaneous tie compatibility, exact complete \(SE(3)\) endpoints and uniform \(C^0\) topology, the orientation projection to the ordinary fixed-endpoint orientation path space is a weak homotopy equivalence for every pair of contact poses, including tie endpoints:
+\[
+\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\simeq_w\mathcal Q(R_0,R_1)\simeq\Omega SO(3).
+\]
+Every endpoint fibre is nonempty; there are exactly two path components; each component has \(\pi_1=0\) and \(\pi_2\cong\mathbb Z\).
+
+The proof dependencies are V1 continuous polynomial tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration, and V6 naturality of the long exact homotopy sequences. The V5 result is a Serre fibration; no Hurewicz upgrade is claimed.
+
+Controlling proof records:
+- [V1 tie-stopping](../research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md).
+- [V3 uniform steering and V2 rectangle identity](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
+- [V4 local endpoint steering](../research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md).
+- [V5 Serre fibration](../research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md).
+- [V6 weak-equivalence proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
+
+This is an internal proof disposition, not peer review, exhaustive novelty confirmation, or publication acceptance. Independent specialist verification and priority assessment remain outstanding.
