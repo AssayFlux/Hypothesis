@@ -19,9 +19,9 @@
 | IV | Fixed-endpoint path-component classification | INTERNALLY PROVED AT DECLARED SCOPE | Fresh adversarial proof review; specialist review |
 | V | Weak homotopy type of hybrid path space | INTERNAL V0–V6 DOSSIER COMPLETE | Independent specialist verification; exhaustive prior-art review |
 | VI | Synchronized hybrid J1 itinerary rigidity | INTERNAL PROOF COMPLETE | Specialist review; model-specific priority assessment |
-| VII | Simultaneous multi-contact impact and energy inequality | CONDITIONAL ANALYTIC THEOREM PROVED | Validate actual oloid contact rows/rank and physical segment-impact law; friction/repeated impacts open |
-| VIII | Bounded-temperature long-time entropy criterion | CONDITIONAL ANALYTIC THEOREM PROVED | Derive physical dissipation law, thermal model, temperature bounds and long-time asymptotics |
-| IX | Density variation, inertia response and Lyapunov stability margin | CONDITIONAL ANALYTIC THEOREM PROVED | Derive oloid density/flux law, coupled state matrix and model-specific sensitivity constants |
+| VII | Oloid tie-segment rigid-body impact and energy inequality | PHYSICAL LINE-CONTACT MODEL PROVED | Material restitution calibration; friction/compliance/repeated impacts open |
+| VIII | Rolling-resistance and thermal entropy theorem | PHYSICAL MODEL PROVED | Calibrate rolling-resistance/thermal coefficients; spatial viscoelastic model open |
+| IX | Density-dependent inertia and torque-free rotational stability | FIXED-DENSITY-MODE FLIGHT MODEL PROVED | Time-dependent mass flux and continuous-contact rolling stability remain open |
 | X | Scale/frame covariance of the core path space | INTERNALLY PROVED | Independent specialist review and priority assessment |
 
 ## Model boundaries
@@ -35,10 +35,10 @@
 
 ## Verification and manuscript production
 
-- The latest strengthened theorem-verification workflow passed on commit 830fe1aad523593f982fd8fc13e158802d839657 (run 48331713886): all 9 jobs succeeded. VII now enumerates active sets and checks impulse uniqueness agreement, complementarity and energy; VIII checks bounded-temperature integral comparisons and decay thresholds; IX checks density, centre, inertia, angular-velocity derivatives and Lyapunov margins. Existing III–VI/X and core I–II suites also passed.
+- The previous conditional suites passed in run 48331713886. New independent physical-model suites have now been added for VII (720 tie-segment geometries, contact-row rank and exact line-measure reduction), VIII (coast-down energy/thermal/entropy and driven steady state), and IX (exact density-to-inertia expansion, principal-gap bound and intermediate-axis growth). The updated workflow is running on the latest Alpha commit; results are not yet claimed until GitHub Actions completes.
 - The latest completed PDF workflow remains run 48327424078, which generated the six individual PDFs I–VI plus the six-result master PDF. A newer PDF workflow run 48330989106 is still in progress; the current typesetting workflow covers I–VI and the six-result master only, not VII–IX.
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
-- VII–IX now have separate conditional theorem statements, analytic proof dossiers and expanded theorem-specific regression suites. All three strengthened suites passed again in run 48331713886. Their physical application gates remain open; X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
+- VII–IX now have separate physical-model theorem statements, proof dossiers, and independent physical regression scripts. VII's tie-segment geometry/rank closure, VIII's named rolling-resistance/thermal model, and IX's density-dependent torque-free flight model are analytically established at their declared scopes. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain open. X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
 
 ## Publication gates still open
 
