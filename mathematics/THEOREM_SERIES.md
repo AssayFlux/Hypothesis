@@ -51,6 +51,17 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 proves equal-parity connectivity. Combined with parity invariance (Gate 1) and representation of both parities (Gate 4), this yields exactly two path components whenever the path space is nonempty. Theorem IV is **PROVED** at the stated scope.
 
+## Theorem V — Homotopy Type of the No-Slip Oloid Path Space
+
+**Candidate statement.** For every pair of contact poses, the orientation projection from the specified finite-schedule, globally (C^1), hybrid point/segment no-slip path space (with exact complete endpoints and uniform (C^0) topology) to the ordinary fixed-endpoint orientation path space is conjectured to be a weak homotopy equivalence. The proposed proof uses a continuous tie-stopping lemma, exact rectangle loops, uniform small-translation steering, tie-inclusive local endpoint steering, and a Hurewicz-fibration comparison.
+
+**Status:** **CONJECTURAL — PROOF UNDER ADVERSARIAL AUDIT.** The source is an unverified Claude-generated draft supplied by the author. No numerical test is accepted as proof. The exact path-space definition must first be reconciled with Theorem IV. The critical unresolved step is the uniform steering theorem (candidate Lemma 3), followed by tie-inclusive local steering and the endpoint-fibration proof.
+
+**Conditional consequences if proved:** every endpoint fibre is nonempty and weakly equivalent to (Omega SO(3)); hence two path components, with (pi_1=0) and (pi_2congmathbb Z) on each component. These are conjectural consequences, not current results.
+
+**Canonical programme:** [Theorem V proof programme and adversarial gate plan](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).  
+**Prior art:** [Theorem V targeted literature and novelty audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+
 ## Later theorems
 
 Theorem V and later may address generalization to other convex bodies, support-stratum geometries, or higher-dimensional settings. They require separate precise statements and proofs.
