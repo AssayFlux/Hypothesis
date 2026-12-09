@@ -78,7 +78,7 @@ This is not the classical two-contact rolling model studied by Kuleshov, Hubbard
 | V4 | Continuous paused local endpoint steering, including tie poses | [V4 proof](THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md) | PROVED |
 | V5 | Endpoint map is a Serre fibration | [V5 proof](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) | PROVED |
 | V6 | Orientation projection of fixed-endpoint fibres is a weak homotopy equivalence | [V6 proof](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) | PROVED |
-| V7 | Independent hostile-reader/specialist verification | Not yet performed | NOT STARTED |
+| V7 | Independent hostile-reader/specialist verification | [Internal hostile-reader audit](THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) completed; external specialist report still required | PARTIAL — INTERNAL DONE, INDEPENDENT REVIEW OPEN |
 
 ## 4. Proof architecture
 
@@ -127,6 +127,7 @@ See [Theorem V targeted prior-art and literature audit](../THEOREM_V_PRIOR_ART_A
 **Mathematical gates V0–V6: CLOSED.** Theorem V is internally proved at the exact declared scope. Theorem IV remains unchanged and its conditional nonemptiness clause is now discharged for every endpoint pair by V5.
 
 **V7 and publication work remain open:**
+- [Internal hostile-reader audit](THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) is complete; independent specialist review is still required.
 - independent specialist verification of the analytic, geometric-control and fibration arguments;
 - exhaustive novelty/priority assessment;
 - bibliography reconciliation and source verification;
