@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8eaff"/><stop offset=".48" stop-color="#75a9d7"/><stop offset="1" stop-color="#285b91"/></linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f1e9"/><stop offset=".5" stop-color="#61bdb2"/><stop offset="1" stop-color="#147c79"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e1eb" stroke-width="1"/></pattern>
-<marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#43566d"/></marker>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#1c3148}.title{font-size:31px;font-weight:750;letter-spacing:.2px}.subtitle{font-size:16px;fill:#5b6f84}.call{font-size:19px;font-weight:700;fill:#203b58}.small{font-size:16px;fill:#4d647b}.math{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;fill:#173a5b}.axis{stroke:#43566d;stroke-width:3;fill:none;marker-end:url(#arr)}.leader{stroke:#607991;stroke-width:2;fill:none;stroke-dasharray:5 4}</style>
-</defs>
-<rect width="1200" height="900" fill="url(#bg)"/><rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#d5e0ea" stroke-width="2"/><rect x="28" y="28" width="1144" height="104" rx="22" fill="#f3f7fb"/><path d="M28 110H1172" stroke="#d9e3ed" stroke-width="2"/>
-<text x="66" y="76" class="title">THEOREM IX · DENSITY / INERTIA / STABILITY</text><text x="68" y="105" class="subtitle">Spatial density mode, principal inertia axes and intermediate-axis growth</text><rect x="62" y="150" width="1076" height="650" rx="18" fill="url(#grid)" stroke="#d8e2ec" stroke-width="1.5"/>
-
-<g>
-<path d="M145 610 C170 470 280 355 440 325 C590 295 730 380 755 500 C775 600 665 685 490 710 C315 735 175 690 145 610Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
-<path d="M145 610 C280 575 495 515 755 500 M210 455 C365 495 560 445 700 420 M270 680 C390 595 580 575 740 600" fill="none" stroke="#9cc4e7" stroke-width="2"/>
-<path d="M300 390 C340 330 405 320 465 345 C520 370 535 430 500 475 C465 520 385 520 330 480 C290 450 275 420 300 390Z" fill="#f1b86a" opacity=".82" stroke="#bd7a26" stroke-width="2"/>
-<path d="M340 420 C370 380 420 375 455 400 C485 425 465 465 425 475 C385 485 345 460 340 420Z" fill="#d87542" opacity=".9"/>
-<text x="305" y="300" class="call">ρ(x) = ρ₀(x) + εη(x)</text>
-<path d="M430 445 L430 255" stroke="#0b8b86" stroke-width="4"/><path d="M418 275 L430 250 L442 275" fill="none" stroke="#0b8b86" stroke-width="4"/><text x="445" y="255" class="small">density mode</text>
-<path d="M490 500 L670 385" stroke="#e69a35" stroke-width="8" stroke-linecap="round"/><path d="M490 500 L310 650" stroke="#d65b45" stroke-width="7" stroke-linecap="round"/>
-<text x="675" y="380" class="call">I₃ axis</text><text x="205" y="675" class="call">I₁ axis</text>
-<path d="M490 500 L490 245" stroke="#0b8b86" stroke-width="5"/><text x="505" y="245" class="call">I₂ (intermediate)</text>
-<ellipse cx="490" cy="500" rx="215" ry="88" transform="rotate(-25 490 500)" fill="none" stroke="#bd7a26" stroke-width="3" stroke-dasharray="9 7"/>
-<rect x="800" y="270" width="280" height="310" rx="16" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
-<text x="825" y="310" class="call">Euler-top stability</text><text x="825" y="360" class="math">I₁ &lt; I₂ &lt; I₃</text><text x="825" y="405" class="small">rotation about I₂</text><text x="825" y="445" class="math">λ = |Ω|√</text><text x="825" y="480" class="math">(I₃−I₂)(I₂−I₁)</text><text x="825" y="515" class="math">──────────────</text><text x="825" y="550" class="math">I₁ I₃</text>
-<text x="145" y="805" class="small">Frozen density profile; principal axes and growth rate refer to torque-free detached flight.</text>
-</g>
-<path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
+<text x="76" y="88" class="h">THEOREM IX · DENSITY-DEPENDENT INERTIA & FLIGHT STABILITY</text><text x="78" y="124" class="sub">Frozen density-profile perturbations change central inertia; torque-free intermediate-axis spin is unstable</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<!-- density perturbation -->
+<rect x="70" y="180" width="700" height="680" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="105" y="226" class="head">A. Frozen density mode on a fixed body region Ω</text>
+<rect x="150" y="290" width="250" height="180" rx="80" fill="#e7eef5" stroke="#7993aa" stroke-width="3"/>
+<g fill="#2869a2" opacity=".78"><circle cx="210" cy="345" r="15"/><circle cx="265" cy="380" r="20"/><circle cx="330" cy="335" r="13"/><circle cx="350" cy="420" r="18"/><circle cx="215" cy="425" r="12"/></g>
+<text x="180" y="505" class="sm">ρ₀(x)</text>
+<path d="M435 380H545" stroke="#d18a25" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="580" y="290" width="140" height="180" rx="65" fill="#e7eef5" stroke="#7993aa" stroke-width="3"/>
+<g fill="#07877d" opacity=".8"><circle cx="615" cy="335" r="13"/><circle cx="660" cy="365" r="23"/><circle cx="690" cy="420" r="16"/><circle cx="620" cy="430" r="10"/></g>
+<text x="575" y="505" class="sm">ρ₀ + εη ≥ 0</text>
+<text x="105" y="565" class="eq">δI_C = ∫Ω η(x)(|x−c₀|²I − (x−c₀)(x−c₀)ᵀ)dV</text>
+<text x="105" y="620" class="eq">δω = −I₀⁻¹(δI_C)I₀⁻¹L</text>
+<rect x="105" y="665" width="625" height="145" rx="12" fill="#edf4fb" stroke="#b8cfe2"/>
+<text x="130" y="710" class="eq">2(|ε|Kᵢ + ε²|mη|²/Mmin) &lt; gmin</text>
+<text x="130" y="755" class="sm">Sufficient bound preventing adjacent principal-moment</text><text x="130" y="785" class="sm">gaps from closing under this density perturbation.</text>
+<!-- principal moments and stability -->
+<rect x="800" y="180" width="730" height="680" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="835" y="226" class="head">B. Principal moments and Euler-top response</text>
+<text x="855" y="285" class="eq">0 &lt; I₁ &lt; I₂ &lt; I₃</text>
+<rect x="855" y="325" width="130" height="95" rx="10" fill="#edf4fb" stroke="#b8cfe2"/><rect x="1030" y="290" width="130" height="130" rx="10" fill="#fff1e6" stroke="#e7bf8f"/><rect x="1205" y="245" width="130" height="175" rx="10" fill="#eaf7f4" stroke="#a7d6cf"/>
+<text x="920" y="375" text-anchor="middle" class="eq">I₁</text><text x="1095" y="360" text-anchor="middle" class="eq">I₂</text><text x="1270" y="345" text-anchor="middle" class="eq">I₃</text>
+<text x="855" y="465" class="sm">Smallest / largest principal-axis spins: oscillatory linearization.</text>
+<text x="855" y="510" class="sm">Intermediate-axis spin: exponentially growing transverse mode.</text>
+<rect x="850" y="555" width="640" height="120" rx="12" fill="#fff6e8" stroke="#ead0a5"/>
+<text x="875" y="600" class="eq">λ = |Ω|√[(I₃−I₂)(I₂−I₁)/(I₁I₃)]</text>
+<text x="875" y="645" class="sm">ξ̈₁ = λ²ξ₁  ⇒ ξ₁ ∝ e^{±λt}</text>
+<text x="850" y="735" class="eq">ωᵢ = L/Iᵢ (at fixed angular momentum along axis i)</text>
+<text x="850" y="785" class="sm">The threshold is density-mode dependent; total mass change alone</text><text x="850" y="815" class="sm">does not determine destabilization.</text>
+<text x="1510" y="940" text-anchor="end" class="tiny">FROZEN DENSITY PROFILE · TORQUE-FREE DETACHED FLIGHT · NOT CONTINUOUS-CONTACT ROLLING</text></svg>
