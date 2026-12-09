@@ -1,0 +1,45 @@
+name: SABNAM mathematical numerical verification
+
+on:
+  push:
+    branches: [Alpha]
+    paths:
+      - "manuscripts/Mathematical-Verification/**"
+      - "mathematics/FOUNDATIONS_AND_CONVENTIONS.md"
+      - "mathematics/LOCAL_POINT_CONTACT_CONNECTION.md"
+      - "mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md"
+      - ".github/workflows/verify-sabnam-mathematics.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sabnam-mathematical-verification
+  cancel-in-progress: false
+
+jobs:
+  numerical-regression:
+    name: Independent formula regression checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Alpha
+        uses: actions/checkout@v4
+        with:
+          ref: Alpha
+
+      - name: Run reproducible numerical checks
+        run: |
+          python3 --version
+          mkdir -p verification-results
+          python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee verification-results/sabnam-numerical-results.json
+
+      - name: Upload test code and recorded results
+        uses: actions/upload-artifact@v4
+        with:
+          name: sabnam-mathematical-verification
+          path: |
+            manuscripts/Mathematical-Verification/test_sabnam_formulas.py
+            verification-results/sabnam-numerical-results.json
+          if-no-files-found: error
+          retention-days: 90
