@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8eaff"/><stop offset=".48" stop-color="#75a9d7"/><stop offset="1" stop-color="#285b91"/></linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f1e9"/><stop offset=".5" stop-color="#61bdb2"/><stop offset="1" stop-color="#147c79"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e1eb" stroke-width="1"/></pattern>
-<marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#43566d"/></marker>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#1c3148}.title{font-size:31px;font-weight:750;letter-spacing:.2px}.subtitle{font-size:16px;fill:#5b6f84}.call{font-size:19px;font-weight:700;fill:#203b58}.small{font-size:16px;fill:#4d647b}.math{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;fill:#173a5b}.axis{stroke:#43566d;stroke-width:3;fill:none;marker-end:url(#arr)}.leader{stroke:#607991;stroke-width:2;fill:none;stroke-dasharray:5 4}</style>
-</defs>
-<rect width="1200" height="900" fill="url(#bg)"/><rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#d5e0ea" stroke-width="2"/><rect x="28" y="28" width="1144" height="104" rx="22" fill="#f3f7fb"/><path d="M28 110H1172" stroke="#d9e3ed" stroke-width="2"/>
-<text x="66" y="76" class="title">THEOREM IV · PATH-SPACE COMPONENTS</text><text x="68" y="105" class="subtitle">Two disconnected parity classes in the prescribed hybrid path space</text><rect x="62" y="150" width="1076" height="650" rx="18" fill="url(#grid)" stroke="#d8e2ec" stroke-width="1.5"/>
-
-<g>
-<path d="M140 600 L310 485 L520 545 L350 665Z" fill="#dceafb" stroke="#4678a8" stroke-width="2"/><path d="M140 600 L140 390 L310 275 L310 485Z" fill="url(#blue)" stroke="#4678a8" stroke-width="2"/><path d="M310 485 L310 275 L520 335 L520 545Z" fill="#b7d5ef" stroke="#4678a8" stroke-width="2"/>
-<path d="M190 490 C205 370 405 355 455 455 C505 555 300 610 220 540 C185 510 185 490 190 490Z" fill="none" stroke="#2463a5" stroke-width="8"/>
-<path d="M610 600 L780 485 L990 545 L820 665Z" fill="#d6f2ec" stroke="#16837f" stroke-width="2"/><path d="M610 600 L610 390 L780 275 L780 485Z" fill="url(#teal)" stroke="#16837f" stroke-width="2"/><path d="M780 485 L780 275 L990 335 L990 545Z" fill="#a8e0d6" stroke="#16837f" stroke-width="2"/>
-<path d="M660 490 C675 370 875 355 925 455 C975 555 770 610 690 540 C655 510 655 490 660 490Z" fill="none" stroke="#087f79" stroke-width="8"/>
-<text x="230" y="710" class="call">Component 𝒫₀</text><text x="700" y="710" class="call">Component 𝒫₁</text>
-<path d="M520 465 H610" stroke="#d78a2e" stroke-width="4" stroke-dasharray="8 7"/><path d="M590 452 l20 13 -20 13" fill="none" stroke="#d78a2e" stroke-width="3"/>
-<text x="535" y="430" class="small">no admissible path</text>
-<path d="M140 390 L90 335" class="leader"/><text x="55" y="315" class="call">parity 0</text><path d="M990 335 L1040 280" class="leader"/><text x="1015" y="260" class="call">parity 1</text>
-<rect x="360" y="130" width="430" height="95" rx="14" fill="#fff" stroke="#cbd7e3" stroke-width="2"/><text x="385" y="170" class="call">Path-component invariant</text><text x="385" y="205" class="math">π₀(𝒫) ≅ ℤ₂</text>
-<text x="150" y="790" class="small">Disjoint 3D component cells are conceptual; they do not represent trajectories in physical space.</text>
-</g>
-<path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
+<text x="76" y="88" class="h">THEOREM IV · FIXED-ENDPOINT PATH-COMPONENT CLASSIFICATION</text><text x="78" y="124" class="sub">Two components of the declared finite-schedule, globally C¹ hybrid no-slip path space</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<rect x="70" y="180" width="1460" height="650" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="105" y="226" class="head">Relative orientation parity labels the two path components</text>
+<!-- component 0 -->
+<rect x="120" y="285" width="570" height="385" rx="22" fill="#edf4fb" stroke="#8db4d4" stroke-width="3"/>
+<text x="160" y="335" class="head" fill="#245f93">Component 𝒫₀</text>
+<path d="M185 500 C245 365 390 365 480 470 S600 570 630 465" fill="none" stroke="#2869a2" stroke-width="7"/>
+<path d="M185 540 C275 610 370 610 470 525 S570 410 630 500" fill="none" stroke="#5d94c0" stroke-width="5" stroke-dasharray="9 7"/>
+<text x="160" y="615" class="eq">parity = 0</text><text x="160" y="645" class="sm">All admissible paths with this parity</text><text x="160" y="670" class="sm">are connected by fixed-endpoint homotopies.</text>
+<!-- component 1 -->
+<rect x="910" y="285" width="570" height="385" rx="22" fill="#eaf7f4" stroke="#8bc8bd" stroke-width="3"/>
+<text x="950" y="335" class="head" fill="#08796f">Component 𝒫₁</text>
+<path d="M975 500 C1035 365 1180 365 1270 470 S1390 570 1420 465" fill="none" stroke="#07877d" stroke-width="7"/>
+<path d="M975 540 C1065 610 1160 610 1260 525 S1360 410 1420 500" fill="none" stroke="#4aa89f" stroke-width="5" stroke-dasharray="9 7"/>
+<text x="950" y="615" class="eq">parity = 1</text><text x="950" y="645" class="sm">All admissible paths with this parity</text><text x="950" y="670" class="sm">are connected by fixed-endpoint homotopies.</text>
+<!-- barrier -->
+<path d="M745 455H855" stroke="#d18a25" stroke-width="5" stroke-dasharray="8 8"/><path d="M830 438L855 455L830 472" fill="none" stroke="#d18a25" stroke-width="4"/>
+<text x="800" y="410" text-anchor="middle" class="sm">cannot cross</text>
+<text x="800" y="500" text-anchor="middle" class="eq">π₀ ≅ ℤ₂</text>
+<!-- invariant strip -->
+<rect x="250" y="710" width="1100" height="85" rx="14" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
+<text x="285" y="760" class="eq">Invariant: [R₀⁻¹R₁] relative lift parity in π₁(SO(3)) ≅ ℤ₂</text>
+<text x="105" y="870" class="tiny">Conceptual path-space components; the two regions are not physical regions of the oloid or subsets of its body.</text>
+<text x="1510" y="940" text-anchor="end" class="tiny">THEOREM IV · CONDITIONAL ON NONEMPTY PATH SPACE; THEOREM V SUPPLIES NONEMPTINESS</text></svg>
