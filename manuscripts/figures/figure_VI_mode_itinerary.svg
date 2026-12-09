@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
 <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
 <rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
-<text x="76" y="88" class="h">THEOREM VI · SYNCHRONIZED HYBRID J1 ITINERARY RIGIDITY</text><text x="78" y="124" class="sub">The same increasing time change must align the continuous pose and the discrete mode signal</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<text x="76" y="88" class="h">SYNCHRONIZED HYBRID J1 ITINERARY RIGIDITY</text><text x="78" y="124" class="sub">The same increasing time change must align the continuous pose and the discrete mode signal</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
 <rect x="70" y="180" width="930" height="700" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
 <text x="105" y="226" class="head">A. Shrinking mode pulse: pose may converge, hybrid J1 does not</text>
 <text x="125" y="300" class="sm">n = 1</text><text x="125" y="410" class="sm">n = 2</text><text x="125" y="520" class="sm">n = 3</text><text x="125" y="630" class="sm">limit</text>
@@ -21,4 +21,4 @@
 <text x="1085" y="510" class="eq">Switch-time alignment</text><text x="1085" y="550" class="sm">λₙ(τⱼ)=τₙ,ⱼ, ‖λₙ−id‖∞→0</text><text x="1085" y="590" class="sm">Pose convergence after same λₙ.</text>
 <rect x="1060" y="665" width="435" height="150" rx="12" fill="#fff6e8" stroke="#ead0a5"/>
 <text x="1085" y="710" class="eq">Compactness gate</text><text x="1085" y="750" class="sm">Bounded switch count + positive dwell</text><text x="1085" y="780" class="sm">time + relatively compact poses.</text>
-<text x="1510" y="940" text-anchor="end" class="tiny">THEOREM VI · NECESSARY ITINERARY INVARIANT, NOT A COMPLETE COMPONENT CLASSIFICATION</text></svg>
+<text x="1510" y="940" text-anchor="end" class="tiny">NECESSARY ITINERARY INVARIANT, NOT A COMPLETE COMPONENT CLASSIFICATION</text></svg>
