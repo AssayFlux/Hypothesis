@@ -2,13 +2,19 @@
 
 **Result:** Point-or-segment support-face classification  
 **Author:** Md Safarujjaman  
-**Status:** Manuscript not yet drafted; source proof audit and supporting material are being reconciled.
+**Status:** First complete theorem-specific text draft created; internal proof recheck found no defect. External specialist review and exhaustive novelty review remain open.
 
-## Deliverables
-- `Manuscript_Theorem_I.text` — canonical self-contained manuscript.
-- `Manuscript_Theorem_I.pdf` — validated reading copy generated from the audited text.
+## Manuscript deliverables
+- [`Manuscript_Theorem_I.text`](Manuscript_Theorem_I.text) — canonical text manuscript, draft 1.
+- `Manuscript_Theorem_I.pdf` — not yet produced; it will be generated and checked after the text is stabilized.
 
-## Scope and required contents
-State the exact convex-hull model, support-direction domain, support minima, active support points, tie set, exposed segment, exceptional projected-radius cases, degeneracies, complete proof, prior-art boundary, limitations, and references. Reconcile equation ledger E01–E09 and the support-face audit.
+## Supporting material
+- [Proof audit summary](Supporting/Proof_Audit_Summary.md)
+- [Bibliography and prior-art register](Supporting/Bibliography_and_Prior_Art.md)
+- Canonical detailed records remain in `research/theorem/` and `mathematics/`; the support summary identifies the exact source documents and equations.
 
-Supporting proof notes, calculations, references, figures, and audit records for Theorem I belong in this directory. Do not claim the manuscript is complete until the proof and bibliography are checked.
+## Scope
+The manuscript gives the exact convex-hull model, support minima, active support points, tie set, exposed segment, zero-projection cases, endpoint distinctness, orthogonality, and constant segment length. It reconciles equation ledger E01–E09 and the support-face audit.
+
+## Status safeguards
+The constant generator length is established oloid geometry, not a novelty claim. This theorem does not establish force-driven dynamics, friction, hybrid path-space topology, or generalization to other convex bodies. No external specialist review has been obtained.
