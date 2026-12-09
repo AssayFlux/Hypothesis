@@ -164,3 +164,12 @@ Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity 
 - [Theorem VIII manuscript](manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) and [proof dossier](research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md) — bounded-temperature criterion for finite/divergent cumulative internal entropy production.
 - [Theorem IX manuscript](manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) and [proof dossier](research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md) — density first variations, fixed-angular-momentum response and a Lyapunov stability-preservation margin.
 - [VII–IX regression suites](manuscripts/Mathematical-Verification/) — separate workflow scripts; these test algebraic consequences, not physical model validity.
+
+
+
+## Physical closures for Theorems VII–IX
+
+- [Theorem VII physical tie-segment impact closure](research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md) — proves the actual two-endpoint rank, affine line-contact kinematics and exact reduction of nonnegative line impulse measures.
+- [Theorem VIII rolling-resistance and thermal closure](research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) — derives a dissipative rolling model and lumped heat/entropy balance, distinguishing free coast-down from driven perpetual rolling.
+- [Theorem IX density/inertia/intermediate-axis closure](research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) — derives the exact density-to-inertia perturbation, rotational speed response, intermediate-axis growth exponent and principal-gap stability margin.
+- [Independent physical regression scripts](manuscripts/Mathematical-Verification/) — `test_theorem_vii_segment_physical.py`, `test_theorem_viii_rolling_thermal_physical.py`, and `test_theorem_ix_density_spin_physical.py`; these are regression checks, not experimental validation.
