@@ -53,6 +53,10 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 23. [Canonical research index](RESEARCH_INDEX.md)
 24. [Theorem V initial adversarial audit — V0–V2](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md)
 25. [Theorem V Gate V3 uniform small-translation steering proof](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md)
+26. [Theorem V Gate V1 continuous tie-stopping proof](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md)
+27. [Theorem V Gate V4 tie-inclusive local steering proof](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md)
+28. [Theorem V Gate V5 endpoint Serre-fibration proof](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md)
+29. [Theorem V Gate V6 weak-equivalence proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md)
 
 The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. The endpoint-correction construction shrinks continuously to the constant path whenever the endpoint translation error vanishes, preserving the exact original boundary loops. This remains a pairwise theorem; the separate full hybrid path classification is now Theorem IV, proved at its declared scope. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
 
@@ -141,3 +145,6 @@ A separate research programme is now open for **Theorem V — Homotopy Type of t
 
 
 **Theorem V update — Gate V3:** the uniform small-translation steering lemma is now proved, including tie orientations, exact displacement and continuous cutoff/connector assembly. Theorem V remains conjectural until tie-inclusive local steering (V4), the endpoint fibration (V5), and the weak-equivalence argument (V6) are proved. See the [Gate V3 proof](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
+
+
+**Theorem V — proved internally at declared scope (9 December 2026):** the orientation projection from the finite-schedule, globally C1 hybrid no-slip oloid path space to the ordinary orientation path space is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints. Every fibre is nonempty; there are two components, each simply connected with second homotopy group Z. The endpoint map is proved to be a Serre fibration; no Hurewicz upgrade is claimed. See the [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). Independent specialist verification and novelty review remain outstanding.
