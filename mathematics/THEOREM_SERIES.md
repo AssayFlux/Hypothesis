@@ -152,7 +152,7 @@ Because \(r_1-r_0\perp n\) and \(r_1-r_0\ne0\), these two rows are independent. 
 
 ## Theorem VIII — Rolling-resistance and thermal entropy theorem
 
-**Statement.** On a regular one-coordinate rolling stratum with effective inertia \(J(\theta)>0\), choose the constitutive rolling-resistance couple \(Q_r=-c_r\dot\theta\), \(c_r>0\). Then the dissipated power is \(D=c_r\dot\theta^2\) and, with conservative potential \(V(\theta)\), the total mechanical energy \(E=K+V\) obeys \(\dot E=\tau\dot\theta-D\). For the lumped thermal model \(C\dot T=D-h(T-T_a)\), with \(C,h,T_a>0\), the body-plus-reservoir entropy production is
+**Statement.** On a regular one-coordinate rolling stratum with effective inertia \(J(\theta)>0\), choose the constitutive rolling-resistance couple \(Q_r=-c_r\dot\theta\), \(c_r>0\). Then the dissipated power is \(D=c_r\dot\theta^2\) and, with conservative potential \(V(\theta)\) bounded below on the rolling domain, the total mechanical energy \(E=K+V\) obeys \(\dot E=\tau\dot\theta-D\). For the lumped thermal model \(C\dot T=D-h(T-T_a)\), with \(C,h,T_a>0\), the body-plus-reservoir entropy production is
 \[
 \sigma=\frac{D}{T}+\frac{h(T-T_a)^2}{TT_a}\ge0.
 \]
