@@ -167,7 +167,7 @@ Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity 
 
 
 
-## Physical closures for Theorems VII–IX
+## Theorems VII–X — physical and covariance closures
 
 - [Theorem VII physical tie-segment impact closure](research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md) — proves the actual two-endpoint rank, affine line-contact kinematics and exact reduction of nonnegative line impulse measures. [Prior-build PDF — expanded proof rebuild pending](manuscripts/Theorem-VII/Manuscript_Theorem_VII.pdf).
 - [Theorem VIII rolling-resistance and thermal closure](research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) — derives a dissipative rolling model and lumped heat/entropy balance, distinguishing free coast-down from driven perpetual rolling. [Prior-build PDF — expanded proof rebuild pending](manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf).
