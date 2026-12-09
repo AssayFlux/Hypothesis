@@ -9,6 +9,10 @@ def reduced_itinerary(labels):
     return tuple(result)
 
 
+def parity_itinerary_label(parity, labels):
+    return parity, reduced_itinerary(labels)
+
+
 def piecewise_linear_time_change(source_knots, target_knots, t):
     if len(source_knots) != len(target_knots):
         raise ValueError("knot counts differ")
@@ -51,6 +55,13 @@ class TheoremVIHybridJ1RegressionTests(unittest.TestCase):
         self.assertTrue(all(d > 0 for d in durations))
         self.assertEqual(reduced_itinerary(["A", "B", "A"]), ("A", "B", "A"))
         self.assertLess(durations[-1], durations[0])
+
+    def test_parity_itinerary_label_retains_both_invariants(self):
+        first = parity_itinerary_label(0, ["P1", "S", "P1"])
+        second = parity_itinerary_label(0, ["P1", "P2", "P1"])
+        third = parity_itinerary_label(1, ["P1", "S", "P1"])
+        self.assertNotEqual(first, second)
+        self.assertNotEqual(first, third)
 
     def test_bounded_switches_and_dwell_bound_control_interval_count(self):
         for n_switches in range(0, 8):

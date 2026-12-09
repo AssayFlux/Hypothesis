@@ -85,3 +85,12 @@ The ambient J1 mechanism is standard. The theorem's contribution is its explicit
 The mode-itinerary invariant is not claimed as new. Broucke and Arapostathis (2002, Systems & Control Letters 47(2), 149–157, DOI 10.1016/S0167-6911(02)00185-8) use a Skorokhod metric for the continuous part of hybrid trajectories and augment it with the discrete metric on the sequence of automaton locations visited. Their discussion of zero-duration intermediate steps (p. 153) directly anticipates the no-collapse behaviour used here. Collins (2005, CWI MAS-R0501) develops compact-open hybrid Skorokhod topology and compactness results; Davoren (2009, DOI 10.1007/978-3-642-00602-9_10) develops generalized Skorokhod metrics for hybrid path spaces.
 
 Accordingly, Theorem VI is a precise finite-mode specialization and SABNAM fold-event application of established hybrid-path topology. Its itinerary invariant and dwell-time compactness mechanism are not represented as novel general mathematics. The remaining value is the explicit consequence for the oloid support-contact mode schedule and the exact boundary on Theorem IV's topology transfer.
+
+
+## 10. Corollary: parity–itinerary invariant for fixed endpoints
+
+On the Theorem IV fixed-complete-endpoint admissible path space, every synchronized hybrid-J1 homotopy projects continuously to a uniform pose homotopy because the pose projection is continuous and the pose paths are continuous. Theorem IV's relative orientation parity is therefore invariant. Theorem VI(c) independently preserves the reduced mode itinerary. Hence
+\[
+[z]\longmapsto(\varepsilon(z),\mathfrak I(m))
+\]
+is a well-defined map from hybrid-J1 path components to \(\mathbb Z_2\times\mathcal W(M)\). This is only a necessary invariant: no injectivity, surjectivity, or full classification within a parity–itinerary stratum is proved.

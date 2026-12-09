@@ -92,6 +92,13 @@ Here the \(\lambda_n\) may be chosen piecewise linear between the ordered switch
 
 (e) Let \(\mathcal A\) be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \(\delta>0\), and (iii) the pose family is relatively compact in the uniform topology, then \(\mathcal A\) is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
 
+(f) For the fixed-complete-endpoint admissible path space of Theorem IV, let \(\varepsilon(z)\in\mathbb Z_2\) be its relative orientation-parity invariant, and let \(\mathcal W(M)\) be the set of finite reduced words in the mode alphabet. Every hybrid-J1 path component has a well-defined parity–itinerary label
+\[
+\Phi:\pi_0(\mathcal P^{\mathrm{hJ1}}(g_0,g_1))\longrightarrow\mathbb Z_2\times\mathcal W(M),
+\qquad [z]\longmapsto(\varepsilon(z),\mathfrak I(m)).
+\]
+The map is well-defined but is not asserted to be injective or surjective; it is a necessary component invariant, not a classification.
+
 3. PROOF OF THEOREM VI
 
 3.1 Exact matching of discrete modes
