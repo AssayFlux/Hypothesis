@@ -129,6 +129,13 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         source = chr(36) * 2 + "\n" + "x = y\n" + chr(36) * 2
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
+    def test_multiline_dollar_math_closes_before_next_formula(self):
+        dollars = chr(36) * 2
+        source = dollars + "\n" + "x = y\n" + dollars + "\n\nB_r = conv(C_1 union C_2)."
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertEqual(result.count(dollars), 4)
+        self.assertIn(dollars + "\nB_r = \\operatorname{conv}", result)
+
     def test_existing_bracket_display_math_is_not_double_wrapped(self):
         slash = chr(92)
         source = slash + "[\n" + "x = y\n" + slash + "]"
