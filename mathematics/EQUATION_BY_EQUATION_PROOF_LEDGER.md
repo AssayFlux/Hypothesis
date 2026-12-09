@@ -500,3 +500,57 @@ For every future equation, record:
 12. exact downstream documents updated when the result changes.
 
 A source formula is not promoted to a theorem until its proof has been reconstructed and checked. A numerical test is never substituted for a proof.
+
+
+## H. Full fixed-endpoint hybrid path classification
+
+### E31. Boundary-damped parameterized tie-stopping density
+
+For the Gate 5.3 scalar tie function \(f(s,u)=\Delta(R_s(u)^Tn)\), with simple or nondegenerate-fold zeros for \(0<s<1\), define
+\[
+I(s)=\int_0^1|f(s,u)|^{-1/4}\,du,\qquad
+d(s)=\min\{s,1-s\},
+\]
+\[
+\alpha(s)=\frac{d(s)}{1+I(s)}\quad(0<s<1),\qquad
+\alpha(0)=\alpha(1)=0,
+\]
+and
+\[
+w_s(u)=1+\alpha(s)|f(s,u)|^{-1/4},\quad
+A_s(u)=\frac{\int_0^u w_s(v)\,dv}{1+\alpha(s)I(s)},\quad
+\theta_s=A_s^{-1}.
+\]
+At the boundary parameters set \(A_s=\theta_s=\mathrm{id}\). The fold estimate makes \(I(s)\) finite and continuous on the open parameter interval. The damping bound
+\[
+0\le\alpha(s)I(s)\le d(s)\to0
+\]
+forces \(\theta_s\to\mathrm{id}\) uniformly at both boundary paths, even when their tie zeros have arbitrary order. At every interior tie, \(\theta_s'=0\); at a boundary tie, the original boundary angular velocity is already zero by E30/HOM-13. The product angular velocity
+\[
+\bar\omega(s,t)=\omega(s,\theta_s(t))\theta_s'(t)
+\]
+is jointly continuous, including at boundary ties, because \(\theta_s'\) is uniformly bounded and the original boundary \(\omega\) vanishes there.
+
+**Status.** Proved — Theorem IV Gate 5.4–5.5. The resulting tie-compatible family admits the continuous translation lift by Gate 3a. It does not imply derivative continuity for arbitrary uniform-\(C^0\) families.
+
+**In-repository proof:** [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+### E32. Exact endpoint correction and component classification
+
+For the lifted family, the terminal discrepancy \(D(s)\in n^\perp\) is continuous and satisfies \(D(0)=D(1)=0\). In the strict chart, the two rectangle displacement vectors
+\[
+v(\delta)=(-\sin\delta,\cos\delta-1),\qquad v(-\delta)
+\]
+are linearly independent because
+\[
+\det(v(\delta),v(-\delta))=2\sin\delta(1-\cos\delta)>0.
+\]
+A fixed inverse matrix gives continuous signed rectangle widths for \(-D(s)\). Uniform finite subdivision keeps all rectangles inside the strict chart. The fixed connector and its reverse give a correction loop whose zero-vector member is the connector retrace; endpoint-pause and retrace-insertion/removal collars preserve the exact boundary paths.
+
+**Status.** Proved — Theorem IV Gates 5.6 and equal-parity injectivity. Combined with parity invariance and both-parity representation, this yields
+\[
+\pi_0(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1))\cong\mathbb Z_2
+\]
+whenever the declared path space is nonempty.
+
+**In-repository proof:** [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
