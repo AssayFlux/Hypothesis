@@ -13,6 +13,9 @@
 - [Bibliography and prior-art register](Supporting/Bibliography_and_Prior_Art.md)
 - Canonical detailed records remain in `research/theorem/` and `mathematics/`; the support summary identifies the exact source documents and equations.
 
+## Numerical regression checks
+Selected support-minimum, strict-branch, tie-segment orthogonality and constant-length identities are covered by the [Python numerical verification suite](../Mathematical-Verification/README.md). These are supplementary checks, not proof certification.
+
 ## Scope
 The manuscript gives the exact convex-hull model, support minima, active support points, tie set, exposed segment, zero-projection cases, endpoint distinctness, orthogonality, and constant segment length. It reconciles equation ledger E01–E09 and the support-face audit.
 
