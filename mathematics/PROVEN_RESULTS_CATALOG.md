@@ -199,3 +199,38 @@ Hence a margin \(|\Delta_r(q)|>3r\delta\) certifies the same strict active circl
 ### A.4 Theorem I near-tie stability and Theorem II quaternion-lift regression
 
 Theorem I now has a proved \(3r\)-Lipschitz support-gap bound, with a deterministic perturbation regression. Theorem II has a standalone 4,096-step RK4 reference integration checking the body-angular-velocity convention and the negative SU(2) endpoint lift. These numerical tests are supplementary and do not replace the analytic arguments or priority review.
+
+
+## I. Theorem VII — oloid tie-segment rigid-body impact
+
+Theorem I's tie-face is a non-degenerate line segment of length \(\sqrt3r\). Its two endpoint normal contact rows are independent because their difference has nonzero rotational block \(d_w\times n\). Normal velocity is affine along the line, and every nonnegative distributed line-normal impulse has the same rigid-body generalized impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law, the endpoint moments and post-impact rigid-body velocity are unique and the kinetic-energy jump is
+\[
+\Delta K=\frac{1-e}{2}p^Tg^-\le0.
+\]
+The distributed pressure measure may be nonunique. Material compliance, tangential friction, unequal local restitution and repeated impacts are outside scope. See the [Theorem VII manuscript](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) and [physical proof dossier](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
+
+## J. Theorem VIII — rolling-resistance and thermal entropy
+
+On a regular one-coordinate rolling stratum, the declared phenomenological law \(Q_r=-c_r\dot\theta\) gives \(D=c_r\dot\theta^2\) and the full mechanical-energy balance \(\dot E=\tau\dot\theta-D\), including a conservative potential bounded below. With \(C\dot T=D-h(T-T_a)\), the body-plus-reservoir entropy-production rate is
+\[
+\sigma=\frac{D}{T}+\frac{h(T-T_a)^2}{TT_a}\ge0.
+\]
+Unforced coast-down has finite total entropy; indefinitely driven nonzero speed has a positive asymptotic entropy-production rate and divergent cumulative entropy. Coefficients \(c_r,C,h\) require material calibration. This is a specified reduced-order model, not a claim that ideal no-slip rolling dissipates. See the [Theorem VIII manuscript](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) and [physical proof dossier](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md).
+
+## K. Theorem IX — density-dependent inertia and torque-free flight stability
+
+For a frozen density mode on the fixed oloid body region \(B_r\), the exact central-inertia expansion is
+\[
+I_C(\epsilon)=I_0+\epsilon\Delta I
+-\frac{\epsilon^2}{M_\epsilon}
+\left(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\right).
+\]
+For \(0<I_1<I_2<I_3\), torque-free spin about the intermediate principal axis has growth exponent
+\[
+\lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}.
+\]
+The density mode gives the fixed-angular-momentum spin and growth-rate sensitivities, a rigorous principal-gap preservation bound, and exact adjacent-gap crossing values for symmetric zero-first-moment modes diagonal in the principal frame. This is a frozen-profile detached-flight result, not a time-dependent mass-flux or continuous-contact rolling theorem. See the [Theorem IX manuscript](../manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) and [physical proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
+
+## Whole-series audit and manuscript control
+
+The canonical programme contains Theorems I–X. I–VI are the geometric/topological core, VII–IX are separate model-specific physical extensions, and X is the scale/frame covariance theorem. The six-result core master remains separate from the individually typeset VII–IX manuscripts. Independent specialist review and claim-specific novelty/priority assessment remain open.
