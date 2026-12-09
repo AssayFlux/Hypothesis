@@ -38,9 +38,8 @@ The conjecture that this invariant is complete (exactly two components) remains 
 
 ## Open questions
 
-1. Construct a continuous parameterized tie-stopping family through the simple/fold events of the Gate 5.3 orientation homotopy, preserving the exact boundary paths and global C1 slices.
-2. Prove equal-parity injectivity in the declared path space, or find a counterexample/invariant refining parity.
-3. Compare the result with \(C^1\), \(W^{1,p}\), and hybrid Skorohod topologies.
+1. Independently verify the Gate 5.4 boundary-damped density estimates and Gate 5.6 collar gluing with an external specialist.
+2. Compare the result with \(C^1\), \(W^{1,p}\), and hybrid Skorohod topologies.
 4. Determine the classification for paths with velocity corners, infinitely many switches, or Zeno accumulation.
 5. Determine whether the classification generalizes beyond the oloid.
 
@@ -50,7 +49,7 @@ No global two-component classification, universal rolling-body theorem, force-dr
 
 ## Theorem-series designation
 
-The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV remains open. See mathematics/THEOREM_SERIES.md.
+The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV is now proved at its declared scope: exactly two components whenever the path space is nonempty. See mathematics/THEOREM_SERIES.md and the final Gate 5 proof record.
 
 ## Equation control
 
@@ -58,3 +57,6 @@ The principal formulas have been indexed individually, with derivations, interna
 
 
 Gate 5.2–5.3 proof: research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md.
+
+
+**Theorem IV proof closure (9 December 2026).** Gates 5.4–5.6 are proved in [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Equal-parity injectivity follows, so the parity invariant classifies exactly two components whenever the declared path space is nonempty. Remaining work is independent proof review, prior-art/novelty assessment, and optional extensions beyond the declared model—not an open Gate 5 proof obligation.
