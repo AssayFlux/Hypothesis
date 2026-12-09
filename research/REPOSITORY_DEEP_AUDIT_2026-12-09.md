@@ -247,3 +247,8 @@ The three additions were checked against the journal's primary PDF/catalogue, th
 ## Theorem VI repository audit addendum — 9 December 2026
 
 The repository now includes a sixth theorem-specific source, a dedicated proof dossier, a parity–itinerary corollary, one additional SVG figure, and a seven-PDF build configuration (six theorem manuscripts plus the integrated master). Theorem VI is a formal finite-mode specialization of established hybrid Skorokhod path-space topology; Broucke–Arapostathis (2002) directly anticipate the discrete visited-location itinerary invariant. Theorem VI is not represented as a novel general J1 theorem. The crosswalk now covers 44 theorem-reference positions against 40 unique BibTeX keys. The final-source seven-PDF build and visual review are pending. The previous I–V theorem audit remains the controlling internal proof-status record for those results; independent specialist review, complete field-by-field bibliography validation, and full priority search remain open.
+
+
+## Theorem I–II verification addendum — 9 December 2026
+
+Theorem I's near-tie support-margin estimate is now proved analytically and regression-tested over 20,000 deterministic direction pairs and 19,222 branch-stability perturbations. Theorem II's body-angular-velocity to quaternion lift convention is now independently regression-tested with a 4,096-step RK4 reference integration; support closure and the negative SU(2) endpoint sign pass at 1e-9 tolerance. GitHub Actions run 48308834756 passed and artifact 16287197003 contains the code and JSON records. This does not close external proof review, full-cycle translation priority, or production-integrator work.

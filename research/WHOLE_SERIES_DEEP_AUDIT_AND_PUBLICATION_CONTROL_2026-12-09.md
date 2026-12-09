@@ -296,3 +296,6 @@ Theorem VI(f) combines the finite mode-itinerary invariant with Theorem IV's rel
 
 
 Theorem I now includes a proved global near-tie margin bound and deterministic regression script. Theorem II now includes a standalone quaternion-lift integration regression; this checks the frame/sign convention but does not settle priority for the exact full-cycle translation or create a production orbit integrator.
+
+
+Theorem I's 3r-Lipschitz near-tie branch-margin proposition and Theorem II's reference quaternion-lift integration are now covered by separate standard-library Python workflows. The dedicated numerical CI run 48308834756 passed and uploaded test code plus JSON results as artifact 16287197003.

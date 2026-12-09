@@ -114,3 +114,8 @@ The three additions were checked against the journal's primary PDF/catalogue, th
 ## Theorem VI cross-document addendum — 9 December 2026
 
 The active series now has six theorem-specific source manuscripts plus the integrated master. Theorem VI formalizes synchronized hybrid J1 convergence for the finite mode alphabet \(M=\{P_1,P_2,S\}\), the local constancy of the reduced mode itinerary, the dwell-time compactness criterion, and the parity–itinerary necessary invariant obtained by combining its itinerary result with Theorem IV parity. The general itinerary mechanism is prior art in Broucke–Arapostathis (2002); no novelty claim is made for it. The central bibliography now has 40 unique entries, and the crosswalk maps 44 theorem-reference positions. Six theorem-specific figures are integrated into all seven manuscript sources. This addendum supersedes the earlier five-theorem scope of this consistency audit.
+
+
+## Theorem I–II numerical-verification addendum — 9 December 2026
+
+The near-tie support-margin bound in Theorem I and the quaternion-lift convention in Theorem II now have separate Python regression scripts. Alpha workflow run 48308834756 passed all checks; artifact 16287197003 stores the scripts and JSON results. The analytic proof remains authoritative, and the quaternion script is a reference regression rather than a production orbit integrator.

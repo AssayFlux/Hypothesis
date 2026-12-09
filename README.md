@@ -214,3 +214,6 @@ Both are supplementary numerical checks; neither replaces the analytic proofs or
 - [Theorem II SU(2) path-lift test](manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py)
 
 Both scripts run in the mathematical verification workflow, emit JSON results, and are uploaded with their source code. They are numerical regression checks, not substitutes for analytic proof or independent review.
+
+
+**Latest mathematical verification:** [Run 48308834756](https://github.com/AssayFlux/Hypothesis/actions/runs/48308834756) passed the base formula suite plus the new Theorem I near-tie and Theorem II quaternion-lift regressions. Artifact 16287197003 contains the test code and JSON results.

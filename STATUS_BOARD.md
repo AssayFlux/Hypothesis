@@ -474,3 +474,8 @@ The previous Gate 6.3b statement “not transferred” remains correct for Theor
 
 - **Theorem I:** the global near-tie support-gap estimate \(|\Delta_r(q)-\Delta_r(q')|\le3r\|q-q'\|_2\) is proved in §6.3. It certifies the active generating circle under perturbations satisfying the strict margin condition, including at zero projected radii. It does not bound active-point coordinates near those degeneracies.
 - **Theorem II:** a standard-library RK4 reference test now integrates the body-angular-velocity path into a scalar-first quaternion and checks support closure and the negative SU(2) endpoint lift. This closes the numerical convention check, not the analytic proof or the full-cycle translation priority review; it is not a production integrator.
+
+
+## Mathematical regression CI — 9 December 2026
+
+<badge color="success">Passed</badge> Run 48308834756 passed the base numerical formula suite, 20,000-pair Theorem I near-tie bound regression (19,222 certified branch-stability perturbations), and 4,096-step Theorem II quaternion-lift regression. Artifact 16287197003 contains all three scripts and JSON outputs. These checks supplement, but do not replace, analytic proof or independent review.

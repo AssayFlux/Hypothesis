@@ -45,4 +45,7 @@ The complete code listing is included in Appendix C of the master manuscript and
 | Theorem I strict-branch stability | 19,222 perturbations satisfying the certified margin condition | 0 sign changes | Exact sign agreement |
 | Theorem II quaternion lift | 4,096-step RK4 integration over theta in [0, 4pi] | Support closure 2.04e-12; negative-lift error 6.98e-13; distance to positive lift 2.0; max tie residual 9.05e-14 | 1e-9 |
 
-These are supplementary deterministic local preflight regression checks; the dedicated GitHub Actions run is pending. The Theorem I Lipschitz estimate and Theorem II lift endpoint remain analytically proved in their respective manuscripts. The RK4 routine is a reference test, not a production segment-orbit integrator.
+These are supplementary deterministic regression checks. GitHub Actions run 48308834756 passed all three scripts on Alpha; artifact 16287197003 contains the three Python sources and their JSON result records. The Theorem I Lipschitz estimate and Theorem II lift endpoint remain analytically proved in their respective manuscripts. The RK4 routine is a reference test, not a production segment-orbit integrator.
+
+
+**CI verification:** [Run 48308834756](https://github.com/AssayFlux/Hypothesis/actions/runs/48308834756) — success. Artifact: sabnam-mathematical-verification (ID 16287197003). The base formula suite, 20,000-pair Theorem I support-margin test, and 4,096-step Theorem II SU(2) lift test all passed.
