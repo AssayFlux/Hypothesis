@@ -30,6 +30,7 @@ jobs:
 
       - name: Run reproducible numerical checks
         run: |
+          set -o pipefail
           python3 --version
           mkdir -p verification-results
           python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee verification-results/sabnam-numerical-results.json
