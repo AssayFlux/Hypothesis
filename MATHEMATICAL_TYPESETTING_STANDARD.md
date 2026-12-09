@@ -58,7 +58,7 @@ The six canonical manuscript PDFs are generated from their corresponding `.text`
 
 The Pandoc reader must enable `raw_tex`, `tex_math_dollars`, and `tex_math_single_backslash`. The last extension is required because the canonical manuscripts already use `\\[...\\]` and `\\(...\\)` delimiters. A build that parses these delimiters as literal punctuation is invalid even if XeLaTeX completes.
 
-The build pins Latin Modern OpenType files explicitly rather than relying on font-family discovery: `lmroman10-regular` plus its bold/italic variants under `/usr/share/texmf/fonts/opentype/public/lm/`, and `latinmodern-math` under `/usr/share/texmf/fonts/opentype/public/lm-math/`. The workflow installs the TeX Live Latin Modern font packages before building.
+The build pins Latin Modern OpenType files explicitly rather than relying on font-family discovery: `lmroman10-regular` plus its bold/italic variants under `/usr/share/texmf/fonts/opentype/public/lm/`, and `latinmodern-math` under `/usr/share/texmf/fonts/opentype/public/lm-math/`. The workflow installs the TeX Live Latin Modern font packages before building. The page layout is A4 with 11 pt body text and 25 mm margins; 10.5 pt was removed because the standard `book` class does not accept that option.
 
 Required PDF qualities:
 
