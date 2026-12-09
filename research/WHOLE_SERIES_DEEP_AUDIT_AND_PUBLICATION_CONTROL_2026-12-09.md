@@ -21,9 +21,10 @@ The canonical numbered series currently contains five results. Their numbering i
 | Theorem IV | Full fixed-complete-endpoint hybrid path-component classification | Internal proof recorded, conditional on nonempty path space | Exactly two components, distinguished by relative orientation parity, for the declared finite-schedule, globally \(C^1\), uniform-\(C^0\) model, conditional on nonemptiness. Theorem V internally supplies nonemptiness for every complete endpoint pair in the same model. |
 | Theorem V | Weak homotopy type of the hybrid support-contact path space | V0–V6 internal proof dossier assembled | Orientation projection is internally argued to be a weak homotopy equivalence; V5 is Serre, not Hurewicz. Independent specialist review and priority assessment remain open. |
 
-Theorem IV and Theorem V are related but not interchangeable:
+Theorem III, IV and V form a hierarchy, not three unrelated novelty claims:
+- III is the explicit winding-1/winding-3 pairwise construction. Since the two loops have the same relative parity, the stronger equal-parity connectivity conclusion of IV subsumes this pairwise existence statement when all hypotheses match. Keep III in the series as the explicit constructive example and historical proof module; do not double-count it as an independent classification result.
 - IV is the path-component classification, proved under a nonemptiness hypothesis.
-- V is the stronger weak-homotopy comparison and supplies nonemptiness for every complete endpoint pair in the declared model.
+- V is the stronger weak-homotopy comparison and supplies nonemptiness for every complete endpoint pair in the declared model. Thus V's conclusion implies the component-count conclusion of IV, while IV remains a separate proof route and provides translation-correction infrastructure used in V.
 - V uses the tie-inclusive local endpoint steering and translation-correction infrastructure recorded in the IV proof chain. The precise dependency must be checked against the individual proofs, not inferred merely from numbering.
 
 ## 2. Supporting results outside the numbered theorem series
@@ -271,3 +272,10 @@ The equation-level comparison file contains a required phase-convention correcti
 The repository contains substantial internal proof records for III, IV and V, but the current pass has not yet completed a fresh end-to-end re-derivation of every proof step in those results. Their internal dispositions remain as stated in the theorem series; independent specialist review remains open. The next proof-review pass must follow the dependencies and obligations in Sections 4 and 5 above.
 
 **Global disposition after this pass:** Theorem I has received a fresh internal recheck with no defect found; Theorem II has a documented phase correction and unresolved novelty/priority; Theorems III–V have internal proof dossiers but still require fresh adversarial rechecks and external specialist review. No all-theorems manuscript is submission-ready.
+
+
+## 10. Logical redundancy and presentation hierarchy
+
+Theorem III's pairwise statement is a special case of Theorem IV's equal-parity connectivity once the two loops' admissibility and common relative parity are verified. Theorem IV's component conclusion and nonempty-fibre consequence follow from Theorem V's weak equivalence, provided V is accepted. These logical implications do not make the earlier proof records useless: III gives an explicit construction, IV gives a direct component-classification proof, and V gives the stronger homotopy-type result. The integrated paper should say this explicitly and avoid presenting III, IV and V as three unrelated independent discoveries.
+
+Theorem II is a separate segment-stratum dynamics/holonomy result; its full-cycle calculation is not to be described as a logical prerequisite for the hybrid path-space classification unless an actual proof dependency is identified.
