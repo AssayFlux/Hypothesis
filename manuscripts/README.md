@@ -9,29 +9,40 @@ manuscripts/
 ├── Theorem-I/
 │   ├── Manuscript_Theorem_I.text
 │   ├── Manuscript_Theorem_I.pdf
-│   └── supporting material, proof notes, references, figures, audits
+│   └── Supporting/ (proof audits, references, calculations, figures)
 ├── Theorem-II/
 │   ├── Manuscript_Theorem_II.text
 │   ├── Manuscript_Theorem_II.pdf
-│   └── supporting material, proof notes, references, figures, audits
+│   └── Supporting/ (theorem-specific materials)
 ├── Theorem-III/
 │   ├── Manuscript_Theorem_III.text
 │   ├── Manuscript_Theorem_III.pdf
-│   └── supporting material, proof notes, references, figures, audits
+│   └── Supporting/ (theorem-specific materials)
 ├── Theorem-IV/
 │   ├── Manuscript_Theorem_IV.text
 │   ├── Manuscript_Theorem_IV.pdf
-│   └── supporting material, proof notes, references, figures, audits
+│   └── Supporting/ (theorem-specific materials)
 ├── Theorem-V/
 │   ├── Manuscript_Theorem_V.text
 │   ├── Manuscript_Theorem_V.pdf
-│   └── supporting material, proof notes, references, figures, audits
+│   └── Supporting/ (theorem-specific materials)
 └── MASTER-MANUSCRIPT/
     ├── Master_Manuscript_All_Five_Theorems.text
     └── Master_Manuscript_All_Five_Theorems.pdf
 ```
 
-The five theorem workspaces have been created. Their individual `.text` and `.pdf` manuscripts are **not yet created**; they will be drafted after their theorem-specific audits. The `MASTER-MANUSCRIPT/` directory will be created only when its actual master text is ready, so it will contain exactly the master `.text` and `.pdf` files and no supporting material.
+## Current file status
+
+| Workspace | Text manuscript | PDF | Supporting material |
+|---|---|---|---|
+| Theorem-I | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
+| Theorem-II | Not created — audit pending | Not created | Workspace instructions only |
+| Theorem-III | Not created — audit pending | Not created | Workspace instructions only |
+| Theorem-IV | Not created — audit pending | Not created | Workspace instructions only |
+| Theorem-V | Not created — audit pending | Not created | Workspace instructions only |
+| MASTER-MANUSCRIPT | Not created — waits for all five | Not created | **No supporting files permitted** |
+
+The `MASTER-MANUSCRIPT/` directory will be created only when its actual master text is ready, so it will contain exactly the master `.text` and `.pdf` files and no supporting material.
 
 ## Rules
 
@@ -47,7 +58,7 @@ The five theorem workspaces have been created. Their individual `.text` and `.pd
 
 ## Theorem workspaces
 
-- [Theorem I](Theorem-I/README.md)
+- [Theorem I](Theorem-I/README.md) — first text draft and supporting audit created.
 - [Theorem II](Theorem-II/README.md)
 - [Theorem III](Theorem-III/README.md)
 - [Theorem IV](Theorem-IV/README.md)
