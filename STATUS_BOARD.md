@@ -39,7 +39,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | V | Homotopy type of the no-slip oloid path space | **PROVED AT DECLARED SCOPE — INTERNAL PROOF COMPLETE** | Weak equivalence with the ordinary orientation path space for every complete endpoint pair, including tie endpoints; V5 proved as Serre, not Hurewicz |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
-## Theorem V — completed mathematical proof
+## Theorem V — completed weak-homotopy proof
 
 Theorem V is proved at its declared scope. Gates V0–V6 are closed: model reconciliation, polynomial tie-stopping, strict-chart rectangle identity, uniform small-translation steering, tie-inclusive local endpoint steering, endpoint Serre fibration, and weak homotopy equivalence. The controlling proof map is [THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). Individual proofs: [V1](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V2 is established in the V3 record.
 
