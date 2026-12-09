@@ -153,3 +153,5 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Figure VI](manuscripts/figures/figure_VI_mode_itinerary.svg) — shrinking mode interval obstruction.
 
 Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity classification to synchronized hybrid J1.
+
+- [Theorem VI hybrid-J1 prior-art correction](research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md#theorem-vi--hybrid-skorokhod-topology-priority-correction-9-december-2026) — Broucke–Arapostathis (2002), Collins (2005), Davoren (2009), Kern (2024), and Freeman–Swart.

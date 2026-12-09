@@ -141,3 +141,8 @@ No external submission, Zenodo upload, DOI reservation, GitHub release, or tag i
 Theorem VI is added as a separate theorem-specific source in the manuscripts/Theorem-VI directory. It formalizes synchronized mode-labelled J1 convergence, exact itinerary matching, homotopy invariance of the reduced mode word, and a dwell-time compactness criterion. It is not a full component classification inside an itinerary stratum, and it does not resolve Zeno schedules. The master manuscript is extended to Theorems I–VI and renamed Master_Manuscript_All_Six_Theorems.text.
 
 The typesetting pipeline now builds seven PDFs: six theorem-specific manuscripts plus the integrated master. The earlier six-PDF production records remain historical and are superseded for the current seven-document set. All PDFs must be rebuilt and the new Theorem VI/master PDFs inspected before the production stage can be called complete.
+
+
+## Prior-art correction for Theorem VI — 9 December 2026
+
+The mode-itinerary invariant in Theorem VI is not claimed as a new general topological result. Broucke and Arapostathis (2002) already combine the Skorokhod metric on continuous trajectory pieces with the discrete metric on the ordered sequence of visited automaton locations, and discuss zero-duration intermediate steps. Collins (2005) and Davoren (2009) provide broader hybrid Skorokhod trajectory-space frameworks. Theorem VI is retained as an explicit SABNAM finite-mode specialization and application to the fold construction; its general mechanism is prior art. This correction supersedes any wording elsewhere that could imply novelty of the mode-itinerary invariant itself.

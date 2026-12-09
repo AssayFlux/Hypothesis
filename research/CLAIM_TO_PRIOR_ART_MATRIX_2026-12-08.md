@@ -112,3 +112,6 @@ These facts establish a precise **no-direct-reduction-currently-shown** disposit
 ## Theorem IV status update — 9 December 2026
 
 Theorem IV is now internally proved for the exact finite-schedule, globally C1, prescribed-control oloid path space with fixed complete SE(3) endpoints and uniform C0 topology. This update changes the theorem's proof status, not the novelty conclusion. The reviewed literature does not establish a priority claim; a wider MathSciNet/zbMATH, citation-network, patent, multilingual and specialist review remains outstanding. See [RESEARCH_INDEX.md](../RESEARCH_INDEX.md).
+
+
+| SABNAM Theorem VI | Synchronized hybrid J1 mode-itinerary rigidity | Broucke–Arapostathis (2002) already augment Skorokhod trajectory distance by the discrete metric on the ordered visited-location sequence; Collins (2005) and Davoren (2009) develop broader hybrid Skorokhod topologies. | **GENERAL MECHANISM PRIOR ART** | Theorem VI is a finite-mode SABNAM specialization and fold-event application; no novelty claim for the invariant or compactness mechanism. |

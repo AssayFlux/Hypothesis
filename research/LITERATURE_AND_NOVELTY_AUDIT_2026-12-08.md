@@ -226,3 +226,15 @@ The exact hypotheses of Lawson–Kizil (2017), Definitions 2.2–2.3, Theorem 3.
 The result is deliberately bounded: neither paper is presently a direct reduction of Theorem III, but neither is universally ruled out by this comparison. A globally (C^1) path family fails Lawson–Kizil's arbitrary-concatenation closure in general; endpoint-flatness does not alone restore closure under restriction. Theorem 3.5 also requires a continuous global selection, not supplied by SABNAM. Theorem 6.15 requires a completely nonholonomic smooth differential system, not yet constructed for the tie-stratified point/segment constraints. Boarotto–Lerario's (W^{1,p}) theorem cannot be imported without a smooth affine-control representation and topology compatibility.
 
 **Novelty and priority remain unresolved.** The search is targeted and primary-source based, not an exhaustive MathSciNet/zbMATH, citation-network, patent or multilingual review; no independent specialist novelty opinion has been obtained.
+
+
+## Theorem VI — hybrid Skorokhod topology priority correction (9 December 2026)
+
+A targeted search identified direct prior art for the central mode-itinerary mechanism:
+
+- Broucke and Arapostathis (2002), “Continuous selections of trajectories of hybrid systems,” Systems & Control Letters 47(2), 149–157, DOI 10.1016/S0167-6911(02)00185-8. They use a Skorokhod metric for the continuous trajectory and augment it with the discrete metric on the sequence of visited automaton locations. Their p. 153 discussion of zero-duration intermediate steps directly anticipates the no-collapse behaviour used here.
+- Collins (2005), “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, develops compact-open hybrid Skorokhod topology and compactness results under uniform equicontinuity assumptions.
+- Davoren (2009), “Epsilon-Tubes and Generalized Skorokhod Metrics for Hybrid Paths Spaces,” HSCC 2009, LNCS 5469, 135–149, DOI 10.1007/978-3-642-00602-9_10, develops generalized hybrid-path Skorokhod metrics.
+- Kern (2024) and Freeman–Swart (arXiv:2301.05637, version dated 22 March 2026) provide modern general Skorokhod-path-space treatments.
+
+**Corrected novelty disposition:** the finite discrete mode-itinerary invariant is not a new general theorem; it is a direct consequence of an established hybrid trajectory metric. Theorem VI records a finite-mode SABNAM specialization and applies it to the fold-created mode intervals in the oloid support-contact path space. The positive-dwell compactness result is a finite-schedule Arzelà–Ascoli criterion, not a claim to a new general compactness theorem. No novelty claim is made for the underlying topology or itinerary mechanism. The model-specific fold consequence remains a candidate for specialist assessment, not a verified original contribution.

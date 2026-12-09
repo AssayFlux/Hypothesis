@@ -94,3 +94,5 @@ Every formula in the theorem series must have a declared domain, assumptions, no
 
 - [Theorem VI manuscript](../manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) — synchronized hybrid J1 mode-itinerary rigidity and compactness.
 - [Theorem VI proof dossier](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) — exact convergence criterion, homotopy invariant and compactness proof.
+
+- [Theorem VI prior-art correction](../research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md#theorem-vi--hybrid-skorokhod-topology-priority-correction-9-december-2026) — direct hybrid Skorokhod antecedents.
