@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Build the six canonical SABNAM manuscripts with Pandoc + XeLaTeX.
-
-The .text files remain the authoritative source. This script changes only the
-presentation layer and does not rewrite mathematical source content.
-"""
+"""Build the six canonical SABNAM manuscripts with Pandoc + XeLaTeX."""
 from pathlib import Path
 import re
 import subprocess
@@ -22,52 +18,47 @@ JOBS = [
 
 
 def legacy_formula_to_tex(line: str) -> str:
-    """Convert a conservative subset of naked ASCII formula lines to TeX.
-
-    Only short, equation-shaped standalone lines are touched. Prose, source
-    files, code fences, and already-delimited math are preserved verbatim.
-    This is a presentation adapter, not a mathematical normalization pass.
-    """
+    """Typeset only short, unambiguously equation-shaped standalone lines."""
     s = line.strip()
-    if not s or len(s) > 220 or s.startswith(("$", r"\\(", r"\\[", "```")):
+    if not s or len(s) > 220 or s.startswith(("$", r"\(", r"\[")):
         return line
     if s.endswith(":") or s.startswith(("#", "- ", "* ", "> ")):
         return line
     equation_start = re.match(
-        r"^(?:[A-Za-z\\][A-Za-z0-9_{}\\]*(?:\\([^)]*\\))?|\\|\\|[^|]+\\|\\|)
-        r"\\s*(?:=|>=|<=|!=|\\\\in|\\\\subset|\\\\cong)", s
+        r"^(?:[A-Za-z\\][A-Za-z0-9_{}\\]*(?:\([^)]*\))?|\|\|[^|]+\|\|)"
+        r"\s*(?:=|>=|<=|!=|\\in|\\subset|\\cong)", s
     )
-    coordinate_equation = re.match(r"^[A-Za-z0-9_{}()\\.,+*/ -]+(?:=|>=|<=)[A-Za-z0-9_{}()\\.,+*/ -]+[,.;]?$", s)
+    coordinate_equation = re.match(
+        r"^[A-Za-z0-9_{}().,+*/ -]+(?:=|>=|<=)[A-Za-z0-9_{}().,+*/ -]+[,.;]?$", s
+    )
     if not (equation_start or coordinate_equation):
         return line
-
-    tex = s
-    tex = re.sub(r"sqrt\\(([^()]*)\\)", r"\\\\sqrt{\\1}", tex)
+    tex = re.sub(r"sqrt\(([^()]*)\)", lambda m: r"\sqrt{" + m.group(1) + "}", s)
     replacements = [
-        (r"\\bR\\^3\\b", r"\\mathbb{R}^3"),
-        (r"\\bS\\^2\\b", r"\\mathbb{S}^2"),
-        (r"\\brho_([0-9]+)\\b", r"\\rho_{\\1}"),
-        (r"\\bDelta\\b", r"\\Delta"), (r"\\bSigma\\b", r"\\Sigma"),
-        (r"\\btheta\\b", r"\\theta"), (r"\\balpha\\b", r"\\alpha"),
-        (r"\\bbeta\\b", r"\\beta"), (r"\\bgamma\\b", r"\\gamma"),
-        (r"\\bomega\\b", r"\\omega"), (r"\\blambda\\b", r"\\lambda"),
-        (r"\\bepsilon\\b", r"\\epsilon"), (r"\\bpi\\b", r"\\pi"),
-        (r"\\bintegral\\b", r"\\int"), (r"\\bsum\\b", r"\\sum"),
-        (r"\\bunion\\b", r"\\cup"), (r"\\bintersect\\b", r"\\cap"),
-        (r"\\bconv\\b", r"\\operatorname{conv}"),
-        (r"\\bdot\\b", r"\\cdot"), (r"\\bcross\\b", r"\\times"),
-        (r"\\bin\\b", r"\\in"), (r"\\bneq\\b", r"\\ne"),
-        (r">=", r"\\ge"), (r"<=", r"\\le"), (r"!=", r"\\ne"),
-        (r"\\|\\|([^|]+)\\|\\|", r"\\\\lVert \\1 \\\\rVert"),
+        (r"\bR\^3\b", r"\mathbb{R}^3"), (r"\bS\^2\b", r"\mathbb{S}^2"),
+        (r"\bDelta\b", r"\Delta"), (r"\bSigma\b", r"\Sigma"),
+        (r"\btheta\b", r"\theta"), (r"\balpha\b", r"\alpha"),
+        (r"\bbeta\b", r"\beta"), (r"\bgamma\b", r"\gamma"),
+        (r"\bomega\b", r"\omega"), (r"\blambda\b", r"\lambda"),
+        (r"\bepsilon\b", r"\epsilon"), (r"\bpi\b", r"\pi"),
+        (r"\bintegral\b", r"\int"), (r"\bsum\b", r"\sum"),
+        (r"\bunion\b", r"\cup"), (r"\bintersect\b", r"\cap"),
+        (r"\bconv\b", r"\operatorname{conv}"), (r"\bdot\b", r"\cdot"),
+        (r"\bcross\b", r"\times"), (r"\bin\b", r"\in"),
+        (r"\bneq\b", r"\ne"), (r">=", r"\ge"), (r"<=", r"\le"),
+        (r"!=", r"\ne"),
     ]
     for pattern, replacement in replacements:
-        tex = re.sub(pattern, replacement, tex)
-    return r"\\[" + tex + r"\\]"
+        tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
+    tex = re.sub(r"\brho_([0-9]+)\b", lambda m: r"\rho_{" + m.group(1) + "}", tex)
+    tex = re.sub(r"\|\|([^|]+)\|\|", lambda m: r"\lVert " + m.group(1) + r" \rVert", tex)
+    return r"\[" + tex + r"\]"
 
 
 def typeset_legacy_ascii_math(body: str) -> str:
-    """Apply the conservative line-level adapter to legacy manuscript text."""
-    return "\\n".join(legacy_formula_to_tex(line) for line in body.splitlines())
+    """Apply the conservative adapter without modifying canonical source files."""
+    return "\n".join(legacy_formula_to_tex(line) for line in body.splitlines())
+
 
 def make_markdown(source: str) -> str:
     lines = source.splitlines()
@@ -76,7 +67,6 @@ def make_markdown(source: str) -> str:
     title = lines[0].replace('"', '\\"')
     subtitle = lines[1].replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(lines[2:]))
-    # YAML metadata is generated only in a temporary build file; source stays untouched.
     metadata = (
         "---\n"
         f'title: "{title}"\n'
@@ -105,20 +95,15 @@ def main() -> None:
         if not source.is_file():
             raise FileNotFoundError(source)
         content = source.read_text(encoding="utf-8")
-        with tempfile.NamedTemporaryFile(
-            mode="w", suffix=".md", encoding="utf-8", delete=False
-        ) as tmp:
+        with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False) as tmp:
             tmp.write(make_markdown(content))
             temp_path = Path(tmp.name)
         try:
             command = [
                 "pandoc", str(temp_path),
                 "--from=markdown+raw_tex+tex_math_dollars",
-                "--pdf-engine=xelatex",
-                "--toc",
-                "--number-sections",
-                "--standalone",
-                "--output", str(output),
+                "--pdf-engine=xelatex", "--toc", "--number-sections",
+                "--standalone", "--output", str(output),
             ]
             subprocess.run(command, check=True, cwd=ROOT)
         finally:
