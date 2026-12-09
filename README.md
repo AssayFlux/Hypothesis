@@ -26,6 +26,10 @@ The internal V0–V6 proof dossier establishes that the orientation projection f
 
 VII–IX now each have a physical model closure, analytic proof dossier, separate physical regression suite, and a current XeLaTeX-typeset individual PDF committed on Alpha. The XeLaTeX build produces ten individual theorem PDFs (I–X) and retains the six-theorem core master; a combined ten-theorem master is not yet produced. Their scopes are precise: VII is frictionless rigid-body line impact with common Newton restitution; VIII is a one-coordinate rolling-resistance law coupled to a lumped thermal reservoir; IX is a frozen density profile during a torque-free detached flight interval. Material calibration, friction/compliance, spatial viscoelasticity, time-dependent mass flux and continuous-contact rolling stability are not claimed. Regression scripts are not substitutes for proof or experimental validation. The quantum/relativistic scale discussion is exploratory and is not a theorem in the ten-result chain.
 
+## Manuscript figure standard
+
+All ten theorem figures I–X have been redrawn as high-resolution 1200 × 900 SVG vector plates with 3D-perspective body/path-space geometry, coordinate and contact markings, directional vectors, callouts, mathematical labels, and a consistent publication layout. The diagrams are explicitly marked schematic where a geometric rendering is not a literal physical embedding. The figure-quality test parses every SVG as XML and checks the vector-plate annotation requirements; refreshed theorem PDFs are pending the Alpha typesetting workflow.
+
 ## Research navigation
 
 1. [Ten-theorem research architecture](mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md)
