@@ -167,4 +167,4 @@ The manuscript production pipeline uses Pandoc and XeLaTeX with semantic LaTeX m
 
 ## Reproducible mathematical checks
 
-A separate Python numerical-regression suite is maintained in [manuscripts/Mathematical-Verification](manuscripts/Mathematical-Verification/README.md). Its code is included in Appendix C of the master manuscript; the latest recorded result is [PASS, run 48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577). These finite checks supplement, but do not replace, analytical proofs.
+A separate Python numerical-regression suite is maintained in [manuscripts/Mathematical-Verification](manuscripts/Mathematical-Verification/README.md). Its code is included in Appendix C of the master manuscript; the latest recorded result is [PASS, latest rerun 48290872665](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577). These finite checks supplement, but do not replace, analytical proofs.
