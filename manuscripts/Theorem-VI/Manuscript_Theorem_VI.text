@@ -204,15 +204,25 @@ The theorem applies to finite-switch right-continuous mode signals and continuou
 
 6. PRIOR WORK AND MATHEMATICAL BOUNDARY
 
-The J1 time-change topology and its behaviour on continuous limits are standard Skorokhod theory. Kern gives an accessible treatment of the J1 metric, time changes and the fact that J1 convergence to a continuous limit implies uniform convergence. Freeman and Swart develop J1 path-space topologies over general metrisable state spaces and prove Polishness and compactness criteria in a broader path-space framework. The synchronized product-state construction used here is the standard J1 construction on the single state space SE(3)×M; it is not the weaker product of separately time-changed coordinate topologies.
+The central mode-itinerary mechanism in this theorem has direct prior art. Broucke and Arapostathis define a Skorokhod-based metric for hybrid-automaton trajectories and augment the continuous-state Skorokhod metric with a discrete metric on the sequence of locations visited. Thus, exact preservation of the ordered mode/location itinerary is already built into their trajectory metric; it is not a new consequence first discovered here. Their discussion of a zero-duration intermediate step also records that collapsing a nonempty location interval can prevent convergence in their stronger metric (2002, especially p. 153). Theorem VI(a)–(c) is therefore a transparent finite-mode specialization of an established hybrid-trajectory construction, not a novelty claim for the itinerary invariant.
 
-The SABNAM-specific content is the explicit finite-mode itinerary consequence and its application to the fold events in the prescribed support-contact path-space construction. No priority claim is made for the general topological mechanism. A wider search of hybrid trajectory-space literature and a specialist review are still required before any novelty claim about the model-specific corollary.
+Collins develops the compact-open hybrid Skorokhod topology and proves broader compactness results for hybrid trajectory spaces under uniform equicontinuity hypotheses. Davoren develops generalized Skorokhod pseudo-metrics and epsilon-tube topologies for hybrid path spaces. The positive-dwell-time compactness criterion in Theorem VI(e) is a finite-schedule Arzelà–Ascoli specialization; it is not claimed as a new general compactness principle.
+
+Kern gives a modern exposition of the ordinary J1 metric and its behaviour on continuous limits. Freeman and Swart develop Skorohod path-space topologies over general metrisable state spaces. The synchronized product-state metric used here is the standard J1 construction on the single state space SE(3)×M; it is not a new topology and is not the weaker construction obtained by independently time-changing the pose and mode coordinates.
+
+The SABNAM-specific value of Theorem VI is the explicit translation of this established mechanism to the finite mode alphabet {P_1,P_2,S} and the precise application to the fold-created mode intervals in the Gate 5.3–5.4 orientation-family construction. This gives a rigorous obstruction to transferring Theorem IV's equal-parity connectivity proof to synchronized hybrid J1 without changing that proof. It does not classify components within a fixed itinerary stratum. No originality or priority claim is made for the general invariant or compactness mechanism; the model-specific corollary still requires specialist review and a broader comparison with hybrid-trajectory literature.
 
 7. REFERENCES
 
-[1] J. Kern, “Skorokhod topologies: What they are and why we should care,” Mathematische Semesterberichte 71 (2024), 1–18. DOI: 10.1007/s00591-023-00353-2.
+[1] M. E. Broucke and A. Arapostathis, “Continuous selections of trajectories of hybrid systems,” Systems & Control Letters 47(2) (2002), 149–157. DOI: 10.1016/S0167-6911(02)00185-8.
 
-[2] N. Freeman and J. M. Swart, “Skorohod’s topologies on path space,” arXiv:2301.05637, version dated 22 March 2026.
+[2] P. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, Centrum Wiskunde & Informatica, 2005.
+
+[3] J. M. Davoren, “Epsilon-Tubes and Generalized Skorokhod Metrics for Hybrid Paths Spaces,” in Hybrid Systems: Computation and Control, Lecture Notes in Computer Science 5469 (2009), 135–149. DOI: 10.1007/978-3-642-00602-9_10.
+
+[4] J. Kern, “Skorokhod topologies: What they are and why we should care,” Mathematische Semesterberichte 71 (2024), 1–18. DOI: 10.1007/s00591-023-00353-2.
+
+[5] N. Freeman and J. M. Swart, “Skorohod’s topologies on path space,” arXiv:2301.05637, version dated 22 March 2026.
 
 8. REPOSITORY PROOF RECORDS
 
