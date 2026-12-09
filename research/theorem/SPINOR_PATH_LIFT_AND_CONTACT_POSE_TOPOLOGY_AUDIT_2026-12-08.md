@@ -3,7 +3,7 @@
 **Date:** 2026-12-08  
 **Research area:** Spinor path lifting and contact-pose topology  
 **Review class:** independent covering-space and fundamental-group proof audit  
-**Disposition:** LIFT-001 and LIFT-002 verified as standard topology. The constrained hybrid no-slip path-space classification remains restricted to the proved pairwise result.
+**Disposition:** LIFT-001 and LIFT-002 verified as standard topology. At this audit's 8 December checkpoint, the constrained hybrid no-slip path-space classification was restricted to the proved pairwise result. Theorem IV was subsequently proved at its exact finite-schedule, globally C1, uniform C0 scope; this spinor audit does not contain that proof.
 
 ## 1. LIFT-001 — unique continuous \(SU(2)\) lift of a continuous \(SO(3)\) path
 
@@ -82,7 +82,7 @@ The segment translation is independently derived in \`INDEPENDENT_SEGMENT_STRATU
 | LIFT-001 | Unique continuous \(SU(2)\) lift of a continuous \(SO(3)\) path after fixing the initial lift | Proved by standard covering-space path lifting |
 | LIFT-002 | \(\mathcal C_n\cong SO(3)\times\mathbb R^2\) and \(\pi_1(\mathcal C_n)\cong\mathbb Z_2\) | Proved for unrestricted fixed-plane contact poses |
 | HOM-001–005 | Prescribed winding-1/winding-3 pairwise hybrid no-slip homotopy | Proved under the active audit's exact hypotheses |
-| Global constrained hybrid classification | All admissible no-slip path components and their invariants | Open |
+| Global constrained hybrid classification | All paths in the frozen finite-schedule globally C1 path space | Subsequently proved as Theorem IV at the declared scope; see the 9 December canonical proof. Broader path classes remain open |
 | General path-ordered numerical lift | Convergent continuous-time integrator for arbitrary time-varying angular velocity and hybrid transitions | Not implemented |
 | Cryptographic hardness | One-wayness, collision resistance, pseudorandomness or post-quantum security | Not established; NO-GO retained |
 
@@ -92,3 +92,8 @@ Neither LIFT-001 nor LIFT-002 establishes a new physical internal degree of free
 ### 3.1 Interpretation of the historical “only \(\mathbb Z_2\) survives globally” sentence
 
 The endpoint-sheet invariant classifies ordinary homotopy in the unrestricted contact-pose manifold. It does not prove that the constrained no-slip hybrid path space has exactly two path components. Constructing one admissible representative of each ordinary class proves surjectivity onto \(\mathbb Z_2\), not injectivity. The established hybrid result remains the stated winding-1/winding-3 pairwise equivalence.
+
+
+## Status supersession — 9 December 2026
+
+The historical statement that the hybrid classification remained only pairwise is superseded by Theorem IV's completed Gates 5.1–5.6 proof. The spinor and unrestricted contact-pose topology statements in this audit remain valid at their stated scope, but they are not the proof of Theorem IV. See [RESEARCH_INDEX.md](../../RESEARCH_INDEX.md).
