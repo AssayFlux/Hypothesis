@@ -1420,7 +1420,7 @@ consists of maps g(t)=(R(t),p(t)):[0,1]->SE(3) satisfying:
 
 (P1) Global regularity. R and p are C1 on the closed interval. The spatial angular velocity and translation velocity are continuous at every time and junction.
 
-(P2) Exact contact. g(t) lies in \mathcal C_{n,r} for all t.
+(P2) Exact contact. g(t) lies in \(\mathcal C_{n,r}\) for all t.
 
 (P3) Finite schedule. Each path admits a finite partition 0=t_0<...<t_N=1 such that each open interval is either strict point mode 1 (Delta<0), strict point mode 2 (Delta>0), or segment mode (Delta=0). Every tie is a partition point unless it lies in a positive-duration segment interval. Each path therefore has finitely many isolated ties and finitely many segment intervals. No common bound on N is imposed over the entire path space.
 
@@ -1441,12 +1441,12 @@ A homotopy is continuous in this topology and every slice must independently sat
 
 THEOREM IV
 
-For any two complete contact poses g_0,g_1, consider the path space \mathcal P^{fin,C1}_{hyb}(g_0,g_1) defined in §3. If this path space is nonempty, then
+For any two complete contact poses g_0,g_1, consider the path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\) defined in §3. If this path space is nonempty, then
 \[
 \pi_0\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right)
 \cong \mathbb Z/2\mathbb Z.
 \]
-The bijection is induced by relative orientation parity in \pi_1(SO(3))=Z/2Z. In particular, there are exactly two path components, distinguished by relative orientation parity.
+The bijection is induced by relative orientation parity in \(\pi_1(\mathrm{SO}(3))\cong\mathbb{Z}/2\mathbb{Z}\). In particular, there are exactly two path components, distinguished by relative orientation parity.
 
 The theorem is conditional on nonemptiness as a logical matter. Theorem V's internal V5 proof separately establishes nonempty path spaces for every pair of contact poses in the same model, if that theorem's proof is accepted. Theorem IV's own component-classification proof does not rely on silently changing its stated path space.
 
@@ -1551,7 +1551,7 @@ Choose a smooth orientation connector \(\gamma\) from \(R_b\) to \(R_*\) whose i
 \]
 This is strictly increasing and \(C^1\), fixes the endpoints, and has \(\lambda'(t_j)=0\) at every tie preimage (and at the endpoints). Thus \(\gamma\circ\lambda\) has zero twist at each tie and at both ends. Its point-mode no-slip lift is an admissible contact path. Follow it by the local rectangle loop realizing \(v\), then follow the exact reverse of the connector. The no-slip translation differential depends on orientation and angular velocity, not on the current value of \(p\); reversing the connector therefore cancels its translation displacement exactly. The rectangle loop returns the orientation to \(R_*\) and contributes exactly \(v\). The concatenated loop is based at \(R_b\), has zero net orientation change, and has net translation \(v\). The endpoint pauses make the concatenation globally \(C^1\), and \(v\in n^\perp\) preserves the contact equation. \(\square\)
 
-For a parameterized family of correction vectors (v(s)) in a compact subset of (n^\perp), fix the same connector \(\gamma\) for every parameter and choose one finite subdivision count large enough for the entire bounded family. The rectangle widths are continuous functions of (v(s)), so the resulting loop family is continuous in the uniform path topology and its zero-vector member is exactly \(\gamma*\gamma^{-1}\). It is not the constant loop at zero. The explicit two-stage collar in Gate 2 first inserts this zero-translation retrace and then glues the normal-push-off correction family to it. Thus Gate 3b is proved pointwise, and its parametric use is justified only with that fixed-connector retrace collar. This lemma does not by itself close Gate 5: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
+For a parameterized family of correction vectors (v(s)) in a compact subset of \((n^\perp)\), fix the same connector \(\gamma\) for every parameter and choose one finite subdivision count large enough for the entire bounded family. The rectangle widths are continuous functions of (v(s)), so the resulting loop family is continuous in the uniform path topology and its zero-vector member is exactly \(\gamma*\gamma^{-1}\). It is not the constant loop at zero. The explicit two-stage collar in Gate 2 first inserts this zero-translation retrace and then glues the normal-push-off correction family to it. Thus Gate 3b is proved pointwise, and its parametric use is justified only with that fixed-connector retrace collar. This lemma does not by itself close Gate 5: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
 
 ### Gate 4 — representation of both orientation parities (proved)
 
@@ -2220,7 +2220,7 @@ On a strict point interval with active support point b_{i,r}(q), impose point no
 \[
 \dot p=-\omega\times Rb_{i,r}(q).
 \]
-No additional no-spin condition \omega dot n=0 is imposed. Support-normal spin is allowed in point mode.
+No additional no-spin condition \(\omega\cdot n=0\) is imposed. Support-normal spin is allowed in point mode.
 
 On a positive-duration segment interval, impose
 \[
@@ -3154,7 +3154,7 @@ The weak equivalence gives the homotopy groups of each component from those of S
 \[
 \pi_k((\Omega SO(3))^{(c)})\cong\pi_{k+1}(SO(3)),\quad k\ge1.
 \]
-In particular, \pi_1=0 and \pi_2=Z for each component. The component set is the Z2 torsor corresponding to \pi_1(SO(3)).
+In particular, \(\pi_1=0\) and \(\pi_2\cong\mathbb{Z}\) for each component. The component set is the \(\mathbb{Z}_2\) torsor corresponding to \(\pi_1(\mathrm{SO}(3))\).
 
 The theorem does not cover infinite-switch or Zeno schedules, velocity-corner paths, merely-W1p trajectories, mode-labelled hybrid J1 topology, force-driven or friction-selected rolling, no-slip-and-no-spin point rolling, or the classical two-contact rolling path space. It does not assert ordinary homotopy equivalence, only weak homotopy equivalence. It does not establish cryptographic security.
 
