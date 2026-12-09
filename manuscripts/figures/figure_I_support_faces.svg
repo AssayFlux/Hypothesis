@@ -21,11 +21,11 @@
 <path d="M170 500 L780 500 L780 780 L170 780Z" fill="url(#plane1)" stroke="#9abbd7" stroke-width="2"/>
 <path d="M500 260 L820 390 L820 790 L500 660Z" fill="url(#plane2)" stroke="#8bc9c2" stroke-width="2"/>
 <!-- C1 ellipse: projection of x-y circle at z=0 -->
-<ellipse cx="485" cy="610" rx="250" ry="160" transform="rotate(-10 485 610)" class="circ1"/>
+<ellipse cx="500" cy="580" rx="190" ry="160" transform="rotate(-10 500 580)" class="circ1"/>
 <!-- C2 ellipse: projection of y-z circle at x=0 -->
-<ellipse cx="610" cy="470" rx="115" ry="205" transform="rotate(-28 610 470)" class="circ2"/>
+<ellipse cx="500" cy="420" rx="124" ry="160" transform="rotate(-28 500 420)" class="circ2"/>
 <!-- circle centres -->
-<circle cx="485" cy="610" r="6" fill="#2467a2"/><circle cx="610" cy="470" r="6" fill="#07877d"/>
+<circle cx="500" cy="580" r="6" fill="#2467a2"/><circle cx="500" cy="420" r="6" fill="#07877d"/>
 <text x="195" y="785" class="eq">C₁ ⊂ {z = 0}</text><text x="195" y="817" class="sm">x² + (y + 1/2)² = 1</text>
 <text x="665" y="300" class="eq">C₂ ⊂ {x = 0}</text><text x="665" y="332" class="sm">(y − 1/2)² + z² = 1</text>
 <!-- axes -->
@@ -33,16 +33,16 @@
 <path d="M485 610 L485 300" class="axis"/><text x="470" y="286" class="sm">−y projection</text>
 <path d="M485 610 L330 745" class="axis"/><text x="300" y="765" class="sm">z</text>
 <!-- exact tie example q=(1/sqrt2,0,1/sqrt2), b1=(-1,-.5,0), b2=(0,.5,-1) -->
-<path d="M325 700 L725 380" stroke="#d18a25" stroke-width="10" stroke-linecap="round"/>
-<circle cx="325" cy="700" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
-<circle cx="725" cy="380" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
-<text x="150" y="690" class="lab">b₁(q)</text><path d="M220 690L310 700" class="guide"/>
-<text x="742" y="370" class="lab">b₂(q)</text><path d="M735 375L742 370" class="guide"/>
-<text x="465" y="505" class="lab" fill="#a96c18">tie face [b₁,b₂]</text>
-<text x="465" y="535" class="eq">‖b₂ − b₁‖ = √3</text>
+<path d="M310 636 L624 476" stroke="#d18a25" stroke-width="10" stroke-linecap="round"/>
+<circle cx="310" cy="636" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
+<circle cx="624" cy="476" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
+<text x="155" y="620" class="lab">b₁(q)</text><path d="M225 620L300 635" class="guide"/>
+<text x="640" y="465" class="lab">b₂(q)</text><path d="M632 470L640 465" class="guide"/>
+<text x="405" y="550" class="lab" fill="#a96c18">tie face [b₁,b₂]</text>
+<text x="405" y="580" class="eq">‖b₂ − b₁‖ = √3</text>
 <!-- support normal arrow -->
-<path d="M530 575 L665 455" stroke="#263f58" stroke-width="5" marker-end="url(#arrow)"/>
-<text x="670" y="450" class="lab">q</text>
+<path d="M500 550 L550 510" stroke="#263f58" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="560" y="505" class="lab">q</text>
 <text x="105" y="850" class="tiny">Projected 3D construction; the circles lie in z=0 and x=0 respectively. The tie example is q=(1,0,1)/√2.</text>
 <!-- right exact support analysis -->
 <rect x="1000" y="184" width="525" height="690" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
