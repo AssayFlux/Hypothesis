@@ -1,34 +1,62 @@
-SABNAM — THEOREM IX RESEARCH MANUSCRIPT
-Mass Redistribution, Density Evolution and Stability of an Oloid
-
+THEOREM IX — DENSITY PERTURBATION, INERTIA RESPONSE AND A ROBUST STABILITY MARGIN
 Author: Md Safarujjaman
-Status: OPEN RESEARCH DRAFT — no universal mass-destabilization theorem proved.
+Status: CONDITIONAL ANALYTIC THEOREM PROVED; COUPLED OLOID DYNAMICS AND PHYSICAL MASS-FLUX MODEL OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
-
-This workstream studies how mass, density, centre of mass, inertia, speed, and stability are related. It separates mass exchange from density redistribution at fixed mass. A numerical mass change is not itself a stability criterion; stability is a property of a specified dynamical system and equilibrium or trajectory.
+We separate density redistribution from mass exchange and derive first-order changes in mass, centre of mass and inertia. We then prove a quantitative Lyapunov bound: for a specified linearly exponentially stable reduced dynamics, sufficiently small induced changes in its state matrix preserve asymptotic stability. The result replaces a universal mass-destabilization ratio—which cannot exist without a dynamics—with a computable model-dependent margin.
 
 1. CONTINUUM MASS PROPERTIES
+Let B be a fixed bounded body region and rho(x)>=0 an integrable density with M=int_B rho dV>0. Define
+M=int_B rho dV,
+c=M^(-1) int_B rho x dV,
+I_C=int_B rho (|x-c|^2 I_3-(x-c)(x-c)^T)dV.
+All integrals are over B. Redistribution at fixed M and mass exchange are different perturbations and must not be conflated.
 
-For a body region B with density ρ(x,t)≥0,
-M(t)=∫_Bρ(x,t)dV,
-c(t)=M(t)⁻¹∫_Bρ(x,t)x dV,
-I_C(t)=∫_Bρ(x,t)(|x−c|²I₃−(x−c)(x−c)ᵀ)dV.
-These define total mass, centre of mass and the full inertia tensor. If total mass is fixed, redistribution can still change c and all principal moments. If ρ is multiplied everywhere by a constant while geometry is fixed, M and I scale by that constant but c is unchanged.
+2. FIRST-ORDER DENSITY VARIATION
+Let rho_epsilon=rho_0+epsilon eta, where eta is integrable and rho_epsilon remains nonnegative for sufficiently small epsilon. Write M_0,c_0,I_0 for the unperturbed quantities. Then
+delta M=int_B eta dV,
+delta c=(1/M_0) int_B eta(x-c_0)dV,
+and
+delta I_C=int_B eta (|x-c_0|^2 I_3-(x-c_0)(x-c_0)^T)dV.
+These are derivatives at epsilon=0. The centre-shift contribution to the first variation of inertia vanishes because int_B rho_0(x-c_0)dV=0.
 
-2. OPEN-SYSTEM MOMENTUM
+Proof: M_epsilon=M_0+epsilon int eta. The first moment is M_0 c_0+epsilon int eta x. Differentiating the quotient gives the stated delta c. For inertia, differentiate the integral. Terms from differentiating c contain integrals linear in x-c_0 weighted by rho_0, which vanish by the centre-of-mass identity. The remaining term is the displayed density-weighted second moment.
 
-For an open control volume, momentum carried by incoming and outgoing mass must be included. A reduced expression Mv̇=F_ext+u_rel Ṁ depends on the sign convention and on the relative velocity of the flux; it is not a universal variable-mass law without the control-volume derivation.
+3. ROTATIONAL RESPONSE AT FIXED ANGULAR MOMENTUM
+If external torque is zero and angular momentum L is fixed in the same inertial frame, omega=I_C^(-1)L. Differentiating I_C omega=L gives
+delta omega=-I_0^(-1)(delta I_C)I_0^(-1)L.
+This is a first-order formula. It is not valid unchanged when external torque, angular-momentum flux, or frame transport is present.
 
-3. STABILITY DEFINITION
+4. LYAPUNOV STABILITY-PERSISTENCE THEOREM
+Let a specified reduced perturbation state x satisfy x_dot=A_0 x at the reference parameter, where A_0 is Hurwitz. Choose Q=Q^T>0 and let P=P^T>0 be the unique solution of
+A_0^T P+P A_0=-Q.
+Suppose a perturbed physical parameter mu (which may include M,c,I_C and other declared state parameters) produces a matrix A(mu)=A_0+E(mu), with
+||E(mu)||_2 <= K ||mu-mu_0||
+for a known local constant K>=0. If
+||mu-mu_0|| < lambda_min(Q)/(2 ||P||_2 K)
+when K>0, then A(mu) is Hurwitz. If K=0, the matrix is unchanged and remains Hurwitz.
 
-After specifying the dynamical state x and equilibrium x*, linearize ẋ=f(x,μ) as δẋ=A(μ)δx. In continuous time, asymptotic linear stability requires every eigenvalue of A to have negative real part. A stability boundary is reached when the spectral condition fails. For conservative systems, energy Hessians and constrained modes may be more appropriate. The choice must be justified for the actual rolling/contact model.
+Proof: For V=x^T P x,
+V_dot=x^T(A^T P+PA)x
+=-x^TQx+x^T(E^TP+PE)x
+<=-[lambda_min(Q)-2||P||_2||E||_2]||x||^2.
+The stated bound makes the bracket strictly positive, so V_dot<0 for x!=0. The linear system is exponentially asymptotically stable.
 
-4. REQUIRED QUANTITATIVE ANSWER
+5. INTERPRETATION: HOW MUCH MASS CHANGE IS TOO MUCH?
+The bound is model-dependent. To convert it into a mass-change threshold, one must prove a sensitivity estimate such as
+||A(mu)-A(mu_0)||_2 <= K_M |delta M| + K_c ||delta c|| + K_I ||delta I_C||.
+Combining this with the Lyapunov inequality gives a sufficient (not necessary) safe region in the measurable mass-property changes. Outside that region, stability is not thereby disproved; the bound is only inconclusive. A genuine destabilization threshold requires solving the selected model's eigenvalue crossing or nonlinear stability problem.
 
-A complete result must state the source of mass change, amount and spatial distribution, resulting Δc and ΔI, change in angular speed under the applied torque/constraints, and a proved stability margin or bifurcation threshold. No universal “mass change versus destabilization” ratio exists independently of geometry, constitutive laws and forcing.
+6. LIMITATIONS
+Mass redistribution at fixed total mass can alter c and I_C. Uniform density scaling on fixed geometry scales M and I_C by the same factor and leaves c unchanged. Open-system mass exchange requires momentum flux terms and a transport theorem. A general expression M v_dot=F_ext+u_rel M_dot is convention-dependent and is not asserted without a control-volume derivation. The theorem does not supply an oloid-specific A(mu), K, equilibrium or bifurcation.
 
-5. OPEN GATES
+7. OPEN GATES
+(A) Choose a material density transport law or boundary mass-flux law.
+(B) Derive mass, centre, inertia and momentum balances with consistent moving-frame conventions.
+(C) Derive the actual reduced oloid/contact dynamics and identify its reference equilibrium or trajectory.
+(D) Compute or rigorously bound K_M,K_c,K_I and the Lyapunov margin.
+(E) Check the sufficient bound against nonlinear simulation and independent analysis; do not equate loss of the sufficient bound with instability.
 
-Derive continuum balances; choose a material/flux model; derive coupled Newton–Euler/contact equations; identify equilibria or reference trajectories; calculate and validate stability thresholds; compare analytical predictions with convergent numerical simulations.
+8. VERIFICATION
+The dedicated suite checks density-variation identities on discrete quadrature, fixed-angular-momentum response, Lyapunov inequalities and stability preservation for deterministic matrix perturbations. It is numerical regression, not proof of a physical oloid stability threshold.
