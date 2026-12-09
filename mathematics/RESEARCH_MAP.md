@@ -57,7 +57,8 @@ These specialized audits preserve their original checkpoints. If a historical st
 ## Theorem V — homotopy-type conjecture
 
 - [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — conjectural weak homotopy equivalence and proof gates.
-- [Theorem V initial adversarial audit](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — V0 reconciliation, V1/V2 proofs and partial V3 steering analysis.
+- [Theorem V initial adversarial audit](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — V0 reconciliation, V1 tie-stopping proof and V2 rectangle identity.
+- [Theorem V Gate V3 proof](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) — uniform exact small-translation steering at every orientation.
 - [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — related path-space and oloid literature.
 
 ## Manuscripts and references
