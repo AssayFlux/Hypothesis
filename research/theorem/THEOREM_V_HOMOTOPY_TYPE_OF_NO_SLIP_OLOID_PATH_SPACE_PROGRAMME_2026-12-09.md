@@ -1,4 +1,4 @@
-# Theorem V — Homotopy Type of the No-Slip Oloid Path Space
+# Theorem V — Weak Homotopy Type of the Hybrid Support-Contact Path Space of the Oloid
 
 **Author:** Md Safarujjaman  
 **Canonical repository:** AssayFlux/Hypothesis  
@@ -63,7 +63,7 @@ The path class is not enlarged. Infinite/Zeno schedules, velocity-corner paths, 
 
 ### Essential model distinction from classical oloid rolling
 
-Theorem V concerns the **hybrid support-contact path space of the oloid convex hull**. At a generic orientation the support face is one point on one generating circle; at the tie surface the support face is the segment joining the two active points. The contact-pose manifold therefore contains all orientations and is \(M\cong SO(3)\times\mathbb R^2\).
+Theorem V concerns the **hybrid support-contact path space of the oloid convex hull**. The formal conclusion is a weak homotopy equivalence, not an asserted ordinary homotopy equivalence; therefore “weak homotopy type” is the precise publication wording. At a generic orientation the support face is one point on one generating circle; at the tie surface the support face is the segment joining the two active points. The contact-pose manifold therefore contains all orientations and is \(M\cong SO(3)\times\mathbb R^2\).
 
 This is not the classical two-contact rolling model studied by Kuleshov, Hubbard, Peterson and Gede (2011), which assumes two simultaneous no-slip contact points at every instant and obtains a one-degree-of-freedom rolling system. Theorem V does not classify that lower-dimensional classical trajectory space. This distinction must appear in the abstract and introduction of any manuscript. See the [expanded prior-art and model-comparison audit](../THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
