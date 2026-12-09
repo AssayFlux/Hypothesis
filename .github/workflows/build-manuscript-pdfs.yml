@@ -6,10 +6,7 @@ on:
     paths:
       - "manuscripts/**/*.text"
       - "scripts/typeset_manuscripts.py"
-      - ".github/workflows/build-manuscript-pdfs.yml"
-  pull_request:
-    branches: [Alpha]
-    paths:
+      - "tests/**/*.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
   workflow_dispatch:
 
@@ -63,8 +60,8 @@ jobs:
             echo "Typeset PDFs are already current."
           else
             git commit -m "Rebuild SABNAM manuscripts with XeLaTeX math typesetting"
+            git fetch origin Alpha
+            git rebase origin/Alpha
             git push origin HEAD:Alpha
           fi
 
-# Validation trigger: rerun the typesetting pipeline after inline-math filename protection.
-# Validation trigger: verify protection of Markdown links and manuscript filenames.
