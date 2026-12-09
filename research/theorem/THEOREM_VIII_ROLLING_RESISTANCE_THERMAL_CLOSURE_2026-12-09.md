@@ -18,12 +18,12 @@ Q_r=-c_r\dot\theta,\qquad c_r>0.
 \]
 This is a declared phenomenological viscous rolling-resistance model; it is not implied by the ideal no-slip kinematics. With external generalized drive \(\tau(t)\), Lagrange's equation is
 \[
-\frac{d}{dt}(J\dot\theta)-\frac12J'(\theta)\dot\theta^2
+\frac{d}{dt}(J\dot\theta)-\frac12J'(\theta)\dot\theta^2+V'(\theta)
 =\tau-c_r\dot\theta.
 \]
 Multiplication by \(\dot\theta\) yields the exact power balance
 \[
-\dot K=\tau\dot\theta-D,\qquad D(t)=c_r\dot\theta(t)^2\ge0.
+\dot E=\tau\dot\theta-D,\qquad D(t)=c_r\dot\theta(t)^2\ge0.
 \]
 The resistance couple therefore dissipates nonnegative mechanical power.
 
@@ -42,7 +42,7 @@ This includes both irreversible rolling-resistance conversion and finite-tempera
 
 ## 3. Theorem VIII-A — unforced coast-down
 
-Set \(\tau=0\). Then \(\dot K=-D\), so
+Set \(\tau=0\). Then \(\dot E=-D\), so
 \[
 \int_0^\infty D(t)\,dt=E(0)-E(\infty)\le E(0)-V_{\min}<\infty.
 \]
@@ -58,7 +58,7 @@ It follows that
 \min(T_0,T_a)\le T(t)\le
 \max(T_0,T_a)+(E(0)-V_{\min})/C.
 \]
-The lower bound follows from the positive convolution representation; the upper bound follows from \(\int D\le K(0)\). The exponential convolution maps \(L^2\) to \(L^2\), so \(T-T_a\in L^2\). The temperature bounds and \(D\in L^1\) imply
+The lower bound follows from the positive convolution representation; the upper bound follows from \(\int D\le E(0)-V_{\min}\). The exponential convolution maps \(L^2\) to \(L^2\), so \(T-T_a\in L^2\). The temperature bounds and \(D\in L^1\) imply
 \[
 \int_0^\infty \frac{D}{T}\,dt<\infty,\qquad
 \int_0^\infty\frac{h(T-T_a)^2}{TT_a}\,dt<\infty.
