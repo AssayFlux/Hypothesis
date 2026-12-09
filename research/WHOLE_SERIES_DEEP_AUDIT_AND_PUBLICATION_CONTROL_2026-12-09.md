@@ -240,7 +240,7 @@ The manuscript must preserve Theorems I–V as named results unless the author e
 | P6 | Independent-style adversarial proof review of Theorem V, V1–V6 | **OPEN** |
 | P7 | Full prior-art, citation-chain, thesis, dissertation and non-English search | **OPEN** |
 | P8 | Reconcile all manuscript citations with primary bibliographic records | **OPEN** |
-| P9 | Produce and validate the all-theorems plain-text \`.text\` manuscript | **NOT STARTED** |
+| P9 | Produce and validate the all-theorems plain-text manuscript | **DRAFT 1 CREATED; mathematical validation and cross-reference audit remain open** |
 | P10 | Prepare professor-facing mathematical review package for University of Calcutta | **NOT STARTED; recipient/department to be confirmed** |
 | P11 | Prepare Zenodo metadata and final author approval | **NOT STARTED** |
 | P12 | Deposit, DOI, release or submission | **NOT AUTHORIZED; requires explicit author approval** |
@@ -252,7 +252,7 @@ The manuscript must preserve Theorems I–V as named results unless the author e
 3. Review the supporting connection, matrix-transport and Lagrangian documents separately and classify every statement as definition, standard fact, derived, proved, conditional, conjectural, refuted or open.
 4. Reconcile the theorem series, equation ledger, result catalogue, claim register, README, index, status board and all manuscript drafts.
 5. Complete literature and citation checks only after the exact claims have been stabilized.
-6. Build the all-theorems \`.text\` file only after the mathematical and bibliographic gates pass.
+6. The all-theorems text draft has since been assembled for integration and review; it must not be treated as mathematically validated or submission-ready until the proof, notation, and bibliographic gates pass.
 
 No theorem is to be deleted, renumbered, merged, or silently demoted. If an audit finds an error, correct the claim and all dependent documents; correctness takes priority over preserving a claimed result.
 
@@ -279,3 +279,8 @@ The repository contains substantial internal proof records for III, IV and V, bu
 Theorem III's pairwise statement is a special case of Theorem IV's equal-parity connectivity once the two loops' admissibility and common relative parity are verified. Theorem IV's component conclusion and nonempty-fibre consequence follow from Theorem V's weak equivalence, provided V is accepted. These logical implications do not make the earlier proof records useless: III gives an explicit construction, IV gives a direct component-classification proof, and V gives the stronger homotopy-type result. The integrated paper should say this explicitly and avoid presenting III, IV and V as three unrelated independent discoveries.
 
 Theorem II is a separate segment-stratum dynamics/holonomy result; its full-cycle calculation is not to be described as a logical prerequisite for the hybrid path-space classification unless an actual proof dependency is identified.
+
+
+## Current production addendum — 9 December 2026
+
+The all-five-theorem master text and its PDF are now present. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.

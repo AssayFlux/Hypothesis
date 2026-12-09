@@ -54,7 +54,7 @@ Directory: `manuscripts/Theorem-I/`
 
 **Draft 1 created:** `Manuscript_Theorem_I.text`. It defines the exact convex hull, derives the support minima, proves the point/segment exposed-face classification, treats zero-projection cases, proves tie-segment orthogonality and length, and states the prior-art boundary. Supporting proof-audit and bibliography files are in `Supporting/`.
 
-The internal recheck found no algebraic or logical defect in the declared model. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: stabilize the text, perform a further symbol/notation check against the full source ledger, expand the literature search, and validate the generated PDF.
+The internal recheck found no algebraic or logical defect in the declared model. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: perform the symbol/notation check against the full source ledger, expand the literature search, reconcile references, and obtain independent review. The PDF has been rebuilt and visually inspected.
 
 ### Theorem II — Segment-stratum flow and one-cycle holonomy
 Directory: `manuscripts/Theorem-II/`
@@ -115,20 +115,20 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
 | I | Five individual text manuscripts | Each self-contained, proof and references reconciled | All five draft 1 files created; text audits continue |
-| J | Five individual PDFs | Each built from its matching text; TOC, equations, typography and page breaks visually checked | Prior six-PDF build inspected; replacement rebuild pending after this audit's adapter/source corrections |
-| K | Master text and PDF | All five integrated without scope drift; formats reconciled | Master text and PDF present; replacement rebuild pending after this audit's adapter/TOC corrections |
+| J | Five individual PDFs | Each built from its matching text; TOC, equations, typography and page breaks visually checked | **Complete:** five PDFs rebuilt in run 48273918125; 29 tests passed; visual inspection complete |
+| K | Master text and PDF | All five integrated without scope drift; formats reconciled | **Complete as a draft deliverable:** master text and PDF rebuilt in run 48273918125; one generated TOC; 90-page PDF visually inspected |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all five theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The previous successful validation run was `48251003580`; it built six PDFs and passed 26 tests. This audit found residual prose/math and TOC-numbering defects, so the corrected Alpha-only rebuild is pending. PDFs are derived reading copies; the `.text` files remain canonical.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all five theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The corrected validation run was `48273918125`; it built six PDFs (178 pages total) and passed 29 tests. The artifact is `16267883550`; the PDFs were committed in Alpha commit `713550d9510e47acad62fa0c4b67c2dd0c437e75`. The build log contained no missing-glyph or box-overflow warnings. PDFs are derived reading copies; the `.text` files remain canonical.
 
 ## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The five theorem-specific text manuscripts and the integrated master text are present, and all six matching PDFs have been generated. The current work is to close the residual typesetting/TOC defects, rebuild and re-inspect all six PDFs, then reconcile bibliography metadata and obtain independent specialist review. Update `manuscripts/README.md` and `STATUS_BOARD.md` after the replacement run.
+The five theorem-specific text manuscripts and the integrated master text are present, and all six matching PDFs have been rebuilt and visually inspected. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.

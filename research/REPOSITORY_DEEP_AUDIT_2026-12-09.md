@@ -103,9 +103,9 @@ The mathematical derivations must not be presented as an implemented integrator.
 2. broader novelty/priority search and specialist opinion;
 3. final bibliography reconciliation and verification of every source against the cited claim;
 4. target-venue formatting, policy and AI-assistance disclosure review;
-5. production and page-by-page inspection of the final typeset PDF.
+5. target-venue formatting, author approval, and external review of the completed PDF package.
 
-Stage 4 therefore remains partial pending external review and final PDF inspection. Stage 5 release/submission remains not started.
+Stage 4 remains partial pending independent external mathematical review, bibliography reconciliation, and venue-specific preparation. The final six-PDF production and visual inspection gate is complete. Stage 5 release/submission remains not started.
 
 ## 9. Final disposition
 
@@ -121,7 +121,7 @@ Theorem V prior-art work added four verified entries to `paper/references.bib`: 
 
 ## Current-state addendum — 9 December 2026
 
-**Live snapshot:** branch Alpha, HEAD 722770c0dc75de78c08d05d4fc58cd25026d5df5. The repository default branch is Alpha, and the live branch listing returns only Alpha. The repository tree contains 122 entries (files and directories). The six theorem-specific/master .text sources and six corresponding PDFs are present. The earlier inventory above describes commit 1ad9ab11739c60db4e9426982da63a850c4a0e25; its statements that no workflow, no tests, and no PDFs existed are historical facts about that earlier snapshot, not the current tree.
+**Live snapshot at the first correction pass:** branch Alpha, HEAD 722770c0dc75de78c08d05d4fc58cd25026d5df5. The final current Alpha HEAD after corrected PDF generation is 713550d9510e47acad62fa0c4b67c2dd0c437e75. The repository default branch is Alpha, and the live branch listing returns only Alpha. The repository tree contains 122 entries (files and directories). The six theorem-specific/master .text sources and six corresponding PDFs are present. The earlier inventory above describes commit 1ad9ab11739c60db4e9426982da63a850c4a0e25; its statements that no workflow, no tests, and no PDFs existed are historical facts about that earlier snapshot, not the current tree.
 
 ### Current production state before this correction commit
 
@@ -139,3 +139,18 @@ The prose/math adapter now rejects equation-led lines containing ordinary explan
 ### Verification boundary
 
 This is a repository structure, source-consistency, typesetting, and documentation audit. It is not a complete independent mathematical referee report. It does not certify every proof line, establish novelty, or replace external specialist review. Theorem II's priority, the Theorems I–V specialist review, bibliography reconciliation, and venue-specific publication checks remain open. No branch, PR, tag, release, DOI, or external submission was created by this audit.
+
+
+## Final corrected production addendum — 9 December 2026
+
+The second corrected build completed successfully on Alpha.
+
+- Workflow run: 48273918125 (run 71), conclusion success.
+- Regression suite: 29 tests passed.
+- Six PDFs: Theorem I 11 pages; Theorem II 11; Theorem III 13; Theorem IV 22; Theorem V 31; master 90; total 178 pages.
+- Artifact: 16267883550 (842,344 bytes; expires 23 December 2026).
+- Generated-PDF commit: 713550d9510e47acad62fa0c4b67c2dd0c437e75.
+- PDF checks: A4 pages; embedded Latin Modern text/math fonts; no missing-glyph, overfull-box, or underfull-box warnings; no empty/near-empty pages.
+- Visual checks: contact sheets reviewed across all 178 pages; targeted full-size inspection checked Theorem I's equation/prose separation and the master contents/body transition. Theorem I/II TOCs are populated, manual numbering is retained, and the master no longer duplicates the generated TOC with a second hand-written list.
+
+The current repository is structurally and typographically reconciled at the production level. It is not mathematically referee-certified. Fresh end-to-end re-derivation of all theorem proofs, independent specialist review, novelty/priority assessment, and complete bibliography-to-claim reconciliation remain open.

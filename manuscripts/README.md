@@ -20,14 +20,14 @@ manuscripts/
 
 | Workspace | Canonical text | PDF reading copy | Supporting material |
 |---|---|---|---|
-| Theorem-I | Present; draft 1 | Present; replacement typesetting rebuild pending | Proof audit and prior-art register |
-| Theorem-II | Present; draft 1 | Present; replacement typesetting rebuild pending | Proof audit and prior-art register |
-| Theorem-III | Present; draft 1 | Present; replacement typesetting rebuild pending | Proof audit and prior-art register |
-| Theorem-IV | Present; draft 1 | Present; replacement typesetting rebuild pending | Gate audit and prior-art register |
-| Theorem-V | Present; draft 1 | Present; replacement typesetting rebuild pending | V0–V6 audit and prior-art register |
-| MASTER-MANUSCRIPT | Present; consolidated all-five text | Present; replacement typesetting rebuild pending | No supporting files permitted |
+| Theorem-I | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | Proof audit and prior-art register |
+| Theorem-II | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | Proof audit and prior-art register |
+| Theorem-III | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | Proof audit and prior-art register |
+| Theorem-IV | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | Gate audit and prior-art register |
+| Theorem-V | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | V0–V6 audit and prior-art register |
+| MASTER-MANUSCRIPT | Present; consolidated all-five text | Present; rebuilt and visually inspected in run 48273918125 | No supporting files permitted |
 
-The previous production run 48251003580 compiled all six PDFs and passed 26 regression tests. A deeper visual/source audit then found a remaining Theorem I prose/math conversion defect and inconsistent TOC numbering. The adapter and source presentation have been corrected on Alpha; the replacement workflow run is the acceptance gate for the PDFs now stored in the repository.
+The corrected production run 48273918125 compiled all six PDFs and passed 29 regression tests. Theorem I equation-led prose is now separated from display math; numbered headings populate the contents pages without automatic renumbering; the master PDF uses one detailed generated contents list. The 178-page set received a contact-sheet scan and targeted full-size inspection.
 
 ## PDF production
 

@@ -82,4 +82,14 @@ The subsequent Alpha-only workflow run 48251003580 generated all six PDF counter
 3. The PDFs for Theorems III–V and the master contained spurious 0.1 / 0.1.1 TOC prefixes because Pandoc automatic section numbering was layered over manual numbering already present in the sources.
 4. The master manuscript reproduces the theorem-specific sources; Theorems I–IV were found as exact source copies. Theorem V uses link-formatting differences in its integrated copy; its theorem content and scope must remain synchronized.
 
-The adapter, regression suite, Theorem I source and master copy have been corrected on Alpha. A replacement six-PDF build and visual reinspection are required before the new PDFs are accepted. None of these presentation corrections changes theorem mathematics or proof status. Independent specialist review and exhaustive novelty/priority review remain open.
+The adapter, regression suite, Theorem I source and master copy were corrected on Alpha. The replacement run 48273918125 passed 29 tests and rebuilt all six PDFs (178 pages total). The master hand-written contents list was removed so the generated TOC is the single detailed contents source. Contact sheets covered all 178 pages and targeted full-size checks verified the corrected Theorem I passages and master contents/body transition. No theorem mathematics or proof status changed. Independent specialist review and exhaustive novelty/priority review remain open.
+
+
+## Final production verification — run 48273918125
+
+- Six PDFs rebuilt and committed on Alpha; page counts: I 11, II 11, III 13, IV 22, V 31, master 90 (178 total).
+- 29 regression tests passed.
+- Artifact: 16267883550; Alpha PDF commit: 713550d9510e47acad62fa0c4b67c2dd0c437e75.
+- A4 page size and embedded Latin Modern text/math fonts verified. No missing glyph, overfull box, or underfull box warnings. No empty/near-empty text pages found.
+- Theorem I/II contents pages are populated; manually numbered sections are not automatically renumbered; master has a single generated contents list.
+- This verifies document production and presentation, not mathematical proof correctness or novelty.

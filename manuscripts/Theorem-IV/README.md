@@ -6,7 +6,7 @@
 
 ## Manuscript deliverables
 - [`Manuscript_Theorem_IV.text`](Manuscript_Theorem_IV.text) — canonical text manuscript, draft 1.
-- `Manuscript_Theorem_IV.pdf` — generated and committed to Alpha; replacement build pending after the repository-wide typography/TOC corrections.
+- `Manuscript_Theorem_IV.pdf` — rebuilt and committed to Alpha in run 48273918125; visual inspection completed.
 
 ## Supporting material
 - [Proof audit summary](Supporting/Proof_Audit_Summary.md)

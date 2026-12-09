@@ -60,7 +60,7 @@ Theorem V's V0–V6 proof dossier is internally complete at the declared scope, 
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull (one active point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model.
 
-**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The six PDFs have been produced and visually inspected; the current repository audit is correcting residual presentation issues before the replacement build. Author approval remains required before release or submission.
+**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The corrected six-PDF build and visual review are complete. Author approval remains required before release or submission.
 
 ## 4. Independent derivations and audits
 
@@ -88,7 +88,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 - [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the all-five-theorem master manuscript is now the consolidated deliverable.
 - [Theorem III-only manuscript framework](paper/SABNAM_mathematical_manuscript_draft.md) — archival/narrower draft; not the integrated full-classification manuscript.
 - [Historical manuscript plan](paper/MANUSCRIPT_PLAN.md) — planning snapshot, superseded by the integrated draft for current Theorem IV coverage.
-- [References bibliography source](paper/references.bib) — BibTeX source pool; the integrated Markdown draft currently carries a manually numbered bibliography, so reconcile them before typesetting.
+- [References bibliography source](paper/references.bib) — BibTeX source pool; reconcile it with the integrated manuscript's manually numbered references before submission and venue-specific styling.
 - [Citation instructions](CITATION.md) and [BibTeX repository citation](CITATION.bib).
 
 ## 6. Governance, licence and contribution controls
@@ -104,7 +104,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - independent human specialist review of Theorems I–V and the critical analytic/topological steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
-- final confirmation of the corrected PDF build and its visual review (the previous six-PDF build was inspected; a replacement build is pending after the current audit);
+- final PDF production and visual review are complete (run 48273918125); independent mathematical review, bibliography reconciliation and venue checks remain open;
 - explicit author approval before any release, tag, DOI action or submission.
 
 ## 8. Repository organization policy

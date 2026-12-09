@@ -221,7 +221,7 @@ Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does no
 | 1 — Canonical research audit and consistency control | **COMPLETED** | Gate document `d155ced398985d5c1bb6d66e11c702ce6455831c`; claim register `db8183173ed276e85ea6c4fa50e65dec20a227c2`; status board plan `aade417973c5ba7a275fd9732faff09322fda301`; gate order follow-up recorded in subsequent commit |
 | 2 — Proof consolidation and mathematical verification | **COMPLETED** | Manuscript Appendix A; proof audit; ledger and theorem-series synchronization; commits recorded above |
 | 3 — Novelty and prior-art assessment | **COMPLETED — TARGETED** | `research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md`; novelty remains unresolved |
-| 4 — Adversarial review and manuscript hardening | **PARTIALLY COMPLETED** | `research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md`; external review and final PDF inspection outstanding |
+| 4 — Adversarial review and manuscript hardening | **PARTIALLY COMPLETED** | Internal hardening and final six-PDF production/visual inspection complete; independent external review, novelty and bibliography gates remain open |
 | 5 — Publication release gate | **PENDING** | Not started |
 
 **Temporary-plan cleanup rule:** The five-stage execution plan above is temporary operational documentation. Only after all five stages have passed their exit criteria, remove this plan text and any separate plan-only files created for execution. Do not delete or rewrite mathematical work, proofs, derivations, corrections, literature evidence, manuscript/source files, citations, or the permanent completion record. Retain this status board and a concise final audit trail of the completed publication work.
@@ -357,7 +357,7 @@ Historical checkpoint: the requested paper was still pending at this stage. The 
 
 This pass is not a peer review or final proof certification. See [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [Theorem I recheck](research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md).
 
-## Manuscript deliverables — theorem workspaces established
+## Historical manuscript-deliverables checkpoint — theorem workspaces established (superseded by final validation below)
 
 - **Directory:** [`manuscripts/`](manuscripts/)
 - **Canonical sources:** the five theorem `.text` manuscripts and the integrated master `.text` remain the authoritative editable mathematical sources.
@@ -372,7 +372,7 @@ This pass is not a peer review or final proof certification. See [whole-series a
 Theorem I's constant sqrt(3)r generator length is established oloid geometry, not a novelty claim. External specialist review and exhaustive novelty/priority review remain open. This update does not mean the series is submission-ready, deposited on Zenodo, or submitted to the University of Calcutta.
 
 
-## Mathematical typesetting migration — 9 December 2026
+## Historical mathematical typesetting migration — 9 December 2026 (superseded by final validation below)
 
 - **Repository-wide policy:** [MATHEMATICAL_TYPESETTING_STANDARD.md](MATHEMATICAL_TYPESETTING_STANDARD.md) applies to theorem manuscripts, proof records, research audits, plans, status documents, and mathematical Markdown.
 - **PDF renderer:** Pandoc + XeLaTeX is implemented in [the manuscript build workflow](.github/workflows/build-manuscript-pdfs.yml) and [scripts/typeset_manuscripts.py](scripts/typeset_manuscripts.py).
@@ -382,7 +382,7 @@ Theorem I's constant sqrt(3)r generator length is established oloid geometry, no
 - **Preservation constraint:** all typography-only edits must preserve equations, hypotheses, proof steps, theorem scope, and status exactly. No theorem status is upgraded by this work.
 
 
-## Manuscript mathematical typesetting — audit update, 9 December 2026
+## Historical manuscript mathematical typesetting — audit update (superseded by final validation below)
 
 Actions run `48244228743` checked out `Alpha` at `59896b24ed8b5b9b0261d67207cf8acb05e2aa46`. All 21 tests passed. The build step successfully generated all six PDFs: Theorem I (50,232 bytes), Theorem II (54,769 bytes), Theorem III (79,202 bytes), Theorem IV (121,874 bytes), Theorem V (153,033 bytes), and master (334,371 bytes). The six-file artifact uploaded successfully (artifact `16256278079`). The final `git push origin HEAD:Alpha` step failed because the remote ref had advanced (non-fast-forward). A subsequent Alpha commit `dc63fe9971db0449d65ed5d4822e5f91502f65c3` contains all six PDFs.
 
@@ -390,21 +390,22 @@ A preliminary visual contact-sheet scan covered the 159 rendered pages; PDF text
 
 Branch-policy incident (historical): three workflow-only PRs (#1, #2 and #3) were merged into `Alpha`; their patches changed only `.github/workflows/build-manuscript-pdfs.yml` and did not move theorem or manuscript sources off `Alpha`. The temporary CI branches created during that incident were subsequently deleted by the user. A fresh live branch search now returns exactly `Alpha`. Their creation violated the explicit Alpha-only rule. No further branches or pull requests are to be created; all future edits and verification commits must target `Alpha` directly.
  
-## Final mathematical typesetting validation — 9 December 2026
+## Final corrected mathematical typesetting validation — 9 December 2026
 
-- **Canonical branch:** `Alpha` only. Live branch audit after the user's cleanup returned exactly `Alpha`; no temporary CI branches remain.
-- **Pipeline:** the workflow now runs on Alpha pushes to manuscript sources, the typesetting script, tests, or workflow configuration. It no longer has a pull-request trigger. PDF commits fetch and rebase onto `origin/Alpha` before pushing, avoiding the earlier non-fast-forward race.
-- **Regression tests:** Actions run `48251003580` passed all **26 tests**.
-- **PDF build:** all six PDFs compiled successfully: Theorem I (10 pages), Theorem II (11), Theorem III (12), Theorem IV (22), Theorem V (28), and the master manuscript (76), for **159 pages total**.
-- **Warnings:** the final XeLaTeX log contained no missing-glyph warnings. The V3 bound previously using a raw Unicode `≤` is now explicit semantic TeX.
-- **Typography corrections:** indexed summation and Greek subscript rendering were repaired in both inline and standalone-equation paths; prose words are protected from accidental math conversion; Unicode inequalities are converted safely; Theorem I's convex-combination derivation now uses explicit display math and text operators.
-- **Visual review:** a contact-sheet scan covered all 159 pages, and targeted full-size review checked the corrected Theorem I convex-combination page and Theorem V proof-dependency/bound page. No obvious clipping, missing symbols, or malformed formulas were found. This is a production visual check, not independent line-by-line mathematical peer review.
-- **Artifact:** `sabnam-typeset-pdfs`, artifact ID `16259435061`, from run `48251003580`.
-- **Alpha PDF commit:** `7b9518a0fa352267bf8fa8f0c4ff7c0ff527e121`.
-- **Current status:** <badge color="success">Six-PDF typesetting build and visual audit completed</badge>. This does not certify theorem correctness, novelty, independent review, or publication readiness. Those remain governed by the separate proof and publication gates above.
+- **Canonical branch:** Alpha only. Live branch audit returns exactly Alpha; no open pull requests remain.
+- **Correction commit:** `2256cef40deda86b82542378516437dc5380c8c0` separated Theorem I prose from display mathematics and removed the redundant hand-written contents list from the master source.
+- **Workflow:** run `48273918125` (run 71) completed successfully on Alpha.
+- **Regression suite:** **29 tests passed**.
+- **PDFs:** all six PDFs rebuilt successfully: Theorem I (11 pages), Theorem II (11), Theorem III (13), Theorem IV (22), Theorem V (31), and master manuscript (90), for **178 pages total**.
+- **Artifact:** `sabnam-typeset-pdfs`, artifact ID `16267883550`, 842,344 bytes; expires 23 December 2026. [Open the successful workflow run](https://github.com/AssayFlux/Hypothesis/actions/runs/48273918125).
+- **Alpha PDF commit:** `713550d9510e47acad62fa0c4b67c2dd0c437e75`.
+- **PDF checks:** all files are A4; Latin Modern text/math fonts are embedded; no page had an empty/near-empty text layer; no missing-glyph, overfull-box, or underfull-box warnings were recorded.
+- **Visual review:** contact sheets covered all 178 pages. Targeted full-size checks covered Theorem I's corrected geometry/equation pages and the master contents-to-body transition. Theorem I/II contents pages are populated, manual section numbering is preserved, and the master has one generated detailed contents list rather than a duplicate hand-written list.
+- **Status boundary:** this is a completed production and presentation check, not independent line-by-line mathematical referee verification. Theorems I–V still require independent specialist review and novelty/priority assessment; bibliography reconciliation and release/submission approval remain open.
+
 
 
 
 ## Whole-repository audit and typesetting correction — 9 December 2026
 
-The live audit confirms that Alpha is the only branch. The previous six-PDF build was successful and visually scanned, but the deeper inspection found that two Theorem I prose lines beginning with equations were swallowed into display math by the legacy adapter. It also found empty contents pages for Theorems I–II and spurious automatic prefixes (0.1, 0.1.1) in PDFs whose headings already carry manual numbering. The adapter, regression tests, Theorem I source, and master copy are being corrected without changing theorem mathematics. The replacement build must pass before its PDFs are marked current. See [the repository-wide audit](research/REPOSITORY_DEEP_AUDIT_2026-12-09.md).
+The live audit found and corrected two Theorem I equation-led prose lines being swallowed into display math, empty contents pages in Theorems I–II, spurious automatic numbering over manually numbered headings, a duplicate master contents list, and several stale/contradictory document-status statements. The corrected adapter and sources passed 29 tests; all six replacement PDFs were built and visually inspected in run 48273918125. No theorem mathematics or proof status was changed. See [the repository-wide audit](research/REPOSITORY_DEEP_AUDIT_2026-12-09.md).
