@@ -295,3 +295,13 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 
 
 **Gate 6 status clarification:** "Audit completed — bounded scope" means the audit is documented, not that every extension target is solved. Gate 6.5 remains open; Gate 6.6's universal convexity-based transfer is refuted and its positive per-body version remains open. The finite-corner result is separately proved.
+
+
+## 9 December 2026 — Theorem V initial adversarial audit
+
+- Added [THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).
+- V0 is reconciled with Theorem IV after radius and world-frame normalization; the exact finite-schedule globally C1 path class, isolated-tie compatibility, complete endpoints and uniform C0 topology are retained. Constant paths at tie poses are admissible.
+- V1 / HOM-29 is proved using a uniform degree-two sublevel estimate, Vitali L1 convergence, uniform convergence of inverse distribution maps, and uniform convergence of their derivatives, including double and endpoint roots.
+- V2 / HOM-30 is proved for rectangles contained in a strict support chart by differentiating the world contact point and using spatial rotation equivariance.
+- The V3 analytic core is established: exact cubic leading rectangle map, smooth divided extension through m=0, compact side domains, nonvanishing steering directions, and a uniform local IFT. The global cutoff/connector assembly, strictness checks and full finite-schedule verification remain open; HOM-31 is partial, not proved.
+- V4–V6 remain open/conjectural. Theorem V's weak-equivalence claim and its homotopy-group consequences remain conjectural. Theorem IV and Gate 6.5/6.6 statuses are unchanged.
