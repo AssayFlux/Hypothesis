@@ -231,7 +231,7 @@ Now let q=(x,y,z) be a unit vector. Set
 A=\sqrt{x^2+y^2},
 \]
 \[
-B=sqrt(y^2+z^2).
+B=\sqrt{y^2+z^2}.
 \]
 
 The tie equation m_1=m_2 is
