@@ -42,6 +42,7 @@ Do not use “first”, “novel theory”, “cryptographic”, or similar prio
 
 ### Theorem III — Restricted endpoint-preserving hybrid homotopy
 - State only the specified winding-1/winding-3 pair.
+- Explain that IV's equal-parity connectivity subsumes this pairwise conclusion when the hypotheses match; retain III as the explicit constructive proof module, not as a separate universal classification claim.
 - Give the based orientation homotopy, relative tie analysis, tie-stopping, point-mode translation lift, exact local correction and global C1 gluing.
 - State the no-slip-only point-mode law and that normal spin is allowed.
 - Do not claim classification of all paths.
@@ -56,6 +57,7 @@ Do not use “first”, “novel theory”, “cryptographic”, or similar prio
 - Controlling proof: Theorem IV path-space specification and Gate 5.1–5.6 records.
 
 ### Theorem V — Weak homotopy type
+- Explain that V strengthens IV and, if proved, implies its nonempty two-component conclusion; retain IV's direct proof as an independent intermediate route.
 - State the orientation projection between exact fixed-complete-endpoint path spaces.
 - Include V1 tie-stopping, V2 rectangle identity, V3 uniform steering, V4 tie-inclusive local section, V5 endpoint Serre fibration, V6 long-exact-sequence comparison and the separate pi_0 argument.
 - State **Serre fibration only**, not Hurewicz.
