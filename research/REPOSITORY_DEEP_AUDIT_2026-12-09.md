@@ -216,3 +216,8 @@ The first 30-test PDF rebuild attempt (run 48292030962) correctly failed at the 
 ### Final Appendix C visual check
 
 The cleaned numerical-test listing was rebuilt into the master PDF. The latest successful six-PDF production after code-list compaction produced a 96-page master PDF (total six-PDF set: 184 pages). The new Appendix C occupies five code-listing pages after its results page; contact-sheet review confirmed the numbered-code-line corruption is gone, the code is monospaced and readable, and the appendix/master end markers appear together on the final page rather than leaving a near-empty trailing page. A4 page size and embedded Latin Modern text/math/monospaced fonts were confirmed. The six-PDF artifact is retained by the workflow for 14 days. Final master metadata is being synchronized to the latest successful numerical run in the next Alpha-only build.
+
+
+### Updated live inventory
+
+At the latest recursive Alpha tree inspection before the final PDF metadata rebuild, the repository contained 127 tree entries: 104 files and 23 directories (not truncated). The earlier 122-entry count remains a historical pre-verification-workspace snapshot. The live branch list still contains only Alpha.
