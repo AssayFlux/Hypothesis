@@ -100,7 +100,7 @@ The segment endpoint rows are proved independent for the stated oloid geometry. 
 The Newton restitution law, Delassus operator, and complementarity formulations are established impact mechanics, not claimed as new. Relevant sources:
 - W. J. Stronge, *Impact Mechanics*, Cambridge University Press (2000), DOI [10.1017/CBO9780511626432](https://doi.org/10.1017/CBO9780511626432).
 - L. Johansson, “A Newton method for rigid body frictional impact with multiple simultaneous impact points,” *Computer Methods in Applied Mechanics and Engineering* 191 (2001), 239–254, DOI [10.1016/S0045-7825(01)00272-9](https://doi.org/10.1016/S0045-7825(01)00272-9).
-- “Scalar generalization of Newtonian restitution for simultaneous impact,” *International Journal of Mechanical Sciences* (2016), DOI [10.1016/j.ijmecsci.2015.08.019](https://doi.org/10.1016/j.ijmecsci.2015.11.020).
+- “Scalar generalization of Newtonian restitution for simultaneous impact,” *International Journal of Mechanical Sciences* (2016), DOI [10.1016/j.ijmecsci.2015.08.019](https://doi.org/10.1016/j.ijmecsci.2015.08.019).
 
 The model-specific result established here is the exact two-endpoint rank and measure-reduction argument for the oloid's tie segment. No priority claim is made for the underlying impact law.
 
