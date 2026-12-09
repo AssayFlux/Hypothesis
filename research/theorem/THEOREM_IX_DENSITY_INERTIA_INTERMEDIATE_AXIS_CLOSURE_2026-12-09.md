@@ -6,7 +6,7 @@
 
 ## 1. Density perturbation and exact inertia expansion
 
-Let \(B\subset\mathbb R^3\) be the fixed body region and choose the unperturbed centre of mass as the origin. Let \(\rho_0\ge0\), \(M_0=\int_B\rho_0\,dV>0\), and
+Let \(B\subset\mathbb R^3\) be the fixed body region (for the oloid application, take \(B=B_r\) from Theorem I) and choose the unperturbed centre of mass as the origin. Let \(\rho_0\ge0\), \(M_0=\int_B\rho_0\,dV>0\), and
 \[
 \rho_\epsilon=\rho_0+\epsilon\eta\ge0,\qquad
 \delta M=\int_B\eta\,dV,\qquad
@@ -73,6 +73,27 @@ Therefore the intermediate-axis instability classification cannot change inside 
 {I_1(\epsilon)I_3(\epsilon)}}.
 \]
 This gives the density-dependent speed and instability growth rate, not merely a qualitative statement.
+
+At fixed angular momentum magnitude \(L\), differentiating the displayed \(\lambda(\epsilon)\) gives the explicit first-order growth-rate sensitivity
+\[
+\frac{\lambda'(0)}{\lambda(0)}
+=-\frac{I_2'}{I_2}
++\frac12\left(
+\frac{I_3'-I_2'}{I_3-I_2}
++\frac{I_2'-I_1'}{I_2-I_1}
+-\frac{I_1'}{I_1}
+-\frac{I_3'}{I_3}
+\right),
+\qquad I_i'=e_i^T\Delta I e_i.
+\]
+Thus a specified density mode determines both the spin-rate change and the leading fractional change in the instability exponent.
+
+If the density mode is symmetric about the reference centre and \(\Delta I\) is diagonal in the reference principal frame, then \(m_\eta=0\) and the perturbed principal moments are exactly \(I_i(\epsilon)=I_i+\epsilon I_i'\). The exact axis-order crossing candidates are
+\[
+\epsilon_-=-\frac{I_2-I_1}{I_2'-I_1'},\qquad
+\epsilon_+=-\frac{I_3-I_2}{I_3'-I_2'},
+\]
+whenever the respective denominators are nonzero and the candidate lies in the interval where \(\rho_\epsilon\ge0\). The first admissible crossing is the exact threshold for that symmetric density mode.
 
 ## 4. Mass-change interpretation
 
