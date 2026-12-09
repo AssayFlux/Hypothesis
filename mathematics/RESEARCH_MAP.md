@@ -98,7 +98,7 @@ Every formula in the theorem series must have a declared domain, assumptions, no
 - [Theorem VI prior-art correction](../research/LITERATURE_AND_NOVELTY_AUDIT_2026-12-08.md#theorem-vi--hybrid-skorokhod-topology-priority-correction-9-december-2026) — direct hybrid Skorokhod antecedents.
 
 
-## Theorems VII–IX — established physical model extensions
+## Theorems VII–X — established physical and covariance extensions
 
 - [Theorem VII manuscript](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) · [Prior-build PDF; expanded proof rebuild pending](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.pdf) · [physical tie-segment impact proof](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md). The endpoint contact rows are independent, the continuous frictionless line impulse reduces exactly to two endpoint moments, and the declared common-restitution law has a unique rigid-body impulse and non-increasing kinetic energy.
 - [Theorem VIII manuscript](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) · [Prior-build PDF; expanded proof rebuild pending](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf) · [rolling-resistance/thermal proof](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md). The specified viscous rolling-resistance law and lumped thermal reservoir distinguish finite-entropy coast-down from divergent entropy under indefinitely driven nonzero speed.
