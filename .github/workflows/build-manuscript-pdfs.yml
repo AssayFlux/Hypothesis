@@ -1,11 +1,11 @@
-name: Build SABNAM manuscript PDFs
+name: Build SABNAM typeset manuscripts
 
 on:
   push:
-    branches:
-      - Alpha
+    branches: [Alpha]
     paths:
       - "manuscripts/**/*.text"
+      - "scripts/typeset_manuscripts.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
   workflow_dispatch:
 
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sabnam-manuscript-pdfs
+  group: sabnam-typeset-manuscripts
   cancel-in-progress: false
 
 jobs:
@@ -26,124 +26,15 @@ jobs:
           ref: Alpha
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Install PDF renderer
-        run: python -m pip install --disable-pip-version-check reportlab
-
-      - name: Build all six PDFs
+      - name: Install Pandoc and XeLaTeX
         run: |
-          python - <<'PY'
-          from pathlib import Path
-          from xml.sax.saxutils import escape
-          import re
-          from reportlab.lib import colors
-          from reportlab.lib.enums import TA_CENTER
-          from reportlab.lib.pagesizes import A4
-          from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
-          from reportlab.lib.units import mm
-          from reportlab.pdfbase import pdfmetrics
-          from reportlab.pdfbase.ttfonts import TTFont
-          from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Preformatted
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
 
-          root = Path("manuscripts")
-          jobs = [
-              (root / "Theorem-I/Manuscript_Theorem_I.text", root / "Theorem-I/Manuscript_Theorem_I.pdf"),
-              (root / "Theorem-II/Manuscript_Theorem_II.text", root / "Theorem-II/Manuscript_Theorem_II.pdf"),
-              (root / "Theorem-III/Manuscript_Theorem_III.text", root / "Theorem-III/Manuscript_Theorem_III.pdf"),
-              (root / "Theorem-IV/Manuscript_Theorem_IV.text", root / "Theorem-IV/Manuscript_Theorem_IV.pdf"),
-              (root / "Theorem-V/Manuscript_Theorem_V.text", root / "Theorem-V/Manuscript_Theorem_V.pdf"),
-              (root / "MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text",
-               root / "MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf"),
-          ]
+      - name: Build all six PDFs with mathematical typesetting
+        run: python3 scripts/typeset_manuscripts.py
 
-          regular = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-          bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-          mono = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
-          pdfmetrics.registerFont(TTFont("DejaVu", regular))
-          pdfmetrics.registerFont(TTFont("DejaVu-Bold", bold))
-          pdfmetrics.registerFont(TTFont("DejaVu-Mono", mono))
-
-          base = getSampleStyleSheet()
-          title_style = ParagraphStyle(
-              "ManuscriptTitle", parent=base["Title"], fontName="DejaVu-Bold",
-              fontSize=15, leading=19, alignment=TA_CENTER, spaceAfter=7)
-          subtitle_style = ParagraphStyle(
-              "ManuscriptSubtitle", parent=base["Normal"], fontName="DejaVu",
-              fontSize=9.5, leading=13, alignment=TA_CENTER,
-              textColor=colors.HexColor("#444444"), spaceAfter=16)
-          body_style = ParagraphStyle(
-              "ManuscriptBody", parent=base["BodyText"], fontName="DejaVu",
-              fontSize=8.4, leading=11.5, spaceAfter=4.2,
-              allowWidows=0, allowOrphans=0)
-          h1 = ParagraphStyle(
-              "ManuscriptH1", parent=base["Heading1"], fontName="DejaVu-Bold",
-              fontSize=12, leading=15, spaceBefore=11, spaceAfter=5, keepWithNext=True)
-          h2 = ParagraphStyle(
-              "ManuscriptH2", parent=base["Heading2"], fontName="DejaVu-Bold",
-              fontSize=10, leading=13, spaceBefore=8, spaceAfter=4, keepWithNext=True)
-          metadata = ParagraphStyle(
-              "ManuscriptMeta", parent=body_style, fontSize=8, leading=10.5)
-          code_style = ParagraphStyle(
-              "ManuscriptCode", parent=body_style, fontName="DejaVu-Mono",
-              fontSize=7.2, leading=9.3, leftIndent=8, spaceAfter=4)
-
-          def footer(canvas, doc):
-              canvas.saveState()
-              canvas.setFont("DejaVu", 7)
-              canvas.setFillColor(colors.HexColor("#666666"))
-              canvas.drawString(17*mm, 10*mm, "SABNAM | Md Safarujjaman | Draft reading copy")
-              canvas.drawRightString(A4[0]-17*mm, 10*mm, f"Page {doc.page}")
-              canvas.restoreState()
-
-          for src, dst in jobs:
-              if not src.is_file():
-                  raise FileNotFoundError(f"Missing canonical manuscript: {src}")
-              text = src.read_text(encoding="utf-8")
-              lines = text.splitlines()
-              story = []
-              for i, raw in enumerate(lines):
-                  line = raw.strip()
-                  if not line:
-                      story.append(Spacer(1, 2.5))
-                      continue
-                  if i == 0:
-                      story.append(Paragraph(escape(line), title_style))
-                      continue
-                  if i == 1:
-                      story.append(Paragraph(escape(line), subtitle_style))
-                      continue
-                  if line in {"ABSTRACT", "KEYWORDS", "CONTENTS"} or re.match(r"^\d+(?:[A-Z])?\.\s", line) or line.startswith(("PART I", "PART II", "PART III", "PART IV", "PART V", "PART VI", "PART VII", "APPENDIX ")):
-                      story.append(Paragraph(escape(line), h1))
-                  elif re.match(r"^(?:\d+\.\d+|[A-Z]\.\d+)(?:\.|\s)", line) or line.startswith(("Gate ", "B.", "A.")):
-                      story.append(Paragraph(escape(line), h2))
-                  elif line.startswith(("Author:", "Research programme:", "Repository:", "Manuscript status:", "Rights:")):
-                      story.append(Paragraph(escape(line), metadata))
-                  elif line.startswith(("- ", "* ")):
-                      story.append(Paragraph("• " + escape(line[2:]), body_style))
-                  elif line.startswith(("\\[", "\\]", "\\begin{", "\\end{")) or "\\begin{" in line:
-                      story.append(Preformatted(line, code_style))
-                  elif line.startswith("END OF ") or line.startswith("END OF MASTER"):
-                      story.append(Spacer(1, 8))
-                      story.append(Paragraph(f"<b>{escape(line)}</b>", subtitle_style))
-                  else:
-                      story.append(Paragraph(escape(line), body_style))
-
-              dst.parent.mkdir(parents=True, exist_ok=True)
-              doc = SimpleDocTemplate(
-                  str(dst), pagesize=A4, rightMargin=17*mm, leftMargin=17*mm,
-                  topMargin=17*mm, bottomMargin=18*mm,
-                  title=lines[0] if lines else dst.stem,
-                  author="Md Safarujjaman",
-                  subject="SABNAM mathematical research manuscript — draft reading copy")
-              doc.build(story, onFirstPage=footer, onLaterPages=footer)
-              print(f"Built {dst} from {src} ({len(text)} UTF-8 characters)")
-          PY
-
-      - name: Commit PDFs to their manuscript directories
+      - name: Commit generated PDFs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -154,8 +45,8 @@ jobs:
           git add manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
           git add manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf
           if git diff --cached --quiet; then
-            echo "PDFs already match the current manuscript texts."
+            echo "Typeset PDFs are already current."
           else
-            git commit -m "Build six SABNAM manuscript PDFs"
+            git commit -m "Rebuild SABNAM manuscripts with XeLaTeX math typesetting"
             git push origin HEAD:Alpha
           fi
