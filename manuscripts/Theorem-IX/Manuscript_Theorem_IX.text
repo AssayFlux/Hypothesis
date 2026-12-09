@@ -1,6 +1,6 @@
 THEOREM IX — DENSITY PERTURBATION, INERTIA RESPONSE AND A ROBUST STABILITY MARGIN
 Author: Md Safarujjaman
-Status: CONDITIONAL ANALYTIC THEOREM PROVED; COUPLED OLOID DYNAMICS AND PHYSICAL MASS-FLUX MODEL OPEN.
+Status: DENSITY-TO-INERTIA AND TORQUE-FREE ROTATIONAL STABILITY THEOREMS PROVED FOR A FIXED-SHAPE RIGID BODY; CONTINUOUS-CONTACT ROLLING AND MASS-FLUX DYNAMICS OUTSIDE SCOPE.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
@@ -43,13 +43,11 @@ V_dot=x^T(A^T P+PA)x
 <=-[lambda_min(Q)-2||P||_2||E||_2]||x||^2.
 The stated bound makes the bracket strictly positive, so V_dot<0 for x!=0. The linear system is exponentially asymptotically stable.
 
-5. INTERPRETATION: HOW MUCH MASS CHANGE IS TOO MUCH?
-The bound is model-dependent. To convert it into a mass-change threshold, one must prove a sensitivity estimate such as
-||A(mu)-A(mu_0)||_2 <= K_M |delta M| + K_c ||delta c|| + K_I ||delta I_C||.
-Combining this with the Lyapunov inequality gives a sufficient (not necessary) safe region in the measurable mass-property changes. Outside that region, stability is not thereby disproved; the bound is only inconclusive. A genuine destabilization threshold requires solving the selected model's eigenvalue crossing or nonlinear stability problem.
+5. INTERPRETATION: HOW MUCH DENSITY CHANGE CHANGES ROTATIONAL STABILITY?
+For the explicit torque-free flight model, stability is controlled by the ordering of the three principal moments, not by total mass alone. The density mode eta determines Delta I through a spatially weighted integral. The exact central-inertia expansion and sufficient no-crossing inequality are proved in [the density/inertia/intermediate-axis closure](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md). If either adjacent principal-moment gap closes, the intermediate-axis classification changes and the repeated-eigenvalue case must be analysed separately. A scalar percentage change in total mass is insufficient.
 
 6. LIMITATIONS
-Mass redistribution at fixed total mass can alter c and I_C. Uniform density scaling on fixed geometry scales M and I_C by the same factor and leaves c unchanged. Open-system mass exchange requires momentum flux terms and a transport theorem. A general expression M v_dot=F_ext+u_rel M_dot is convention-dependent and is not asserted without a control-volume derivation. The theorem does not supply an oloid-specific A(mu), K, equilibrium or bifurcation.
+The new rotational-stability theorem applies to a frozen density profile during a torque-free detached flight interval. It does not model the transient internal flow while density is being redistributed, mass entering or leaving the body, or continuous support-constrained rolling. Open-system mass exchange requires momentum-flux terms and a transport theorem. Continuous rolling stability requires a separate contact-constrained Euler/Lagrange linearization.
 
 7. OPEN GATES
 (A) Choose a material density transport law or boundary mass-flux law.
@@ -60,3 +58,8 @@ Mass redistribution at fixed total mass can alter c and I_C. Uniform density sca
 
 8. VERIFICATION
 The dedicated suite checks density-variation identities on discrete quadrature, fixed-angular-momentum response, Lyapunov inequalities and stability preservation for deterministic matrix perturbations. It is numerical regression, not proof of a physical oloid stability threshold.
+
+
+9. PHYSICAL CLOSURE — DENSITY-DEPENDENT INERTIA AND INTERMEDIATE-AXIS STABILITY
+
+The new [density/inertia/intermediate-axis closure](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) derives an exact central-inertia expansion for a prescribed density mode, a rigorous principal-gap preservation margin, fixed-angular-momentum spin sensitivity, and the intermediate-axis growth exponent. This closes the frozen-parameter torque-free rotational stability question. It does not claim a mass-induced instability theorem for the oloid's continuous rolling phase. The new independent physical regression is `test_theorem_ix_density_spin_physical.py`.
