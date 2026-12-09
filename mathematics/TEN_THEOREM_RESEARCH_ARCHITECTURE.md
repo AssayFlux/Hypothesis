@@ -69,9 +69,9 @@ Any change to one of these choices defines a different path space and requires a
 | IV | Full fixed-endpoint path-component classification | Establishes exactly two components, distinguished by relative orientation parity | Internally proved at the declared scope |
 | V | Weak homotopy type of the hybrid path space | Central theorem: weak equivalence with the ordinary orientation path space | Internal V0–V6 proof dossier complete; specialist review open |
 | VI | Mode-itinerary rigidity in synchronized hybrid J1 | Studies the stronger topology that retains discrete mode labels | Internal proof complete for finite-switch model; not a complete component classification |
-| VII | Impact transitions and energy exchange | Extends the kinematic path model by an explicitly defined impact/reset law | Open; current single-contact identity is standard mechanics |
-| VIII | Entropy production during indefinitely sustained rolling | Couples a specified dissipative rolling law to a defined thermodynamic system | Open; no universal entropy conclusion follows from infinite duration |
-| IX | Mass redistribution, density, inertia and stability | Couples density evolution and mass properties to a specified rolling dynamics | Open; no universal mass-change destabilization ratio exists |
+| VII | Simultaneous multi-contact impact and energy inequality | Extends the kinematic model by a finite-contact complementarity reset | Conditional theorem proved for the declared Newton law; physical segment-impact validation open |
+| VIII | Bounded-temperature long-time entropy criterion | Couples specified dissipated power to a defined thermal system | Conditional integral theorem proved; physical dissipation law and temperature bounds open |
+| IX | Density variation, inertia response and Lyapunov stability margin | Couples density perturbations and inertia to a specified linearized dynamics | Conditional first-variation and stability-persistence theorems proved; oloid dynamics/sensitivity open |
 | X | Scale and frame covariance of the hybrid path-space classification | Proves the radius and rigid-frame invariance of the central classification | Internally proved; external review remains open |
 
 ## 5. Dependency map
@@ -88,11 +88,11 @@ Any change to one of these choices defines a different path space and requires a
 \text{weak homotopy type (V)}.
 \]
 
-Theorem VI is a topology extension of the same finite-mode model. Theorems VII–IX are physical-model extensions: each must define its own enlarged state, constitutive assumptions, and admissible transitions before any theorem is stated. Theorem X supplies a normalization/covariance result for the base kinematic model.
+Theorem VI is a topology extension of the same finite-mode model. Theorems VII–IX are conditional physical-model extensions. Their analytic claims are now proved under explicit hypotheses; the physical contact, dissipation, density-transport and coupled-dynamics models remain separate validation gates. Theorem X supplies a normalization/covariance result for the base kinematic model.
 
 Theorem II is not silently assumed as a logical dependency of Theorems III–V. Theorem III is a constructive special case and is not the proof of Theorem IV. Theorem V strengthens the component-level conclusion of IV.
 
-## 6. Theorem VII — impact extension: proof target
+## 6. Theorem VII — simultaneous impact theorem and physical extension gates
 
 Start with a rigid body of positive-definite generalized mass matrix \(M\), a single frictionless contact Jacobian \(J\), unit contact normal \(n\), and closing normal speed
 \[
@@ -113,7 +113,7 @@ T(u^-)-T(u^+)
 
 This is a standard single-contact impact identity, not the original discovery. The research target is to derive the correct contact Jacobians and impact/reset correspondence for the specified support strata, including a mathematically justified multi-contact law on segment support. Friction, complementarity, impulse nonuniqueness, repeated impacts, and impact-induced mode schedules must be addressed explicitly. No collision result may be inserted into Theorem V without redefining its path space.
 
-## 7. Theorem VIII — entropy extension: proof target
+## 7. Theorem VIII — long-time entropy theorem and physical extension gates
 
 Choose a closed or open thermodynamic system before writing an entropy theorem. For a closed system exchanging heat \(\dot Q_k\) with reservoirs at fixed temperatures \(T_k>0\), and with internal entropy production \(\sigma\ge0\),
 \[
@@ -126,7 +126,7 @@ S_{\mathrm{gen}}(T)=\int_0^T\frac{D(t)}{T(t)}\,dt.
 
 A precise long-time theorem must specify the constitutive law, thermal boundary, temperature bounds, forcing, and existence of the trajectory. Infinite duration alone proves neither finite nor infinite entropy production. Open systems additionally require matter/entropy flux terms.
 
-## 8. Theorem IX — variable mass and stability extension: proof target
+## 8. Theorem IX — density/inertia and stability theorem with physical extension gates
 
 For a fixed reference body region \(B\) and density \(\varrho(x,t)\ge0\), define
 \[
