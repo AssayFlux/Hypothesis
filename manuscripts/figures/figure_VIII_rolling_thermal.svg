@@ -1,21 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
-<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
-<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Rolling resistance and thermal entropy balance</text>
-<rect x="42" y="105" width="190" height="120" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-<text x="137" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">Rolling coordinate</text>
-<text x="137" y="171" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#1e3a8a">θ, θ̇</text>
-<text x="137" y="198" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">J(θ), Qᵣ = −cᵣθ̇</text>
-<path d="M232 165 L315 165" stroke="#0f766e" stroke-width="4"/><path d="M300 154 L318 165 L300 176" fill="none" stroke="#0f766e" stroke-width="4"/>
-<text x="274" y="143" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#0f766e">D = cᵣθ̇²</text>
-<rect x="320" y="105" width="165" height="120" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-<text x="402" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#92400e">Thermal node</text>
-<text x="402" y="171" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#92400e">C Ṫ = D − h(T−Tₐ)</text>
-<text x="402" y="198" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#92400e">temperature T</text>
-<path d="M485 165 L568 165" stroke="#0f766e" stroke-width="4"/><path d="M553 154 L571 165 L553 176" fill="none" stroke="#0f766e" stroke-width="4"/>
-<text x="526" y="143" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#0f766e">h(T−Tₐ)</text>
-<rect x="572" y="105" width="112" height="120" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-<text x="628" y="148" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#166534">Reservoir</text>
-<text x="628" y="179" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#166534">Tₐ</text>
-<text x="360" y="280" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#334155">σ = D/T + h(T−Tₐ)²/(T Tₐ) ≥ 0</text>
-<text x="360" y="312" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Coast-down: finite entropy • driven nonzero speed: divergent total entropy</text>
-</svg>
+
+<g>
+<path d="M120 660 L520 530 L760 585 L360 720Z" fill="#d9e3ec" stroke="#526b83" stroke-width="3"/><path d="M120 660 L120 690 L360 750 L360 720Z" fill="#9eafc0" stroke="#526b83" stroke-width="2"/>
+<path d="M235 445 C240 340 345 270 475 285 C600 300 665 390 625 480 C585 570 430 600 310 540 C255 510 225 475 235 445Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
+<path d="M235 445 C345 465 490 440 625 480 M285 350 C390 395 520 390 635 425" fill="none" stroke="#a2c8e8" stroke-width="2"/>
+<path d="M305 560 C375 605 485 610 565 570" fill="none" stroke="#e69a35" stroke-width="6" stroke-dasharray="9 7"/>
+<path d="M420 450 C475 405 535 405 575 445" fill="none" stroke="#0b8b86" stroke-width="4"/><path d="M555 428 l22 18 -27 4" fill="#0b8b86"/>
+<text x="470" y="380" class="call">ω = θ̇</text><text x="250" y="610" class="call">rolling contact</text>
+<path d="M430 445 L430 315" stroke="#d65b45" stroke-width="4"/><path d="M418 335 L430 310 L442 335" fill="none" stroke="#d65b45" stroke-width="4"/><text x="445" y="315" class="small">N</text>
+<rect x="735" y="205" width="355" height="420" rx="18" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
+<text x="765" y="250" class="call">Energy → heat → entropy</text>
+<rect x="770" y="285" width="280" height="72" rx="12" fill="#e5f0fb" stroke="#5b8bb7" stroke-width="2"/><text x="795" y="315" class="math">Qᵣ = −cᵣ θ̇</text><text x="795" y="340" class="small">rolling resistance</text>
+<path d="M910 357 V395" class="axis"/><path d="M900 382 l10 15 10 -15" fill="none" stroke="#43566d" stroke-width="3"/>
+<rect x="770" y="405" width="280" height="82" rx="12" fill="#fff0d8" stroke="#c58b35" stroke-width="2"/><text x="795" y="438" class="math">D = cᵣ θ̇²</text><text x="795" y="465" class="small">dissipated power / heat</text>
+<path d="M910 487 V525" class="axis"/><path d="M900 512 l10 15 10 -15" fill="none" stroke="#43566d" stroke-width="3"/>
+<rect x="770" y="535" width="280" height="68" rx="12" fill="#e0f3ec" stroke="#218477" stroke-width="2"/><text x="795" y="565" class="math">σ = D/T + hΔT²/(TTₐ)</text><text x="795" y="590" class="small">nonnegative entropy production</text>
+<text x="135" y="805" class="small">Lumped thermal closure; no claim that ideal no-slip rolling itself is dissipative.</text>
+</g>
