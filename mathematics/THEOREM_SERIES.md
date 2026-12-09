@@ -65,7 +65,7 @@ Theorem V and later may address generalization to other convex bodies, support-s
 6. Every installment must distinguish standard results, known oloid properties, model-specific derivations, and genuinely new claims.
 
 
-The proof record for Gates 5.2–5.3 is [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). It is an orientation-family result, not a completion of the hybrid equal-parity homotopy.
+The orientation-stage proof for Gates 5.2–5.3 is [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md); the full hybrid completion is in [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
 
 
 The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Gates 5.2–5.3 are orientation-family lemmas; Gates 5.4–5.6 complete the admissible hybrid homotopy and exact endpoint gluing.
