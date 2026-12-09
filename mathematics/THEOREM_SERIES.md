@@ -53,16 +53,32 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 ## Theorem V — Homotopy Type of the No-Slip Oloid Path Space
 
-**Candidate statement.** For every pair of contact poses, the orientation projection from the specified finite-schedule, globally (C^1), hybrid point/segment no-slip path space (with exact complete endpoints and uniform (C^0) topology) to the ordinary fixed-endpoint orientation path space is conjectured to be a weak homotopy equivalence. The proposed proof uses a continuous tie-stopping lemma, exact rectangle loops, uniform small-translation steering, tie-inclusive local endpoint steering, and a Hurewicz-fibration comparison.
+**Theorem statement.** Let \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\) be the canonical finite-schedule, globally \(C^1\), point/segment no-slip path space with instantaneous tie compatibility, exact complete \(SE(3)\) endpoints and uniform \(C^0\) topology. Let \(\mathcal Q(R_0,R_1)\) be the ordinary continuous orientation path space with the same orientation endpoints. For every pair of contact poses \(g_0=(R_0,p_0)\), \(g_1=(R_1,p_1)\), including endpoints on the tie surface, the orientation projection
+\[
+\rho:\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\longrightarrow\mathcal Q(R_0,R_1),
+\qquad (R,p)\longmapsto R
+\]
+is a weak homotopy equivalence.
 
-**Status:** **CONJECTURAL — PROOF UNDER ADVERSARIAL AUDIT.** The exact path-space definition is now reconciled with Theorem IV after radius and world-frame normalization. V1 (polynomial tie-stopping) and V2 (strict-chart rectangle displacement) are proved in the initial audit. The exact cubic rectangle steering core and compact-side uniform local IFT are also established, but the full all-orientation cutoff/connector assembly remains open. Tie-inclusive local steering and the endpoint-fibration proof remain unverified. Numerical tests are not accepted as proof.
+**Status:** **PROVED AT THE DECLARED SCOPE — INTERNAL PROOF COMPLETE.** The proof reconciles the exact path class with Theorem IV, establishes continuous polynomial tie-stopping, exact strict-chart rectangle displacement, uniform small-translation steering at every orientation, tie-inclusive local endpoint steering, and a Serre-fibration comparison. The stronger Hurewicz-fibration assertion in the source draft is not claimed; the directly proved Serre property is sufficient for the long exact homotopy sequence.
 
-**Conditional consequences if proved:** every endpoint fibre is nonempty and weakly equivalent to (Omega SO(3)); hence two path components, with (pi_1=0) and (pi_2congmathbb Z) on each component. These are conjectural consequences, not current results.
+**Consequences:** every endpoint fibre is nonempty and weakly equivalent to \(\Omega SO(3)\). There are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\):
+\[
+\pi_0(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}})\cong\mathbb Z_2,\qquad
+\pi_1(\mathcal P^{(c)})=0,\qquad
+\pi_2(\mathcal P^{(c)})\cong\mathbb Z.
+\]
 
-**Canonical programme:** [Theorem V proof programme and adversarial gate plan](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).  
-**Initial adversarial audit:** [V0–V2 and the initial V3 derivation](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md).  
-**Gate V3 proof:** [Uniform small-translation steering](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).  
-**Prior art:** [Theorem V targeted literature and novelty audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+**Proof records:**
+- [V1 continuous polynomial tie-stopping](../research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md).
+- [V2 exact strict-chart rectangle identity and V3 uniform small-translation steering](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
+- [V4 tie-inclusive local endpoint steering](../research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md).
+- [V5 endpoint Serre fibration](../research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md).
+- [V6 weak homotopy equivalence](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
+- [Theorem V proof programme and gate register](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).
+- [Theorem V targeted prior-art and literature audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+
+**Review boundary:** this is an internally completed proof, not independent peer review or proof of novelty. Independent specialist verification, exhaustive priority assessment, bibliography reconciliation and publication hardening remain outstanding.
 
 ## Later theorems
 
