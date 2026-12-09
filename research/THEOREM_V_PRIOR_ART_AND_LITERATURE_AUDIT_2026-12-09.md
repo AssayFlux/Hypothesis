@@ -144,3 +144,8 @@ The follow-up search located several further works that should be included in th
 ### Consequence for the proof strategy
 
 Theorem V should be positioned as a model-specific theorem about a hybrid admissible class, not as a new endpoint-fibration principle. The literature also makes it important to investigate singular/abnormal trajectories and to verify whether a smooth bracket-generating distribution model can genuinely encode the strict point modes without changing the finite-schedule, tie and uniform-(C^0) requirements. No such reduction has yet been proved.
+
+
+## Status update — 9 December 2026
+
+Theorem V has since been proved internally at the exact finite-schedule globally C1 and uniform C0 scope; see the [V6 proof](theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) and the [completed proof programme](theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). This does not change the literature audit's novelty conclusion: the endpoint-fibration method is classical, and the exact hybrid oloid result was not located in the targeted search, but exhaustive priority remains unresolved pending MathSciNet/zbMATH, citation-chain, thesis and non-English searches plus specialist opinion.
