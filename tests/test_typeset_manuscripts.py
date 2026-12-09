@@ -66,8 +66,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         slash = chr(92)
         source = "where w=sum_j lambda_j s_j and min_j rho_j <= 1."
         result = MODULE.legacy_inline_math(source)
-        self.assertIn(slash + "(\\\\sum_{j}" , result)
-        self.assertIn(slash + "(\\\\lambda_{j}" , result)
+        self.assertIn(slash + "(\\sum_{j}" , result)
+        self.assertIn(slash + "(\\lambda_{j}" , result)
         self.assertIn(slash + "min" , result)
         self.assertNotIn("sum_j", result)
         self.assertNotIn("lambda_j", result)
