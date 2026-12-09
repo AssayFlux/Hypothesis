@@ -3249,15 +3249,15 @@ C.1 Purpose and limitations
 The repository includes a separate Python numerical-verification program at
 `manuscripts/Mathematical-Verification/test_sabnam_formulas.py`. It is executed by
 `.github/workflows/verify-sabnam-mathematics.yml`, independently of the PDF
-typesetting tests. The current recorded successful run is GitHub Actions run
-48290658577 on Alpha, commit 9212b2e8b26975a47067fc14df0ef460ccde7f52
+typesetting tests. The expanded current run is GitHub Actions run
+48291687256 on Alpha, commit 1bd47bea6b7496e05d284e04835f57bd9cc67caa
 (9 December 2026). The Python runtime was 3.14.4.
 
-The run passed the five implemented check groups:
+The run passed the seven implemented check groups:
 
 | Check | Sample size | Maximum absolute error | Tolerance |
 |---|---:|---:|---:|
-| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
+| Tie-segment orthogonality and length | 84 sign/parameter samples | 4.440892098500626e-16 | 2e-12 |\n| Segment-orbit quartic and elliptic-period normalization | 101 quartic samples; independent integral comparison | 9.769962616701378e-15 (period) | 2e-12 |\n| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
 | Strict support-branch dominance | 289 chart grid points | PASS | strict inequality |
 | Local curvature (F_{ac}) | 3 points | 6.477481745426061e-11 | 2e-8 |
 | Exact rectangle holonomy | 3 rectangles | 3.0005295123536335e-17 | 2e-10 |
