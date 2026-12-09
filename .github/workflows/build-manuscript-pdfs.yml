@@ -65,3 +65,5 @@ jobs:
             git commit -m "Rebuild SABNAM manuscripts with XeLaTeX math typesetting"
             git push origin HEAD:Alpha
           fi
+
+# Validation trigger: rerun the typesetting pipeline after inline-math filename protection.
