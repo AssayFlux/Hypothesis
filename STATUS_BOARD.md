@@ -57,7 +57,7 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 
 **Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 establishes that equal-parity paths are connected and hence yields exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
 
-Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV is now **PROVED**, conditional on the declared path space being nonempty; its component set is in bijection with \\(\\mathbb Z_2\\). The full Gate 5.4–5.6 proof is linked in the 9 December 2026 proof addendum.
+Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV is now **PROVED**, conditional on the declared path space being nonempty; its component set is in bijection with \(\mathbb Z_2\). The full Gate 5.4–5.6 proof is linked in the 9 December 2026 proof addendum.
 
 ## Five-stage publication execution plan
 
