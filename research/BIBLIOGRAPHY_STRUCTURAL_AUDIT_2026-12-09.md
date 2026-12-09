@@ -8,10 +8,11 @@ The central bibliography contains **40 unique BibTeX keys** and the theorem cros
 - a venue or publishing route is present (journal, booktitle, publisher, institution or howpublished);
 - a stable locator is present (DOI, URL, eprint or ISBN).
 
-The audit identified seven records without stable locators. Their records were completed using publisher, journal, author or institutional catalogue pages:
+The audit identified eight records without stable locators. Their records were completed using publisher, journal, author or institutional catalogue pages:
 
 | Record | Added identifier |
 |---|---|
+| Collins (2005) | Official CWI report PDF: https://ir.cwi.nl/pub/10945/10945D.pdf |
 | Hall (2015) | DOI 10.1007/978-3-319-13467-3; print ISBN 978-3-319-13466-6 |
 | Lynch–Park (2017) | DOI 10.1017/9781316661239; ISBN 9781107156302 |
 | Rockafellar (1970) | ISBN 9780691015866; Princeton University Press URL |
