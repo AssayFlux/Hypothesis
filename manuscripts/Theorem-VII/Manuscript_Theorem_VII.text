@@ -4,7 +4,7 @@ Status: RIGID-BODY FRICTIONLESS OLOID LINE-CONTACT CLOSURE PROVED UNDER THE DECL
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
-We extend the prescribed kinematic model by a separate rigid-body impact reset. For a finite set of frictionless unilateral contacts that are all closing at activation, a positive-definite generalized mass matrix, linearly independent normal contact rows, and a simultaneous Newton complementarity law with common restitution e in [0,1], the impulse exists uniquely and cannot increase kinetic energy. The result is conditional on the chosen impact law; it does not assert that every real oloid impact obeys that law.
+We extend the prescribed kinematic model by a separate rigid-body impact reset. For a finite set of frictionless unilateral contacts that are all closing at activation, a positive-definite generalized mass matrix, linearly independent normal contact rows, and a simultaneous Newton complementarity law with common restitution e in [0,1], the effective endpoint impulse moments and rigid-body post-impact velocity are unique and cannot increase kinetic energy. The underlying continuous pressure distribution need not be unique. The result is conditional on the chosen impact law; it does not assert that every real oloid impact obeys that law.
 
 ![Figure VII. Oloid tie-segment impact and endpoint impulse reduction.](../figures/figure_VII_segment_impact.svg)
 
