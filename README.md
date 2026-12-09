@@ -103,7 +103,7 @@ The finite-schedule, globally C1 path-space definition and its junction, endpoin
 
 ## 9 December 2026 — Theorem IV Gates 5.2–5.3
 
-The relative orientation homotopy and relative tie-genericity obligations have been proved for the reduced finite-schedule boundary class. See [the Gate 5.2–5.3 proof record](research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). These are orientation-only results; the instantaneous hybrid tie rule, parameterized tie-stopping, translation lift, and exact endpoint correction remain to be proved. Theorem IV remains **OPEN**.
+The relative orientation homotopy and relative tie-genericity obligations have been proved for the reduced finite-schedule boundary class. See [the Gate 5.2–5.3 proof record](research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). These are orientation-stage results; their remaining hybrid-admissibility and endpoint obligations were subsequently proved in the Gate 5.4–5.6 completion record below.
 
 
 ## 9 December 2026 — Theorem IV proved
