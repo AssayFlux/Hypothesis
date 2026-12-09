@@ -114,3 +114,6 @@ The canonical theorem series comprises Theorems I–V. The active repository-wid
 The five results retain their original numbers. Theorem I is the support-face result; II is the segment-stratum/holonomy result with novelty unresolved; III is one explicit pairwise homotopy; IV is the two-component classification conditional on nonemptiness; V is the weak-homotopy result with an internal V0–V6 dossier and external review still open. Supporting connection, matrix-transport, conditional-connection and Lagrangian calculations are not additional numbered theorems.
 
 The requested all-theorems paper must contain I–V, their complete hypotheses and proofs, and a theorem-by-theorem prior-art boundary. Do not create the plain-text manuscript until the proof and citation gates in the master plan pass.
+
+
+**Whole-series audit:** Theorem I received a fresh internal recheck on 9 December 2026; no defect was found in the support-face argument. See [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](../research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). The phase-convention correction for Theorem II is recorded in the prior-work comparison. Theorem III–V still require fresh end-to-end adversarial rechecks and independent specialist review. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
