@@ -370,7 +370,7 @@ This pass is not a peer review or final proof certification. See [whole-series a
 - **Theorem IV PDF:** not yet produced; it will follow text stabilization and validation.
 - **Theorem V:** [`Manuscript_Theorem_V.text`](manuscripts/Theorem-V/Manuscript_Theorem_V.text) — **draft 1 created**, containing V0–V6 proof appendices and the Serre-only fibration statement. Supporting audit and prior-art files are included.
 - **Theorem V PDF:** not yet produced; it will follow text stabilization and validation.
-- **Master manuscript:** not yet created. Its directory will be output-only and contain only the integrated text and PDF.
+- **Master manuscript:** [`Master_Manuscript_All_Five_Theorems.text`](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text) — **draft 1 created**, compiling all five theorem chapters. The master directory contains only this text file; its PDF follows text reconciliation.
 - **Production plan:** [six-manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - **Directory policy:** [manuscripts/README.md](manuscripts/README.md).
 
