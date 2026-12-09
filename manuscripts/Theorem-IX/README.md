@@ -1,0 +1,3 @@
+# IX — Variable mass, density, inertia and stability
+
+**OPEN research programme; no universal destabilization threshold claimed.** Separate mass exchange, redistribution at fixed mass, and volume/material change. For density ρ, M=∫ρdV, c=M⁻¹∫ρx dV, I=∫ρ(|x−c|²I₃−(x−c)(x−c)ᵀ)dV. Open-system momentum balance must include momentum flux; Mv̇=F_ext+u_rel Ṁ is convention-dependent. Stability needs a defined dynamical system and spectral criterion; mass change alone does not imply destabilization. Gates: derive M,c,I, couple to rolling dynamics, define stability metric and prove quantitative threshold. Numerical suite checks discrete tensors and simple linear systems only.

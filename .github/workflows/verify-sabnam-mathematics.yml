@@ -1,54 +1,63 @@
-name: SABNAM mathematical numerical verification
-
+name: SABNAM theorem-by-theorem verification
 on:
   push:
     branches: [Alpha]
     paths:
       - "manuscripts/Mathematical-Verification/**"
-      - "manuscripts/Theorem-I/Manuscript_Theorem_I.text"
-      - "manuscripts/Theorem-II/Manuscript_Theorem_II.text"
-      - "mathematics/FOUNDATIONS_AND_CONVENTIONS.md"
-      - "mathematics/LOCAL_POINT_CONTACT_CONNECTION.md"
-      - "mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md"
+      - "manuscripts/Theorem-*/**"
+      - "mathematics/**"
+      - "tests/**"
       - ".github/workflows/verify-sabnam-mathematics.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
-
 concurrency:
-  group: sabnam-mathematical-verification
+  group: sabnam-theorem-verification
   cancel-in-progress: false
-
 jobs:
-  numerical-regression:
-    name: Independent formula regression checks
+  theorem-formulas:
+    name: Independent theorem formula suites
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        script: [test_theorem_iii_pairwise.py, test_theorem_iv_parity.py, test_theorem_v_weak_homotopy.py, test_theorem_vi_j1_formula.py, test_theorem_vii_collision.py, test_theorem_viii_entropy.py, test_theorem_ix_mass_stability.py, test_theorem_x_scales.py]
     steps:
-      - name: Check out Alpha
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: Alpha
-
-      - name: Run reproducible numerical checks
+      - name: Run theorem-specific suite
         run: |
-          set -o pipefail
+          set -euo pipefail
           python3 --version
-          mkdir -p verification-results
-          python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee verification-results/sabnam-numerical-results.json
-          python3 manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee verification-results/theorem-i-near-tie.json
-          python3 manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee verification-results/theorem-ii-su2-lift.json
-
-      - name: Upload test code and recorded results
-        uses: actions/upload-artifact@v4
+          python3 "manuscripts/Mathematical-Verification/${{ matrix.script }}" | tee "result-${{ matrix.script }}.json"
+      - uses: actions/upload-artifact@v4
         with:
-          name: sabnam-mathematical-verification
+          name: theorem-formula-${{ matrix.script }}
           path: |
-            manuscripts/Mathematical-Verification/test_sabnam_formulas.py
-            manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py
-            manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
-            verification-results/sabnam-numerical-results.json
-            verification-results/theorem-i-near-tie.json
-            verification-results/theorem-ii-su2-lift.json
+            manuscripts/Mathematical-Verification/${{ matrix.script }}
+            result-${{ matrix.script }}.json
+          if-no-files-found: error
+          retention-days: 90
+  core-regressions:
+    name: Core theorem I-II and connection regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Alpha
+      - run: |
+          set -euo pipefail
+          python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee base-formulas.json
+          python3 manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee theorem-i.json
+          python3 manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee theorem-ii.json
+          python3 -m unittest discover -s tests -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sabnam-core-regressions
+          path: |
+            base-formulas.json
+            theorem-i.json
+            theorem-ii.json
           if-no-files-found: error
           retention-days: 90
