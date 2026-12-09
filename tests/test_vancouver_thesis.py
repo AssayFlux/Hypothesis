@@ -22,9 +22,9 @@ class VancouverThesisTests(unittest.TestCase):
     def test_author_metadata_is_on_title_page_not_in_body(self):
         rendered = make_markdown(self.source)
         self.assertIn('author: "Md Safarujjaman (ORCID: 0009-0003-0132-332X)"', rendered)
-        self.assertNotIn("\\nAuthor: Md Safarujjaman", rendered)
-        self.assertNotIn("\\nORCID:", rendered)
-        self.assertNotIn("\\nDate:", rendered)
+        self.assertNotIn("Author: Md Safarujjaman", rendered)
+        self.assertNotIn("ORCID: https://", rendered)
+        self.assertNotIn("Date: 9 December", rendered)
 
     def test_no_roman_theorem_labels_in_thesis(self):
         self.assertIsNone(re.search(
