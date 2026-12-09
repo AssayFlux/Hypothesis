@@ -147,6 +147,7 @@ It will be created only after the following are complete:
 6. Write the paper as a self-contained article: abstract, definitions, model boundary, theorem, complete lemmas and proofs, prior work, limitations, acknowledgements/AI disclosure if required, and references.
 7. Validate the plain-text file for missing symbols, broken equations, missing references and encoding errors. A separate typeset PDF may be produced later if needed.
 8. Prepare a professor-facing cover note that asks for mathematical criticism, not endorsement.
-9. Prepare Zenodo metadata (title, author, description, keywords, version, rights/licence statement and related GitHub repository) for the author's approval.
+9. Prepare a professor-facing package addressed to a professor at the University of Calcutta (confirm the exact department and recipient before sending), including the theorem statement, proof dependency map, and specific referee questions.
+10. Prepare Zenodo metadata (title, author, description, keywords, version, rights/licence statement and related GitHub repository) for the author's approval.
 
 **No Zenodo upload, DOI reservation, release, or professor email is part of this plan.** The author will review and approve the final text and metadata before any external action.
