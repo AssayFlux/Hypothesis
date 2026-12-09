@@ -1,32 +1,50 @@
-SABNAM — THEOREM VIII RESEARCH MANUSCRIPT
-Entropy Balance and Long-Time Thermodynamic Behaviour of Rolling Oloids
-
+THEOREM VIII — LONG-TIME ENTROPY CRITERION FOR DISSIPATIVE ROLLING
 Author: Md Safarujjaman
-Status: OPEN RESEARCH DRAFT — no universal entropy theorem proved.
+Status: CONDITIONAL ANALYTIC THEOREM PROVED; CONSTITUTIVE ROLLING MODEL AND PHYSICAL INPUTS OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
+Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove a precise equivalence between cumulative entropy production and cumulative dissipated power when the effective temperature remains bounded above and away from zero. This isolates the thermodynamic question from the kinematic path-space results.
 
-This workstream investigates whether indefinitely sustained rolling produces entropy, whether the total entropy production remains finite, and how those answers depend on driving and dissipation. Infinite duration alone does not imply infinite entropy production. The answer depends on the system boundary, heat exchange, constitutive losses, and asymptotic state.
+1. SYSTEM BOUNDARY AND SIGN CONVENTIONS
+Choose a closed body-plus-contact thermal subsystem. Let D(t)>=0 be the rate at which the specified mechanical dissipation mechanism converts mechanical energy into internal heat within this subsystem. Let T(t) be the effective absolute temperature at which that heat is generated, with 0<T_min<=T(t)<=T_max<infinity for all t>=0. Other heat exchanges with reservoirs are recorded separately in the entropy balance; D is not an arbitrary fitted loss term.
 
-1. SYSTEM BOUNDARY
+The internal entropy production due to this mechanism is
+sigma_dot(t)=D(t)/T(t).
+For an open system, matter and entropy fluxes must be added to the balance; the theorem below concerns internal production only.
 
-Specify body, contact substrate, ambient fluid, and heat bath as either inside or outside the thermodynamic system. Let E be stored internal plus mechanical energy, Q̇_k heat entering the selected system from reservoir k at temperature T_k, Ẇ external work input, and σ̇ internal entropy production. The first-law balance is
-Ė=Ẇ+Σ_k Q̇_k.
-The entropy balance is
-Ṡ_sys=Σ_k Q̇_k/T_k+σ̇,     σ̇≥0.
-The sign convention is heat entering the system positive. For an isolated total system, the total entropy cannot decrease.
+2. THEOREM VIII — FINITE-TEMPERATURE LONG-TIME CRITERION
+For every measurable D:[0,infinity)->[0,infinity) and measurable T satisfying T_min<=T(t)<=T_max, define
+S_gen(t)= integral_0^t D(s)/T(s) ds.
+Then
+(1/T_max) integral_0^t D(s) ds <= S_gen(t)
+<= (1/T_min) integral_0^t D(s) ds.
+Consequently, S_gen(infinity)<infinity if and only if integral_0^infinity D(s)ds<infinity. If the dissipated-power integral diverges, cumulative internal entropy production diverges. The conclusion is independent of the detailed temperature history within the stated bounds.
 
-2. IDEAL AND DISSIPATIVE LIMITS
+3. PROOF
+Since T_min<=T(s)<=T_max and D(s)>=0, pointwise
+D(s)/T_max <= D(s)/T(s) <= D(s)/T_min.
+Integrating over [0,t] gives the two-sided estimate. Monotone convergence as t tends to infinity gives the same inequalities for extended nonnegative integrals. The two integrals are finite simultaneously, proving the equivalence.
 
-In an ideal rigid no-slip model, static friction at a stationary contact point does no work at that point. This idealization can conserve mechanical energy and does not itself imply positive entropy production. Real rolling losses require a constitutive mechanism such as viscoelastic hysteresis, microslip, wear, fluid drag, or plastic deformation.
+4. EXPLICIT DECAY TEST
+If D(t)=D_0(1+t/tau)^(-p), where D_0>=0, tau>0 and p>=0, then for D_0>0 the cumulative entropy production is finite exactly when p>1. For p=1 it diverges logarithmically; for 0<=p<1 it diverges as a power. For p>1,
+integral_0^infinity D(t)dt = D_0 tau/(p-1),
+so
+D_0 tau/[T_max(p-1)] <= S_gen(infinity) <= D_0 tau/[T_min(p-1)].
+This is a criterion for a prescribed dissipation history, not a derivation of that history from oloid geometry.
 
-For an illustrative viscous slip law with coefficient γ≥0 and slip speed v_s, dissipated power is P_d=γ|v_s|² and, if converted to heat at temperature T>0, the associated entropy-production rate is σ̇=P_d/T≥0. This is only an example law; it is not a measured oloid law.
+5. IDEAL ROLLING AND REAL DISSIPATION
+In ideal rigid rolling with a stationary instantaneous contact and static friction, the contact force does no work at the contact point. The ideal kinematic model therefore does not imply D>0. Positive D requires a constitutive mechanism such as viscoelastic hysteresis, microslip, plastic deformation, wear or fluid drag. If D=0, this mechanism produces no entropy. If D is positive but integrable, total production is finite despite infinite duration; if it has a nonintegrable tail, production diverges.
 
-3. INFINITE-TIME QUESTION
+6. FIRST-LAW COMPATIBILITY
+For a closed subsystem, use E_dot=W_dot+sum_k Q_dot_k with heat entering positive. The entropy balance is S_dot_sys=sum_k Q_dot_k/T_k+sigma_dot, sigma_dot>=0. D must be accounted for as conversion from mechanical to internal energy, not double-counted as external heat input. If the body, substrate or environment are separated into different system boundaries, their heat and entropy transfers must be tracked consistently.
 
-The cumulative production is S_gen(∞)=∫₀^∞σ̇(t)dt. It is finite exactly when this integral converges. Constant positive σ̇ yields divergence; exponentially decaying σ̇ may yield a finite integral. Neither behaviour follows from rolling geometry alone.
+7. OPEN GATES
+(A) Derive D(t) from a specified contact/rolling constitutive law.
+(B) Specify thermal capacity, spatial temperature field, heat partition and reservoir coupling.
+(C) Prove global existence and temperature bounds for the coupled mechanical-thermal trajectory.
+(D) Determine D(t) asymptotics for specified forcing and rolling regimes.
+(E) Extend to open systems with mass and entropy fluxes only after defining the control volume.
 
-4. OPEN GATES
-
-Choose and justify constitutive laws; derive energy balance from contact forces and torques; account for thermal storage and radiation; establish global existence and long-time bounds; prove whether σ̇ is integrable or not for each specified forcing regime. Numerical entropy bookkeeping is not a physical proof.
+8. VERIFICATION
+The dedicated suite tests the integral comparison, power-law convergence threshold and zero-dissipation limit over deterministic parameter grids. It cannot validate a constitutive law or establish an actual oloid temperature field.
