@@ -28,6 +28,8 @@ w_0=R_*Db_i(q)t_i,\qquad
 \]
 so \(\|w_0\|\ge1\). The active branch \(b_i\), tilt axis and displacement \(W(a;R_*)\) are smooth on the corresponding compact side region, with uniform derivative bounds for sufficiently small \(|a|\).
 
+The branch formula \(b_i\) extends smoothly to an open neighbourhood of the corresponding compact side set, because \(A\) (on side 1) or \(B\) (on side 2) has a positive lower bound there. For the uniform implicit-function argument, define \(W(a;R_*)\) using this smooth branch extension, even at base points on the boundary tie set; at such auxiliary parameters the extension need not describe a physical contact path if the tilt crosses the tie. This is only an analytic extension of the displacement formula. In the actual construction, rectangles are used only at bases with \(F\le-K\mu\) or \(F\ge K\mu\), and the later strictness estimate proves that every tilt and reverse-tilt leg remains in the corresponding strict mode. Thus the branch-defined \(W\) agrees with the true no-slip contact displacement for every rectangle actually used.
+
 For a signed tilt \(a\) and spin \(\delta\), a strict rectangle has exact translation
 \[
 (I-Z(\delta))W(a;R_*),
