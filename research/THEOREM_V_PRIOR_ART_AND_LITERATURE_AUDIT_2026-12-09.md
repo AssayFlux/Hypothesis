@@ -194,3 +194,17 @@ The technical bibliography also includes Carbery–Christ–Wright (1999) for de
 ### D. Remaining literature work
 
 The targeted searches have not found the exact Theorem V statement for this precise hybrid support-contact class. This remains a provisional negative search result. Complete MathSciNet and zbMATH searches, full citation-chain review for the works above, theses, patents, non-English sources, and specialist confirmation remain required before any priority claim.
+
+
+## 10. Additional source verification and corrigendum note — 9 December 2026
+
+The primary journal page and full-text PDF for Kuleshov–Hubbard–Peterson–Gede (2011) were checked. The article explicitly introduces a body with two simultaneous contact points \(A,B\), assumes zero velocity at both, and derives the classical one-degree-of-freedom oloid motion (PDF pp. 828–831; the two-contact hypothesis is stated at the beginning of the “Contact at two points” section). This confirms the model distinction used throughout this repository. Primary source: https://nd.ics.org.ru/upload/iblock/ce1/ND_2011_v7_n4_06.pdf
+
+Bibliographic checks also confirm:
+- Carbery, Christ and Wright (1999), *J. Amer. Math. Soc.* 12, 981–1015, DOI 10.1090/S0894-0347-99-00309-4.
+- Agrachev, Boarotto and Lerario (2017), *Calc. Var. Partial Differential Equations* 56, article 105, DOI 10.1007/s00526-017-1203-z.
+- Caponio, Javaloyes and Masiello (2023), *Topol. Methods Nonlinear Anal.* 61(1), 527–547, DOI 10.12775/TMNA.2022.066; a 2025 corrigendum is published in volume 65(2), 829–836, DOI 10.12775/TMNA.2024.048. The corrigendum must be included whenever the 2023 paper is used for a theorem-level claim.
+- Costa-Villegas and García-Naranjo (2025), *Regular and Chaotic Dynamics* 30(3), 354–381, DOI 10.1134/S1560354725510021.
+- Caponio, Masiello and Suhr (2025), *ESAIM: COCV* 31, article 13, DOI 10.1051/cocv/2024094.
+
+These checks improve the bibliography but do not complete the systematic novelty search. The MathSciNet/zbMATH, citation-chain, thesis, dissertation and non-English search gates remain open.
