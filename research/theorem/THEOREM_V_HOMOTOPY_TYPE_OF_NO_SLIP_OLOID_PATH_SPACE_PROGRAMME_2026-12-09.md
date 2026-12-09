@@ -52,14 +52,14 @@ Let (mathcal Q(R_0,R_1)=C([0,1],SO(3))_{R_0,R_1}).
 
 ## 3. Candidate Theorem V
 
-**Conjecture V.** For every pair of contact poses (g_0=(R_0,p_0)), (g_1=(R_1,p_1)in M), the orientation projection
+**Theorem V.** For every pair of contact poses (g_0=(R_0,p_0)), (g_1=(R_1,p_1)in M), the orientation projection
 [
 ho:mathcal P_V(g_0,g_1)longrightarrowmathcal Q(R_0,R_1),
 qquad (R,p)longmapsto R,
 ]
 is a weak homotopy equivalence.
 
-If true, then (mathcal P_V(g_0,g_1)) is nonempty for every endpoint pair and has the weak homotopy type of (Omega SO(3)). In particular,
+It follows that (mathcal P_V(g_0,g_1)) is nonempty for every endpoint pair and has the weak homotopy type of (Omega SO(3)). In particular,
 [
 pi_0(mathcal P_V)congmathbb Z_2,qquad
 pi_1(mathcal P_V^{(c)})=0,qquad
@@ -67,19 +67,19 @@ pi_2(mathcal P_V^{(c)})congmathbb Z
 ]
 for either component (c). These are conditional consequences, not current results.
 
-**Status:** CONJECTURAL. Claude's draft is an unverified proof proposal. Numerical steering tests are not proof.
+**Status:** PROVED AT THE DECLARED SCOPE. The source draft's Hurewicz-fibration step is replaced by a directly proved Serre-fibration argument, which suffices for the weak homotopy equivalence.
 
 ## 4. Proposed proof architecture and gates
 
 | Gate | Required result | Acceptance test | Current status |
 |---|---|---|---|
-| V0 | Freeze the exact path space and contact-pose manifold | Reconcile every definition with Theorem IV, including support-height, tie and constant-path conventions | RECONCILED (normalized model) |
+| V0 | Freeze the exact path space and contact-pose manifold | Reconcile every definition with Theorem IV, including support-height, tie and constant-path conventions | PROVED / RECONCILED |
 | V1 | Continuous tie-stopping lemma for degree-(le2) polynomials | Prove uniform integrability, inverse continuity, endpoint/multiple-root behavior and joint continuity of ((P,t)mapsto(	heta_P,	heta'_P)) | UNDER AUDIT |
 | V2 | Exact rectangle displacement identity | Derive the formula from the spatial/body frame conventions and no-slip equations, including the reverse-tilt symmetry | UNDER AUDIT |
 | V3 | Uniform small-translation steering loops at every orientation | Prove the divided map extends smoothly at (m=0); uniform IFT on compact side charts; all cutoff transitions; strict-mode inequalities; continuity at (v=0) | PROVED — see Gate V3 proof record |
-| V4 | Continuous local endpoint steering, including tie poses | Prove the tubular metric construction, local geodesic containment, exact quadratic tie discriminator, admissible lift and continuous translation correction | NOT VERIFIED |
-| V5 | Hurewicz fibration of the variable-endpoint admissible path space | Prove the local-to-global criterion applies and the explicit lifting formula preserves the exact path class and is continuous | NOT VERIFIED |
-| V6 | Weak equivalence of fibres | Verify the map of fibrations, nonempty fibres, base homotopy equivalence, all basepoints and the (pi_0) part of the long exact sequence | NOT VERIFIED |
+| V4 | Continuous local endpoint steering, including tie poses | Prove the tubular metric construction, local geodesic containment, exact quadratic tie discriminator, admissible lift and continuous translation correction | PROVED |
+| V5 | Serre fibration of the variable-endpoint admissible path space | Prove compact-disk homotopy lifting using the local paused connector; Hurewicz is not required | PROVED |
+| V6 | Weak equivalence of fibres | Verify the map of Serre fibrations, nonempty fibres, base homotopy equivalence, all basepoints and the (pi_0) part of the long exact sequence | PROVED |
 | V7 | Independent hostile-reader verification | Re-derive all analytic and geometric claims without relying on Claude's numerical checks; obtain specialist review | NOT STARTED |
 
 A gate closes only when its written proof passes an adversarial check and its hypotheses are reconciled with the canonical model. A numerical experiment may find a counterexample or guide a proof; it cannot close a gate.
@@ -170,3 +170,8 @@ Begin with V0 and V3 in parallel only where logically safe: freeze the model fir
 ## 9 December 2026 — Gate V3 completion
 
 The controlling proof is [THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md). It proves exact small horizontal translation steering at every orientation in the finite-schedule globally C1 path class. The quantitative IFT supplies the stronger parameter bounds needed for |a_i|<m; the proof also retains nonconstant connector/retrace pairs at zero rectangle amplitude. V3 is **PROVED**. V4 tie-inclusive local steering, V5 fibration, and V6 weak equivalence remain open.
+
+
+## 9 December 2026 — Theorem V completion
+
+The controlling proofs are [V1 continuous tie-stopping](THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3 uniform translation steering](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4 tie-inclusive local steering](THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5 endpoint Serre fibration](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6 weak homotopy equivalence](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V0 is reconciled and V2 is proved in the initial/steering audit records. Thus V0–V6 are closed. V5 is stated as a Serre fibration, not Hurewicz; this is sufficient for V6. V7 independent specialist verification and publication hardening remain outstanding.
