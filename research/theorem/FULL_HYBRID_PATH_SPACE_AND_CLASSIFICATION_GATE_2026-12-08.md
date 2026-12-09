@@ -326,7 +326,7 @@ The present theorem target is therefore limited to the exact finite-schedule sup
 
 The earlier open-gate wording above is superseded by the following proved orientation-stage results. **Gate 5.2 is proved:** equal relative parity yields an exact-boundary homotopy of orientation paths, by lifting both paths to S³ with common endpoints, using simple connectivity, and projecting; a relative smoothing choice gives jointly continuous t-velocity. **Gate 5.3 is proved for the Gate-2-reduced finite-schedule boundary class:** the finite boundary tie set is handled by sign-preserving collars (simple continuation for sign-changing ties; push-off for same-side ties; one-sided endpoint collars), and relative transversality plus Morse projection gives finite slice tie sets with only simple/fold interior events. Full proof: [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
 
-These results concern the orientation family only. They do not make transversal tie crossings satisfy the instantaneous segment rule. Gates 5.4–5.6 remain open; Theorem IV and the exactly-two-components conjecture remain open.
+At the time this orientation-stage addendum was written, Gates 5.4–5.6 remained open. Those obligations and the equal-parity classification were subsequently proved in §12.
 
 
 ## 12. 9 December 2026 — Final Gate 5 closure and Theorem IV
