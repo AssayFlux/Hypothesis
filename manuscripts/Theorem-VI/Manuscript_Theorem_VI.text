@@ -31,18 +31,18 @@ Choose the bounded pose metric
 d_G(g,\tilde g)=\min\{1,\|R-\tilde R\|_F+\|p-\tilde p\|\},
 \quad g=(R,p),\ \tilde g=(\tilde R,\tilde p).
 \]
-On E=G\times M use the synchronized product metric
+On \(E=G\times M\) use the synchronized product metric
 \[
 d_E((g,a),(\tilde g,b))
 =\max\{d_G(g,\tilde g),\mathbf 1_{\{a\ne b\}}\}.
 \]
 The discrete term is exactly zero for matching modes and exactly one for different modes.
 
-A hybrid path is a pair z=(g,m), where g:[0,1]\to G is continuous (and, for the SABNAM admissible subspace, globally C^1) and m:[0,1]\to M is right-continuous with left limits and has finitely many jumps. The admissible subset additionally obeys the prescribed point/segment no-slip laws, the support-face rule, instantaneous tie compatibility, and the endpoint conditions inherited from the selected theorem. The topology below is first defined on the ambient finite-switch path space and then restricted to any such admissible subset.
+A hybrid path is a pair \(z=(g,m)\), where \(g:[0,1]\to G\) is continuous (and, for the SABNAM admissible subspace, globally C^1) and \(m:[0,1]\to M\) is right-continuous with left limits and has finitely many jumps. The admissible subset additionally obeys the prescribed point/segment no-slip laws, the support-face rule, instantaneous tie compatibility, and the endpoint conditions inherited from the selected theorem. The topology below is first defined on the ambient finite-switch path space and then restricted to any such admissible subset.
 
 1.2 Synchronized J1 metric
 
-Let \Lambda be the set of increasing homeomorphisms of [0,1]. Define
+Let \(\Lambda\) be the set of increasing homeomorphisms of [0,1]. Define
 \[
 d_{\mathrm{hJ1}}(z,\tilde z)
 =\inf_{\lambda\in\Lambda}
@@ -52,9 +52,9 @@ d_{\mathrm{hJ1}}(z,\tilde z)
 \sup_{t\in[0,1]}d_E(z(\lambda(t)),\tilde z(t))
 \right).
 \]
-The same time change \lambda acts on pose and mode. This is the strong, synchronized J1 topology on the product state space G\times M. It is not the weaker topology obtained by allowing independent time changes for the pose and mode coordinates.
+The same time change \(\lambda\) acts on pose and mode. This is the strong, synchronized J1 topology on the product state space \(G\times M\). It is not the weaker topology obtained by allowing independent time changes for the pose and mode coordinates.
 
-For a finite-switch mode signal m, write its distinct jump times as 0<\tau_1<\cdots<\tau_N<1. Its reduced itinerary is
+For a finite-switch mode signal m, write its distinct jump times as \(0<\tau_1<\cdots<\tau_N<1\). Its reduced itinerary is
 \[
 \mathfrak I(m)=(m(0),m(\tau_1),\ldots,m(\tau_N)).
 \]
@@ -69,7 +69,7 @@ A switch at which the mode label does not change is not counted. A tie event wit
 Theorem VI (synchronized hybrid J1 convergence and itinerary rigidity).
 Let z_n=(g_n,m_n) and z=(g,m) be finite-switch hybrid paths on [0,1], with continuous pose components and right-continuous finite-state mode components as above. Then:
 
-(a) If z_n\to z in d_hJ1, then for all sufficiently large n the reduced itineraries agree:
+(a) If \(z_n\to z\) in d_hJ1, then for all sufficiently large n the reduced itineraries agree:
 \[
 \mathfrak I(m_n)=\mathfrak I(m).
 \]
@@ -78,25 +78,25 @@ In particular, the number of mode switches and the ordered list of visited modes
 \tau_{n,j}\longrightarrow\tau_j\quad (j=1,\ldots,N).
 \]
 
-(b) More precisely, z_n\to z if and only if, for all sufficiently large n, the reduced itineraries agree and there are increasing homeomorphisms \lambda_n with
+(b) More precisely, \(z_n\to z\) if and only if, for all sufficiently large n, the reduced itineraries agree and there are increasing homeomorphisms \(\lambda_n\) with
 \[
 \lambda_n(\tau_j)=\tau_{n,j},\quad
 \|\lambda_n-\mathrm{id}\|_\infty\to0,\quad
 \sup_t d_G(g_n(\lambda_n(t)),g(t))\to0.
 \]
-Here the \lambda_n may be chosen piecewise linear between the ordered switch times.
+Here the \(\lambda_n\) may be chosen piecewise linear between the ordered switch times.
 
-(c) The map \mathfrak I from the finite-switch hybrid J1 path space to the set of finite mode words, equipped with the discrete topology, is locally constant. Consequently every continuous map H:[0,1]\to\mathcal H_{\mathrm{hJ1}} has constant reduced mode itinerary. In particular, no continuous hybrid-J1 homotopy can create or annihilate a nonempty mode interval.
+(c) The map \(\mathfrak I\) from the finite-switch hybrid J1 path space to the set of finite mode words, equipped with the discrete topology, is locally constant. Consequently every continuous map \(H:[0,1]\to\mathcal H_{\mathrm{hJ1}}\) has constant reduced mode itinerary. In particular, no continuous hybrid-J1 homotopy can create or annihilate a nonempty mode interval.
 
-(d) The pose projection \pi_G(z)=g is continuous from synchronized hybrid J1 to pose-only J1. Since every pose component considered here is continuous, pose-only J1 convergence is equivalent to uniform convergence. The converse implication from pose-only convergence to synchronized hybrid J1 convergence is false.
+(d) The pose projection \(\pi_G(z)=g\) is continuous from synchronized hybrid J1 to pose-only J1. Since every pose component considered here is continuous, pose-only J1 convergence is equivalent to uniform convergence. The converse implication from pose-only convergence to synchronized hybrid J1 convergence is false.
 
-(e) Let \mathcal A be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \delta>0, and (iii) the pose family is relatively compact in the uniform topology, then \mathcal A is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
+(e) Let \(\mathcal A\) be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \(\delta>0\), and (iii) the pose family is relatively compact in the uniform topology, then \mathcal A is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
 
 3. PROOF OF THEOREM VI
 
 3.1 Exact matching of discrete modes
 
-Suppose d_hJ1(z_n,z)\to0. Choose \lambda_n\in\Lambda so that
+Suppose \(d_{\mathrm{hJ1}}(z_n,z)\to0\). Choose \(\lambda_n\in\Lambda\) so that
 \[
 \|\lambda_n-\mathrm{id}\|_\infty
 \vee\sup_t d_E(z_n(\lambda_n(t)),z(t))\to0.
@@ -105,7 +105,7 @@ For sufficiently large n, the second term is strictly less than 1. By the defini
 \[
 m_n(\lambda_n(t))=m(t)\quad\text{for every }t\in[0,1].
 \]
-A strictly increasing homeomorphism preserves the order of jump times and maps each jump of m to exactly one jump of m_n. It cannot remove a nonempty interval on which the discrete label differs, nor can it split or merge jumps. Thus the number and ordered labels of the jumps agree for all sufficiently large n. Since \lambda_n maps the j-th jump time of m to the j-th jump time of m_n,
+A strictly increasing homeomorphism preserves the order of jump times and maps each jump of m to exactly one jump of m_n. It cannot remove a nonempty interval on which the discrete label differs, nor can it split or merge jumps. Thus the number and ordered labels of the jumps agree for all sufficiently large n. Since \(\lambda_n\) maps the j-th jump time of m to the j-th jump time of m_n,
 \[
 \tau_{n,j}=\lambda_n(\tau_j),
 \]
@@ -117,7 +117,7 @@ This proves (a).
 
 3.2 Converse and switch-time characterization
 
-Assume the reduced itineraries agree for all sufficiently large n and \tau_{n,j}\to\tau_j. Define \lambda_n to be the unique piecewise-linear increasing map taking
+Assume the reduced itineraries agree for all sufficiently large n and \(\tau_{n,j}\to\tau_j\). Define \(\lambda_n\) to be the unique piecewise-linear increasing map taking
 \[
 0\mapsto0,\quad \tau_j\mapsto\tau_{n,j}\ (1\le j\le N),\quad 1\mapsto1.
 \]
@@ -134,9 +134,9 @@ If the pose convergence in (b) holds, then the supremum product-state discrepanc
 
 3.3 Itinerary is a homotopy invariant
 
-If d_hJ1(z,\tilde z)<1, there is a time change for which the product-state discrepancy is less than 1 (or, for a strict ball of radius 1/2, less than 1). The discrete mode discrepancy must then vanish identically after that time change. Hence \mathfrak I(\tilde m)=\mathfrak I(m). In particular, every sufficiently small hJ1 neighbourhood has a single reduced itinerary. Thus \mathfrak I is locally constant.
+If \(d_{\mathrm{hJ1}}(z,\tilde z)<1\), there is a time change for which the product-state discrepancy is less than 1 (or, for a strict ball of radius 1/2, less than 1). The discrete mode discrepancy must then vanish identically after that time change. Hence \(\mathfrak I(\tilde m)=\mathfrak I(m)\). In particular, every sufficiently small hJ1 neighbourhood has a single reduced itinerary. Thus \(\mathfrak I\) is locally constant.
 
-For a continuous homotopy H:[0,1]\to\mathcal H_hJ1, the composite \mathfrak I\circ H is a continuous map from the connected interval [0,1] to a discrete space. It must be constant. This proves (c).
+For a continuous homotopy \(H:[0,1]\to\mathcal H_{\mathrm{hJ1}}\), the composite \(\mathfrak I\circ H\) is a continuous map from the connected interval [0,1] to a discrete space. It must be constant. This proves (c).
 
 3.4 Pose projection and the strict difference from pose-only J1
 
@@ -144,7 +144,7 @@ For every common time change, d_G is bounded above by d_E. Taking infima gives
 \[
 d_{J1,G}(g,\tilde g)\le d_{\mathrm{hJ1}}((g,m),(\tilde g,\tilde m)).
 \]
-Thus the pose projection is continuous. On continuous pose paths, J1 and uniform convergence coincide: if g_n\to g in J1, choose \lambda_n with \|\lambda_n-\mathrm{id}\|_\infty\to0 and \sup_t d_G(g_n(\lambda_n(t)),g(t))\to0. Uniform continuity of g gives
+Thus the pose projection is continuous. On continuous pose paths, J1 and uniform convergence coincide: if \(g_n\to g\) in J1, choose \(\lambda_n\) with \(\|\lambda_n-\mathrm{id}\|_\infty\to0\) and \(\sup_t d_G(g_n(\lambda_n(t)),g(t))\to0\). Uniform continuity of g gives
 \[
 \sup_t d_G(g_n(t),g(t))
 \le
@@ -157,17 +157,17 @@ For the converse to fail, hold the pose fixed and let a mode signal make a nonem
 
 3.5 Compactness under a dwell-time bound
 
-Let (z_n) be any sequence in \mathcal A. The uniform switch-count bound and finiteness of M imply that only finitely many reduced itineraries are possible. Pass to a subsequence with a common itinerary. The positive dwell-time bound places the ordered switch-time vectors in a compact subset of the closed simplex
+Let \((z_n)\) be any sequence in \(\mathcal A\). The uniform switch-count bound and finiteness of M imply that only finitely many reduced itineraries are possible. Pass to a subsequence with a common itinerary. The positive dwell-time bound places the ordered switch-time vectors in a compact subset of the closed simplex
 \[
 \{(\tau_1,\ldots,\tau_N):\delta\le\tau_1,\ 
 \tau_{j+1}-\tau_j\ge\delta,\ 
 1-\tau_N\ge\delta\}.
 \]
-Pass to a further subsequence for which all switch times converge. By relative compactness of the pose family, pass again so that g_n converges uniformly to a continuous pose path g. Let \lambda_n be the piecewise-linear switch-matching homeomorphisms from 3.2. They converge uniformly to the identity. Uniform convergence g_n\to g and uniform continuity of g imply
+Pass to a further subsequence for which all switch times converge. By relative compactness of the pose family, pass again so that g_n converges uniformly to a continuous pose path g. Let \(\lambda_n\) be the piecewise-linear switch-matching homeomorphisms from 3.2. They converge uniformly to the identity. Uniform convergence \(g_n\to g\) and uniform continuity of g imply
 \[
 \sup_t d_G(g_n(\lambda_n(t)),g(t))\to0.
 \]
-Part (b) now gives hybrid J1 convergence. Every sequence therefore has a convergent subsequence in the ambient hybrid J1 space. A closed subfamily retains its limits. This proves (e). \square
+Part (b) now gives hybrid J1 convergence. Every sequence therefore has a convergent subsequence in the ambient hybrid J1 space. A closed subfamily retains its limits. This proves (e). \(\square\)
 
 4. NECESSITY OF THE DWELL-TIME HYPOTHESIS
 
@@ -180,7 +180,7 @@ B,&1/2\le t<1/2+1/n,\\
 A,&t\ge1/2+1/n.
 \end{cases}
 \]
-Every m_n has itinerary (A,B,A), but the two switch times coalesce as n\to\infty. There is no convergent subsequence in finite-switch J1 path space. If a subsequence converged, Theorem VI(a) would force its limit to have the same two-jump itinerary, and Theorem VI(b) would force two distinct limiting switch times. Both switch times here converge to 1/2, a contradiction. Thus a uniform switch-count bound alone does not imply relative compactness. A positive dwell-time or an alternative compactification that explicitly records collapsed excursions is necessary for the stated criterion.
+Every \(m_n\) has itinerary (A,B,A), but the two switch times coalesce as \(n\to\infty\). There is no convergent subsequence in finite-switch J1 path space. If a subsequence converged, Theorem VI(a) would force its limit to have the same two-jump itinerary, and Theorem VI(b) would force two distinct limiting switch times. Both switch times here converge to 1/2, a contradiction. Thus a uniform switch-count bound alone does not imply relative compactness. A positive dwell-time or an alternative compactification that explicitly records collapsed excursions is necessary for the stated criterion.
 
 5. CONSEQUENCES FOR THE SABNAM THEOREM SERIES
 
