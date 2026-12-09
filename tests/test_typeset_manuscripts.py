@@ -47,6 +47,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         face = MODULE.legacy_inline_math("The exposed face F_r(q) lies in B_r.")
         self.assertIn(slash + "(F_r(q)" + slash + ")", face)
         self.assertIn(slash + "(B_r" + slash + ")", face)
+        group = MODULE.legacy_inline_math("The rotation group is SO(3).")
+        self.assertIn(slash + "mathrm{SO}(3)", group)
 
     def test_inline_math_preserves_code_and_existing_tex(self):
         code = "Use `B_r` literally; the active face is C_1."
