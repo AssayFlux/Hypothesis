@@ -10,6 +10,8 @@ ABSTRACT
 
 We prove that the fixed-endpoint hybrid support-contact path spaces of the radius-r and unit-radius versions of the specified convex body are homeomorphic under the pose dilation (R,p) -> (R,rp). We also prove equivariance under proper rigid changes of world frame when the support plane is transformed together with the pose. The homeomorphisms preserve support modes, point and segment no-slip, finite mode schedules, global C1 regularity, complete endpoint correspondence and the uniform C0 topology. Consequently the path-component and homotopy-group conclusions of the core classification are independent of positive radius normalization and world-frame choice. This is a model-specific covariance theorem; no novelty claim is made for general similarity or Euclidean equivariance.
 
+![Figure X. Positive scale dilation and rigid world-frame covariance of the hybrid path space.](../figures/figure_X_scale_frame_covariance.svg)
+
 1. MODEL AND PATH SPACE
 
 Let B_1 be the unit-radius convex support body and B_r=rB_1 for r>0. Let h^-_r(q) be its lower support function and F^-_r(q) its exposed lower support face. For a pose g=(R,p), define q=R^T n. The contact plane is n·x=0 and the contact-height condition is
