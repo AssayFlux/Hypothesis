@@ -364,7 +364,9 @@ This pass is not a peer review or final proof certification. See [whole-series a
 - **Theorem I PDF:** not yet produced; it will follow text stabilization and validation.
 - **Theorem II:** [`Manuscript_Theorem_II.text`](manuscripts/Theorem-II/Manuscript_Theorem_II.text) — **draft 1 created**, with two internal derivations reconciled and a prior-art register. Novelty/priority remains unresolved.
 - **Theorem II PDF:** not yet produced; it will follow text stabilization and validation.
-- **Theorems III–V:** theorem-specific workspace instructions exist; their manuscripts and PDFs are not yet created.
+- **Theorem III:** [`Manuscript_Theorem_III.text`](manuscripts/Theorem-III/Manuscript_Theorem_III.text) — **draft 1 created**, with the complete pairwise proof appendix and supporting audit/prior-art files. Theorem III remains pairwise only.
+- **Theorem III PDF:** not yet produced; it will follow text stabilization and validation.
+- **Theorems IV–V:** theorem-specific workspace instructions exist; their manuscripts and PDFs are not yet created.
 - **Master manuscript:** not yet created. Its directory will be output-only and contain only the integrated text and PDF.
 - **Production plan:** [six-manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - **Directory policy:** [manuscripts/README.md](manuscripts/README.md).
