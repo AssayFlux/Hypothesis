@@ -204,6 +204,16 @@ D(0)=D(1)=0.
 
 Use the same endpoint-paused, tie-stopped connector \(\gamma\) from Gate 3b for every \(s\), from the initial orientation to the fixed strict chart. Fix a smooth increasing endpoint-paused map \(\sigma\) and write \(\widetilde\gamma=\gamma\circ\sigma\). Use this same reparameterized connector in both the correction loop and the retrace-insertion collar, so their common boundary paths agree literally. The image \(D([0,1])\) is compact. Choose once and for all a finite rectangle subdivision sufficient for every vector in this bounded set. The exact rectangle widths depend continuously on \(D(s)\) and vanish when \(D(s)=0\).
 
+More explicitly, in the strict chart the audited rectangle family has translation displacement \(\alpha v(\delta)\), where
+\[
+v(\delta)=(-\sin\delta,\cos\delta-1).
+\]
+Fix a sufficiently small \(\delta>0\) and use the two rectangles with angles \(\delta\) and \(-\delta\). Their unit-width displacement vectors have determinant
+\[
+\det\bigl(v(\delta),v(-\delta)\bigr)=2\sin\delta(1-\cos\delta)>0.
+\]
+Thus the coefficient vector \((a_+,a_-)\) realizing any prescribed target in \(n^\perp\) is obtained by applying one fixed inverse \(2\times2\) matrix to that target; in particular it depends linearly and continuously on \(D(s)\) and vanishes at zero. Since \(D([0,1])\) is bounded, choose a single integer subdivision count \(N\) so that each width \(a_+/N\) or \(a_-/N\) stays inside the strict chart. Concatenating the \(N\) copies of each rectangle adds their translations exactly, because translation is abelian. This supplies the claimed uniform finite subdivision and continuous zero-vector limit.
+
 Let
 \[
 L_s=\widetilde\gamma*\operatorname{Rect}(-D(s))*\widetilde\gamma^{-1}.
