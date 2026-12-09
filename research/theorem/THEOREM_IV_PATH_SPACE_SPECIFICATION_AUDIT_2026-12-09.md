@@ -48,7 +48,12 @@ Define the exact-contact pose set
 \mathcal C_{n,r}
 =\{(R,p)\in SE(3):n\cdot p+h_r^-(R^Tn)=0\}.
 ]
-The two active support points are denoted (b_{1,r}(q)) and (b_{2,r}(q)) wherever their respective projections are nonzero. The support-face classification established in Theorem I supplies the unique active point in the strict regions and the two endpoints on the tie set. On the tie set
+Where the respective projections are nonzero, the active support points are explicitly
+\[
+b_{1,r}(q)=r\left(-\frac{x}{A},-\frac12-\frac{y}{A},0\right),\qquad
+b_{2,r}(q)=r\left(0,\frac12-\frac{y}{B},-\frac{z}{B}\right).
+\]
+The support-face classification established in Theorem I supplies the unique active point in the strict regions and the two endpoints on the tie set. The support-face classification established in Theorem I supplies the unique active point in the strict regions and the two endpoints on the tie set. On the tie set
 [
 \Sigma=\{q\in S^2:\Delta(q)=0\},
 ]
