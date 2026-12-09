@@ -76,6 +76,13 @@ The controlling proof correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-
 These corrections do not alter Theorem IV's original finite-schedule, globally C1 oloid statement.
 
 
-## Theorem V — open homotopy-type conjecture
+## Theorem V — proved homotopy type
+
+The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\), point/segment hybrid no-slip oloid path space with \(\Omega SO(3)\) is **PROVED at the declared scope**, including endpoints on the tie surface. Every complete endpoint pair is joined by an admissible path; there are exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
+
+The proof uses V1 tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration and V6 the natural long-exact-sequence comparison. The stronger Hurewicz-fibration claim is not made. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
+
+Independent specialist review, exhaustive novelty/priority assessment and publication hardening remain outstanding.
+
 
 The weak homotopy equivalence of the hybrid no-slip oloid path space with \(\Omega SO(3)\) is a new conjecture under audit, not an established result. The critical open step is a uniform exact small-translation steering construction valid at all orientations, including tie poses. The endpoint fibration and fibre comparison are downstream of that construction. Theorem IV remains unchanged. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).
