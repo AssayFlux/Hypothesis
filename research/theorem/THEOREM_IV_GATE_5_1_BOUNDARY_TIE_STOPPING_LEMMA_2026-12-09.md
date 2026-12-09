@@ -111,4 +111,4 @@ The following remain open and are not implied:
 - joint continuity of the angular velocity in the homotopy parameter;
 - a parameterized translation lift and exact endpoint correction for the resulting family.
 
-Accordingly, **Gate 5 and Theorem IV remain OPEN**. The exactly-two-components statement remains a conjecture.
+The preceding OPEN disposition is historical and was superseded on 9 December 2026 by the completed Gates 5.2–5.6 proof. Gate 5 and Theorem IV are now recorded as proved at the exact scope in [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
