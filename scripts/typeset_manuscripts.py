@@ -53,6 +53,11 @@ def legacy_formula_to_tex(line: str) -> str:
     ]
     for pattern, replacement in replacements:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
+    tex = re.sub(
+        r"\\(pi|rho|theta|omega|alpha|beta|gamma|lambda|epsilon|Delta|Sigma|sum|min)\\{\\}_([A-Za-z0-9]+)\\b",
+        lambda m: chr(92) + m.group(1) + "_{" + m.group(2) + "}",
+        tex,
+    )
     tex = re.sub(r"\brho_([0-9]+)\b", lambda m: r"\rho_{" + m.group(1) + "}", tex)
     tex = re.sub(r"\|\|([^|]+)\|\|", lambda m: r"\lVert " + m.group(1) + r" \rVert", tex)
     return "$$\n" + tex + "\n$$"
