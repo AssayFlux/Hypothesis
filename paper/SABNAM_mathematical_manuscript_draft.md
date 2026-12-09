@@ -5,13 +5,13 @@
 **Author:** Md Safarujjaman  
 **Research programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Document role:** Core mathematical manuscript  
-**Document status:** mathematical manuscript framework; the restricted theorem below has an independently audited proof, while the full hybrid classification remains open.
+**Document status:** archival/narrow Theorem III manuscript framework. The restricted winding-1/winding-3 result below is a specified-pair theorem. Theorem IV has since been proved separately at its declared finite-schedule, globally C1, uniform C0 scope; this draft intentionally does not contain that full classification proof. See the [integrated article draft](SABNAM_holonomy_homotopy_article_draft.md) and [research index](../RESEARCH_INDEX.md).
 
 ## Series title
 
 **SABNAM theorem series**
 
-**Principal proved result:** SABNAM Theorem III — restricted pairwise endpoint-preserving homotopy. Theorems I and II are the support-face and segment-stratum results catalogued in mathematics/THEOREM_SERIES.md. Theorem IV, the global classification, remains open.
+**Principal proved result:** SABNAM Theorem III — restricted pairwise endpoint-preserving homotopy. Theorems I and II are the support-face and segment-stratum results catalogued in mathematics/THEOREM_SERIES.md. Theorem IV, the full finite-schedule classification, is proved in the integrated article draft; this narrower manuscript does not claim or reproduce that result.
 
 **Descriptive paper title:** Geometry, Holonomy, and Homotopy of Hybrid Contact Paths in an Oloid Support Model.
 
@@ -142,3 +142,8 @@ The final paper should contain, in order:
 A formula is included only when it is necessary to define the model or prove a result in this paper. Equivalent expressions are consolidated. Every nonstandard claim must have explicit hypotheses, a derivation or proof, and a clear statement of what it does not establish.
 
 The manuscript is not complete while the central extension question is unresolved if the paper claims a full classification. The restricted theorem can, however, be published as a mathematically honest result without pretending that the larger classification has been solved.
+
+
+## Archival status correction — 9 December 2026
+
+This document is retained as a narrower Theorem III-focused manuscript framework. Its sections describing the full hybrid classification as an open problem are historical descriptions of the research stage at which this draft was prepared. Theorem IV is now proved at the exact scope stated in the integrated article and canonical proof record. Infinite-switch/Zeno classification and positive transfer to a specified other convex body remain open; convexity-alone transfer is refuted. Do not submit this older draft as the complete Theorem I–IV manuscript without a deliberate editorial decision and a fresh proof/bibliography review.
