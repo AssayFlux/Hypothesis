@@ -57,12 +57,12 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_citations_follow_vancouver_first_appearance_order(self):
         markers = re.findall(
-            r"(?<=\\s)\\[(\\d+(?:\\s*[,–-]\\s*\\d+)*)\\](?=[.,])",
+            r"(?<=\s)\[(\d+(?:\s*[,–-]\s*\d+)*)\](?=[.,])",
             self.source,
         )
         first_seen = []
         for marker in markers:
-            for part in re.split(r"\\s*,\\s*", marker.strip()):
+            for part in re.split(r"\s*,\s*", marker.strip()):
                 if "–" in part or "-" in part:
                     start, end = map(int, re.split(r"[–-]", part))
                     values = range(start, end + 1)
