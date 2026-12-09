@@ -183,7 +183,7 @@ def legacy_inline_math(line: str) -> str:
                 match.start(), match.end(),
                 legacy_inline_expression_to_tex(expression),
             ))
-        for pattern in (sqrt_product, special_atom, tuple_atom):
+        for pattern in (tuple_atom, sqrt_product, special_atom):
             for match in pattern.finditer(part):
                 if not any(match.start() < end and match.end() > start
                            for start, end, _ in candidates):
