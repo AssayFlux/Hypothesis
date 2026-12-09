@@ -24,7 +24,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
 | One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
 | Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
-| Full hybrid path classification | **PROVED — CONDITIONAL ON NONEMPTY PATH SPACE** | Exactly two components distinguished by relative orientation parity in the declared finite-schedule globally (C^1), uniform (C^0) model |
+| Full hybrid path classification | **PROVED — NONEMPTY FOR EVERY ENDPOINT PAIR** | Theorem IV gives the two-component classification; Theorem V proves nonemptiness and the stronger weak homotopy type in the same declared model |
 | Publication novelty | **UNRESOLVED** | Broader prior-art comparison remains required |
 | Cryptographic application/security | **NOT ESTABLISHED** | No hardness or security theorem |
 
@@ -36,14 +36,14 @@ This board is the authoritative high-level status. A result's status is limited 
 | II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Local rolling kinematics and angle law match classical literature; exact full-cycle extraction remains to be compared more broadly |
 | III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; internal inclusion audit is recorded, external specialist review remains desirable |
 | IV | Full fixed-endpoint hybrid path classification | **PROVED — CONDITIONAL ON NONEMPTY PATH SPACE** | Exactly two components, distinguished by relative orientation parity, in the declared finite-schedule globally (C^1), uniform (C^0) model |
-| V | Homotopy type of the no-slip oloid path space | **CONJECTURAL — PROOF UNDER ADVERSARIAL AUDIT** | Weak equivalence with the ordinary orientation path space; uniform steering and tie-inclusive fibration remain unverified |
+| V | Homotopy type of the no-slip oloid path space | **PROVED AT DECLARED SCOPE — INTERNAL PROOF COMPLETE** | Weak equivalence with the ordinary orientation path space for every complete endpoint pair, including tie endpoints; V5 proved as Serre, not Hurewicz |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
-## Theorem V — active conjectural programme
+## Theorem V — completed mathematical proof
 
-Theorem V is a separate proposed strengthening, not a replacement for Theorem IV. Its source is an unverified Claude-generated draft. The candidate weak-equivalence statement, exact path-space reconciliation, V0–V7 proof gates, adversarial audit requirements and stop rules are recorded in [THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). The targeted literature review is [THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+Theorem V is proved at its declared scope. Gates V0–V6 are closed: model reconciliation, polynomial tie-stopping, strict-chart rectangle identity, uniform small-translation steering, tie-inclusive local endpoint steering, endpoint Serre fibration, and weak homotopy equivalence. The controlling proof map is [THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md). Individual proofs: [V1](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md), [V3](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md), [V4](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md), [V5](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md), and [V6](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). V2 is established in the V3 record.
 
-**Critical blocker:** V3, the uniform small-translation steering lemma, is not verified. V0 path-space reconciliation, V1–V2 analytic/kinematic lemmas, V4 tie-inclusive local steering, V5 endpoint fibration and V6 fibre comparison remain open or under audit. The conditional loop-space homotopy groups are not established.
+**Current boundary:** V5 is proved as a Serre fibration; no Hurewicz upgrade is claimed. V7 independent specialist verification, exhaustive novelty/priority assessment and publication hardening remain outstanding. The targeted literature review is [THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
 ## Theorem IV proof gates — reassigned architecture (9 December 2026)
 
