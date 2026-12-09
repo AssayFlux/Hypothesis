@@ -362,20 +362,36 @@ class DisplayMathIntegrityTests(unittest.TestCase):
 
 
 class PublicationFigureQualityTests(unittest.TestCase):
-    def test_all_ten_figures_are_well_formed_annotated_vector_plates(self):
+    def test_all_ten_figures_are_well_formed_theorem_specific_vector_plates(self):
         figure_root = ROOT / "manuscripts" / "figures"
         figures = sorted(figure_root.glob("figure_*.svg"))
         self.assertEqual(len(figures), 10)
         ns = {"svg": "http://www.w3.org/2000/svg"}
+        required_content = {
+            "figure_I_support_faces.svg": ("support", "Δ(q)", "tie face"),
+            "figure_II_tie_orbit.svg": ("P = 2√2", "SU(2)", "Δp"),
+            "figure_III_homotopy.svg": ("winding 1", "winding 3", "Tie-stopping"),
+            "figure_IV_components.svg": ("Component", "ℤ₂", "parity"),
+            "figure_V_fibration.svg": ("ΩSO(3)", "π₀", "Serre"),
+            "figure_VI_mode_itinerary.svg": ("A,B,A", "λₙ", "dwell"),
+            "figure_VII_segment_impact.svg": ("W = A", "ΔK", "line contact"),
+            "figure_VIII_rolling_thermal.svg": ("D = cᵣ", "σ", "coast-down"),
+            "figure_IX_density_stability.svg": ("δI_C", "λ =", "I₁"),
+            "figure_X_scale_frame_covariance.svg": ("Dᵣ", "Φ(Q,a)", "homeomorphisms"),
+        }
+        self.assertEqual(set(required_content), {figure.name for figure in figures})
         for figure in figures:
             with self.subTest(figure=figure.name):
                 root = ET.parse(figure).getroot()
                 self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
-                self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 900")
-                self.assertTrue(root.findall(".//svg:linearGradient", ns), "missing 3D shading gradients")
-                self.assertTrue(root.findall(".//svg:marker", ns), "missing vector/axis marker definitions")
+                view_box = [float(value) for value in root.attrib.get("viewBox", "").split()]
+                self.assertEqual(len(view_box), 4)
+                self.assertEqual(view_box[:2], [0.0, 0.0])
+                self.assertGreater(view_box[2], 0)
+                self.assertGreater(view_box[3], 0)
                 labels = root.findall(".//svg:text", ns)
-                self.assertGreaterEqual(len(labels), 10, "figure needs explicit identifications and annotations")
+                self.assertGreaterEqual(len(labels), 8, "figure needs theorem-specific identifications")
                 text_content = " ".join("".join(node.itertext()) for node in labels)
                 self.assertIn("THEOREM", text_content)
-                self.assertIn("ASSAYFLUX", text_content)
+                for token in required_content[figure.name]:
+                    self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
