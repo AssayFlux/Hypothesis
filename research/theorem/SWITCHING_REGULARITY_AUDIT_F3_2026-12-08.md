@@ -94,3 +94,8 @@ The local switching calculation does not imply that arbitrary tie states can be 
 ## 5. Audit disposition
 
 The switch conditions above are necessary regularity constraints for the declared model. They do not establish that arbitrary tie crossings can be continued as positive-duration segment trajectories, nor do they classify the full hybrid path space.
+
+
+## Current theorem boundary — 9 December 2026
+
+This F3 document remains a local switching and grazing-regularity audit; its statement that the local calculation alone does not classify the full path space remains correct. Theorem IV was subsequently proved by the separate Gates 5.1–5.6 construction for the declared finite-schedule, globally C1 path space. That proof does not classify arbitrary infinite-switch/Zeno schedules or establish global continuation for every possible hybrid model. See [RESEARCH_INDEX.md](../../RESEARCH_INDEX.md).
