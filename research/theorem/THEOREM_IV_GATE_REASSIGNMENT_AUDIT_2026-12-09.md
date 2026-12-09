@@ -68,7 +68,7 @@ In particular, arbitrary admissible boundary paths can have isolated tie contact
 | Sub-gate | Required result | Status |
 |---|---|---|
 | **5.1 Boundary regularization** | Reduce arbitrary finite-schedule \(C^1\) boundary paths with isolated tie contacts to a controlled tie-zero class, preserving complete endpoints and admissibility | **OPEN** |
-| **5.2 Relative orientation homotopy** | Choose a relative orientation homotopy for equal-parity boundary paths, with exact boundary paths retained | **Topological existence follows from parity; admissible regular family not yet constructed** |
+| **5.2 Relative orientation homotopy** | Choose an exact-boundary orientation homotopy for equal-parity reduced boundary paths, with jointly continuous t-velocity | **PROVED — S³ lift and relative smoothing; orientation-only** |
 | **5.3 Relative tie genericity** | Control the zero set of \(f(s,t)=\Delta(R_s(t)^Tn)\), including boundary collars, finite slice zeros, and simple/fold interior events | **OPEN** |
 | **5.4 Parameterized tie-stopping** | Construct a continuous family of endpoint-fixing reparameterizations that makes every tie-time twist segment-compatible, including degeneracies beyond the simple/fold case if they remain in scope | **OPEN** |
 | **5.5 Joint velocity and translation lift** | Prove sufficient joint regularity for the chosen family and apply Gate 3a without assuming it from \(C^0\) continuity | **OPEN** |
@@ -90,6 +90,11 @@ Gate 6 is not part of this implication. The theorem is a classification in the u
 
 The previous A–F numbering is superseded by Gates 0–6 above. The mathematical work already established is preserved; only its organization and the precision of the remaining obligations have changed.
 
-**Current reliable status:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a proved conditionally; Gate 3b proved pointwise with its parametric retrace-collar limitation made explicit; Gate 5.1 proved for arbitrary finite-schedule boundary paths; Gates 5.2–5.6 remain open; Gate 6 deferred. Theorem IV remains **OPEN**. The candidate exactly-two-component statement remains a conjecture.
+**Current reliable status:** Gate 0 complete; Gates 1, 2, and 4 proved; Gate 3a proved conditionally; Gate 3b proved pointwise with its parametric retrace-collar limitation made explicit; Gates 5.1–5.3 proved at their documented scopes (5.2–5.3 orientation-only); Gates 5.4–5.6 remain open; Gate 6 deferred. Theorem IV remains **OPEN**. The candidate exactly-two-component statement remains a conjecture.
 
 No claim of external specialist verification, publication readiness, novelty, or priority is made by this audit.
+
+
+## 6. 9 December 2026 — Gate 5.2–5.3 proof record
+
+The exact proof and limitations are now recorded in [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). Gate 5.2 uses the S³ double cover to obtain a relative homotopy for equal-parity paths and relative smoothing to obtain jointly continuous t-velocity. Gate 5.3 first uses Gate 2 and Gate 5.1 on the boundary paths, then uses sign-controlled boundary collars and relative transversality/Morse projection in the interior. This does not establish the instantaneous hybrid tie rule or translation endpoint correction. Gates 5.4–5.6 remain open.
