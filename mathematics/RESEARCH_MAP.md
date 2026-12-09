@@ -31,6 +31,13 @@ This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../R
 
 **Gate 6.6:** convexity-alone transfer is refuted; positive transfer to a specified second body remains open. The finite-corner extension is separately proved by the corrected piecewise-cubic time change.
 
+## Theorem V — conjectural homotopy-type programme
+
+- [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — candidate weak-equivalence theorem, exact path-space reconciliation, proof gates V0–V7 and adversarial acceptance criteria.
+- [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — general path-space fibration literature, oloid-specific rolling papers and novelty limitations.
+
+**Status:** conjectural. The uniform local steering theorem is the critical unverified dependency. Theorem IV remains the current proved component-classification result at its own declared scope.
+
 ## Supporting derivations and audits
 
 - [Support-face and no-slip audit F1](../research/theorem/SUPPORT_FACE_AND_NO_SLIP_AUDIT_F1_2026-12-08.md).
