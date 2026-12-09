@@ -15,7 +15,7 @@ class BibliographyIntegrityTests(unittest.TestCase):
         for theorem, expected_keys in mapping["theorems"].items():
             source = ROOT / "manuscripts" / theorem / f"Manuscript_{theorem.replace('-', '_')}.text"
             text = source.read_text(encoding="utf-8")
-            heading = re.search(r"(?m)^\\d+\\.\\s+REFERENCES\\s*$", text)
+            heading = re.search(r"(?m)^\d+\.\s+REFERENCES\s*$", text)
             self.assertIsNotNone(heading, f"{theorem} has no numbered REFERENCES heading")
             section = text[heading.end():]
             numbers = [int(value) for value in re.findall(r"(?m)^\[(\d+)\]", section)]
