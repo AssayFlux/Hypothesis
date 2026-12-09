@@ -48,6 +48,13 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("discharged for every endpoint pair", self.source)
         self.assertIn("endpoint map is Serre, not Hurewicz", self.source)
 
+    def test_impact_closure_doi_matches_primary_record(self):
+        closure = (ROOT / "research" / "theorem" /
+                   "THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md")
+        text = closure.read_text(encoding="utf-8")
+        self.assertIn("10.1016/j.ijmecsci.2015.08.019", text)
+        self.assertNotIn("10.1016/j.ijmecsci.2015.11.020", text)
+
     def test_vancouver_reference_numbers_are_contiguous(self):
         refs = self.source.split("# References", 1)[1].split("# Appendix A", 1)[0]
         numbers = [
