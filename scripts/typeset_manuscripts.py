@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+PANDOC_FROM = "markdown+raw_tex+tex_math_dollars+tex_math_single_backslash"
 JOBS = [
     ("Theorem-I/Manuscript_Theorem_I.text", "Theorem-I/Manuscript_Theorem_I.pdf"),
     ("Theorem-II/Manuscript_Theorem_II.text", "Theorem-II/Manuscript_Theorem_II.pdf"),
@@ -132,7 +133,7 @@ def main() -> None:
         try:
             command = [
                 "pandoc", str(temp_path),
-                "--from=markdown+raw_tex+tex_math_dollars+tex_math_single_backslash",
+                f"--from={PANDOC_FROM}",
                 "--pdf-engine=xelatex", "--toc", "--number-sections",
                 "--standalone", "--output", str(output),
             ]
