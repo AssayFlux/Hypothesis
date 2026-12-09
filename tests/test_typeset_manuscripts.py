@@ -33,6 +33,21 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         source = r"\begin{aligned}" + "\n" + r"x &= y" + "\n" + r"\end{aligned}"
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
+    def test_single_line_dollar_display_math_does_not_capture_following_equations(self):
+        source = "$x = y$\n\nB_r = conv(C_1 union C_2)."
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertTrue(result.endswith("$\n$"))
+        self.assertIn("B_r = conv(C_1 union C_2).", result)
+        self.assertEqual(result.count("$"), 4)
+
+    def test_single_line_bracket_display_math_does_not_capture_following_equations(self):
+        slash = chr(92)
+        source = slash + "[x = y" + slash + "]\n\nB_r = conv(C_1 union C_2)."
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertTrue(result.startswith(slash + "[x = y" + slash + "]"))
+        self.assertIn("$\n", result)
+        self.assertEqual(result.count(slash + "["), 1)
+
     def test_existing_dollar_display_math_is_not_double_wrapped(self):
         source = chr(36) * 2 + "\n" + "x = y\n" + chr(36) * 2
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
