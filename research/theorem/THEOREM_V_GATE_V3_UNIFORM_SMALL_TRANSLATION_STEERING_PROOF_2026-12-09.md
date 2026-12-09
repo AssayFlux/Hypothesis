@@ -107,6 +107,14 @@ Thus every rectangle remains wholly in its strict point-contact chart.
 
 ## 5. Cutoff and connector construction
 
+**Contact-height preservation.** On a strict point interval, write (h^-(q)=q\cdot b_i(q)). Since (b_i(q)) is the active support point, differentiation gives (d h^- = b_i\cdot dq). With (q=R^Te_3) and (dot R=\widehat\omega R),
+[
+\frac{d}{dt}\bigl(e_3\cdot p+h^-(q)\bigr)
+=-e_3\cdot(\omega\times Rb_i)- (\omega\times e_3)\cdot Rb_i=0.
+]
+At each connector tie, the reparameterized angular velocity is zero, so the contact-height function remains constant through the tie as well. Thus the no-slip lift from a contact pose stays in the exact contact-pose manifold. Since the orientation closes, its final support height equals its initial support height; the net translation is horizontal.
+
+
 Choose continuous cutoffs with the source draft's properties:
 - (h(s)=1) for (sle1), (h(s)=0) for (sge2);
 - (g_1(s)=1) for (sle2), (g_1(s)=0) for (sge3);
