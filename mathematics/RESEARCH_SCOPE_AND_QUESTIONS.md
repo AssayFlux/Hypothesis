@@ -64,7 +64,8 @@ The scalar segment control is prescribed kinematics, not a force/friction law.
 | Theorem I — support-face classification | **PROVED** | Declared equal-radius perpendicular-circle convex-hull model; known oloid properties are not claimed as novel |
 | Theorem II — segment-stratum flow, period and holonomy | **DERIVED / MODEL-SPECIFIC** | Exact derivations under declared conventions; priority and novelty unresolved |
 | Theorem III — winding-1/winding-3 hybrid homotopy | **PROVED FOR ONE SPECIFIED PAIR** | Point-mode no-slip model; normal spin allowed; not a classification |
-| Theorem IV — full fixed-endpoint hybrid path classification | **PROVED AT DECLARED SCOPE** | Finite schedule, globally (C^1) pose paths, point/segment prescribed no-slip, instantaneous tie compatibility, fixed complete (SE(3)) endpoints, uniform (C^0) topology; conditional on nonempty path space |
+| Theorem IV — full fixed-endpoint hybrid path classification | **PROVED AT DECLARED SCOPE** | Finite schedule, globally (C^1) pose paths, point/segment prescribed no-slip, instantaneous tie compatibility, fixed complete (SE(3)) endpoints, uniform (C^0) topology; nonemptiness for every pair follows from Theorem V |
+| Theorem V — weak homotopy type of the no-slip oloid path space | **PROVED AT DECLARED SCOPE** | Same finite-schedule globally (C^1) hybrid path class and uniform (C^0) topology; orientation projection is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints |
 
 Theorem IV's proof dependencies are:
 - Gate 0: freeze the exact path space and topology.
