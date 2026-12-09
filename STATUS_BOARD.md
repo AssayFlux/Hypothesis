@@ -19,9 +19,9 @@
 | IV | Fixed-endpoint path-component classification | INTERNALLY PROVED AT DECLARED SCOPE | Fresh adversarial proof review; specialist review |
 | V | Weak homotopy type of hybrid path space | INTERNAL V0–V6 DOSSIER COMPLETE | Independent specialist verification; exhaustive prior-art review |
 | VI | Synchronized hybrid J1 itinerary rigidity | INTERNAL PROOF COMPLETE | Specialist review; model-specific priority assessment |
-| VII | Collision transitions and energy exchange | OPEN | Contact Jacobians; segment multi-contact impact law; complementarity and energy proof |
-| VIII | Entropy under indefinitely sustained rolling | OPEN | Closed/open system definition; constitutive dissipation; long-time asymptotics |
-| IX | Variable mass, density, inertia and stability | OPEN | Density/flux law; coupled dynamics; quantitative stability threshold |
+| VII | Simultaneous multi-contact impact and energy inequality | CONDITIONAL ANALYTIC THEOREM PROVED | Validate actual oloid contact rows/rank and physical segment-impact law; friction/repeated impacts open |
+| VIII | Bounded-temperature long-time entropy criterion | CONDITIONAL ANALYTIC THEOREM PROVED | Derive physical dissipation law, thermal model, temperature bounds and long-time asymptotics |
+| IX | Density variation, inertia response and Lyapunov stability margin | CONDITIONAL ANALYTIC THEOREM PROVED | Derive oloid density/flux law, coupled state matrix and model-specific sensitivity constants |
 | X | Scale/frame covariance of the core path space | INTERNALLY PROVED | Independent specialist review and priority assessment |
 
 ## Model boundaries
@@ -38,7 +38,7 @@
 - The latest theorem-verification workflow passed on commit e131a2df81e6ae6e769cf8ff3f9a42e2ac8cf45a (run 48328102036): core I–II regressions and separate III–X formula scripts all exited successfully, including the expanded scale/frame covariance regression.
 - The latest completed PDF workflow passed on commit 57fcb8c775a377496790f95edd5dd406bea4af22 (run 48327424078) and generated the six individual PDFs I–VI plus the six-result master PDF. A subsequent PDF build for the current Theorem X text is still running; the typesetting workflow intentionally covers only I–VI and the six-result master.
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
-- VII–IX are text-only open drafts; X is being re-scoped as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
+- VII–IX now have separate conditional theorem statements, analytic proof dossiers and expanded theorem-specific regression suites. Their physical application gates remain open; X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
 
 ## Publication gates still open
 
@@ -46,7 +46,7 @@
 2. Independent specialist verification of the central theorem and its fibration/steering arguments.
 3. Claim-specific exhaustive prior-art and citation-chain search.
 4. Field-by-field bibliographic verification and final citation reconciliation.
-5. Stronger mathematical tests for VII–IX and independent review of Theorem X.
+5. Physical-model validation and independent review for VII–IX; independent review of Theorem X.
 6. A validated ten-result manuscript only after the theorem proofs and status gates are satisfied.
 
 No DOI deposit, release, external submission or professor-review package is authorized without explicit approval.
