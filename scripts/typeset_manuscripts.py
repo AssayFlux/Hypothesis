@@ -121,10 +121,12 @@ def legacy_inline_expression_to_tex(expression: str) -> str:
     for pattern, replacement in replacements:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
     tex = re.sub(
-        r"\brho_([0-9]+)\b",
-        lambda m: r"\rho_{" + m.group(1) + "}",
+        r"\b(pi|rho|theta|omega|alpha|beta|gamma|lambda|epsilon|Delta|Sigma)_([0-9]+)\b",
+        lambda m: chr(92) + m.group(1) + "_{" + m.group(2) + "}",
         tex,
     )
+    tex = re.sub(r"\bSO\(", r"\mathrm{SO}(", tex)
+    tex = re.sub(r"\bSE\(", r"\mathrm{SE}(", tex)
     tex = re.sub(
         r"\|\|([^|]+)\|\|",
         lambda m: r"\lVert " + m.group(1) + r" \rVert",
