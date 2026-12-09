@@ -108,3 +108,8 @@ These are deterministic model-regression results. They do not measure (c_r,C,h),
 ## XeLaTeX manuscript build — 9 December 2026
 
 **Build run:** [48334534897](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534897) — success. Nine individual theorem PDFs (I–IX) and the existing six-theorem core master PDF were built, uploaded as the `sabnam-typeset-pdfs` artifact, and committed to Alpha. The three new physical-model manuscripts each have an original SVG diagram and a typeset PDF. The build is a typesetting/production check, not an independent proof review.
+
+
+## Ten-manuscript and ten-figure integration — 9 December 2026
+
+**CI run:** [48337778152](https://github.com/AssayFlux/Hypothesis/actions/runs/48337778152) — all 12 jobs succeeded. The typesetting integration now checks all ten individual theorem manuscripts I–X, ten original SVG figures, and eleven PDF outputs (ten individual manuscripts plus the existing six-result core master). The core job again passed all 43 repository unit tests. The dedicated physical VII–IX suites passed in the same run.
