@@ -84,3 +84,14 @@ No DOI deposit, release, external submission or professor-review package is auth
 - Final visual checks: title page includes Md Safarujjaman and ORCID; dedication begins cleanly after the contents; figure captions have one numbering layer; all ten vector figures are embedded; the PDF text contains no Roman-number theorem labels.
 - Regression suite: 49 tests passed, including thesis metadata, numbered Vancouver references, and all ten figure links.
 - The PDF build and visual checks establish document integrity, not external proof verification, novelty, or physical-model validation. Those research gates remain as stated in the thesis.
+
+
+## Final remaining-gates audit — 10 December 2026
+
+- Added [FINAL_REMAINING_GATES_AUDIT_2026-12-10.md](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md), which records theorem-by-theorem internal status, the targeted prior-art search, exact model boundaries, and the external work that cannot be closed by code or manuscript edits.
+- Reconciled the thesis wording: Theorem V Gate V5 discharges the earlier conditional nonemptiness assumption for every pair of contact poses in the declared model.
+- Corrected the Rakshit–Chatterjee 2015 DOI in the Theorem VII physical-closure dossier to `10.1016/j.ijmecsci.2015.08.019`.
+- Added a regression test for the thesis nonemptiness-status consistency.
+- The previous thesis PDF (32 pages; previous build test count 49) predates these source/test edits. The post-audit PDF rebuild is pending in [workflow run 48374968031](https://github.com/AssayFlux/Hypothesis/actions/runs/48374968031); do not treat the previous PDF as the current final artifact.
+- Targeted literature searches found important neighbouring work in oloid geometry/rolling, stratified and hybrid path spaces, admissible/horizontal path spaces, simultaneous impact, rolling-resistance thermodynamics, and inertia/stability. No direct match to the exact declared theorem combination was located, but this is not an exhaustive priority search and does not establish novelty.
+- Independent specialist review, full primary-source bibliography verification, specimen-specific calibration, and physical experiments remain external gates. No experiment, peer review, novelty priority, or cryptographic hardness is claimed.
