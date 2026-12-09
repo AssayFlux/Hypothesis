@@ -305,3 +305,12 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 - V2 / HOM-30 is proved for rectangles contained in a strict support chart by differentiating the world contact point and using spatial rotation equivariance.
 - The V3 analytic core is established: exact cubic leading rectangle map, smooth divided extension through m=0, compact side domains, nonvanishing steering directions, and a uniform local IFT. The global cutoff/connector assembly, strictness checks and full finite-schedule verification remain open; HOM-31 is partial, not proved.
 - V4–V6 remain open/conjectural. Theorem V's weak-equivalence claim and its homotopy-group consequences remain conjectural. Theorem IV and Gate 6.5/6.6 statuses are unchanged.
+
+
+## 9 December 2026 — Theorem V Gate V3 completion
+
+- Added [THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
+- Gate V3 / HOM-31 is **PROVED**: every orientation admits continuously varying exact small horizontal translation loops, including tie orientations, in the canonical finite-schedule globally C1 path class.
+- The proof establishes the exact rectangle displacement, cubic leading map, smooth divided extension, compact-side quantitative uniform IFT, strictness of both rectangle families, connector/retrace cutoff assembly, finite-schedule tie stopping, exact total translation, and continuity at zero translation.
+- A source-draft estimate was corrected: |rho|,|sigma|≤1 does not imply |a_i|≤m. The proof obtains the stronger |rho|,|sigma|<1/2.
+- V0–V3 are now reconciled/proved. V4 tie-inclusive local endpoint steering remains the next gate; V5 fibration and V6 weak equivalence remain open. Theorem V itself remains conjectural.
