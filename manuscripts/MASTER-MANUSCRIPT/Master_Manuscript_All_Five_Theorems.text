@@ -217,15 +217,24 @@ If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimu
 4.3 Passing from the generating union to its convex hull
 
 Let S=C_1 union C_2. Since B_r=conv(S), every point w in B_r is a finite convex combination
-w=sum_j lambda_j s_j, where s_j in S, lambda_j>=0 and sum_j lambda_j=1.
+\[
+w = \sum_j \lambda_j s_j,\qquad
+\text{where } s_j\in S,\quad \lambda_j\ge 0,\quad
+\text{and }\sum_j \lambda_j=1.
+\]
 
 Linearity gives
-L_q(w)=sum_j lambda_j L_q(s_j) >= min_{s in S} L_q(s).
+\[
+L_q(w)=\sum_j \lambda_j L_q(s_j)
+\ge \min_{s\in S} L_q(s).
+\]
 
 Conversely, S is contained in B_r, so the minimum over B_r cannot exceed the minimum over S. Hence
 
-min_{w in B_r} L_q(w)
-=min{m_1(q),m_2(q)}.
+\[
+\min_{w\in B_r} L_q(w)
+=\min\{m_1(q),m_2(q)\}.
+\]
 
 Moreover, equality in the convex-combination inequality can hold only when every s_j with lambda_j>0 is itself a minimizer on S. Therefore the minimizing face of B_r is the convex hull of the minimizing subsets of the generating union.
 
