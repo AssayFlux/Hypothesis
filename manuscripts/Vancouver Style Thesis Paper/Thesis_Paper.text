@@ -79,7 +79,7 @@ q\cdot d_r=0,\qquad \|d_r\|=\sqrt3\,r.
 \]
 Orthogonality follows from equality of endpoint support values. The length follows from the tie identities \(AB_*=1/2\) and \(A+B_*=\sqrt{2+y^2}\). The constant generator length is classical and is not claimed as new [1,2].
 
-![Figure 1. Generating circles, support minima, active branch, and exposed tie segment.](../figures/figure_I_support_faces.svg)
+![Generating circles, support minima, active branch, and exposed tie segment.](../figures/figure_I_support_faces.svg)
 
 The support discriminator is Lipschitz on the unit sphere. The repository proof ledger records a \(3r\)-Lipschitz estimate for the dimensional support-minimum difference. A support gap \(\gamma>0\) therefore gives a branch-stability radius \(\gamma/(3r)\). This is not a smoothness assertion at the tie. The geometric result concerns a fixed convex body and a linear support functional; it does not select rolling velocity, impose a force law, or prove dynamic stability.
 
@@ -136,7 +136,7 @@ For \(q_0=(1,0,1)/\sqrt2\) and \(R_0=R_y(-\pi/4)\),
 \]
 The spinor sign is a covering-space statement [5,6]. The underlying oloid and classical rolling mechanics are prior art; the closed-cycle expressions are model-specific derivations, not a priority claim [1,2,7,8].
 
-![Figure 2. Tie-curve orbit, quartic scalar dynamics, elliptic period, and one-cycle pose return.](../figures/figure_II_tie_orbit.svg)
+![Tie-curve orbit, quartic scalar dynamics, elliptic period, and one-cycle pose return.](../figures/figure_II_tie_orbit.svg)
 
 # 3. Explicit endpoint-preserving deformation of two contact paths
 
@@ -172,7 +172,7 @@ b_{i,r}(R_s(u)^Tn)\,\mathrm du.
 \]
 At a tie, segment compatibility makes the two branch velocity values agree. Exact small rectangle holonomies in a strict point-mode chart provide two linearly independent horizontal correction directions. Shrinking correction loops and endpoint-flat reparameterizations preserve complete \(SE(3)\) endpoints and global \(C^1\) regularity. This proves the specified pairwise homotopy [9–14].
 
-![Figure 3. Parameter square for the fixed-endpoint homotopy, tie-stopping, and translation correction.](../figures/figure_III_homotopy.svg)
+![Parameter square for the fixed-endpoint homotopy, tie-stopping, and translation correction.](../figures/figure_III_homotopy.svg)
 
 # 4. Fixed-endpoint path components and orientation parity
 
@@ -186,7 +186,7 @@ Both parity values are represented whenever the path space is nonempty, by inser
 \]
 whenever the declared path space is nonempty. Nonemptiness for every endpoint pair is supplied by the next result. The proof is specific to the finite-schedule, globally \(C^1\), prescribed-control model [6,12–14].
 
-![Figure 4. Two conceptual path-space components labelled by relative orientation parity.](../figures/figure_IV_components.svg)
+![Two conceptual path-space components labelled by relative orientation parity.](../figures/figure_IV_components.svg)
 
 # 5. Weak homotopy type of the hybrid support-contact path space
 
@@ -216,7 +216,7 @@ The proof uses continuous tie-stopping for nonzero real polynomials of degree at
 
 The endpoint map is a **Serre fibration**, not a Hurewicz fibration. Uniform \(C^0\) continuity alone does not control angular velocities; the required joint velocity continuity is explicitly constructed. The result applies only to finite-schedule, globally \(C^1\), prescribed-control paths with the stated point/segment laws, instantaneous tie compatibility, complete endpoints, and uniform \(C^0\) topology. It does not classify Zeno schedules, merely-\(W^{1,p}\) enlargements, mode-labelled hybrid \(J_1\), force-driven motion, no-slip-and-no-spin point modes, or other convex bodies. It is not the classical simultaneous two-contact rolling model [2,6,12,13].
 
-![Figure 5. Orientation projection and endpoint evaluation are distinct maps; the endpoint map is a Serre fibration.](../figures/figure_V_fibration.svg)
+![Orientation projection and endpoint evaluation are distinct maps; the endpoint map is a Serre fibration.](../figures/figure_V_fibration.svg)
 
 # 6. Synchronized hybrid Skorokhod topology and mode-itinerary rigidity
 
@@ -253,7 +253,7 @@ where \(\mathcal W(M)\) is the set of finite reduced mode words. This map is not
 
 Relative compactness follows if switch count is uniformly bounded, all switch intervals and endpoint gaps have a common positive lower bound, and the pose family is relatively compact in the uniform topology. A shrinking-pulse example shows why the dwell-time condition cannot be omitted [15,16].
 
-![Figure 6. A shrinking discrete mode pulse prevents synchronized hybrid J1 convergence.](../figures/figure_VI_mode_itinerary.svg)
+![A shrinking discrete mode pulse prevents synchronized hybrid J1 convergence.](../figures/figure_VI_mode_itinerary.svg)
 
 # 7. Simultaneous frictionless impact at the tie segment
 
@@ -298,7 +298,7 @@ Then
 \]
 The continuum frictionless line-pressure model therefore reduces exactly to two endpoint moments at the rigid-body impulse level. The effective moments and velocity jump are unique; the distributed pressure measure need not be unique.
 
-![Figure 7. Independent endpoint contact rows and reduction of line pressure to endpoint impulse moments.](../figures/figure_VII_segment_impact.svg)
+![Independent endpoint contact rows and reduction of line pressure to endpoint impulse moments.](../figures/figure_VII_segment_impact.svg)
 
 The result assumes rigid-body impact, a fixed obstacle, frictionless normal impulses, both endpoints closing, and one common restitution coefficient. It does not determine material restitution, friction, compliance, impact duration, wave propagation, repeated-impact schedules, or post-impact mode selection [17–19].
 
@@ -359,7 +359,7 @@ D_*=c_r\omega_*^2>0,\quad T(t)\to T_*=T_a+D_*/h,
 \]
 Cumulative entropy therefore diverges linearly in the maintained-speed regime.
 
-![Figure 8. Rolling-resistance power and lumped thermal entropy in coast-down and maintained-speed regimes.](../figures/figure_VIII_rolling_thermal.svg)
+![Rolling-resistance power and lumped thermal entropy in coast-down and maintained-speed regimes.](../figures/figure_VIII_rolling_thermal.svg)
 
 The resistance coefficient, heat capacity, and conductance require calibration for a real body/substrate pair. This one-coordinate lumped model does not describe spatial temperature fields, nonlinear viscoelasticity, microslip, wear, open-system fluxes, or a universal entropy law [20]. Ideal no-slip contact alone does not imply positive dissipation.
 
@@ -419,7 +419,7 @@ Its logarithmic derivative is
 \]
 This is a frozen-density-profile, fixed-shape rigid-body model during torque-free detached flight. It does not derive transient internal mass flow, angular-momentum flux, or continuous-contact rolling stability [21–23].
 
-![Figure 9. Density perturbations, inertia gaps, and torque-free intermediate-axis growth.](../figures/figure_IX_density_stability.svg)
+![Density perturbations, inertia gaps, and torque-free intermediate-axis growth.](../figures/figure_IX_density_stability.svg)
 
 # 10. Scale and proper-frame covariance
 
@@ -454,7 +454,7 @@ Q(\omega_s\times Rb)=(Q\omega_s)\times(QRb).
 \]
 The same identity preserves the segment constraint. The inverse transformation is continuous, so corresponding path spaces with transformed endpoints and support plane are homeomorphic. This is a model-specific covariance statement, not a novelty claim for general Euclidean equivariance [4,5,24].
 
-![Figure 10. Positive radius dilation and proper rigid world-frame covariance.](../figures/figure_X_scale_frame_covariance.svg)
+![Positive radius dilation and proper rigid world-frame covariance.](../figures/figure_X_scale_frame_covariance.svg)
 
 # 11. Synthesis, dependencies, and limitations
 
