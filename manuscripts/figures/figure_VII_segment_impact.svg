@@ -1,27 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8eaff"/><stop offset=".48" stop-color="#75a9d7"/><stop offset="1" stop-color="#285b91"/></linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f1e9"/><stop offset=".5" stop-color="#61bdb2"/><stop offset="1" stop-color="#147c79"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e1eb" stroke-width="1"/></pattern>
-<marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#43566d"/></marker>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#1c3148}.title{font-size:31px;font-weight:750;letter-spacing:.2px}.subtitle{font-size:16px;fill:#5b6f84}.call{font-size:19px;font-weight:700;fill:#203b58}.small{font-size:16px;fill:#4d647b}.math{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;fill:#173a5b}.axis{stroke:#43566d;stroke-width:3;fill:none;marker-end:url(#arr)}.leader{stroke:#607991;stroke-width:2;fill:none;stroke-dasharray:5 4}</style>
-</defs>
-<rect width="1200" height="900" fill="url(#bg)"/><rect x="28" y="28" width="1144" height="844" rx="22" fill="#fff" stroke="#d5e0ea" stroke-width="2"/><rect x="28" y="28" width="1144" height="104" rx="22" fill="#f3f7fb"/><path d="M28 110H1172" stroke="#d9e3ed" stroke-width="2"/>
-<text x="66" y="76" class="title">THEOREM VII · SEGMENT IMPACT</text><text x="68" y="105" class="subtitle">Tie-contact segment, endpoint normal impulses and barycentric reduction</text><rect x="62" y="150" width="1076" height="650" rx="18" fill="url(#grid)" stroke="#d8e2ec" stroke-width="1.5"/>
-
-<g>
-<path d="M135 625 L355 480 L785 575 L565 720Z" fill="#d8e2ec" stroke="#526b83" stroke-width="3"/><path d="M135 625 L135 660 L565 755 L565 720Z" fill="#9eafc0" stroke="#526b83" stroke-width="2"/><path d="M565 720 L785 575 L785 610 L565 755Z" fill="#71879e" stroke="#526b83" stroke-width="2"/>
-<path d="M225 445 C235 335 355 260 505 275 C655 290 740 390 700 485 C660 575 490 610 340 560 C260 535 215 490 225 445Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
-<path d="M225 445 C335 465 520 445 700 485 M280 350 C400 390 560 385 680 420 M340 560 C425 490 570 470 700 485" fill="none" stroke="#9cc4e7" stroke-width="2"/>
-<path d="M355 480 L565 525" stroke="#e69a35" stroke-width="13" stroke-linecap="round"/>
-<circle cx="355" cy="480" r="11" fill="#fff" stroke="#bb7525" stroke-width="4"/><circle cx="565" cy="525" r="11" fill="#fff" stroke="#bb7525" stroke-width="4"/>
-<path d="M355 480 L355 365 M565 525 L565 405" stroke="#d65b45" stroke-width="5"/><path d="M342 385 L355 360 L368 385 M552 425 L565 400 L578 425" fill="none" stroke="#d65b45" stroke-width="4"/>
-<text x="300" y="345" class="call">p₀ n</text><text x="575" y="395" class="call">p₁ n</text>
-<path d="M460 500 L460 310" stroke="#0b8b86" stroke-width="4"/><path d="M448 330 L460 305 L472 330" fill="none" stroke="#0b8b86" stroke-width="4"/><text x="475" y="305" class="call">n (obstacle normal)</text>
-<path d="M355 480 L230 570" class="leader"/><text x="90" y="590" class="call">endpoint r₀</text><path d="M565 525 L720 620" class="leader"/><text x="715" y="650" class="call">endpoint r₁</text>
-<text x="405" y="555" class="math">ℓ = √3 r</text><text x="410" y="590" class="small">tie-contact segment</text>
-<rect x="815" y="265" width="260" height="290" rx="15" fill="#fff" stroke="#cbd7e3" stroke-width="2"/><text x="840" y="305" class="call">Impulse reduction</text><text x="840" y="350" class="math">μ ≥ 0 on [0,1]</text><text x="840" y="390" class="small">affine normal velocity</text><text x="840" y="430" class="math">p₀ = ∫(1−s)dμ</text><text x="840" y="470" class="math">p₁ = ∫s dμ</text><text x="840" y="515" class="small">same generalized impulse</text>
-<text x="140" y="805" class="small">Frictionless rigid-body impact model; the surface and contact frame are schematic.</text>
-</g>
-<path d="M65 830H1135" stroke="#d9e3ed" stroke-width="1.5"/><text x="68" y="855" font-size="13" fill="#718398">ASSAYFLUX · MATHEMATICAL RESEARCH FIGURE</text><text x="1130" y="855" text-anchor="end" font-size="13" fill="#718398">VECTOR PLATE · SCHEMATIC UNLESS DIMENSIONED</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
+<text x="76" y="88" class="h">THEOREM VII · FRICTIONLESS TIE-SEGMENT IMPACT</text><text x="78" y="124" class="sub">Rigid-body impact reset under the declared simultaneous common-Newton-restitution law</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<!-- geometry -->
+<rect x="70" y="180" width="650" height="680" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="105" y="226" class="head">A. Two-endpoint line contact</text>
+<path d="M145 650H645" stroke="#9aabba" stroke-width="4"/><text x="610" y="690" class="sm">obstacle plane</text>
+<path d="M245 510L545 510" stroke="#d18a25" stroke-width="13" stroke-linecap="round"/>
+<circle cx="245" cy="510" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/><circle cx="545" cy="510" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
+<path d="M245 510V365M545 510V365" stroke="#2869a2" stroke-width="4" marker-end="url(#arr)"/>
+<text x="210" y="345" class="eq">n</text><text x="510" y="345" class="eq">n</text>
+<text x="210" y="555" class="eq">r₀</text><text x="550" y="555" class="eq">r₁</text>
+<path d="M245 590L545 590" stroke="#07877d" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="350" y="625" class="sm">dᵥ = r₁ − r₀, dᵥ·n = 0</text>
+<text x="105" y="750" class="eq">aᵢᵀ = [nᵀ, (rᵢ × n)ᵀ]</text>
+<text x="105" y="795" class="sm">a₁ − a₀ = [0, (dᵥ × n)ᵀ] ≠ 0</text>
+<text x="105" y="835" class="tiny">Independent endpoint rows give rank(A)=2 for this non-degenerate tie segment.</text>
+<!-- reduction -->
+<rect x="750" y="180" width="780" height="680" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
+<text x="785" y="226" class="head">B. Continuum pressure reduces to endpoint moments</text>
+<path d="M835 330H1420" stroke="#d18a25" stroke-width="8" stroke-linecap="round"/>
+<circle cx="835" cy="330" r="7" fill="#d18a25"/><circle cx="1420" cy="330" r="7" fill="#d18a25"/>
+<g fill="#d18a25"><circle cx="930" cy="330" r="5"/><circle cx="1040" cy="330" r="5"/><circle cx="1160" cy="330" r="5"/><circle cx="1280" cy="330" r="5"/></g>
+<text x="825" y="290" class="sm">s=0</text><text x="1400" y="290" class="sm">s=1</text>
+<text x="785" y="390" class="eq">r(s)=(1−s)r₀+sr₁, a(s)=(1−s)a₀+sa₁</text>
+<text x="785" y="440" class="eq">p₀=∫(1−s)dμ(s), p₁=∫s dμ(s)</text>
+<text x="785" y="490" class="sm">∫a(s)dμ(s) = a₀p₀ + a₁p₁</text>
+<path d="M785 525H1490" stroke="#d9e2eb" stroke-width="2"/>
+<text x="785" y="575" class="head">C. Unique effective impulse and energy inequality</text>
+<text x="785" y="625" class="eq">W = A M₆⁻¹ Aᵀ ≻ 0</text>
+<text x="785" y="675" class="eq">0 ≤ p ⟂ Wp + (1+e)g⁻ ≤ 0? </text>
+<text x="785" y="720" class="eq">u⁺ = u⁻ + M₆⁻¹Aᵀp</text>
+<rect x="785" y="755" width="705" height="75" rx="12" fill="#fff6e8" stroke="#ead0a5"/>
+<text x="810" y="802" class="eq">ΔK = (1−e)/2 · pᵀg⁻ ≤ 0, 0 ≤ e ≤ 1</text>
+<text x="1510" y="940" text-anchor="end" class="tiny">FRICTIONLESS NORMAL IMPULSE ONLY · PRESSURE MEASURE MAY NOT BE UNIQUE</text></svg>
