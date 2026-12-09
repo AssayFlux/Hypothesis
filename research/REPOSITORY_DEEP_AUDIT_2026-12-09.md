@@ -121,7 +121,7 @@ Theorem V prior-art work added four verified entries to `paper/references.bib`: 
 
 ## Current-state addendum — 9 December 2026
 
-**Live snapshot at the first correction pass:** branch Alpha, HEAD 722770c0dc75de78c08d05d4fc58cd25026d5df5. The final current Alpha HEAD after corrected PDF generation is 713550d9510e47acad62fa0c4b67c2dd0c437e75. The repository default branch is Alpha, and the live branch listing returns only Alpha. The repository tree contains 122 entries (files and directories). The six theorem-specific/master .text sources and six corresponding PDFs are present. The earlier inventory above describes commit 1ad9ab11739c60db4e9426982da63a850c4a0e25; its statements that no workflow, no tests, and no PDFs existed are historical facts about that earlier snapshot, not the current tree.
+**Live snapshot at the first correction pass:** branch Alpha, HEAD 722770c0dc75de78c08d05d4fc58cd25026d5df5. The PDF-generation commit is 713550d9510e47acad62fa0c4b67c2dd0c437e75; the current Alpha HEAD after final documentation synchronization is 292804f54fd1a62062f7e248a11da1de8bc39bff. The repository default branch is Alpha, and the live branch listing returns only Alpha. The repository tree contains 122 entries (files and directories). The six theorem-specific/master .text sources and six corresponding PDFs are present. The earlier inventory above describes commit 1ad9ab11739c60db4e9426982da63a850c4a0e25; its statements that no workflow, no tests, and no PDFs existed are historical facts about that earlier snapshot, not the current tree.
 
 ### Current production state before this correction commit
 
