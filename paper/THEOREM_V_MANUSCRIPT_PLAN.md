@@ -130,7 +130,7 @@ Do not claim that the fibration method is new or that this is the first topology
 5. Prepare a final typeset PDF and inspect all equations, diagrams, references and page breaks.
 6. Obtain explicit author approval before creating a release, tag, DOI deposit or submission.
 
-**Current status:** proof gates V0–V6 are internally closed. Independent review and all publication gates remain open.
+**Current status:** V0–V6 internal proof dossier assembled; independent specialist review, novelty assessment and all publication gates remain open. This file is a proof-module plan only; the active all-theorems paper plan governs the final manuscript.
 
 
 ## 7. Plain-text manuscript and external-review workflow
