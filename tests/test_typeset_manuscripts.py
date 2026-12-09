@@ -255,6 +255,19 @@ if __name__ == "__main__":
 
 
 class ManuscriptFigureIntegrationTests(unittest.TestCase):
+    def test_theorem_i_and_ii_key_formulas_are_typeset_as_math(self):
+        sources = [
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "Theorem-II" / "Manuscript_Theorem_II.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Six_Theorems.text",
+        ]
+        for source in sources:
+            text = source.read_text(encoding="utf-8")
+            self.assertNotIn("sqrt(3)r", text, source.name)
+            self.assertNotIn("P=2 sqrt(2)", text, source.name)
+            self.assertNotIn("U X U dagger", text, source.name)
+            self.assertNotIn("U -> -U", text, source.name)
+
     def test_all_seven_manuscripts_reference_existing_svg_figures(self):
         root = Path(__file__).resolve().parents[1]
         for source_rel, _output_rel in MODULE.JOBS:
