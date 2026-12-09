@@ -3321,18 +3321,6 @@ def sampled_circle_minimum(q, circle, samples=4096):
     return best
 
 
-def rotation_chart(a, b, c):
-    # Rz(c) Ry(b) Rx(a), returned as a 3x3 tuple.
-    ca, sa = math.cos(a), math.sin(a)
-    cb, sb = math.cos(b), math.sin(b)
-    cc, sc = math.cos(c), math.sin(c)
-    return (
-        (cc * cb, cc * sb * sa - sc * ca, cc * sb * ca + sc * sa),
-        (sc * cb, sc * sb * sa + cc * ca, sc * sb * ca - cc * sa),
-        (-sb, cb * sa, cb * ca),
-    )
-
-
 def connection_coefficients(a, b, c):
     sa, ca = math.sin(a), math.cos(a)
     sb, cb = math.sin(b), math.cos(b)
@@ -3371,31 +3359,13 @@ def simpson(function, left, right, intervals=2000):
 
 
 def rectangle_line_integral(epsilon, delta):
-    # Positively oriented (a,c)-rectangle at b=0.
-    bottom = simpson(
-        lambda a: connection_coefficients(a, 0.0, 0.0)[0][0],
-        0.0, epsilon,
-    )
-    right = simpson(
-        lambda c: connection_coefficients(epsilon, 0.0, c)[2][1],
-        0.0, delta,
-    )
-    top = simpson(
-        lambda a: connection_coefficients(a, 0.0, delta)[0][0],
-        epsilon, 0.0,
-    )
-    left = simpson(
-        lambda c: connection_coefficients(0.0, 0.0, c)[2][1],
-        delta, 0.0,
-    )
-    # Integrate both horizontal and vertical components independently.
+    # Integrate the four positively oriented edges at b=0.
     def component(index):
         bottom_i = simpson(lambda a: connection_coefficients(a, 0, 0)[0][index], 0, epsilon)
         right_i = simpson(lambda c: connection_coefficients(epsilon, 0, c)[2][index], 0, delta)
         top_i = simpson(lambda a: connection_coefficients(a, 0, delta)[0][index], epsilon, 0)
         left_i = simpson(lambda c: connection_coefficients(0, 0, c)[2][index], delta, 0)
         return bottom_i + right_i + top_i + left_i
-    del bottom, right, top, left
     return component(0), component(1)
 
 
