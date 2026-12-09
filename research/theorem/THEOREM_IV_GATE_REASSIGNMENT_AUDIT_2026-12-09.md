@@ -8,7 +8,7 @@
 
 ## 1. Purpose
 
-This audit reviews the canonical Theorem IV path-space/proof-gate record, the 9 December path-space specification audit, the theorem series, status board, results/open-questions document, and claim/proof register. It separates (i) the definition of the object, (ii) established necessary and auxiliary lemmas, (iii) the unresolved completeness argument, and (iv) optional comparisons with other topologies.
+This audit reviews the canonical Theorem IV path-space/proof-gate record, the 9 December path-space specification audit, the theorem series, status board, results/open-questions document, and claim/proof register. At the time of this audit it separated (i) the definition of the object, (ii) established necessary and auxiliary lemmas, (iii) the then-unresolved completeness argument, and (iv) optional comparisons with other topologies. The completeness argument was subsequently closed by the final Gate 5 proof; Gate 6 was later completed as a bounded extension audit.
 
 No theorem is upgraded merely by changing a gate label. All proof statuses remain scoped to the exact finite-schedule, globally \(C^1\), prescribed-control path space with fixed complete \(SE(3)\) endpoints and uniform \(C^0\) topology.
 
