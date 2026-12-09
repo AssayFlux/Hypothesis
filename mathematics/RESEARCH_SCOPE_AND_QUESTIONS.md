@@ -9,13 +9,19 @@
 
 ## 1. Current mathematical disposition
 
-The original finite-schedule, globally (C^1), prescribed-control oloid hybrid path-space classification is **PROVED** as Theorem IV, conditional only on the declared fixed-endpoint path space being nonempty. The component set is in bijection with (mathbb Z_2), distinguished by relative orientation parity, under the uniform (C^0) topology.
+Theorem IV is **PROVED** for the declared finite-schedule, globally \(C^1\), prescribed-control oloid hybrid path space, with exact complete endpoints and uniform \(C^0\) topology. Theorem V now strengthens this result: the orientation projection is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints. Consequently every endpoint fibre is nonempty, has exactly two path components, and each component is simply connected with \(\pi_2\cong\mathbb Z\).
 
-This result does **not** classify arbitrary infinite-switch/Zeno paths, mode-labelled hybrid (J_1) topology, merely-(W^{1,p}) enlarged path spaces, other convex rolling bodies, force-driven dynamics, or no-slip-and-no-spin models. The current exact statement and proof are in:
+Theorem V's proof uses V1–V6: continuous polynomial tie-stopping, strict-chart rectangle displacement, uniform small-translation steering, tie-inclusive local endpoint steering, an endpoint Serre fibration, and the natural long-exact-sequence comparison. The source draft's stronger Hurewicz-fibration assertion is not claimed. Controlling records:
 - [Theorem series](THEOREM_SERIES.md)
 - [Theorem IV path-space specification](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md)
-- [Final Gates 5.4–5.6 proof and classification](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md)
-- [Gate 6.5–6.6 correction audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md)
+- [Theorem IV final classification proof](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md)
+- [Theorem V V1 tie-stopping proof](../research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md)
+- [Theorem V V3 steering proof](../research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md)
+- [Theorem V V4 local steering proof](../research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md)
+- [Theorem V V5 Serre-fibration proof](../research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md)
+- [Theorem V V6 weak-equivalence proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md)
+
+Theorem V does **not** classify arbitrary infinite-switch/Zeno paths, mode-labelled hybrid \(J_1\) topology, merely-\(W^{1,p}\) enlarged path spaces, other convex rolling bodies, force-driven dynamics, or no-slip-and-no-spin models. Independent specialist review, exhaustive novelty/priority assessment and publication preparation remain outstanding.
 
 ## 2. Geometric model
 
