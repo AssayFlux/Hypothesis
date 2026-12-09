@@ -110,17 +110,41 @@ The construction uses a based orientation homotopy, relative transversality and 
 
 These facts do not by themselves classify the constrained hybrid no-slip path space.
 
-## E. Results explicitly not established
+## E. Results and extensions not established
 
-- A complete classification of \(\pi_0(\mathcal P_{\mathrm{hyb}}(g_0,g_1))\).
-- Completeness of spinor parity for arbitrary hybrid paths.
-- A deformation of every positive-duration segment interval into point-mode paths.
-- A full theorem for globally \(C^1\) paths with common junction twists.
-- A universal classification for arbitrary convex bodies.
-- Force-driven reachability, frictional dynamics or impact laws.
+The following are **not** established by the current theorem series:
+
+- A classification for arbitrary infinite-switch or Zeno schedules.
+- A classification in mode-labelled hybrid Skorohod \(J_1\) topology.
+- A theorem for a merely-\(W^{1,p}\) enlarged trajectory class; the Gate 6 \(W^{1,p}\) result concerns the same underlying finite-schedule globally \(C^1\) set only.
+- A positive classification theorem for a specified second convex rolling body. Convexity alone is insufficient; the universal structural transfer claim is refuted by strict convexity.
+- Force-driven reachability, friction-selected dynamics, impact laws or compliant-contact dynamics.
 - A new \(SU(2)\) connection uniquely selected by the oloid contact geometry.
 - Any cryptographic hardness or security result.
 
+The finite-schedule globally \(C^1\) Theorem IV classification and the finite-corner extension are **not** open; see §F.
+
+## F. Current Theorem IV and Gate 6 disposition
+
+### F1. Theorem IV — proved at declared scope
+
+For the nonempty path space of finite-schedule, globally \(C^1\) pose paths obeying the declared point/segment prescribed no-slip laws and instantaneous tie compatibility, with exact complete \(SE(3)\) endpoints fixed and uniform \(C^0\) topology,
+\[
+\pi_0\!\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right)\cong\mathbb Z_2.
+\]
+Relative orientation parity is the complete component invariant. The proof is in [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+### F2. Gate 6 extensions
+
+- Same-set induced \(C^1\) topology: proved.
+- Same-set induced \(W^{1,p}\), \(1\le p\le\infty\): proved; not a merely-\(W^{1,p}\) enlargement.
+- Pose-only \(J_1\): proved equivalent to uniform topology on continuous pose paths.
+- Mode-labelled hybrid \(J_1\): not transferred.
+- Finite-corner finite-schedule piecewise-\(C^1\) enlargement: proved by the corrected piecewise-cubic time change.
+- Infinite-switch/Zeno classification: open; the former distance-to-\(K\) regularization lemma is withdrawn.
+- Other convex bodies: convexity-alone transfer refuted; a positive per-body theorem remains open.
+
+The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
 
 ## Equation-level proof ledger
 
