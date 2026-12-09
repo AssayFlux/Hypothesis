@@ -85,9 +85,3 @@ The weak homotopy equivalence of the canonical finite-schedule, globally \(C^1\)
 The proof uses V1 tie-stopping, V2 strict-chart rectangle displacement, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration and V6 the natural long-exact-sequence comparison. The stronger Hurewicz-fibration claim is not made. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
 
 Independent specialist review, exhaustive novelty/priority assessment and publication hardening remain outstanding.
-
-## Theorem V — current disposition
-
-The V0–V6 internal proof dossier is assembled for the exact finite-schedule, globally (C^1), hybrid support-contact path space and uniform (C^0) topology. It argues that the orientation projection is a weak homotopy equivalence, including tie endpoints. V5 supplies nonempty path fibres for every complete endpoint pair; thus Theorem IV's earlier nonempty-space hypothesis is discharged for this model.
-
-**Not yet externally verified:** independent specialist review, complete novelty search, final citation audit, and manuscript preparation remain open. See [Theorem V deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
