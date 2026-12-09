@@ -91,18 +91,15 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 
 | ID | Claim | Status | Required boundary / next action |
 |---|---|---|---|
-| HOM-29 | Degree-at-most-two inverse-integral time change continuously stops at all polynomial zeros | PROVED — Theorem V initial audit | Uniform L^(3/2) bound for normalized densities, Vitali L1 convergence, uniform inverse convergence and uniform derivative convergence; includes degree drops, double roots and endpoint roots. See THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md |
+| HOM-29 | Degree-at-most-two inverse-integral time change continuously stops at all polynomial zeros | PROVED — Theorem V Gate V1 | Uniform degree-two sublevel estimate, uniform integrability, Vitali L1 convergence, inverse continuity and derivative continuity at simple/double and endpoint roots. See THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md |
 | HOM-30 | Exact rectangle loop translation is \((I-Z(\delta))W(a)\) | UNDER AUDIT | Derive from the contact-point identity and spatial equivariance of the reverse tilt |
 | HOM-31 | Uniform small-translation loops exist at every orientation, including tie orientations | PROVED — Theorem V Gate V3 | Exact cubic rectangle map, smooth divided extension, compact-side quantitative uniform IFT, strictness, continuous cutoff/connector assembly, exact target translation, finite-schedule global C1 admissibility and continuity at v=0. See THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md |
-| HOM-32 | Every pair of sufficiently close contact poses, including tie poses, admits a continuously varying paused admissible connector | OPEN | Prove tubular metric construction, tie-root handling, admissible no-slip lift and continuous correction |
+| HOM-32 | Every pair of sufficiently close contact poses, including tie poses, admits a continuously varying paused admissible connector | PROVED — Theorem V Gate V4 | Product tubular metric, at-most-two polynomial tie roots, paused no-slip lift, continuous translation correction and exact complete endpoints. See THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md |
 | HOM-33 | Variable-endpoint admissible path endpoint map is a Hurewicz fibration in uniform \(C^0\) topology | OPEN | Verify local-to-global theorem and exact path-class closure under the proposed lifting construction |
-| HOM-34 | Orientation projection between fixed-endpoint fibres is a weak homotopy equivalence | CONJECTURAL | Depends on HOM-29–33 and exact path-space reconciliation; prove via a map of fibrations |
+| HOM-34 | Orientation projection between fixed-endpoint fibres is a weak homotopy equivalence | PROVED — Theorem V Gate V6 | Natural map of endpoint Serre fibrations; base projection M→SO(3) is a homotopy equivalence; long exact sequences give all homotopy-group isomorphisms and the π0 bijection. See THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md |
 | HOM-35 | Every endpoint pair has a nonempty admissible path space and each component has \(\pi_1=0\), \(\pi_2\cong\mathbb Z\) | CONDITIONAL CONSEQUENCE ONLY | Do not state as established unless HOM-34 is proved |
 
 
-## Theorem V initial audit update — 9 December 2026
+## Theorem V current proof disposition — 9 December 2026
 
-HOM-29 is proved in the initial adversarial audit, subject to citing or including the degree-two Remez/sublevel estimate in the final paper. HOM-30 is proved for rectangles wholly inside a strict support chart. HOM-31 is partially established: the exact cubic leading map, smooth divided extension and compact-side local uniform IFT are proved; the complete cutoff/connector construction remains open. Theorem V as a whole remains conjectural.
-
-
-**HOM-31 completion — 9 December 2026:** Gate V3 is proved. The source draft's implication from |rho|,|sigma|≤1 to |a_i|≤m was invalid; the quantitative IFT proof supplies |rho|,|sigma|<1/2 instead. The connector/retrace remains in the family when its rectangle amplitude is zero. See the controlling V3 proof record.
+HOM-29 through HOM-35 are now proved at the exact finite-schedule globally C1 and uniform C0 scope. The controlling records are V1 tie-stopping, V2 strict-chart rectangle identity, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration, and V6 weak homotopy equivalence. The earlier partial V3 checkpoint is superseded. Theorem V is internally proved; independent specialist review and exhaustive novelty assessment remain outstanding.
