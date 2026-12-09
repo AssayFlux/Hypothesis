@@ -56,9 +56,30 @@ def legacy_formula_to_tex(line: str) -> str:
 
 
 def typeset_legacy_ascii_math(body: str) -> str:
-    """Apply the conservative adapter without modifying canonical source files."""
-    return "\n".join(legacy_formula_to_tex(line) for line in body.splitlines())
-
+    """Convert selected naked equations, preserving code and existing math."""
+    output = []
+    in_fence = False
+    in_math_environment = False
+    for line in body.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            output.append(line)
+            continue
+        if in_fence:
+            output.append(line)
+            continue
+        if re.search(r"\\\\begin\\s*\\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\\*?\\}", line):
+            in_math_environment = True
+            output.append(line)
+            continue
+        if in_math_environment:
+            output.append(line)
+            if re.search(r"\\\\end\\s*\\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\\*?\\}", line):
+                in_math_environment = False
+            continue
+        output.append(legacy_formula_to_tex(line))
+    return "\\n".join(output)
 
 def make_markdown(source: str) -> str:
     lines = source.splitlines()
