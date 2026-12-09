@@ -254,3 +254,20 @@ The manuscript must preserve Theorems I–V as named results unless the author e
 6. Build the all-theorems \`.text\` file only after the mathematical and bibliographic gates pass.
 
 No theorem is to be deleted, renumbered, merged, or silently demoted. If an audit finds an error, correct the claim and all dependent documents; correctness takes priority over preserving a claimed result.
+
+
+## 9. First theorem-by-theorem internal recheck pass — 9 December 2026
+
+### Theorem I — initial recheck completed
+
+A fresh derivation was recorded in [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). It rechecks the two circle support minima, the convex-hull minimization step, the zero-projection degeneracies, the equality/tie case, and the constant segment length. No algebraic or logical defect was identified in that argument under the stated model. This is an internal re-derivation, not external specialist verification. The numerical near-tie error bound remains unproved.
+
+### Theorem II — phase correction and remaining checks
+
+The equation-level comparison file contains a required phase-convention correction: in the angular primitive, the integration constant is not the initial angle; the offset (2\arcsin(1/3)) is required. The reference translation vector is consistent only after that correction. The integrated article is recorded as amended. The exact full-cycle translation and (SU(2)) lift remain model-specific consequences whose priority is unresolved. The code-level mapping from an integrated rolling angular-velocity path into the generic (SU(2)) helper has not been regression-tested; this is a separate implementation check, not a substitute for the analytic proof.
+
+### Theorems III–V — proof review not yet independently closed
+
+The repository contains substantial internal proof records for III, IV and V, but the current pass has not yet completed a fresh end-to-end re-derivation of every proof step in those results. Their internal dispositions remain as stated in the theorem series; independent specialist review remains open. The next proof-review pass must follow the dependencies and obligations in Sections 4 and 5 above.
+
+**Global disposition after this pass:** Theorem I has received a fresh internal recheck with no defect found; Theorem II has a documented phase correction and unresolved novelty/priority; Theorems III–V have internal proof dossiers but still require fresh adversarial rechecks and external specialist review. No all-theorems manuscript is submission-ready.
