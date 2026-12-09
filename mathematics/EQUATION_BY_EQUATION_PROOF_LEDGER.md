@@ -554,3 +554,36 @@ A fixed inverse matrix gives continuous signed rectangle widths for \(-D(s)\). U
 whenever the declared path space is nonempty.
 
 **In-repository proof:** [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+
+## I. Gate 6 topology and regularity extensions
+
+### E33. Induced \(C^1\) and \(W^{1,p}\) topologies on the same admissible set
+
+On the same finite-schedule globally \(C^1\) path set, use
+\[
+d_1(g,\tilde g)=\|g-\tilde g\|_\infty+\|\dot g-\dot{\tilde g}\|_\infty.
+\]
+The Gate 2 and Gate 5 homotopy stages have jointly continuous pose derivatives, so compactness of the parameter square makes the homotopy \(C^1\)-continuous. Hence it is continuous in every induced \(W^{1,p}\) norm, \(1\le p\le\infty\). Conversely, in one dimension,
+\[
+\|h\|_\infty\le |h(0)|+\|h'\|_{L^1},
+\]
+so \(W^{1,p}\)-continuity with fixed endpoints implies uniform convergence. The component relation is therefore unchanged on the same underlying set.
+
+### E34. Finite-corner and nowhere-dense switch-set time changes
+
+For a finite corner/tie set \(K=\{a_1,\ldots,a_m\}\), put
+\[
+w(t)=\prod_{j=1}^m(t-a_j)^2,\qquad
+\phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
+\]
+This gives \(\phi'>=0\), strictly increasing, with \(\phi'=0\) on \(K\). Composition removes every finite bounded-velocity corner and stops every isolated tie/junction.
+
+For a closed nowhere-dense switch/corner closure \(K\), the infinite-set analogue is
+\[
+w(t)=\operatorname{dist}(t,K)^2,\qquad
+\phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
+\]
+If the pose path is Lipschitz and \(C^1\) off \(K\) with uniformly bounded one-sided velocities, then \(g\circ\phi\) is globally \(C^1\) and has zero velocity on \(K\). This is a path-regularization lemma only; it does not classify infinite-schedule path components.
+
+**Full statements and scope:** [Gate 6 topology and regularity extension audit](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md).
