@@ -1,4 +1,6 @@
-# Theorem V — Publication Manuscript Plan
+# Theorem V — proof-module and appendix plan
+
+> **Scope note:** This is a theorem-specific proof and appendix checklist only. It is not the master paper plan. The active manuscript covers Theorems I–V in [SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md](SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md). The repository-wide theorem audit is [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 **Author:** Md Safarujjaman  
 **Research project:** SABNAM  
