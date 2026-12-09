@@ -18,8 +18,8 @@
 | HOM-01 | Winding-1 and winding-3 specified loops are endpoint-preserving hybrid homotopic | Internally audited restricted theorem | Exact hypotheses and proof are in the 2026-12-08 audit |
 | HOM-02 | Every same-relative-orientation-parity pair in PATH-01 is hybrid homotopic | Proved — Theorem IV | Gates 5.1–5.6; see THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md |
 | HOM-03 | PATH-01 has exactly two path components whenever nonempty | Proved — Theorem IV | Parity invariance, both-parity representation, and equal-parity injectivity; exact scope in the final Gate 5 proof record |
-| JUNC-01 | Necessary/sufficient point/segment junction classification | Open | Derive separately for each regularity class |
-| GEN-01 | Classification generalizes to broader convex support bodies | Open | Identify minimal geometric hypotheses |
+| JUNC-01 | General necessary/sufficient point/segment junction classification across all regularity classes | Open | Theorem IV fixes and proves its declared instantaneous tie-compatibility rule; broader corner, grazing and Zeno junction classifications remain separate |
+| GEN-01 | Positive classification generalizes to a specified broader convex support body | Open | Convexity alone is insufficient (HOM-25 refutes that transfer); specify a body and verify all seven model-specific obligations |
 | PATH-01 | Finite-schedule globally \(C^1\) hybrid path space with positive-duration segment intervals and uniform \(C^0\) topology | Formally defined in FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md | This is one declared class, not every possible nonsmooth or infinite-switch trajectory |
 | HOM-06 | Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant for PATH-01 | Proved | Necessary invariant only; does not establish completeness |
 | HOM-07 | PATH-01 has exactly two path components when nonempty | Proved — Theorem IV | The parity map induces a bijection with Z/2Z; does not classify other topologies or trajectory classes. |
@@ -83,3 +83,5 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 
 | HOM-26 | Finite-corner paths can be flattened while preserving the actual corner times | Proved — corrected Gate 6.4 | Piecewise-cubic smoothstep on each interval between the finite exceptional times; see THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md |
 | HOM-27 | For a positive-measure closed exceptional set K, no increasing C1 homeomorphism can have zero derivative on its preimage | Proved — Gate 6.5 obstruction | Area formula: |K|=|φ(φ⁻¹(K))|=∫φ⁻¹(K) φ'=0 would contradict |K|>0 |
+
+| HOM-28 | Theorem IV's two-component classification extends to arbitrary infinite-switch or Zeno schedules | OPEN — Gate 6.5 | The former distance-to-K flattening lemma is withdrawn; positive-measure exceptional sets obstruct that time-change strategy. No infinite-schedule component classification is claimed; see THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md |
