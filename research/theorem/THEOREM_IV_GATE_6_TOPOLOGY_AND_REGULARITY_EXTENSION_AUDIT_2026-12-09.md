@@ -143,7 +143,7 @@ There is a useful one-path regularization fact, but it is not a classification t
 
 ### Lemma 6.7 — flattening a closed nowhere-dense switch set
 
-Suppose a continuous pose path is Lipschitz and is \(C^1\) off a closed nowhere-dense set \(K\subset[0,1]\), with a uniform bound \(M\) on its one-sided pose velocities. Suppose all mode switches, all isolated tie instants, all endpoints of positive-duration segment intervals, and all velocity corners lie in \(K\), and the point/segment laws hold on the complementary mode intervals. Define
+Suppose a continuous pose path is Lipschitz and is \(C^1\) off a closed nowhere-dense set \(K\subset[0,1]\), with a uniform bound \(M\) on its one-sided pose velocities. Suppose all mode switches, all isolated tie instants, all endpoints of positive-duration segment intervals, and all velocity corners lie in \(K\), and the point/segment laws hold on the complementary mode intervals. If \(K=\varnothing\), take \(\phi(t)=t\). Otherwise define
 \[
 w(t)=\operatorname{dist}(t,K)^2,\qquad
 c=\int_0^1w(u)\,du>0,\qquad
