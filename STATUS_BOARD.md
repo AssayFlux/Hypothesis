@@ -35,10 +35,10 @@
 
 ## Verification and manuscript production
 
-- The latest strengthened theorem-verification workflow passed on test-source commit d1af925dc450735a30ddfd25271e4f4dfabbb166 (run 48331535033): all 9 jobs succeeded. VII now enumerates active sets and checks impulse uniqueness agreement, complementarity and energy; VIII checks bounded-temperature integral comparisons and decay thresholds; IX checks density, centre, inertia, angular-velocity derivatives and Lyapunov margins. Existing III–VI/X and core I–II suites also passed.
+- The latest strengthened theorem-verification workflow passed on commit 830fe1aad523593f982fd8fc13e158802d839657 (run 48331713886): all 9 jobs succeeded. VII now enumerates active sets and checks impulse uniqueness agreement, complementarity and energy; VIII checks bounded-temperature integral comparisons and decay thresholds; IX checks density, centre, inertia, angular-velocity derivatives and Lyapunov margins. Existing III–VI/X and core I–II suites also passed.
 - The latest completed PDF workflow remains run 48327424078, which generated the six individual PDFs I–VI plus the six-result master PDF. A newer PDF workflow run 48330989106 is still in progress; the current typesetting workflow covers I–VI and the six-result master only, not VII–IX.
 - These workflows establish execution and typesetting only. They do not prove the mathematical statements.
-- VII–IX now have separate conditional theorem statements, analytic proof dossiers and expanded theorem-specific regression suites. All three strengthened suites passed in run 48331535033. Their physical application gates remain open; X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
+- VII–IX now have separate conditional theorem statements, analytic proof dossiers and expanded theorem-specific regression suites. All three strengthened suites passed again in run 48331713886. Their physical application gates remain open; X is internally proved as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
 
 ## Publication gates still open
 
