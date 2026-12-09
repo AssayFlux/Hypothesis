@@ -41,7 +41,7 @@
 
 **Gate 6.6:** universal transfer from convexity alone is **REFUTED**. A positive theorem for a specified second body remains **OPEN**. The finite-corner extension is separately **PROVED** by the corrected piecewise-cubic time change.
 
-### Theorem V — proved hybrid support-contact homotopy type
+### Theorem V — proved hybrid support-contact weak homotopy type
 
 Theorem V is **PROVED at the declared scope**: the orientation projection from every fixed-complete-endpoint finite-schedule, globally \(C^1\), hybrid point/segment no-slip path space to the ordinary orientation path space is a weak homotopy equivalence, including tie endpoints. V0–V6 are closed. V5 is a Serre fibration; no Hurewicz upgrade is claimed.
 
