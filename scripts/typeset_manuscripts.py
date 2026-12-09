@@ -21,6 +21,8 @@ JOBS = [
     ("Theorem-X/Manuscript_Theorem_X.text", "Theorem-X/Manuscript_Theorem_X.pdf"),
     ("MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text",
      "MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf"),
+    ("Vancouver Style Thesis Paper/Thesis_Paper.text",
+     "Vancouver Style Thesis Paper/Thesis_Paper.pdf"),
 ]
 
 
