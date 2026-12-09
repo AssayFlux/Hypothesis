@@ -56,44 +56,108 @@ def legacy_formula_to_tex(line: str) -> str:
     return "$$\n" + tex + "\n$$"
 
 
+def legacy_multiline_set_to_tex(lines: list[str], start: int):
+    """Convert a two-or-more-line legacy set definition as one display equation."""
+    first = lines[start].strip()
+    if not re.match(r"^[A-Za-z][A-Za-z0-9_]*\s*=\s*\{.*:\s*$", first):
+        return None
+    if start + 1 >= len(lines) or not lines[start + 1].startswith((" ", "\t")):
+        return None
+
+    parts = [first]
+    index = start + 1
+    while index < len(lines) and lines[index].startswith((" ", "\t")):
+        part = lines[index].strip()
+        parts.append(part)
+        index += 1
+        if part.rstrip(",").endswith("}"):
+            break
+    if not parts[-1].rstrip(",").endswith("}"):
+        return None
+
+    formula = " ".join(parts)
+    formula = formula.replace("{", r"\left\{", 1)
+    closing = formula.rfind("}")
+    formula = formula[:closing] + r"\right\}" + formula[closing + 1:]
+    formula = re.sub(r"\bR\^3\b", r"\mathbb{R}^3", formula)
+    formula = re.sub(r"\bin\b", r"\in", formula)
+    dollars = chr(36) * 2
+    return dollars + "\n" + formula + "\n" + dollars, index
+
+
 def typeset_legacy_ascii_math(body: str) -> str:
-    """Convert selected naked equations, preserving code and existing math."""
+    """Convert selected naked equations while preserving code and existing math."""
     output = []
+    lines = body.splitlines()
+    index = 0
     in_fence = False
     in_math_environment = False
     in_display_math = False
-    for line in body.splitlines():
+    dollars = chr(36) * 2
+    fence = chr(96) * 3
+
+    while index < len(lines):
+        line = lines[index]
         stripped = line.strip()
-        if stripped.startswith("```") or stripped.startswith("~~~"):
+        if stripped.startswith(fence) or stripped.startswith("~~~"):
             in_fence = not in_fence
             output.append(line)
+            index += 1
             continue
         if in_fence:
             output.append(line)
+            index += 1
             continue
-        if stripped.startswith("$") or stripped.startswith(chr(92) + "["):
-            if stripped.startswith("$"):
-                in_display_math = not stripped.endswith("$") or stripped == "$"
+
+        if stripped.startswith(dollars) or stripped.startswith(chr(92) + "["):
+            if stripped.startswith(dollars):
+                in_display_math = not stripped.endswith(dollars) or stripped == dollars
             else:
-                in_display_math = not stripped.endswith(chr(92) + "]") or stripped == chr(92) + "["
+                opener = chr(92) + "["
+                closer = chr(92) + "]"
+                in_display_math = not stripped.endswith(closer) or stripped == opener
             output.append(line)
+            index += 1
             continue
         if in_display_math:
             output.append(line)
-            if stripped.endswith("$$") or stripped.endswith(chr(92) + "]"):
+            if stripped.endswith(dollars) or stripped.endswith(chr(92) + "]"):
                 in_display_math = False
+            index += 1
             continue
-        if re.search(r"\\begin\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
-            in_math_environment = True
+
+        begin_environment = re.search(
+            r"\\begin\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}",
+            line,
+        )
+        end_environment = re.search(
+            r"\\end\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}",
+            line,
+        )
+        if begin_environment:
             output.append(line)
+            in_math_environment = end_environment is None
+            index += 1
             continue
         if in_math_environment:
             output.append(line)
-            if re.search(r"\\end\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
+            if end_environment:
                 in_math_environment = False
+            index += 1
             continue
+
+        set_block = legacy_multiline_set_to_tex(lines, index)
+        if set_block:
+            rendered, next_index = set_block
+            output.append(rendered)
+            index = next_index
+            continue
+
         output.append(legacy_formula_to_tex(line))
+        index += 1
+
     return "\n".join(output)
+
 
 def make_markdown(source: str) -> str:
     lines = source.splitlines()
