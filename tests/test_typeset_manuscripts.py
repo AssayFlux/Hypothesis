@@ -16,6 +16,11 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\operatorname{conv}", result)
         self.assertIn(r"\cup", result)
 
+    def test_ascii_membership_and_inequality_are_detected(self):
+        membership = MODULE.legacy_formula_to_tex("q in S")
+        inequality = MODULE.legacy_formula_to_tex("q neq 0")
+        self.assertIn(r"\\in", membership)
+        self.assertIn(r"\\ne", inequality)
     def test_plain_prose_is_not_wrapped(self):
         prose = "The minimizing face is the convex hull of the active subsets."
         self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
