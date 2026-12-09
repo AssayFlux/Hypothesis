@@ -366,7 +366,9 @@ This pass is not a peer review or final proof certification. See [whole-series a
 - **Theorem II PDF:** not yet produced; it will follow text stabilization and validation.
 - **Theorem III:** [`Manuscript_Theorem_III.text`](manuscripts/Theorem-III/Manuscript_Theorem_III.text) — **draft 1 created**, with the complete pairwise proof appendix and supporting audit/prior-art files. Theorem III remains pairwise only.
 - **Theorem III PDF:** not yet produced; it will follow text stabilization and validation.
-- **Theorems IV–V:** theorem-specific workspace instructions exist; their manuscripts and PDFs are not yet created.
+- **Theorem IV:** [`Manuscript_Theorem_IV.text`](manuscripts/Theorem-IV/Manuscript_Theorem_IV.text) — **draft 1 created**, containing the frozen path-space definition and Gate 0–5.6 proof. Supporting audit and prior-art files are included.
+- **Theorem IV PDF:** not yet produced; it will follow text stabilization and validation.
+- **Theorem V:** theorem-specific workspace instructions exist; its manuscript and PDF are not yet created.
 - **Master manuscript:** not yet created. Its directory will be output-only and contain only the integrated text and PDF.
 - **Production plan:** [six-manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - **Directory policy:** [manuscripts/README.md](manuscripts/README.md).
