@@ -74,8 +74,8 @@ class LegacyMathTypesettingTests(unittest.TestCase):
 
     def test_unicode_inequalities_are_converted_to_tex(self):
         result = MODULE.legacy_inline_expression_to_tex("x ≤ y and z ≥ 0")
-        self.assertIn(r"\\leq{}", result)
-        self.assertIn(r"\\geq{}", result)
+        self.assertIn(r"\leq{}", result)
+        self.assertIn(r"\geq{}", result)
 
     def test_ordinary_winding_and_bibliographic_prose_is_not_math(self):
         source = "The winding -1/winding -3 pair appears in the bibliographic discussion."
