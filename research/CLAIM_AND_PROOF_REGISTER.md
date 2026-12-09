@@ -129,3 +129,21 @@ The atomic claim register supports all six numbered theorems. Its theorem-level 
 | DEN-01 | First variations of mass, centre of mass and inertia under density perturbation | Proved | Fixed body region; perturbation remains nonnegative |
 | DEN-02 | Fixed-angular-momentum first-order angular-velocity response | Proved conditionally | No external torque or angular-momentum flux during variation |
 | STA-01 | Lyapunov stability persists under (2\|P\|_2\|E\|_2<\lambda_{min}(Q)) | Proved | Specified Hurwitz linearization; does not yield an oloid threshold until (A(\mu)) and sensitivity are derived |
+
+
+
+## Theorem VII–IX physical model claims — 9 December 2026
+
+| ID | Claim | Status | Exact boundary |
+|---|---|---|---|
+| IMP-04 | Oloid tie-segment endpoint normal rows are independent | Proved | Rigid body, non-degenerate tie segment, stationary plane |
+| IMP-05 | Distributed nonnegative line-normal impulse reduces exactly to two endpoint barycentric impulses | Proved | Affine rigid-body normal velocity, frictionless line contact |
+| IMP-06 | Common-Newton-restitution impact has unique non-energy-increasing impulse | Proved conditionally | (M_6>0), both endpoints closing, common (ein[0,1]); no tangential impulse |
+| ENT-03 | Rolling-resistance couple (Q_r=-c_rdot	heta) dissipates (D=c_rdot	heta^2) | Proved | Declared one-coordinate phenomenological constitutive law |
+| ENT-04 | Coast-down plus lumped thermal reservoir has finite total entropy | Proved | (J_{min}>0,C,h,T_a,T_0>0), unforced motion |
+| ENT-05 | Maintained nonzero rolling speed has positive asymptotic entropy rate | Proved | (c_r>0), constant nonzero speed, lumped thermal model |
+| DEN-03 | Exact density-mode central-inertia expansion and norm remainder | Proved | Fixed body region; frozen density-profile comparison |
+| DEN-04 | Intermediate-axis torque-free flight growth exponent | Proved/classical | Distinct principal moments; detached torque-free interval |
+| DEN-05 | Density perturbation preserves principal-moment ordering inside the explicit gap bound | Proved | Frozen perturbation mode and (M_epsilonge M_{min}>0) |
+
+These results close the stated physical-model gates only. They do not establish frictional/compliant impact, a material-specific rolling-resistance coefficient, time-dependent mass transport, or continuous-contact rolling stability.
