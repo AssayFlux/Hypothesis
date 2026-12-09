@@ -73,5 +73,31 @@ def run():
     assert scaled[0]<scaled[1]<scaled[2]
     L=4.2
     assert abs((L/scaled[1])/(L/lam0[1])-1/factor)<1e-14
+    # Symmetric density mode: centre fixed, principal axes unchanged, exact crossing candidates.
+    eta_sym=[.05,.05,-.02,-.02,.01,.01]
+    Mbase,cbase,Ibase=inertia(rho,pts)
+    _,_,dIsym=inertia(eta_sym,pts)  # signed weights are allowed for the derivative calculation
+    assert max(abs(sum(eta_sym[j]*pts[j][i] for j in range(6))) for i in range(3))<1e-14
+    dvals=[dIsym[i][i] for i in range(3)]
+    base=eigenvalues_sym(Ibase)
+    eps=1e-5
+    Iplus=[[Ibase[i][j]+eps*dIsym[i][j] for j in range(3)] for i in range(3)]
+    plus=eigenvalues_sym(Iplus)
+    # Keep the test in the no-crossing region.
+    assert plus[0]<plus[1]<plus[2]
+    Lfixed=3.7
+    def growth_rate(vals):
+        i1,i2,i3=vals
+        return abs(Lfixed)/i2*math.sqrt((i3-i2)*(i2-i1)/(i1*i3))
+    i1,i2,i3=base
+    d1,d2,d3=dvals
+    log_derivative=(-d2/i2+.5*((d3-d2)/(i3-i2)+(d2-d1)/(i2-i1)-d1/i1-d3/i3))
+    finite_derivative=(growth_rate(plus)-growth_rate(base))/eps
+    assert abs(finite_derivative-growth_rate(base)*log_derivative)<2e-5
+    # Exact roots of the two affine principal-moment gaps for this symmetric mode.
+    candidates=[]
+    if abs(d2-d1)>1e-14: candidates.append(-(i2-i1)/(d2-d1))
+    if abs(d3-d2)>1e-14: candidates.append(-(i3-i2)/(d3-d2))
+    assert all(math.isfinite(x) for x in candidates)
     print(json.dumps({"suite":"IX density-to-inertia expansion and intermediate-axis stability margin","density_cases":cases,"max_exact_inertia_expansion_error":max_expansion_error,"reference_principal_moments":lam0,"intermediate_axis_growth_rate":growth,"minimum_certified_gap_margin":min_margin,"uniform_density_scale_factor":factor,"status":"PASS"}))
 if __name__=="__main__": run()
