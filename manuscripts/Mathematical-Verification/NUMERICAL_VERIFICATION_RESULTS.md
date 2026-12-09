@@ -2,8 +2,8 @@
 
 **Canonical branch:** Alpha  
 **Successful workflow:** [latest expanded repeat, run 48293406033](https://github.com/AssayFlux/Hypothesis/actions/runs/48293406033); [first expanded run 48291687256](https://github.com/AssayFlux/Hypothesis/actions/runs/48291687256)  
-**Latest recorded workflow commit:** `43efecefff39e3be76671daf314a8ca2587b7f7e`  
-**Test-code commit:** `1bd47bea6b7496e05d284e04835f57bd9cc67caa`  
+**Latest recorded workflow commit:** `e7754e30f10c480f1c838ca30c715dae2e5f89f7`  
+**Test-code commit:** `e7754e30f10c480f1c838ca30c715dae2e5f89f7`  
 **Python:** 3.14.4  
 **Deterministic seed:** 20261209  
 **Overall result:** PASS
