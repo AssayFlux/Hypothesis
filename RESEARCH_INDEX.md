@@ -41,9 +41,9 @@
 
 **Gate 6.6:** universal transfer from convexity alone is **REFUTED**. A positive theorem for a specified second body remains **OPEN**. The finite-corner extension is separately **PROVED** by the corrected piecewise-cubic time change.
 
-### Theorem V — proved hybrid support-contact weak homotopy type
+### Theorem V — internal proof dossier and review status
 
-Theorem V is **PROVED at the declared scope**: the orientation projection from every fixed-complete-endpoint finite-schedule, globally \(C^1\), hybrid point/segment no-slip path space to the ordinary orientation path space is a weak homotopy equivalence, including tie endpoints. V0–V6 are closed. V5 is a Serre fibration; no Hurewicz upgrade is claimed.
+Theorem V's V0–V6 proof dossier is internally complete at the declared scope, but **independent specialist verification remains OPEN**. The internal claim is: the orientation projection from every fixed-complete-endpoint finite-schedule, globally \(C^1\), hybrid point/segment no-slip path space to the ordinary orientation path space is a weak homotopy equivalence, including tie endpoints. V0–V6 have controlling internal proof records. V2 is contained in the V3 proof. V5 is a Serre fibration; no Hurewicz upgrade is claimed.
 
 - [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — theorem, completed V0–V6 proof architecture, model boundary and V7 review plan.
 - [Theorem V prior-art and literature audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — classical two-contact oloid model distinction and related path-space literature.
@@ -117,3 +117,10 @@ The internal proof record does not equal peer review. Still outstanding:
 - Do not duplicate theorem statements across documents without linking them to the canonical theorem series and proof record.
 - Every correction must update the equation ledger, claim register, theorem series, results/open questions, status board, README and manuscript wherever affected.
 - Never mark an extension proved unless its exact hypotheses and proof are recorded.
+
+## Theorem V — deep audit and publication preparation
+
+- [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
+- [Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — active plan for a self-contained manuscript and the requested plain-text `.text` output.
+
+The initial adversarial audit is historical. The older integrated Theorems I–IV article is not the active Theorem V submission manuscript.
