@@ -2,13 +2,19 @@
 
 **Result:** Weak homotopy type of the hybrid support-contact path space  
 **Author:** Md Safarujjaman  
-**Status:** Manuscript not yet drafted; V1–V6 proof and literature audits require final reconciliation.
+**Status:** First theorem-specific text draft created with the V0–V6 proof appendices. Internal proof dossier complete at stated scope; independent specialist review remains open.
 
-## Deliverables
-- `Manuscript_Theorem_V.text` — canonical self-contained manuscript.
-- `Manuscript_Theorem_V.pdf` — validated reading copy generated from the audited text.
+## Manuscript deliverables
+- [`Manuscript_Theorem_V.text`](Manuscript_Theorem_V.text) — canonical text manuscript, draft 1.
+- `Manuscript_Theorem_V.pdf` — not yet produced; it will follow text stabilization and validation.
 
-## Scope and required contents
-Define the convex-hull support-contact model, admissible hybrid paths, complete fixed endpoints, and orientation projection. Include V1 tie-stopping, V2 rectangle identity, V3 uniform steering, V4 tie-inclusive local endpoint section, V5 endpoint Serre fibration, and V6 weak-homotopy comparison with a separate pi_0 argument. Claim Serre fibration only, not Hurewicz. State consequences only as proved. Explicitly distinguish this hybrid support-contact model from classical simultaneous two-contact rolling.
+## Supporting material
+- [Proof audit summary](Supporting/Proof_Audit_Summary.md)
+- [Bibliography and prior-art register](Supporting/Bibliography_and_Prior_Art.md)
+- Detailed canonical proof gates remain in `research/theorem/` and `research/`; the support summary identifies them.
 
-Supporting proof notes, gate proofs, calculations, references, figures, and audit records for Theorem V belong in this directory.
+## Scope
+The weak homotopy equivalence is for the exact finite-schedule, globally C1, prescribed-control hybrid support-contact path space, including tie endpoints, with exact complete SE(3) endpoints and uniform C0 topology. The conclusion is weak equivalence to Omega SO(3), not ordinary homotopy equivalence.
+
+## Status safeguards
+The endpoint map is proved to be a Serre fibration only, not Hurewicz. The model is not classical simultaneous two-contact rolling. Independent specialist review and exhaustive novelty/priority review remain open.
