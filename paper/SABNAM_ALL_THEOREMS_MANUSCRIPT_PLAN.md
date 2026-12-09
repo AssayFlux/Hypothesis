@@ -88,6 +88,8 @@ Every individual manuscript must include its own title, author, abstract, keywor
 
 ## 4. Master manuscript specification
 
+**Master text draft 1 created:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text`. It compiles the five full theorem chapters with a dependency map and consolidated scope controls. The folder currently contains only this text file.
+
 Output directory: `manuscripts/MASTER-MANUSCRIPT/`
 
 Files only:
@@ -114,7 +116,7 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
 | I | Five individual text manuscripts | Each self-contained, proof and references reconciled | All five draft 1 files created; text audits continue |
 | J | Five individual PDFs | Each validated against its text source | Not started |
-| K | Master text and PDF | All five integrated without scope drift; formats reconciled | Not started |
+| K | Master text and PDF | All five integrated without scope drift; formats reconciled | Master text draft 1 created; cross-document audit and PDF pending |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
