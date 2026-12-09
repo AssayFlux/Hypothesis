@@ -391,7 +391,7 @@ For distinct moments \(0<I_1<I_2<I_3\), torque-free Euler equations linearized a
 \ddot\xi=\lambda^2\xi,\qquad
 \lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}>0.
 \]
-The intermediate-axis perturbation has an exponentially growing mode \(e^{\lambda t}\); spins about the smallest and largest principal axes have oscillatory transverse linearizations [21,23].
+The intermediate-axis perturbation has an exponentially growing mode \(e^{\lambda t}\); spins about the smallest and largest principal axes have oscillatory transverse linearizations [21].
 
 Let \(K_I=\|\Delta I\|_2\), \(g_{\min}=\min(I_2-I_1,I_3-I_2)\), and suppose \(M_\epsilon\geq M_{\min}>0\). Weyl's inequality and the exact remainder imply that adjacent principal-moment gaps cannot close if
 \[
