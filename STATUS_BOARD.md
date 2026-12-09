@@ -38,20 +38,26 @@ This board is the authoritative high-level status. A result's status is limited 
 | IV | Full fixed-endpoint hybrid path classification | **OPEN** | Finite-schedule globally (C^1) model with uniform (C^0) topology; parity invariance and both-parity representation do not prove equal-parity completeness |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
-## Theorem IV proof gates — canonical numbering
+## Theorem IV proof gates — reassigned architecture (9 December 2026)
 
-The following numbering is authoritative. Earlier duplicate or shifted Gate E/G references are superseded by this table.
+The previous A–F labels are superseded. The path-space definition is Gate 0; the proof obligations are separated from optional topology extensions. The full review and dependency analysis is in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md).
 
 | Gate | Task | Status |
 |---|---|---|
-| A | Remove positive-duration segment intervals by fixed-complete-endpoint admissible homotopy | **PROVED** |
-| B | Conditional continuity of translation lift for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
-| C | Arbitrary-base exact translation correction | **PROVED** |
-| D | Relative orientation homotopy for arbitrary same-parity boundary paths; equal-parity injectivity | **OPEN** |
-| E | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
-| F | Compare path-space topologies and delimit which equivalences are topology-dependent | **OPEN** |
+| 0 | Freeze the exact path-space definition, contact law, tie rule, finite schedule, endpoints and uniform (C^0) topology | **COMPLETE** |
+| 1 | Prove relative orientation parity invariant | **PROVED** |
+| 2 | Remove positive-duration segment intervals by fixed-complete-endpoint admissible homotopy | **PROVED — explicit two-stage connector-retrace collar recorded** |
+| 3a | Translation-lift continuity for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
+| 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
+| 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
+| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN** |
+| 6 | Compare with (C^1), (W^{1,p}), and hybrid trajectory topologies | **DEFERRED / OPTIONAL** |
 
-The candidate two-component classification remains a conjecture. Do not report Theorem IV as proved until Gate D is resolved and Gate F's claimed topology scope is settled. Gate B is conditional exactly as stated in its proof; it does not assert continuity for arbitrary (C^0)-continuous homotopies.
+**Gate 5 sub-gates:** (5.1) regularize arbitrary boundary paths and isolated tie contacts; (5.2) construct a relative orientation homotopy retaining exact boundary paths; (5.3) control the relative tie zero set and finite-slice property; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
+
+**Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 would establish that equal-parity paths are connected and hence yield exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
+
+Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV remains **OPEN** until Gate 5 is proved or a counterexample changes the classification.
 
 ## Five-stage publication execution plan
 
@@ -230,10 +236,10 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Stage 4 remains partial because independent human specialist review and final PDF production/page-by-page inspection cannot be truthfully marked complete without those events.
 
 
-## 9 December 2026 — Theorem IV path-space specification gate
+## 9 December 2026 — Theorem IV definition and gate reassignment
 
-- Added [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
-- The preparatory path-space specification task is **COMPLETE**: geometric/contact data, point and segment no-slip laws, instantaneous tie compatibility, finite schedules, global (C^1) regularity, exact complete (SE(3)) endpoints, and the uniform (C^0) homotopy topology are stated in one auditable definition.
-- The audit explicitly records that uniform (C^0) continuity controls poses but not derivatives, angular velocities, switching schedules, or joint velocity continuity. Any proof using joint velocity continuity must establish it separately.
-- This preparatory specification task is distinct from the canonical proof Gate A in the table above. **Canonical proof Gate A remains “remove positive-duration segment intervals” and remains PROVED.** Gates B–F are unchanged.
-- No classification claim is upgraded. Theorem IV remains **OPEN**; equal-parity injectivity remains unresolved.
+- Added [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md) as **Gate 0**.
+- Added [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md), which reviews the proof dependencies and replaces the duplicate A–F numbering with Gates 0–6.
+- The core classification now has Gate 5 as its only unresolved proof gate. The former topology-sensitivity Gate F is deferred because the theorem already fixes the uniform (C^0) topology.
+- The arbitrary-base correction's parametric boundary behavior is explicitly documented: with a fixed connector, the zero-correction loop is the connector retrace, and the normal-push-off construction must be glued to an initial retrace-insertion collar.
+- No theorem is upgraded. Theorem IV remains **OPEN**; equal-parity injectivity remains unresolved.
