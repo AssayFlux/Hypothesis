@@ -629,70 +629,64 @@ For the body-angular-velocity convention \(R'=R\widehat d\), the scalar-first qu
 
 
 
-## Theorem VII — impact equations
-
-**VII-E01.** (W=AM^{-1}A^T), with (M=M^T>0) and full-row-rank (A), is positive definite. This is the Delassus matrix for the finite normal-contact model.
-
-**VII-E02.** The simultaneous Newton complementarity law is (0\le p\perp Wp+(1+e)g^-\ge0), with (g^-=Au^-\le0) and (e\in[0,1]). It is the KKT system of a strictly convex coercive quadratic on the nonnegative orthant, hence has a unique impulse.
-
-**VII-E03.** The energy jump is
-[
-T(u^+)-T(u^-)=p^Tg^-+\tfrac12p^TWp
-=\tfrac12(1-e)p^Tg^-\le0.
-]
-The sign uses (p\ge0), (g^-\le0). All three claims are conditional on the declared simultaneous impact law. See [Theorem VII proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
-
-## Theorem VIII — entropy equations
-
-**VIII-E01.** Under (D\ge0) and (0<T_{min}\le T\le T_{max}<\infty),
-[
-T_{max}^{-1}\int_0^tD\le\int_0^tD/T\le T_{min}^{-1}\int_0^tD.
-]
-The inequality is pointwise comparison followed by integration. It proves finite total internal entropy production iff total dissipated energy is finite. See [Theorem VIII proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
-
-## Theorem IX — density, inertia and stability equations
-
-**IX-E01.** For ρε=ρ0+εη, δM=∫η, δc=M₀⁻¹∫η(x-c₀), and δI=∫η(|x-c₀|²I₃-(x-c₀)(x-c₀)ᵀ). The centre-shift term vanishes at first order by the reference centre-of-mass identity.
-
-**IX-E02.** At fixed angular momentum, differentiating (I\omega=L) gives δω=−I₀⁻¹(δI)I₀⁻¹L.
-
-**IX-E03.** If (A_0^TP+PA_0=-Q), (P,Q>0), and (A=A_0+E), then ẋV≤-[λmin(Q)-2∥P∥₂∥E∥₂]∥x∥² for (V=x^TPx). Thus (2\|P\|_2\|E\|_2<\lambda_{min}(Q)) is sufficient for stability. See [Theorem IX proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
-
-
-
 ## Theorem VII — physical tie-segment impact closure
 
-**VII-P01.** For the oloid tie segment, (d_w
-e0) and (d_wperp n). The endpoint normal rows (a_i^T=[n^T,(r_i	imes n)^T]) satisfy (a_1-a_0=[0,(d_w	imes n)^T]
-e0); because their translational blocks coincide and are nonzero, the two rows are independent.
+**VII-P01.** For the oloid tie segment, \(d_w\ne0\) and \(d_w\perp n\). The endpoint normal rows \(a_i^T=[n^T,(r_i\times n)^T]\) satisfy \(a_1-a_0=[0,(d_w\times n)^T]\ne0\). Their common nonzero translational block and nonzero difference prove \(\operatorname{rank}A=2\).
 
-**VII-P02.** Along (r(s)=(1-s)r_0+sr_1), the normal row and normal velocity are affine in (s). Thus endpoint closing/nonseparating inequalities extend to the whole segment.
+**VII-P02.** Along \(r(s)=(1-s)r_0+sr_1\), the normal row and normal velocity are affine in \(s\). Endpoint closing/nonseparating inequalities therefore extend to the whole segment.
 
-**VII-P03.** For any nonnegative line impulse measure (mu), the moments (p_0=int(1-s)dmu), (p_1=int s,dmu) reproduce the exact generalized impulse and integrated affine Newton residual. The continuous frictionless line-contact complementarity system therefore reduces to the two-endpoint LCP at rigid-body impulse level.
+**VII-P03.** For any nonnegative line impulse measure \(\mu\), the moments \(p_0=\int(1-s)\,d\mu\), \(p_1=\int s\,d\mu\) reproduce the exact generalized impulse and integrated affine Newton residual. The continuous frictionless line-contact complementarity system reduces to the two-endpoint LCP at rigid-body impulse level. The pressure measure itself need not be unique.
 
+**VII-P04.** With \(W=AM_6^{-1}A^T>0\), \(0\le p\perp Wp+(1+e)g^-\ge0\), \(g^-\le0\), and \(e\in[0,1]\), strict convexity gives a unique endpoint moment vector. The energy identity is
+\[
+\Delta K=p^Tg^-+\tfrac12p^TWp
+=\tfrac12(1-e)p^Tg^-\le0.
+\]
 See [VII physical closure proof](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
 ## Theorem VIII — rolling-resistance and thermal closure
 
-**VIII-P01.** For (K=J(	heta)dot	heta^2/2) and generalized rolling resistance (Q_r=-c_rdot	heta), Lagrange's equation multiplied by (dot	heta) gives (dot K=	audot	heta-D), (D=c_rdot	heta^2ge0).
+**VIII-P01.** For \(K=J(\theta)\dot\theta^2/2\), conservative potential \(V(\theta)\), and generalized rolling resistance \(Q_r=-c_r\dot\theta\), Lagrange's equation multiplied by \(\dot\theta\) gives \(\dot E=\tau\dot\theta-D\) for \(E=K+V\), with \(D=c_r\dot\theta^2\ge0\).
 
-**VIII-P02.** For (Cdot T=D-h(T-T_a)), the body-plus-reservoir entropy production is (sigma=D/T+h(T-T_a)^2/(TT_a)ge0).
+**VIII-P02.** For \(C\dot T=D-h(T-T_a)\), the body-plus-reservoir entropy production is
+\[
+\sigma=D/T+h(T-T_a)^2/(TT_a)\ge0.
+\]
 
-**VIII-P03.** Under (	au=0), (int Dle K(0)), (Din L^1cap L^infty), temperature is bounded above and away from zero, and the exponential thermal filter gives (T-T_ain L^2); hence total entropy is finite.
+**VIII-P03.** Under \(\tau=0\) and \(V\ge V_{\min}\), \(\int_0^\infty D\le E(0)-V_{\min}\). The lower and upper temperature bounds follow from the positive thermal convolution and the finite total heat input. Since \(D\in L^1\cap L^\infty\subset L^2\), the exponential thermal filter gives \(T-T_a\in L^2\); hence both terms of total entropy production are integrable.
 
-**VIII-P04.** Under maintained (dot	heta=omega_*
-e0), (D_*=c_romega_*^2>0), (T_*=T_a+D_*/h), and (sigma	osigma_*>0); cumulative entropy diverges linearly.
+**VIII-P04.** Under maintained \(\dot\theta=\omega_*\ne0\), the required drive is \(\tau=\tfrac12J'(\theta)\omega_*^2+V'(\theta)+c_r\omega_*\). Then \(D_*=c_r\omega_*^2>0\), \(T_*=T_a+D_*/h\), and \(\sigma\to\sigma_*>0\); cumulative entropy diverges linearly.
 
 See [VIII physical closure proof](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md).
 
 ## Theorem IX — density/inertia and torque-free flight stability
 
-**IX-P01.** With baseline centre at the origin, (I_C(epsilon)=I_0+epsilonDelta I-epsilon^2(|m_eta|^2I-mm^T)/M_epsilon), where (m_eta=inteta x) and (Delta I=inteta(|x|^2I-xx^T)).
+**IX-P01.** With baseline centre at the origin, \(I_C(\epsilon)=I_0+\epsilon\Delta I-\epsilon^2(|m_\eta|^2I_3-m_\eta m_\eta^T)/M_\epsilon\), where \(m_\eta=\int_B\eta x\,dV\) and \(\Delta I=\int_B\eta(|x|^2I_3-xx^T)\,dV\).
 
-**IX-P02.** A simple principal moment has derivative (dot I_i=e_i^TDelta I e_i); at fixed angular momentum its principal-axis spin derivative obeys (dotomega_i/omega_i=-dot I_i/I_i).
+**IX-P02.** A simple principal moment has derivative \(I_i'=e_i^T\Delta I e_i\); at fixed angular momentum its principal-axis spin derivative obeys \(\omega_i'/\omega_i=-I_i'/I_i\).
 
-**IX-P03.** For (0<I_1<I_2<I_3), torque-free spin about (I_2) has exponent (lambda=|Omega|sqrt{(I_3-I_2)(I_2-I_1)/(I_1I_3)}).
+**IX-P03.** For \(0<I_1<I_2<I_3\), torque-free spin about \(I_2\) has exponent
+\[
+\lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}.
+\]
 
-**IX-P04.** Weyl's inequality and the exact central-inertia remainder prove the gap-preservation condition (2(|epsilon||Delta I|_2+epsilon^2|m_eta|^2/M_{min})<min(I_2-I_1,I_3-I_2)).
+**IX-P04.** Weyl's inequality and the exact central-inertia remainder prove the gap-preservation condition
+\[
+2\left(|\epsilon|\|\Delta I\|_2+\epsilon^2|m_\eta|^2/M_{\min}\right)
+<\min(I_2-I_1,I_3-I_2).
+\]
+
+**IX-P05.** At fixed angular momentum, the logarithmic growth-rate derivative is
+\[
+\frac{\lambda'}{\lambda}
+=-\frac{I_2'}{I_2}
++\frac12\left[
+\frac{I_3'-I_2'}{I_3-I_2}
++\frac{I_2'-I_1'}{I_2-I_1}
+-\frac{I_1'}{I_1}
+-\frac{I_3'}{I_3}
+\right].
+\]
+For symmetric zero-first-moment density modes diagonal in the principal frame, adjacent gap crossings are exactly \(\epsilon_{12}=-(I_2-I_1)/(I_2'-I_1')\) and \(\epsilon_{23}=-(I_3-I_2)/(I_3'-I_2')\), when admissible.
 
 See [IX physical closure proof](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
