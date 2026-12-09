@@ -41,3 +41,5 @@ The test is also part of the Alpha manuscript/typesetting workflow.
 - *Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation* (2021). *Multibody System Dynamics*. DOI: 10.1007/s11044-021-09792-y. Relevant prior art for torque-free rigid-body principal-axis stability.
 
 These are established source areas, not novelty claims. The model-specific proofs and exact assumptions are recorded in the VII–IX physical closure dossiers.
+
+- Rakshit, S. & Chatterjee, A. (2015). Scalar generalization of Newtonian restitution for simultaneous impact. *International Journal of Mechanical Sciences*, 103, 141–157. DOI: 10.1016/j.ijmecsci.2015.08.019. This is important prior art demonstrating alternative simultaneous-impact restitution models; the theorem's common-contact Newton law must remain an explicit model choice.
