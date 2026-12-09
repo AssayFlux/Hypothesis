@@ -3240,8 +3240,6 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved.
 
 This consolidated manuscript is a first draft for mathematical review. It is not a Zenodo deposit, not a DOI record, not a peer-reviewed paper, and not a submission confirmation. No Zenodo upload, DOI creation, GitHub release, tag, professor email, or external submission is authorized by this manuscript. Those actions require the author's explicit approval.
 
-END OF MASTER MANUSCRIPT — THEOREMS I–V
-
 APPENDIX C — REPRODUCIBLE NUMERICAL REGRESSION CHECKS
 
 C.1 Purpose and limitations
@@ -3531,3 +3529,5 @@ if __name__ == "__main__":
 ```
 
 END OF APPENDIX C
+
+END OF MASTER MANUSCRIPT — THEOREMS I–V
