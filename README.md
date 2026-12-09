@@ -19,12 +19,12 @@ The internal V0–V6 proof dossier establishes that the orientation projection f
 - **I–II:** support-face geometry; segment-stratum flow and holonomy.
 - **III–V:** explicit pairwise homotopy; component classification; central weak-homotopy theorem.
 - **VI:** mode-itinerary rigidity in synchronized hybrid J1.
-- **VII:** conditional multi-contact impact theorem and energy inequality; physical segment-impact law remains open.
-- **VIII:** bounded-temperature long-time entropy criterion; physical dissipation and thermal model remain open.
-- **IX:** density/inertia first variations and Lyapunov stability margin; oloid-specific dynamics remain open.
+- **VII:** oloid tie-segment rigid-body line-impact theorem, with independent endpoint rank and exact line-pressure reduction.
+- **VIII:** rolling-resistance and lumped thermal theorem; finite entropy for coast-down and divergent entropy for indefinitely driven nonzero speed.
+- **IX:** density-dependent inertia and torque-free intermediate-axis stability theorem, with a quantitative principal-gap preservation bound.
 - **X:** scale and frame covariance of the core path-space classification.
 
-VII–IX now each have a conditional analytic theorem, a separate proof dossier, and a theorem-specific regression suite. These proofs apply only under their explicit mathematical assumptions; they do not yet establish the physical impact law, rolling dissipation law, or oloid-specific mass/stability dynamics. The verification scripts are regression checks, not proofs of those physical assumptions. The quantum/relativistic scale discussion is exploratory and is not a theorem in the ten-result chain.
+VII–IX now each have a physical model closure, analytic proof dossier, and separate physical regression suite. Their scopes are precise: VII is frictionless rigid-body line impact with common Newton restitution; VIII is a one-coordinate rolling-resistance law coupled to a lumped thermal reservoir; IX is a frozen density profile during a torque-free detached flight interval. Material calibration, friction/compliance, spatial viscoelasticity, time-dependent mass flux and continuous-contact rolling stability are not claimed. Regression scripts are not substitutes for proof or experimental validation. The quantum/relativistic scale discussion is exploratory and is not a theorem in the ten-result chain.
 
 ## Research navigation
 
