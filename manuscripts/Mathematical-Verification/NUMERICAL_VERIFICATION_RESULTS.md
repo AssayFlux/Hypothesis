@@ -103,3 +103,8 @@ These are deterministic model-regression results. They do not measure (c_r,C,h),
 ## Final VII–IX physical closure and typesetting regression repeat — 9 December 2026
 
 **CI run:** [48335105766](https://github.com/AssayFlux/Hypothesis/actions/runs/48335105766) — all 12 jobs succeeded. The core job again passed all 43 repository unit tests. The VIII physical suite now additionally checks 500 deterministic variable-effective-inertia/conservative-potential energy-balance cases and the exact constant-speed drive needed to compensate both (J'(\theta)) and (V'(\theta)). All three physical VII–IX suites, the nine-manuscript/nine-figure integration tests, and the pre-existing theorem suites passed.
+
+
+## XeLaTeX manuscript build — 9 December 2026
+
+**Build run:** [48334534897](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534897) — success. Nine individual theorem PDFs (I–IX) and the existing six-theorem core master PDF were built, uploaded as the `sabnam-typeset-pdfs` artifact, and committed to Alpha. The three new physical-model manuscripts each have an original SVG diagram and a typeset PDF. The build is a typesetting/production check, not an independent proof review.
