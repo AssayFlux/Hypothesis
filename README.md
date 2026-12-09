@@ -163,3 +163,8 @@ All six canonical `.text` sources and their six PDF counterparts are present und
 ## Mathematical typesetting
 
 The manuscript production pipeline uses Pandoc and XeLaTeX with semantic LaTeX mathematics and book-style typography. Canonical theorem sources remain authoritative; the adapter is presentation-only. Final corrected validation run `48273918125` passed **29 regression tests**, compiled all six PDFs (**178 pages total**), uploaded artifact `16267883550`, and committed the PDFs to `Alpha` in commit `713550d9510e47acad62fa0c4b67c2dd0c437e75`. All six PDFs are A4 with embedded Latin Modern text/math fonts. The build log has no missing-glyph, overfull-box, or underfull-box warnings. The contact sheets cover all 178 pages; targeted full-size checks verified the corrected Theorem I equations and the master contents/body transition. These are validated typesetting outputs, not certification of proof correctness, novelty, peer review, or publication readiness. See `STATUS_BOARD.md` and `manuscripts/README.md`.
+
+
+## Reproducible mathematical checks
+
+A separate Python numerical-regression suite is maintained in [manuscripts/Mathematical-Verification](manuscripts/Mathematical-Verification/README.md). Its code is included in Appendix C of the master manuscript; the latest recorded result is [PASS, run 48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577). These finite checks supplement, but do not replace, analytical proofs.
