@@ -41,6 +41,7 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 13. [Theorem III independent proof audit](research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md)
 14. [Theorem II prior-work comparison](research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md)
 15. [Integrated mathematical manuscript and complete Theorem III proof (Appendix A)](paper/SABNAM_holonomy_homotopy_article_draft.md)
+16. [Formal path-space applicability audit — 9 December 2026](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md)
 
 The research files contain the definitions and derivations needed to reconstruct the results. The integrated manuscript now includes the complete proof construction for the restricted winding-1/winding-3 Theorem III result in Appendix A, including the tie-stopping continuity argument, point-mode translation lift, shrinking exact translation corrections, and globally C1 concatenation. The endpoint-correction construction shrinks continuously to the constant path whenever the endpoint translation error vanishes, preserving the exact original boundary loops. This remains a pairwise theorem, not a classification of all hybrid paths; Theorem IV remains open. The status board is the controlling summary of what is proved, conditional, conjectural, refuted, or open.
 
@@ -48,7 +49,7 @@ The research files contain the definitions and derivations needed to reconstruct
 
 - **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. The targeted prior-art assessment is recorded; novelty/priority remains unresolved. External specialist review and final PDF inspection are still pending.
 - **Theorem IV:** open. Equal-parity injectivity and topology-sensitivity questions remain unresolved.
-- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment, claim matrix, and provisional journal-scope shortlist are complete. Lawson–Kizil's full admissible-path results are a critical comparator; novelty/priority remains unresolved pending a formal reduction or non-applicability argument. Stage 4's internal adversarial audit and source-level hardening are recorded; external specialist review and page-by-page final PDF inspection remain outstanding. Stage 5 has not started.
+- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment, claim matrix, and provisional journal-scope shortlist are complete. Lawson–Kizil's admissible-path results and Boarotto–Lerario's horizontal-path results have now been compared theorem-by-theorem in [the formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). The result is no direct reduction currently shown—not universal non-applicability—and novelty/priority remains unresolved. Stage 4's internal hostile-reader review and source-level hardening are complete, but independent human specialist review and final typeset-PDF page inspection remain outstanding. Stage 5 has not started.
 - **Archival status:** no release or DOI is claimed by this README.
 
 ## Scope boundary
@@ -78,3 +79,13 @@ See [GOVERNANCE.md](GOVERNANCE.md) for the full binding rules.
 The repository is governed by the custom **AssayFlux Licencing Terms**, Version 2.0, under the laws in force in the Republic of India. All rights are reserved. No general permission to reproduce, modify, redistribute, publish, commercialize, or create derivative expression is granted, subject always to mandatory Indian law, statutory exceptions, third-party rights, and GitHub's platform terms. Access to a public GitHub repository is not a grant of copyright permission; GitHub's platform terms may separately permit viewing and forking on the platform. See [LICENSE](LICENSE) and GitHub's [licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
 © 2026 Md Safarujjaman. All rights reserved.
+
+
+## 9 December 2026 — publication-stage update
+
+The Stage 3 theorem-level comparison has been expanded into a formal audit of Lawson–Kizil (2017) and Boarotto–Lerario (2017), including their closure, selection, smooth-system, bracket-generation and topology hypotheses. The audit is linked above. The manuscript's prior-work limitation has been updated accordingly.
+
+**Stage 3:** completed as a targeted primary-source assessment only; global novelty and priority remain unresolved.  
+**Stage 4:** internal adversarial audit and source-level hardening completed; full stage remains partial pending independent human specialist review and production/inspection of the final typeset PDF.  
+**Theorem III:** pairwise winding-1/winding-3 result only.  
+**Theorem IV:** open; no full component classification claim.
