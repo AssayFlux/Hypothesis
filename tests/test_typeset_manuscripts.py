@@ -11,8 +11,8 @@ SPEC.loader.exec_module(MODULE)
 class LegacyMathTypesettingTests(unittest.TestCase):
     def test_pdf_metadata_pins_latin_modern_font_files(self):
         markdown = MODULE.make_markdown("Title\nSubtitle\nBody")
-        self.assertIn("mainfont: \\\"lmroman10-regular\\\"", markdown)
-        self.assertIn("mathfont: \\\"latinmodern-math\\\"", markdown)
+        self.assertIn('mainfont: "lmroman10-regular"', markdown)
+        self.assertIn('mathfont: "latinmodern-math"', markdown)
         self.assertIn("/usr/share/texmf/fonts/opentype/public/lm/", markdown)
         self.assertIn("/usr/share/texmf/fonts/opentype/public/lm-math/", markdown)
 
