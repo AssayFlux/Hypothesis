@@ -157,3 +157,15 @@ The earlier conjectural and partial-progress entries are superseded historical c
 ## Manuscript deliverables
 
 The consolidated all-theorems paper will be stored in [`manuscripts/`](manuscripts/). The primary `.text` file and validated `.pdf` reading copy are planned but **not yet created**. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+
+
+## Mathematical typesetting standard
+
+**Repository-wide rule:** every mathematical document on `Alpha` must use semantic LaTeX mathematics, not ASCII approximations or plain-text formula dumps. This applies to theorem manuscripts, the master manuscript, derivations, proof ledgers, research audits, plans, status records, and mathematical README files.
+
+- [Mathematical Typesetting Standard](MATHEMATICAL_TYPESETTING_STANDARD.md) defines the required notation, environments, PDF quality, preservation rules, and review checklist.
+- The six canonical manuscript PDFs are built from their `.text` sources with Pandoc + XeLaTeX, so fractions, radicals, Greek letters, indices, matrices, and aligned derivations are rendered by a mathematical typesetting engine rather than as ordinary paragraphs.
+- The previous ReportLab paragraph-only PDF renderer has been retired because it did not typeset most mathematical expressions as equations.
+- Existing Markdown documents are subject to a staged, context-checked notation audit. No blind substitutions are permitted, and typography changes must not change theorem content or status.
+
+**Important:** improved typesetting is not mathematical verification, peer review, proof of novelty, or publication clearance.
