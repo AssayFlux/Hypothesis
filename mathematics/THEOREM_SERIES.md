@@ -139,7 +139,7 @@ A strict margin larger than \(3r\delta\) certifies the same active generating ci
 
 ## Theorem VII — Oloid tie-segment impact and non-increasing kinetic energy
 
-**Statement.** At a tie direction of the declared oloid convex hull, the support face is a non-degenerate segment. For a rigid body with \(M_6=\operatorname{diag}(mI_3,I_C)>0\), fixed plane normal \(n\), and centre-relative endpoint vectors \(r_0,r_1\), the endpoint normal rows are
+**Statement.** At a tie direction of the declared oloid convex hull, the support face is a non-degenerate segment. For a rigid body with \(M_6=\operatorname{diag}(m\mathrm{Id}_3,I_C)>0\), fixed plane normal \(n\), and centre-relative endpoint vectors \(r_0,r_1\), the endpoint normal rows are
 \[
 a_i^T=[n^T,(r_i\times n)^T].
 \]
