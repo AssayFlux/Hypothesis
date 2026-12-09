@@ -90,3 +90,69 @@ For a symmetric density mode with zero first moment and \(\delta I_C\) diagonal 
 when denominators are nonzero. The first candidate lying in the admissible interval where \(\rho_\epsilon\ge0\) is the exact stability-classification threshold for that density mode. The general nonsymmetric mode retains the rigorous sufficient gap bound in the physical closure dossier.
 
 The separate density-spin regression checks this logarithmic sensitivity by finite differences and verifies the exact affine crossing formulas in the symmetric-mode case.
+
+
+
+11. PROOF OF THE DENSITY-DEPENDENT FLIGHT-STABILITY CLOSURE
+
+For the oloid application, take the fixed body region \(B=B_r\) from Theorem I and choose the unperturbed centre of mass as origin. Let
+\[
+\rho_\epsilon=\rho_0+\epsilon\eta\ge0,\quad
+\delta M=\int_B\eta\,dV,\quad
+m_\eta=\int_B\eta(x)x\,dV,\quad
+\Delta I=\int_B\eta(x)(|x|^2\mathrm{Id}_3-xx^T)\,dV.
+\]
+Then \(M_\epsilon=M_0+\epsilon\delta M\), \(c_\epsilon=\epsilon m_\eta/M_\epsilon\), and the parallel-axis identity gives the exact central inertia formula
+\[
+I_C(\epsilon)=I_0+\epsilon\Delta I
+-\frac{\epsilon^2}{M_\epsilon}
+\left(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\right).
+\]
+For a simple principal moment \(I_i\) with eigenvector \(e_i\),
+\[
+I_i'=e_i^T\Delta I e_i,\qquad
+\frac{\omega_i'}{\omega_i}=-\frac{I_i'}{I_i}
+\]
+for the frozen density-profile comparison at fixed angular momentum along the continued principal axis.
+
+For distinct ordered principal moments \(0<I_1<I_2<I_3\), Euler's torque-free equations linearized about spin \(\Omega e_2\) give the transverse system
+\[
+\dot\xi_1=-\frac{I_3-I_2}{I_1}\Omega\xi_3,\qquad
+\dot\xi_3=-\frac{I_2-I_1}{I_3}\Omega\xi_1.
+\]
+Consequently
+\[
+\ddot\xi_1=\lambda^2\xi_1,\qquad
+\lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}>0.
+\]
+The intermediate-axis spin is exponentially unstable; spins about the smallest and largest principal axes have oscillatory transverse linearizations.
+
+Let \(K_I=\|\Delta I\|_2\), \(M_\epsilon\ge M_{\min}>0\), and \(g_{\min}=\min(I_2-I_1,I_3-I_2)\). Weyl's inequality and the exact central-inertia remainder imply that the ordering cannot change if
+\[
+2\left(|\epsilon|K_I+\frac{\epsilon^2|m_\eta|^2}{M_{\min}}\right)<g_{\min}.
+\]
+At fixed angular momentum magnitude \(L\) along the continued intermediate axis,
+\[
+\lambda(\epsilon)=\frac{|L|}{I_2(\epsilon)}
+\sqrt{\frac{(I_3(\epsilon)-I_2(\epsilon))(I_2(\epsilon)-I_1(\epsilon))}
+{I_1(\epsilon)I_3(\epsilon)}}.
+\]
+Its logarithmic derivative is
+\[
+\frac{\lambda'}{\lambda}
+=-\frac{I_2'}{I_2}
++\frac12\left[
+\frac{I_3'-I_2'}{I_3-I_2}
++\frac{I_2'-I_1'}{I_2-I_1}
+-\frac{I_1'}{I_1}
+-\frac{I_3'}{I_3}
+\right].
+\]
+For a symmetric density mode with zero first moment and \(\Delta I\) diagonal in the reference principal frame, the moments vary exactly affinely and the adjacent-gap crossings are
+\[
+\epsilon_{12}=-\frac{I_2-I_1}{I_2'-I_1'},\qquad
+\epsilon_{23}=-\frac{I_3-I_2}{I_3'-I_2'},
+\]
+when the denominators are nonzero and the candidate lies in the admissible interval \(\rho_\epsilon\ge0\).
+
+This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
