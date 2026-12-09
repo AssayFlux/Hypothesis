@@ -30,10 +30,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Defined path space.** The target is the finite-schedule, globally \(C^1\), prescribed-control no-slip path space \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\), with point and positive-duration segment intervals, instantaneous segment compatibility at every tie, complete endpoints fixed in \(SE(3)\), and the uniform \(C^0\) topology. Its canonical definition is in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](../research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md), and the Gate 0 consistency audit is in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md).
 
-**Target.** Determine
-\[
-\pi_0\!\left(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\right).
-\]
+**Classification statement.** Whenever this declared path space is nonempty, its path-component set is classified by relative orientation parity, with exactly two components. Theorem V proves nonemptiness for every complete endpoint pair in the same model.
 
 **Proved necessary invariant.** Relative orientation parity in \(\pi_1(SO(3))\cong\mathbb Z_2\) is invariant under every fixed-endpoint homotopy in this path space.
 
