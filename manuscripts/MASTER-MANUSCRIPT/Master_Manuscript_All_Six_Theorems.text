@@ -869,9 +869,7 @@ using A B_*=1/2 and B_*-A=y. Hence
 d alpha/dtau=4y.
 
 
-\[
-Using \(y=\frac12\sin\theta\) and (\theta'=\sqrt{8+\sin^2\theta}) gives
-\]
+Using \(y=\frac12\sin\theta\) and \(\theta'=\sqrt{8+\sin^2\theta}\) gives
 
 
 \[

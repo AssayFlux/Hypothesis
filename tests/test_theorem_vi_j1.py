@@ -53,7 +53,7 @@ class TheoremVIHybridJ1RegressionTests(unittest.TestCase):
     def test_shrinking_excursion_has_no_positive_dwell_lower_bound(self):
         durations = [1 / n for n in range(2, 30)]
         self.assertTrue(all(d > 0 for d in durations))
-        self.assertEqual(reduced_itinerary(["A", "B", "A"]), ("A", "B", "A"))
+        self.assertEqual(reduced_itinerary(["P1", "P2", "P1"]), ("P1", "P2", "P1"))
         self.assertLess(durations[-1], durations[0])
 
     def test_parity_itinerary_label_retains_both_invariants(self):
