@@ -3,7 +3,8 @@ import re
 import unittest
 from pathlib import Path
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "typeset_manuscripts.py"
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "scripts" / "typeset_manuscripts.py"
 SPEC = importlib.util.spec_from_file_location("typeset_manuscripts", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
