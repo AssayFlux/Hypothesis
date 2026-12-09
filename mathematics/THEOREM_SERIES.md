@@ -137,36 +137,48 @@ For the support gap \(\Delta_r(q)=r(B(q)-A(q)-y)\), the reverse triangle inequal
 A strict margin larger than \(3r\delta\) certifies the same active generating circle for all unit directions within chordal distance \(\delta\). This branch-stability estimate remains valid at zero projected radii, but does not bound active-point coordinates there. The deterministic regression is in the Mathematical-Verification directory.
 
 
-## Theorem VII — Simultaneous multi-contact impact and energy inequality
+## Theorem VII — Oloid tie-segment impact and non-increasing kinetic energy
 
-**Statement.** Let \(M=M^T>0\), let \(A\) have full row rank, and let \(g^-=Au^-\le0\). For \(e\in[0,1]\), the declared simultaneous Newton law is
+**Statement.** At a tie direction of the declared oloid convex hull, the support face is a non-degenerate segment. For a rigid body with \(M_6=\operatorname{diag}(mI_3,I_C)>0\), fixed plane normal \(n\), and centre-relative endpoint vectors \(r_0,r_1\), the endpoint normal rows are
 \[
-0\le p\perp AM^{-1}A^Tp+(1+e)g^-\ge0,
-\qquad u^+=u^-+M^{-1}A^Tp.
+a_i^T=[n^T,(r_i\times n)^T].
 \]
-It has a unique impulse and
+Because \(r_1-r_0\perp n\) and \(r_1-r_0\ne0\), these two rows are independent. Normal velocity is affine along the segment, and every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. Under the declared frictionless common-Newton-restitution law \(0\le p\perp AM_6^{-1}A^Tp+(1+e)g^-\ge0\), with both endpoint velocities closing and \(e\in[0,1]\), the impulse is unique and
 \[
-T(u^+)-T(u^-)=\frac{1-e}{2}p^Tg^-\le0.
+\Delta K=\frac{1-e}{2}p^Tg^-\le0.
 \]
-**Status:** Conditional theorem proved for this complementarity model. Actual oloid contact rows/rank, physical segment-impact law, friction and repeated impacts remain open. [Proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
 
-## Theorem VIII — Bounded-temperature long-time entropy criterion
+**Status:** Analytic physical closure proved for the rigid-body frictionless line-contact model. Material compliance, friction, unequal restitution, and repeated impacts remain outside scope. [Manuscript](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) · [Finite-contact proof](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md) · [Oloid segment-impact closure](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
-**Statement.** For measurable \(D(t)\ge0\) and \(0<T_{\min}\le T(t)\le T_{\max}<\infty\),
+## Theorem VIII — Rolling-resistance and thermal entropy theorem
+
+**Statement.** On a regular one-coordinate rolling stratum with effective inertia \(J(\theta)>0\), choose the constitutive rolling-resistance couple \(Q_r=-c_r\dot\theta\), \(c_r>0\). Then the dissipated power is \(D=c_r\dot\theta^2\) and \(\dot K=\tau\dot\theta-D\). For the lumped thermal model \(C\dot T=D-h(T-T_a)\), with \(C,h,T_a>0\), the body-plus-reservoir entropy production is
 \[
-\frac1{T_{\max}}\int_0^tD(s)\,ds\le\int_0^t\frac{D(s)}{T(s)}\,ds\le\frac1{T_{\min}}\int_0^tD(s)\,ds.
+\sigma=\frac{D}{T}+\frac{h(T-T_a)^2}{TT_a}\ge0.
 \]
-Cumulative internal entropy production is finite exactly when cumulative dissipated energy is finite. For \(D(t)=D_0(1+t/\tau)^{-p}\), \(D_0>0\), the threshold is \(p>1\).
-**Status:** Conditional theorem proved. The physical dissipation law, thermal model and temperature bounds remain open. [Proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
+Unforced coast-down has finite total dissipated energy and finite total entropy. Indefinitely driven rolling at constant nonzero speed has a positive limiting entropy-production rate and therefore infinite cumulative entropy.
 
-## Theorem IX — Density variation, inertia response and Lyapunov stability margin
+**Status:** Analytic closure proved for the specified measurable rolling-resistance and lumped-thermal model. The coefficients \(c_r,C,h\) require calibration for a real material/substrate pair; spatial thermal fields and nonlinear viscoelasticity are not claimed. [Manuscript](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) · [Original criterion](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md) · [Physical thermal closure](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md).
 
-**Statement.** For a fixed body and density perturbation \(\rho_\epsilon=\rho_0+\epsilon\eta\), the first variations of mass, centre and inertia are derived explicitly. At fixed angular momentum, \(\delta\omega=-I_0^{-1}(\delta I)I_0^{-1}L\). If \(A_0^TP+PA_0=-Q<0\) with \(P,Q>0\), then \(A=A_0+E\) remains Hurwitz whenever
+## Theorem IX — Density-dependent inertia and intermediate-axis stability
+
+**Statement.** For a fixed body region and density mode \(\rho_\epsilon=\rho_0+\epsilon\eta\), the central inertia tensor has the exact expansion
 \[
-2\|P\|_2\|E\|_2<\lambda_{\min}(Q).
+I_C(\epsilon)=I_0+\epsilon\Delta I-\frac{\epsilon^2}{M_\epsilon}
+\bigl(|m_\eta|^2I_3-m_\eta m_\eta^T\bigr).
 \]
-A model-specific sensitivity estimate converts this to a sufficient mass-property stability margin.
-**Status:** Conditional theorem proved. The oloid-specific density/flux law, dynamics and sensitivity constants remain open. [Proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
+For a torque-free detached rigid body with distinct ordered principal moments \(0<I_1<I_2<I_3\), spin about the intermediate axis has linear growth exponent
+\[
+\lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}.
+\]
+The density mode changes each simple principal moment at first order by \(e_i^T\Delta I e_i\), changes fixed-angular-momentum spin by \(\delta\omega_i/\omega_i=-\delta I_i/I_i\), and preserves the principal-axis ordering whenever
+\[
+2\left(|\epsilon|\|\Delta I\|_2+
+\frac{\epsilon^2|m_\eta|^2}{M_{\min}}\right)
+<\min(I_2-I_1,I_3-I_2).
+\]
+
+**Status:** Analytic density-to-inertia and torque-free flight stability theorem proved. This is not a continuous-contact rolling-stability theorem; mass-flux dynamics and support-reaction torques require separate equations. [Manuscript](../manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) · [Original first-variation proof](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md) · [Physical rotational-stability closure](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
 
 ## Theorem X — Scale and frame covariance of the hybrid path-space classification
 
