@@ -1,0 +1,471 @@
+SABNAM — THEOREM III MANUSCRIPT
+A Restricted Endpoint-Preserving Homotopy Between Two Hybrid No-Slip Contact Paths
+
+Author: Md Safarujjaman
+Research programme: SABNAM
+Repository: AssayFlux/Hypothesis
+Manuscript status: First theorem-specific draft based on the integrated proof in Appendix A of the research article. Internal proof dossier exists; independent specialist review and exhaustive novelty review remain open.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+ABSTRACT
+
+This manuscript proves one specific endpoint-preserving homotopy in the prescribed-control hybrid support-contact model of the oloid convex hull. Two explicitly defined strict point-mode loops, with fibre winding numbers 1 and 3, have the same complete SE(3) endpoints and are homotopic through admissible globally C1 finite-schedule contact paths. The construction proceeds through a based orientation homotopy, relative transversality and Morse projection of the tie preimage, a corrected inverse-singular-density reparameterization that forces zero twist at each isolated tie, a point-mode no-slip translation lift, and exact local rectangle corrections that cancel the translation endpoint error. The correction loops shrink continuously to the constant path when the endpoint error vanishes, and endpoint-flat reparameterizations give global C1 gluing. The result is strictly pairwise: it does not classify all admissible paths. The point-mode law imposes no slip at the active point but does not impose no-spin; support-normal spin is allowed. The stronger full component classification is treated separately in Theorem IV. Novelty and priority of this pairwise result remain unresolved.
+
+KEYWORDS
+
+Hybrid rolling; no-slip contact; endpoint-preserving homotopy; path space; tie-stopping; relative transversality; exact translation correction; oloid.
+
+1. PURPOSE AND SCOPE
+
+Theorem III is a constructive existence result for one specified pair of admissible paths. It is not a theorem classifying every path with the same endpoints, and it does not establish that all paths of equal orientation parity are homotopic. The later Theorem IV addresses that broader component question under a separately stated path-space definition.
+
+The model is kinematic and prescribed-control. No force, friction, impact, or dynamically selected angular velocity is introduced. In strict point mode, only the active contact point is constrained to have zero velocity. In particular, the angular velocity may have a component parallel to the support-plane normal. This point-mode spin freedom is essential to the explicit loops below.
+
+2. GEOMETRIC MODEL AND CONTACT KINEMATICS
+
+Let
+\[
+C_1=\{(x,y,0):x^2+(y+\tfrac12)^2=1\},\qquad
+C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
+\]
+and
+\[
+\mathcal B=\operatorname{conv}(C_1\cup C_2).
+\]
+For physical radius r>0, scale the body by r. Let n be a fixed unit support-plane normal, R in SO(3) the body-to-world orientation, p in R^3 the body-origin position, and
+\[
+q=R^Tn=(x,y,z)\in S^2.
+\]
+Put
+\[
+A=\sqrt{x^2+y^2},\qquad B=\sqrt{y^2+z^2},\qquad
+\Delta(q)=B-A-y.
+\]
+The lower support function is
+\[
+h^-_{\mathcal B}(q)=\min\{-y/2-A,\ y/2-B\}.
+\]
+Exact contact with the plane n dot X=0 is
+\[
+n\cdot p+r h^-_{\mathcal B}(R^Tn)=0
+\]
+when the unit-radius support function is used. Equivalently, use the radius-r body and its radius-r support function.
+
+For A,B>0, the unit-radius active points are
+\[
+b_1=(-x/A,-1/2-y/A,0),\qquad
+b_2=(0,1/2-y/B,-z/B).
+\]
+The strict region Delta<0 selects b1; Delta>0 selects b2. On the tie set Sigma={Delta=0}, the support face is the segment [b1,b2]. On Sigma,
+\[
+d=b_2-b_1,\quad d\cdot q=0,\quad \|d\|=\sqrt3.
+\]
+The point-or-segment support classification and its zero-projection cases are proved in the separate Theorem I manuscript.
+
+Use the spatial angular-velocity convention
+\[
+\dot R=\widehat{\omega}R,\qquad \widehat{\omega}v=\omega\times v.
+\]
+On a strict point interval with active body point b_i(q), no slip is
+\[
+\dot p=-\omega\times Rb_i(q).
+\]
+At every tie time, including an isolated tie, require the instantaneous segment compatibility
+\[
+\omega\times R(rd)=0,\qquad
+\dot p=-\omega\times R(rb_1).
+\]
+For a positive-duration segment interval the same equations hold throughout the interval. At an isolated tie the angular velocity may be zero, as it will be in the constructed homotopy.
+
+3. THE PRECISE ADMISSIBLE PATH SPACE
+
+Fix r>0, n, and two complete contact poses g_0=(R_0,p_0), g_1=(R_1,p_1). The path space
+\[
+\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)
+\]
+consists of pose paths g(t)=(R(t),p(t)), t in [0,1], satisfying all of the following.
+
+(P1) Global regularity: R and p are C1 on [0,1]. Their pose velocities are continuous, including at all junctions.
+
+(P2) Exact contact: the pose lies in the exact-contact set at every time.
+
+(P3) Finite schedule: each path admits a finite partition of [0,1] into open intervals of strict point mode 1 (Delta<0), strict point mode 2 (Delta>0), or segment mode (Delta=0). Every tie time is a partition point unless it lies inside a positive-duration segment interval. Thus each path has finitely many isolated ties and finitely many segment intervals; no uniform bound on the number of intervals is imposed over the whole path space.
+
+(P4) Mode equations: the point no-slip equation holds on every strict interval; the segment no-slip equations hold on every segment interval.
+
+(P5) Junction compatibility: at every tie time, including t=0 or t=1 when applicable, the instantaneous segment compatibility equations hold. Global C1 regularity supplies a common limiting twist; the explicit tie rule requires that twist to be segment-compatible.
+
+(P6) Complete endpoints: g(0)=g_0 and g(1)=g_1 as exact SE(3) equalities, fixing both orientation and translation.
+
+The path space is equipped with the uniform pose topology
+\[
+d_0(g,\widetilde g)=\sup_{t\in[0,1]}
+\left(\|R(t)-\widetilde R(t)\|_F+\|p(t)-\widetilde p(t)\|\right).
+\]
+A homotopy is a continuous map H:[0,1]^2 to SE(3) whose endpoint paths are the specified paths, whose path endpoints remain g_0 and g_1 for every homotopy parameter, and whose every fixed-parameter slice satisfies (P1)–(P6). Continuity is in the uniform pose topology. Joint continuity of path velocities is not part of the topology and must be proved for any particular family where used.
+
+4. THE TWO EXPLICIT LOOPS
+
+Let n=e_3 and define the proper rotation
+\[
+S(x,y,z)=(z,-y,x).
+\]
+For k=1 and k=3, define
+\[
+R_k(t)=Z(2\pi kt)S,
+\]
+\[
+p_k(t)=n+\frac12\bigl(\sin(2\pi kt),\,1-\cos(2\pi kt),\,0\bigr),
+\qquad 0\le t\le1,
+\]
+where Z(theta) is rotation about n by angle theta.
+
+For every t,
+\[
+q_k(t)=R_k(t)^Tn=e_1.
+\]
+At q=e1, Delta=-1, so the path remains in strict point mode 1. The active point is b1=(-1,-1/2,0) for unit radius. The support value is h^-=-3/2, while n dot p_k=3/2, so exact contact holds.
+
+The angular velocity is omega_k=2 pi k n. Direct substitution into the point no-slip equation gives
+\[
+-\omega_k\times R_kb_1
+=(\pi k\cos(2\pi kt),\,\pi k\sin(2\pi kt),\,0)
+=\dot p_k.
+\]
+Thus each g_k=(R_k,p_k) is a globally C1 strict point-mode loop. Both have complete endpoints
+\[
+g_k(0)=g_k(1)=(S,n).
+\]
+The orientation fibre over q=e1 winds k times around SO(2), so these are the specified fibre-winding-1 and fibre-winding-3 loops.
+
+5. THEOREM III — RESTRICTED ENDPOINT-PRESERVING HOMOTOPY
+
+THEOREM III
+
+The two paths g_1 and g_3 defined in §4 are homotopic through paths in
+\[
+\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}((S,n),(S,n)).
+\]
+The homotopy fixes the complete SE(3) endpoints at (S,n) for every homotopy parameter. Each slice is globally C1 and has a finite point/segment schedule with the instantaneous tie rule. In fact, the construction has only finitely many isolated tie instants per slice and no positive-duration segment interval.
+
+The conclusion is only for this specified pair. It is not a classification of all paths, all fibre windings, or all admissible loops.
+
+6. PROOF ARCHITECTURE
+
+The proof is given in full in Appendix A. Its logically distinct steps are:
+
+1. Construct a based homotopy of the orientation paths in SO(3), fixing the boundary.
+2. Perturb relatively so the homotopy meets the tie hypersurface transversely and the tie-preimage projection is Morse. Each slice then has finitely many simple or fold tie zeros.
+3. Apply the inverse-singular-density reparameterization. Unlike the withdrawn direct-cumulative construction, it forces the derivative to vanish at the actual preimages of ties in the composed path.
+4. Lift the orientation family to translations by integrating the active-point no-slip equation. Prove continuity of the translation family and preservation of exact contact.
+5. Cancel the residual horizontal endpoint translation using exact rectangle holonomies in a strict point-mode chart. Use two rectangle heights whose displacement vectors are linearly independent.
+6. Make the correction widths and heights tend to zero with the endpoint error, then use endpoint-flat edge and concatenation reparameterizations to preserve global C1 regularity and the original boundary paths.
+
+The old direct-cumulative tie-stop formula is withdrawn and is not used. The corrected inverse-singular-density construction is used.
+
+7. PRIOR WORK AND NOVELTY BOUNDARY
+
+The oloid geometry, its support generators, and the basic no-slip kinematics are established prior work. The present theorem is not a claim to discover the oloid or its classical rolling motion.
+
+The pairwise path-homotopy construction is compared with:
+- horizontal path-space topology and Serre-type results (Boarotto–Lerario);
+- homotopy theory for families of admissible paths (Lawson–Kizil);
+- controllability on stratified configuration spaces (Goodwine–Burdick);
+- hybrid trajectory-space topology (Collins; Davoren–Epstein);
+- global controllability tests for geometric hybrid control systems (Barbero Liñán et al.).
+
+These theories have distinct hypotheses. In particular, the admissible-family closure assumptions in Lawson–Kizil, and the smooth bracket-generating or W1p hypotheses in sub-Riemannian horizontal path-space results, are not automatically satisfied by the present globally C1 point/segment hybrid model with uniform-C0 family topology. The cited comparisons are boundaries of direct applicability, not proofs that no prior theorem can cover a related setting.
+
+The exact pairwise construction may be of interest as a model-specific constrained path-space result, but novelty and priority are unresolved. No “first” or priority claim is made. A broader citation-chain, thesis, non-English, and specialist literature review remains necessary.
+
+8. LIMITATIONS AND NON-CLAIMS
+
+Theorem III does not:
+- classify all components of the hybrid path space;
+- prove every pair of paths with the same relative orientation parity is homotopic;
+- include arbitrary positive-duration segment-flow intervals in the particular homotopy constructed here;
+- classify infinite-switch or Zeno schedules;
+- establish force-driven or friction-selected rolling;
+- establish no-slip-and-no-spin point rolling;
+- establish cryptographic hardness or security.
+
+Theorem IV later proves the full two-component classification for the exact declared finite-schedule globally C1 path space, and Theorem V gives the stronger weak-homotopy result. Those later results do not change the pairwise scope of Theorem III.
+
+9. VERIFICATION STATUS
+
+The proof dossier is internally complete at the stated pairwise scope, and the integrated research manuscript contains the full construction. The present standalone text reproduces the complete proof in Appendix A. Independent specialist review has not been obtained. Exhaustive novelty/priority review remains open. The result is not peer-reviewed and is not submission-ready.
+
+## Appendix A — Complete proof of Theorem III
+
+This appendix supplies the constructions and continuity details needed to verify Theorem III without relying on an internal audit note. All paths below are parameterized on \([0,1]\). The homotopy parameter is \(s\in[0,1]\). The pose endpoints are fixed in the full group \(SE(3)\), not merely in orientation.
+
+### A.1. The based orientation homotopy
+
+For
+\[
+Q(t)=(\cos 2\pi t,0,0,\sin 2\pi t),\quad
+e_0=(1,0,0,0),\quad m=(0,1,0,0),
+\]
+put \(x_s=(1-s)Q+se_0\) and
+\[
+Q_s(t)=\frac{2x_s(t)+(\|x_s(t)\|^2-1)m}{\|x_s(t)\|^2+1}.
+\]
+Since \(x_s\perp m\),
+\[
+\|2x_s+(\|x_s\|^2-1)m\|^2
+=4\|x_s\|^2+(\|x_s\|^2-1)^2
+=(\|x_s\|^2+1)^2,
+\]
+so \(Q_s(t)\in S^3\). Moreover \(Q_0=Q\), \(Q_1=e_0\), and \(Q_s(0)=Q_s(1)=e_0\). With the standard unit-quaternion covering \(\rho:S^3\to SO(3)\),
+\[
+H(s,t)=Z_n(2\pi t)\rho(Q_s(t))S
+\]
+satisfies
+\[
+H(0,t)=Z_n(6\pi t)S=R_3(t),\qquad
+H(1,t)=Z_n(2\pi t)S=R_1(t),
+\]
+and \(H(s,0)=H(s,1)=S\). The four boundary edges are strict point-mode paths: \(H(0,t)\) and \(H(1,t)\) have \(q=e_1\), while the two endpoint edges have the constant pose orientation \(S\), also with \(q=e_1\). Their support discriminator is \(\Delta=-1\). Thus there is a closed collar of the square boundary on which the orientation homotopy is strict point mode.
+
+### A.2. Relative genericity and the tie set
+
+On the tie set \(\Sigma\subset S^2\), the identities in Lemma 2 give
+\[
+\nabla_{S^2}\Delta=-d,\qquad \|d\|=\sqrt3.
+\]
+Hence \(\Sigma\) is a regular embedded curve. The map \(R\mapsto R^Tn\) is a submersion, so
+\[
+\mathscr S=\{R\in SO(3):\Delta(R^Tn)=0\}
+\]
+is a smooth embedded hypersurface of \(SO(3)\).
+
+Apply relative transversality to perturb \(H\) in the interior of the square, leaving a smaller closed boundary collar fixed. The perturbed map, still denoted \(H\), is transverse to \(\mathscr S\). Therefore
+\[
+\Gamma=\{(s,u):f(s,u)=0\},\qquad
+f(s,u)=\Delta(H(s,u)^Tn),
+\]
+is a compact smooth one-dimensional submanifold in the interior. A further arbitrarily small relative perturbation makes the projection \((s,u)\mapsto s\) Morse on \(\Gamma\). For each fixed \(s\), the zeros of \(u\mapsto f(s,u)\) are finite: the level is a compact zero-dimensional submanifold. At regular projection values they are simple; at a Morse critical value the local zero is a nondegenerate double zero. In particular, no slice contains a positive-duration interval in the tie set. Since the boundary collar is strict, the projection of \(\Gamma\) is contained in a compact subinterval of \((0,1)\).
+
+### A.3. Tie-stopping with a jointly continuous family
+
+For each \(s\), define the integrable density
+\[
+\varpi_s(u)=|f(s,u)|^{-1/4},\qquad
+C(s)=\int_0^1\varpi_s(u)\,du,
+\]
+and its normalized cumulative map
+\[
+T_s(u)=C(s)^{-1}\int_0^u\varpi_s(v)\,dv,\qquad
+\eta_s=T_s^{-1}.
+\]
+At a simple zero, the density has local order \(|u-u_0|^{-1/4}\); at a fold its worst local order is \(|u-u_0|^{-1/2}\). Both are integrable.
+
+The family \(\varpi_s\) is continuous in \(L^1([0,1])\). Away from the zero set this follows from uniform continuity and a positive lower bound for \(|f|\). Near a simple zero, the implicit-function theorem reduces the singularity to a continuous translation of \(|u|^{-1/4}\), which is \(L^1_{\rm loc}\)-continuous. Near a fold, the parameterized Morse lemma gives local coordinates in which
+\[
+f(s,u)=a(s,u)(u^2-\lambda(s)),
+\]
+where \(a\) is bounded away from zero. For a sufficiently small fixed neighborhood \(|u|\le\delta\), scaling \(u=\delta v\) and using the local integrability of \(|v^2-\mu|^{-1/4}\), uniformly for \(\mu\) in a compact interval, gives
+\[
+\int_{|u|\le\delta}|u^2-\lambda|^{-1/4}\,du
+\le C_0\sqrt{\delta}.
+\]
+This uniform small-neighborhood bound, together with ordinary dominated convergence on its complement, proves \(L^1\)-continuity through the fold. Consequently \(C(s)\) is continuous and positive, \(T_s\) varies uniformly continuously in \(s\), and the strictly increasing inverses \(\eta_s\) vary continuously on the compact square.
+
+At every point where \(f(s,\eta_s(t))\ne0\), inverse differentiation gives
+\[
+\eta_s'(t)=C(s)|f(s,\eta_s(t))|^{1/4}.
+\]
+At a simple zero, the cumulative increment has order \(|u-u_0|^{3/4}\), so its inverse differs from \(u_0\) by order \(|t-t_0|^{4/3}\); at a fold, the cumulative increment has order \(|u-u_0|^{1/2}\), so its inverse differs from \(u_0\) by order \(|t-t_0|^2\). Hence the inverse is differentiable at each zero with derivative zero, and the displayed derivative formula extends continuously there. Thus each \(\eta_s\) is \(C^1\), strictly increasing, endpoint-fixing, and has derivative zero exactly at the tie preimages.
+
+Choose a continuous cutoff \(\chi:[0,1]\to[0,1]\) that is zero on collars of \(s=0,1\) and equals one on a neighborhood of the projection of \(\Gamma\). This is possible because that projection is compactly contained in \((0,1)\). Set
+\[
+\eta_s^*(t)=(1-\chi(s))t+\chi(s)\eta_s(t).
+\]
+It is strictly increasing and endpoint-fixing. At every tie preimage \(\chi=1\), so \((\eta_s^*)'=0\); near \(s=0,1\), it is the identity. Define
+\[
+\widehat R_s(t)=H(s,\eta_s^*(t)).
+\]
+Its angular velocity vanishes at every tie instant. This is precisely the instantaneous segment compatibility condition at a tie, and it does not create a positive-duration segment interval because \(\eta_s^*\) is strictly increasing.
+
+### A.4. Point-mode no-slip translation lift
+
+Away from the finite tie set of a fixed slice, let \(b_i(q_s(t))\) be the unique active support point and define
+\[
+\nu_s(t)=-\omega_s(t)\times R_s(t)b_i(q_s(t)),\qquad
+p_s(t)=p_0+\int_0^t\nu_s(\tau)\,d\tau.
+\]
+On a strict point-mode interval the support function is differentiable with gradient \(b_i\). For the contact gap
+\[
+g_s(t)=n\cdot p_s(t)+h^-_{\mathcal B}(q_s(t)),
+\]
+the spatial/body twist convention gives
+\[
+\dot g_s=n\cdot\dot p_s+b_i\cdot\dot q_s
+=w_s\cdot(q_s\times b_i)-w_s\cdot(q_s\times b_i)=0.
+\]
+Since \(g_s(0)=0\), continuity across the finite tie set gives \(g_s(t)=0\) for all \(t\).
+
+The support points lie in a compact set and the smooth orientation homotopy has bounded angular velocity, so \(\nu_s\) is uniformly bounded. If \(s_j\to s\), then for every \(t\) outside the finite tie set of the limiting slice, the active mode and support point converge. Dominated convergence yields
+\[
+\|\nu_{s_j}-\nu_s\|_{L^1}\longrightarrow0.
+\]
+Therefore \(p_s(t)\) depends continuously on \((s,t)\), uniformly in \(t\). It is Lipschitz in \(t\), with a uniform bound. Composing both \(R_s\) and \(p_s\) with \(\eta_s^*\) gives a continuous family of contact paths. At a tie preimage, the time-change derivative is zero; the Lipschitz bound then implies that the composed translation has derivative zero there. Thus the pose is globally \(C^1\), and both point no-slip and instantaneous segment no-slip hold at every time.
+
+Let
+\[
+D(s)=p_s(1)-p_0.
+\]
+The orientation endpoint is \(S\) for every \(s\), and the contact gap is zero, so \(n\cdot D(s)=0\). The boundary paths are the original loops, hence \(D(0)=D(1)=0\). The map \(D:[0,1]\to n^\perp\) is continuous and bounded.
+
+### A.5. Exact local translation holonomy
+
+Use the body symmetry \(S(x,y,z)=(z,-y,x)\) and write \(\widetilde R=RS\). Near \(\widetilde R=I\), choose
+\[
+\widetilde R=R_z(c)R_x(a),\qquad
+\widetilde q=\widetilde R^Tn=(0,\sin a,\cos a).
+\]
+For \(|a|<0.1\),
+\[
+\widetilde\Delta=1-|\sin a|-\sin a>0,
+\]
+so this is a strict transformed \(C_2\) chart, equivalently a strict original \(C_1\) chart. The transformed active point is
+\[
+\widetilde b_2=(0,\tfrac12-\sin a,-\cos a).
+\]
+Direct substitution in the no-slip law gives the horizontal translation one-form
+\[
+\mathcal A=A_a\,da+A_c\,dc,
+\]
+where
+\[
+A_a=(1-\tfrac12\sin a)(\sin c,-\cos c),\qquad
+A_c=\tfrac12\cos a(\cos c,\sin c).
+\]
+With
+\[
+\Phi(a,c)=\tfrac12\cos a(\sin c,-\cos c),
+\]
+one has
+\[
+\mathcal A=d\Phi+(\sin c,-\cos c)\,da.
+\]
+For the closed rectangle
+\[
+(0,0)\to(\alpha,0)\to(\alpha,\delta)
+\to(0,\delta)\to(0,0),
+\]
+the exact term integrates to zero, giving the exact displacement
+\[
+H(\alpha,\delta)=\alpha v(\delta),\qquad
+v(\delta)=(-\sin\delta,\cos\delta-1).
+\]
+
+For every \(0<\delta\le\delta_0:=0.04\), the two vectors \(v(\delta)\) and \(v(2\delta)\) are linearly independent, since
+\[
+\det[v(\delta)\ v(2\delta)]
+=2\sin\delta(1-\cos\delta)>0.
+\]
+Define the correction height continuously by
+\[
+\delta(s)=
+\begin{cases}
+0,&D(s)=0,\\
+\min\{\delta_0,\|D(s)\|^{1/3}\},&D(s)\ne0.
+\end{cases}
+\]
+For \(D(s)\ne0\), solve uniquely
+\[
+\begin{pmatrix}\alpha(s)\\ \beta(s)\end{pmatrix}
+=-[v(\delta(s))\ v(2\delta(s))]^{-1}D(s),
+\]
+and put \(\alpha(s)=\beta(s)=0\) when \(D(s)=0\). As \(\delta\downarrow0\), the determinant is of order \(\delta^3\), while the entries in the adjugate are \(O(\delta)\) and \(O(\delta^2)\). Hence
+\[
+|\alpha(s)|+|\beta(s)|
+\le C\,\frac{\|D(s)\|}{\delta(s)^2}
+=O(\|D(s)\|^{1/3})
+\quad\text{as }D(s)\to0.
+\]
+Thus \(\alpha,\beta\) are continuous even at zeros of \(D\). Since \(D\) is bounded, \(\alpha,\beta\) are bounded. Choose one finite integer \(N\) such that
+\[
+|\alpha(s)|/N<0.1,\qquad |\beta(s)|/N<0.1
+\]
+for every \(s\). Append \(N\) rectangles of signed width \(\alpha(s)/N\) and height \(\delta(s)\), followed by \(N\) rectangles of signed width \(\beta(s)/N\) and height \(2\delta(s)\). Every rectangle stays in the strict chart because \(2\delta(s)\le0.08<0.1\), and its width is less than \(0.1\). Each rectangle returns to the same orientation. Translation increments add independently of the current translation, and the total correction is
+\[
+N\frac{\alpha(s)}N v(\delta(s))
++N\frac{\beta(s)}N v(2\delta(s))=-D(s).
+\]
+If \(D(s)=0\), both heights and widths are zero, so the correction is the constant path. In particular, at \(s=0,1\) the correction is constant: the original boundary loops are preserved exactly, with no extra retraced boundary path.
+
+### A.6. Global \(C^1\) concatenation and fixed endpoints
+
+Parameterize each of the four edges of every rectangle by
+\[
+\sigma(u)=3u^2-2u^3,\qquad 0\le u\le1.
+\]
+Since \(\sigma'(0)=\sigma'(1)=0\), the angular and translational velocities vanish at every rectangle vertex. Let
+\[
+\varepsilon(s)=\min\{1/2,\sqrt{\|D(s)\|}\},\qquad
+\lambda(s)=\frac{\|D(s)\|}{1+\|D(s)\|},\qquad
+\phi_\lambda(u)=1-(1-u)^{1+\lambda}.
+\]
+When \(D(s)\ne0\), allocate the interval \([0,1-\varepsilon(s)]\) to the lifted base path, traversed as
+\[
+\widehat g_s(t)=\widetilde g_s\!\left(\phi_{\lambda(s)}
+\left(\frac{t}{1-\varepsilon(s)}\right)\right).
+\]
+Allocate \([1-\varepsilon(s),1]\) to the correction loop, traversed through all \(N\) rectangles with the smoothstep edge parameter. Since \(\lambda(s)>0\), \(\phi_{\lambda(s)}'(1)=0\), so the base path reaches its terminal pose with zero twist. Every correction rectangle also starts and ends with zero twist; the concatenation is therefore globally \(C^1\). If \(D(s)=0\), define the corrected path to be just \(\widetilde g_s\), with no correction interval. This includes \(s=0,1\), where the exact original boundary loops are retained.
+
+As \(D(s)\to0\), one has \(\varepsilon(s)\to0\), \(\lambda(s)\to0\), and \(\phi_{\lambda(s)}\to\mathrm{id}\) uniformly. The correction heights and widths also tend to zero by the estimate in A.5, so the correction loop converges uniformly to the constant path at the base endpoint. Thus the piecewise-defined family is continuous in the uniform \(C^0\) path topology even at zeros of \(D\). The time changes preserve every zero-twist tie. Every homotopy slice has the same complete initial and final \(SE(3)\) poses, and the boundary paths are exactly \(g_3\) and \(g_1\). This proves Theorem III. \\(\square\\)
+
+
+### Proposition 9 — Relative orientation parity
+
+For fixed endpoints \(R_0,R_1\), choose a reference path \(\bar R\). The class of \(R*\bar R^{-1}\) in
+\[
+\pi_1(SO(3))\cong\mathbb Z_2
+\]
+is invariant under every fixed-endpoint homotopy in the declared path space. Indeed, a homotopy \(R_s(t)\) with fixed endpoints gives a based homotopy of the loops \(R_s*\bar R^{-1}\). This is a necessary invariant, not yet a complete classification invariant.
+
+
+10. REFERENCES
+
+[1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
+
+[2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
+
+[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, 2017, pp. 269–301.
+
+[4] U. Bäsel and H. Dirnböck, “The extended oloid and its inscribed quadrics,” arXiv:1503.07399.
+
+[5] M. Levi, “Geometric phases in the motion of rigid bodies,” Archive for Rational Mechanics and Analysis, vol. 122, no. 3, 1993, pp. 213–229. DOI: 10.1007/BF00380255.
+
+[6] S. Reza Moghadasi, “Rolling of a body on a plane or a sphere: a geometric point of view,” Bulletin of the Australian Mathematical Society, vol. 70, 2004, pp. 245–256. DOI: 10.1017/S0004972700034468. This is relevant reachability prior art under a no-slip-and-no-spin model, not the same point-mode constraint used here.
+
+[7] D. Qian, Y. Jung, and L. Mahadevan, “Phase transitions in the rolling of irregular cylinders and spheres,” Proceedings of the National Academy of Sciences, vol. 122, no. 10, 2025, e2417161122. DOI: 10.1073/pnas.2417161122.
+
+[8] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
+
+[9] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414.
+
+[10] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, 2005. https://ir.cwi.nl/pub/10945/.
+
+[11] J. M. Davoren and I. Epstein, “Topologies and convergence in general hybrid path spaces,” MTNS 2008. https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf.
+
+[12] M. Barbero Liñán, J. Cortés, D. Martín de Diego, S. Martínez, and M. C. Muñoz Lecanda, “Global controllability tests for geometric hybrid control systems,” Nonlinear Analysis: Hybrid Systems, vol. 38, 2020, article 100935. DOI: 10.1016/j.nahs.2020.100935.
+
+[13] M. Costa-Villegas and L. C. García-Naranjo, “Affine Generalizations of the Nonholonomic Problem of a Convex Body Rolling without Slipping on the Plane,” Regular and Chaotic Dynamics, vol. 30, no. 3, 2025, pp. 354–381. DOI: 10.1134/S1560354725510021.
+
+Bibliographic verification note: details were checked against the existing research bibliography and targeted source records. A complete citation-chain and priority search remains open.
+
+11. REPOSITORY PROOF RECORDS
+
+- mathematics/FOUNDATIONS_AND_CONVENTIONS.md
+- mathematics/THEOREM_SERIES.md, Theorem III
+- mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md
+- paper/SABNAM_holonomy_homotopy_article_draft.md, original Appendix A
+- research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md
+- research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md
+- research/theorem/SPINOR_PATH_LIFT_AND_CONTACT_POSE_TOPOLOGY_AUDIT_2026-12-08.md
+- research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md
+
+END OF THEOREM III MANUSCRIPT
