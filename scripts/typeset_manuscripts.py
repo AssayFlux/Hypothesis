@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build nine individual theorem manuscripts and the six-result core master with Pandoc + XeLaTeX."""
+"""Build ten individual theorem manuscripts and the six-result core master with Pandoc + XeLaTeX."""
 from pathlib import Path
 import re
 import shutil
@@ -18,6 +18,7 @@ JOBS = [
     ("Theorem-VII/Manuscript_Theorem_VII.text", "Theorem-VII/Manuscript_Theorem_VII.pdf"),
     ("Theorem-VIII/Manuscript_Theorem_VIII.text", "Theorem-VIII/Manuscript_Theorem_VIII.pdf"),
     ("Theorem-IX/Manuscript_Theorem_IX.text", "Theorem-IX/Manuscript_Theorem_IX.pdf"),
+    ("Theorem-X/Manuscript_Theorem_X.text", "Theorem-X/Manuscript_Theorem_X.pdf"),
     ("MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text",
      "MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf"),
 ]
