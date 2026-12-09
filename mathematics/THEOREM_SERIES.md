@@ -80,7 +80,7 @@ is a weak homotopy equivalence.
 
 **Model boundary:** Theorem V is for the hybrid support-contact model of the oloid convex hull: generic orientations have one active support point, while the tie surface has a segment support face. It is not the classical simultaneous two-contact, one-degree-of-freedom rolling model studied by Kuleshov et al. (2011). This distinction is essential to the theorem's scope; see the [prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
 
-**Review boundary:** the proof argument is internally complete, but independent specialist verification has not been obtained. The result is not peer-reviewed or submission-ready; exhaustive priority assessment and final bibliography reconciliation remain outstanding. See the [deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
+**Review boundary:** the proof argument is internally complete, but independent specialist verification has not been obtained. The result is not peer-reviewed or submission-ready; exhaustive priority assessment and final bibliography reconciliation remain outstanding. Theorem V is only one part of the five-result series. The master paper must also contain Theorems I–IV; see [the all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) and [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). See the [deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
 
 ## Later theorems
 
