@@ -512,8 +512,8 @@ The contribution is the explicit separation of these assumptions and the derivat
 17. Stronge WJ. Impact Mechanics. Cambridge: Cambridge University Press; 2000. doi:10.1017/CBO9780511626432.
 18. Johansson L. A Newton method for rigid body frictional impact with multiple simultaneous impact points. Comput Methods Appl Mech Eng. 2001;191:239-254. doi:10.1016/S0045-7825(01)00272-9.
 19. Rakshit S, Chatterjee A. Scalar generalization of Newtonian restitution for simultaneous impact. Int J Mech Sci. 2015;103:141-157. doi:10.1016/j.ijmecsci.2015.08.019.
-20. Hyttinen J, Österlöf R, Jerrelind J, et al. A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity. Mech Time-Depend Mater. 2024;28:895-916. doi:10.1007/s11043-023-09650-8.
-21. Leine RI, Capobianco G, Bartelt P, Christen M, et al. Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation. Multibody Syst Dyn. 2021;52:431-455. doi:10.1007/s11044-021-09792-y.
+20. Hyttinen J, Österlöf R, Jerrelind J, Drugge L. A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity. Mech Time-Depend Mater. 2024;28:895-916. doi:10.1007/s11043-023-09650-8.
+21. Leine RI, Capobianco G, Bartelt P, Christen M, Caviezel A. Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation. Multibody Syst Dyn. 2021;52:431-455. doi:10.1007/s11044-021-09792-y.
 22. Huisman SG. The moment of inertia tensor of an oloid. arXiv [Preprint]. 2026. Available from: https://arxiv.org/abs/2603.15145
 23. Borisov AV, Mamaev IS, Bizyaev IA. The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere. Russian Journal of Nonlinear Dynamics. 2013;9(2):141-202. doi:10.20537/nd1302001.
 24. Costa-Villegas M, García-Naranjo LC. Affine generalizations of the nonholonomic problem of a convex body rolling without slipping on the plane. Regul Chaotic Dyn. 2025;30(3):354-381. doi:10.1134/S1560354725510021.
