@@ -35,6 +35,19 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         membership = MODULE.legacy_inline_math("q in S^2")
         self.assertIn(slash + "in{} " + slash + "mathbb{S}^2", membership)
 
+    def test_inline_implicit_products_and_math_tuples_are_grouped(self):
+        slash = chr(92)
+        support = MODULE.legacy_inline_math("q=R^T n=(x,y,z) in S^2")
+        self.assertIn(slash + "(q=R^T n=(x,y,z) " + slash + "in{} " + slash + "mathbb{S}^2" + slash + ")", support)
+        period = MODULE.legacy_inline_math("The period is P=2 sqrt(2) K(-1/8).")
+        self.assertIn(slash + "(P=2 " + slash + "sqrt{2} K(-1/8)" + slash + ")", period)
+        displacement = MODULE.legacy_inline_math("The displacement is (40 pi/27, -8 sqrt(2) pi/27, 0).")
+        self.assertIn(slash + "(40 " + slash + "pi{}", displacement)
+        self.assertIn(slash + "sqrt{2}", displacement)
+        face = MODULE.legacy_inline_math("The exposed face F_r(q) lies in B_r.")
+        self.assertIn(slash + "(F_r(q)" + slash + ")", face)
+        self.assertIn(slash + "(B_r" + slash + ")", face)
+
     def test_inline_math_preserves_code_and_existing_tex(self):
         code = "Use `B_r` literally; the active face is C_1."
         result = MODULE.legacy_inline_math(code)
