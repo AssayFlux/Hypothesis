@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520"><rect width="960" height="520" rx="24" fill="#f8fafc"/><text x="48" y="55" font-family="sans-serif" font-size="27" font-weight="700" fill="#172554">Theorem II · Tie-stratum orbit and phase</text><circle cx="300" cy="275" r="170" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/><ellipse cx="300" cy="275" rx="170" ry="66" fill="none" stroke="#0f766e" stroke-width="7"/><path d="M300 105 A170 170 0 1 1 299 105" fill="none" stroke="#d97706" stroke-width="5" stroke-dasharray="12 9"/><path d="M465 250 l-3 -25 l22 13" fill="#d97706"/><circle cx="300" cy="275" r="8" fill="#172554"/><path d="M300 275 L420 170" stroke="#0f766e" stroke-width="5"/><text x="430" y="166" font-family="sans-serif" font-size="17" fill="#0f766e">tie direction</text><text x="535" y="190" font-family="sans-serif" font-size="19" fill="#334155">Scalar flow on tie stratum</text><text x="535" y="230" font-family="sans-serif" font-size="17" fill="#334155">quartic first integral</text><text x="535" y="266" font-family="sans-serif" font-size="17" fill="#334155">elliptic period P = 2√2 K(−1/8)</text><path d="M535 300 H865" stroke="#cbd5e1" stroke-width="2"/><text x="535" y="340" font-family="sans-serif" font-size="17" fill="#334155">one cycle: SO(3) pose return</text><text x="535" y="376" font-family="sans-serif" font-size="17" fill="#334155">SU(2) lift sign + translation phase</text><text x="535" y="430" font-family="sans-serif" font-size="14" fill="#64748b">Orbit sketch is schematic; equations govern.</text></svg>
+
+<g>
+<path d="M175 565 C205 390 345 285 505 310 C665 335 735 470 670 590 C610 700 420 735 275 660 C205 625 165 600 175 565Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
+<path d="M175 565 C300 520 485 500 670 590 M245 405 C355 450 520 455 700 500 M290 660 C385 590 550 570 675 590" fill="none" stroke="#a5c9e9" stroke-width="2"/>
+<ellipse cx="440" cy="505" rx="225" ry="75" transform="rotate(-14 440 505)" fill="none" stroke="#e59b39" stroke-width="7" stroke-dasharray="12 8"/>
+<ellipse cx="440" cy="505" rx="225" ry="75" transform="rotate(-14 440 505)" fill="none" stroke="#fff" stroke-width="1.5"/>
+<path d="M235 565 C320 450 505 400 660 455" fill="none" stroke="#0b8b86" stroke-width="5"/>
+<path d="M642 440 l22 15 -25 7" fill="#0b8b86"/>
+<circle cx="440" cy="505" r="8" fill="#132b43"/><path d="M440 505 L575 380" stroke="#0b8b86" stroke-width="4"/>
+<text x="590" y="370" class="call">tie direction q*</text>
+<path d="M660 455 L805 350" class="leader"/><text x="810" y="345" class="call">one closed orbit</text>
+<path d="M440 505 V290" stroke="#60758b" stroke-width="2" stroke-dasharray="6 6"/><text x="452" y="285" class="small">body-fixed axis</text>
+<rect x="785" y="485" width="280" height="190" rx="16" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
+<text x="810" y="520" class="call">Orbit invariants</text><text x="810" y="555" class="math">P = 2√2 K(−1/8)</text><text x="810" y="590" class="small">SO(3) pose return</text><text x="810" y="620" class="small">SU(2) lift sign</text><text x="810" y="650" class="small">translation / phase</text>
+<path d="M130 740 H740" class="axis"/><text x="745" y="748" class="small">cycle parameter</text>
+<text x="155" y="790" class="small">Schematic orbit on the tie stratum; exact evolution is fixed by the first integral.</text>
+</g>
