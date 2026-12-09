@@ -27,7 +27,7 @@ manuscripts/
 | Theorem-V | Present; draft 1 | Present; rebuilt and visually inspected in run 48273918125 | V0–V6 audit and prior-art register |
 | MASTER-MANUSCRIPT | Present; consolidated all-five text | Present; rebuilt and visually inspected in run 48273918125 | No supporting files permitted |
 
-The corrected production run 48273918125 compiled all six PDFs and passed 29 typesetting regression tests. A separate Python numerical-verification workflow passed in run 48290872665 (run 5; repeat verification); its code and results are documented in the Mathematical-Verification workspace and master manuscript Appendix C. Theorem I equation-led prose is now separated from display math; numbered headings populate the contents pages without automatic renumbering; the master PDF uses one detailed generated contents list. The 178-page set received a contact-sheet scan and targeted full-size inspection.
+The corrected production run 48273918125 compiled all six PDFs and passed 29 typesetting regression tests. A separate Python numerical-verification workflow passed in run 48291995029 (run 8; expanded seven-group verification); its code and results are documented in the Mathematical-Verification workspace and master manuscript Appendix C. Theorem I equation-led prose is now separated from display math; numbered headings populate the contents pages without automatic renumbering; the master PDF uses one detailed generated contents list. The 178-page set received a contact-sheet scan and targeted full-size inspection.
 
 ## PDF production
 
