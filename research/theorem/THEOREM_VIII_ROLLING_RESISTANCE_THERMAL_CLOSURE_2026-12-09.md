@@ -67,7 +67,7 @@ Therefore total entropy production is finite for unforced coast-down, even if th
 
 ## 4. Theorem VIII-B — indefinitely driven rolling
 
-Suppose a controller maintains \(\dot\theta(t)=\omega_*\ne0\) by supplying \(\tau=c_r\omega_*\). Then
+Suppose a controller maintains \(\dot\theta(t)=\omega_*\ne0\). The required generalized drive is \(\tau(t)=\tfrac12J'(\theta(t))\omega_*^2+c_r\omega_*\), including the inertial/geometric term when \(J\) varies. Then
 \[
 D_*=c_r\omega_*^2>0,\qquad
 T(t)\longrightarrow T_*=T_a+D_*/h.
