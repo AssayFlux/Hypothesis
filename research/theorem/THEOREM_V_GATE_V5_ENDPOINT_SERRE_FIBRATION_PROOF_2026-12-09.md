@@ -99,4 +99,4 @@ The same argument, or ordinary path connectedness of \(SO(3)\), gives nonempty o
 
 The stronger Hurewicz assertion remains unclaimed. This does not weaken the intended weak-homotopy-equivalence conclusion, because the Serre-fibration long exact sequence is sufficient.
 
-V6 remains: apply naturality to the map of endpoint Serre fibrations induced by orientation projection, verify the base map \(M\to SO(3)\) is a homotopy equivalence, and derive the fibre weak equivalence at every basepoint.
+Gate V6 is completed in [THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md), using naturality of the long exact homotopy sequences. \(M\to SO(3)\) is a homotopy equivalence, and derive the fibre weak equivalence at every basepoint.
