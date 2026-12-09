@@ -32,12 +32,12 @@ This board is the authoritative high-level status. A result's status is limited 
 
 | ID | Result | Current status | Scope / blocker |
 |---|---|---|---|
-| I | Point-or-segment support-face classification | **PROVED** | Declared oloid convex-hull model; ruling length itself is known prior art |
-| II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Local rolling kinematics and angle law match classical literature; exact full-cycle extraction remains to be compared more broadly |
+| I | Point-or-segment support-face classification and near-tie stability | **PROVED; MARGIN BOUND ADDED** | Declared oloid convex-hull model; 3r-Lipschitz support-gap bound controls branch stability, not active-point coordinates near zero projection |
+| II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Standalone RK4 quaternion-lift regression confirms the body-angular-velocity/SU(2) sign convention; exact full-cycle translation priority remains unresolved, and no production orbit integrator is claimed |
 | III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; internal inclusion audit is recorded, external specialist review remains desirable |
 | IV | Full fixed-endpoint hybrid path classification | **INTERNALLY PROVED; NONEMPTY FOR EVERY ENDPOINT PAIR VIA V5** | Exactly two components, distinguished by relative orientation parity, in the declared finite-schedule globally (C^1), uniform (C^0) model; independent review open |
 | V | Weak homotopy type of the hybrid support-contact path space of the oloid | **INTERNAL PROOF DOSSIER COMPLETE; REVIEW OPEN** | Weak equivalence with the ordinary orientation path space for every complete endpoint pair, including tie endpoints; V5 is Serre, not Hurewicz; novelty unresolved |
-| VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | **INTERNALLY PROVED AT STATED SCOPE; REVIEW OPEN** | Exact finite-mode convergence criterion, itinerary homotopy invariant, and dwell-time compactness; no within-itinerary component classification |
+| VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | **INTERNALLY PROVED; GENERAL MECHANISM PRIOR ART** | Broucke–Arapostathis (2002) already encode visited-location itinerary discretely; Theorem VI gives the SABNAM fold application and parity–itinerary necessary invariant, not a complete classification |
 
 ## Theorem V — internal proof dossier and review status
 
@@ -468,3 +468,9 @@ Theorem VI equips the continuous pose and finite-state right-continuous mode sig
 The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The theorem does not classify components within one parity–itinerary stratum and does not settle Zeno schedules. See [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
 
 The previous Gate 6.3b statement “not transferred” remains correct for Theorem IV's full equal-parity classification. Theorem VI combines the known itinerary invariant with Theorem IV parity to give a necessary parity–itinerary label; it does not establish the full component classification in hybrid J1.
+
+
+## New verification gates closed — 9 December 2026
+
+- **Theorem I:** the global near-tie support-gap estimate \(|\Delta_r(q)-\Delta_r(q')|\le3r\|q-q'\|_2\) is proved in §6.3. It certifies the active generating circle under perturbations satisfying the strict margin condition, including at zero projected radii. It does not bound active-point coordinates near those degeneracies.
+- **Theorem II:** a standard-library RK4 reference test now integrates the body-angular-velocity path into a scalar-first quaternion and checks support closure and the negative SU(2) endpoint lift. This closes the numerical convention check, not the analytic proof or the full-cycle translation priority review; it is not a production integrator.

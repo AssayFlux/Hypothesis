@@ -194,3 +194,8 @@ The support-minimum gap is \(3r\)-Lipschitz in the support direction:
 |\Delta_r(q)-\Delta_r(q')|\le3r\|q-q'\|_2.
 \]
 Hence a margin \(|\Delta_r(q)|>3r\delta\) certifies the same strict active circle for every unit direction within distance \(\delta\). This is valid even when a projected radius vanishes; it does not control the active point coordinates there.
+
+
+### A.4 Theorem I near-tie stability and Theorem II quaternion-lift regression
+
+Theorem I now has a proved \(3r\)-Lipschitz support-gap bound, with a deterministic perturbation regression. Theorem II has a standalone 4,096-step RK4 reference integration checking the body-angular-velocity convention and the negative SU(2) endpoint lift. These numerical tests are supplementary and do not replace the analytic arguments or priority review.

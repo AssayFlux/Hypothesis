@@ -2116,7 +2116,7 @@ It does not classify:
 - other convex bodies;
 - cryptographic hardness or security.
 
-The Gate 6 audit is a separate bounded extension record. Same-set C1 and W1p topologies, pose-only J1, and finite-corner extensions have their exact proofs; Theorem VI records the established finite-mode hybrid-J1 itinerary invariant, while within-itinerary classification and Zeno classification remain open, and convexity-alone transfer is refuted. These are not part of Theorem IV's statement.
+The Gate 6 audit is a separate bounded extension record. Same-set C1 and W1p topologies, pose-only J1, and finite-corner extensions have their exact proofs; Theorem VI records the established finite-mode hybrid-J1 itinerary invariant, while within-parity–itinerary classification and Zeno classification remain open, and convexity-alone transfer is refuted. These are not part of Theorem IV's statement.
 
 8. PRIOR WORK AND NOVELTY BOUNDARY
 

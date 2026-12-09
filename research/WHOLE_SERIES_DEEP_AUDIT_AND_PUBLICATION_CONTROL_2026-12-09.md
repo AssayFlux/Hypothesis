@@ -15,12 +15,12 @@ The canonical numbered series now contains six results. Theorem VI is a separate
 
 | Result | Canonical subject | Current internal disposition | Exact boundary / publication issue |
 |---|---|---|---|
-| Theorem I | Point-or-segment support-face classification | Internal proof recorded | Only the specified convex hull of the two equal-radius perpendicular circles. The oloid geometry and constant ruling length are known; do not claim those as novel. |
+| Theorem I | Point-or-segment support-face classification plus near-tie stability | Internal proof recorded; 3r-Lipschitz margin bound added | Only the specified convex hull of the two equal-radius perpendicular circles. The oloid geometry and constant ruling length are known; do not claim those as novel. |
 | Theorem II | Segment-stratum flow, period, and one-cycle \(SE(3)\)/\(SU(2)\) holonomy | Model-specific derivation recorded and independently re-derived in two internal audits | Classical oloid rolling geometry, ruling-angle law and parts of the pose evolution are prior art. Exact full-cycle translation and endpoint-lift extraction need complete priority review. Treat as a derived proposition/result unless novelty is established. |
 | Theorem III | Endpoint-preserving homotopy for one specified winding-1/winding-3 pair | Internal proof recorded for that pair | Pairwise result only. It is not a classification of all admissible paths. Independent specialist review remains open. |
 | Theorem IV | Full fixed-complete-endpoint hybrid path-component classification | Internal proof recorded, conditional on nonempty path space | Exactly two components, distinguished by relative orientation parity, for the declared finite-schedule, globally \(C^1\), uniform-\(C^0\) model, conditional on nonemptiness. Theorem V internally supplies nonemptiness for every complete endpoint pair in the same model. |
 | Theorem V | Weak homotopy type of the hybrid support-contact path space | V0–V6 internal proof dossier assembled | Orientation projection is internally argued to be a weak homotopy equivalence; V5 is Serre, not Hurewicz. Independent specialist review and priority assessment remain open. |
-| Theorem VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | Internal proof recorded at finite-switch scope | Itinerary and Theorem IV relative parity jointly define a necessary component label; compactness requires bounded switches, positive dwell time and relatively compact poses. No within-parity–itinerary classification. |
+| Theorem VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | Internal proof recorded; general mechanism is prior art | Itinerary and Theorem IV relative parity jointly define a necessary component label; compactness requires bounded switches, positive dwell time and relatively compact poses. No within-parity–itinerary classification. |
 
 Theorem III, IV and V form a hierarchy, not three unrelated novelty claims:
 - III is the explicit winding-1/winding-3 pairwise construction. Since the two loops have the same relative parity, the stronger equal-parity connectivity conclusion of IV subsumes this pairwise existence statement when all hypotheses match. Keep III in the series as the explicit constructive example and historical proof module; do not double-count it as an independent classification result.
@@ -293,3 +293,6 @@ Theorem VI is a separate finite-mode topology result. In the synchronized J1 top
 
 
 Theorem VI(f) combines the finite mode-itinerary invariant with Theorem IV's relative orientation parity. Because synchronized hybrid J1 convergence projects continuously to uniform convergence of continuous poses, any hybrid-J1 homotopy is also a uniform pose homotopy. The parity and itinerary are therefore jointly constant on hybrid-J1 path components. The resulting map to \(\mathbb Z_2\times\mathcal W(M)\) is a necessary label only; it is not asserted to classify components.
+
+
+Theorem I now includes a proved global near-tie margin bound and deterministic regression script. Theorem II now includes a standalone quaternion-lift integration regression; this checks the frame/sign convention but does not settle priority for the exact full-cycle translation or create a production orbit integrator.

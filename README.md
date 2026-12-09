@@ -198,3 +198,11 @@ The new [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.tex
 
 
 Theorem VI's mode-itinerary invariant is established prior art: Broucke–Arapostathis (2002) encode the visited-location sequence discretely in a hybrid Skorokhod metric. Theorem VI is retained as an explicit SABNAM finite-mode specialization and fold-event application; no novelty claim is made for the general invariant.
+
+
+## Additional mathematical regression scripts
+
+- [Theorem I near-tie support-margin test](manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py) — 20,000 deterministic direction pairs and branch-stability perturbations.
+- [Theorem II SU(2) lift test](manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py) — 4,096-step reference RK4 integration of the body angular velocity and quaternion lift.
+
+Both are supplementary numerical checks; neither replaces the analytic proofs or independent review.
