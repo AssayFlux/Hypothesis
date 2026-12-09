@@ -171,3 +171,9 @@ Controlling proof records:
 - [V6 weak-equivalence proof](../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md).
 
 This is an internal proof disposition, not peer review, exhaustive novelty confirmation, or publication acceptance. Independent specialist verification and priority assessment remain outstanding.
+
+## G. Theorem V — weak homotopy type (internal proof dossier)
+
+The V0–V6 records give an internally complete proof argument that the orientation projection from the declared hybrid support-contact path space to the ordinary orientation path space is a weak homotopy equivalence. V5 is a Serre-fibration argument; the source draft's Hurewicz upgrade is not claimed. The internal dossier yields nonempty fibres for every complete endpoint pair and the standard (Omega SO(3)) consequences.
+
+**Status boundary:** internal proof dossier complete; independent specialist verification OPEN; novelty and priority UNRESOLVED. This catalogue is not a peer-review certificate. See [Theorem V deep audit](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
