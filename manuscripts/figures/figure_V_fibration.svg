@@ -14,7 +14,7 @@
 <path d="M980 410 C1045 330 1160 330 1245 405 S1380 500 1430 410" fill="none" stroke="#07877d" stroke-width="6"/>
 <text x="945" y="485" class="eq">orientation paths in SO(3)</text><text x="945" y="535" class="sm">fixed orientation endpoints</text>
 <rect x="185" y="690" width="1230" height="175" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
-<text x="225" y="735" class="head">Endpoint fibre over a fixed orientation path</text>
+<text x="225" y="735" class="head">Fibre over a fixed orientation path</text>
 <text x="225" y="785" class="eq">ρ⁻¹(β) ≃ᵥ ΩSO(3)</text>
 <text x="225" y="830" class="sm">π₀ ≅ ℤ₂  π₁(each component)=0  π₂(each component) ≅ ℤ</text>
 <text x="225" y="858" class="tiny">The endpoint map is proved to be a Serre fibration; no Hurewicz-fibration claim is made.</text>
