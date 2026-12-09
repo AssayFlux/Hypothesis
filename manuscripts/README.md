@@ -35,14 +35,18 @@ manuscripts/
 
 | Workspace | Text manuscript | PDF | Supporting material |
 |---|---|---|---|
-| Theorem-I | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
-| Theorem-II | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
-| Theorem-III | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
-| Theorem-IV | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Gate audit summary and prior-art register created |
-| Theorem-V | <badge color="success">Draft 1 created</badge> | Pending text stabilization | V0–V6 audit summary and prior-art register created |
-| MASTER-MANUSCRIPT | <badge color="success">Draft 1 created</badge> | Pending text stabilization | **No supporting files permitted** |
+| Theorem-I | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | Audit summary and prior-art register created |
+| Theorem-II | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | Audit summary and prior-art register created |
+| Theorem-III | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | Audit summary and prior-art register created |
+| Theorem-IV | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | Gate audit summary and prior-art register created |
+| Theorem-V | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | V0–V6 audit summary and prior-art register created |
+| MASTER-MANUSCRIPT | <badge color="success">Draft 1 created</badge> | Build workflow configured; run pending | **No supporting files permitted** |
 
-The `MASTER-MANUSCRIPT/` directory now contains only `Master_Manuscript_All_Five_Theorems.text`. Its PDF will be added after the master text is reconciled and validated; no supporting files will be placed there.
+The `MASTER-MANUSCRIPT/` directory currently contains only `Master_Manuscript_All_Five_Theorems.text`. The PDF build workflow is configured to add its matching PDF and the five theorem PDFs in their own directories. The workflow has not yet run; no supporting files will be placed in the master directory.
+
+## PDF build
+
+The workflow [Build SABNAM manuscript PDFs](../.github/workflows/build-manuscript-pdfs.yml) generates all six PDFs directly from the canonical `.text` files and commits each PDF beside its source. It can be started from GitHub **Actions → Build SABNAM manuscript PDFs → Run workflow → Alpha**. The workflow must complete successfully before the PDF files are marked present.
 
 ## Rules
 
