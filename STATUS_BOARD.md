@@ -356,3 +356,12 @@ The requested paper will include Theorems I–V. It has not yet been created. In
 - **Theorem V:** V0–V6 internal proof dossier exists; fresh end-to-end recheck and external specialist review remain open.
 
 This pass is not a peer review or final proof certification. See [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [Theorem I recheck](research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md).
+
+## Manuscript deliverables — directory established
+
+- **Directory:** [`manuscripts/`](manuscripts/)
+- **Primary deliverable:** `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` — not yet created.
+- **Reading copy:** `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.pdf` — not yet created; to be generated after the text is reviewed and validated.
+- **Policy:** [manuscripts/README.md](manuscripts/README.md).
+
+This directory setup is organizational only. It does not mean the paper is complete, independently verified, deposited on Zenodo, or submitted to the University of Calcutta.
