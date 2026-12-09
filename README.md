@@ -156,7 +156,7 @@ The earlier conjectural and partial-progress entries are superseded historical c
 
 ## Manuscript deliverables
 
-The consolidated all-theorems paper will be stored in [`manuscripts/`](manuscripts/). The primary `.text` file and validated `.pdf` reading copy are planned but **not yet created**. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+The consolidated all-theorems paper's canonical `.text` source and generated XeLaTeX `.pdf` are present in [`manuscripts/MASTER-MANUSCRIPT/`](manuscripts/MASTER-MANUSCRIPT/). The PDF is a build output awaiting correction of identified math-rendering defects and complete page-by-page acceptance; it is not a validated final reading copy. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 
 ## Mathematical typesetting
