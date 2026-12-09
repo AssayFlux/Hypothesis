@@ -1,12 +1,12 @@
-# Theorem IV — Path-space specification and Gate A audit
+# Theorem IV — Path-space definition and consistency audit
 
 **Date:** 2026-12-09  
 **Author:** Md Safarujjaman  
 **Canonical repository:** `AssayFlux/Hypothesis`  
 **Canonical branch:** `Alpha`  
-**Disposition:** **SPECIFICATION GATE COMPLETE; CLASSIFICATION OPEN**
+**Disposition:** **GATE 0 COMPLETE; CLASSIFICATION OPEN**
 
-> **Gate-numbering clarification.** This document closes the preparatory task called “Gate A — define the complete path space” in the 9 December working sequence. The repository's already-canonical Theorem IV proof-gate table uses a different numbering: its **Gate A** is the removal of positive-duration segment intervals, and that lemma remains recorded as proved. The canonical proof-gate numbering A–F is not changed by this specification audit.
+> **Gate 0.** This document records the definition gate only. It is not one of the classification lemmas. The reassigned proof architecture is recorded in [THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md](THEOREM_IV_GATE_REASSIGNMENT_AUDIT_2026-12-09.md); the canonical proof record is [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md).
 
 ## 1. Objective and boundary
 
@@ -204,8 +204,8 @@ The following are expressly outside the present theorem:
 
 ## 8. Gate disposition
 
-**Preparatory path-space specification:** **COMPLETE** on 2026-12-09.
+**Gate 0 — path-space definition and consistency audit:** **COMPLETE** on 2026-12-09.
 
-**Canonical Theorem IV proof gates:** unchanged. In particular, the repository's canonical Gate A remains the positive-duration segment-removal lemma; Gates B–F retain their existing meanings and statuses.
+**Reassigned proof architecture:** Gate 0 is the definition; Gates 1–5 are the core classification proof gates; Gate 6 is an optional topology-extension audit. See the gate-reassignment audit for the exact dependencies and statuses.
 
-**Theorem IV overall:** **OPEN**. The next mathematical task is not to redefine the path space again, but to resolve the remaining arbitrary same-parity orientation-homotopy/injectivity problem under this exact definition, while respecting the uniform-(C^0) topology and the global-(C^1) slice condition.
+**Theorem IV overall:** **OPEN**. The next mathematical task is Gate 5: resolve arbitrary-boundary regularization, relative tie genericity, parameterized tie-stopping, and equal-parity injectivity under this exact definition, while respecting the uniform-(C^0) topology and globally-(C^1) slices.
