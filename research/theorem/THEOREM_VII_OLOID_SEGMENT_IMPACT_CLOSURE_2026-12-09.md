@@ -15,7 +15,7 @@ d_w=r_1-r_0=R(b_1-b_0),\qquad d_w\cdot n=0,\qquad |d_w|=\sqrt3\,r>0.
 
 Use the generalized centre-of-mass velocity \(u=(v_C,\omega)\in\mathbb R^6\) and
 \[
-M_6=\begin{pmatrix}mI_3&0\\0&I_C\end{pmatrix}>0.
+M_6=\begin{pmatrix}m\mathrm{Id}_3&0\\0&I_C\end{pmatrix}>0.
 \]
 The normal velocity at a point with centre-relative vector \(r\) is
 \[
