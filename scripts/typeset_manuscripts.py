@@ -37,17 +37,17 @@ def legacy_formula_to_tex(line: str) -> str:
     tex = re.sub(r"sqrt\(([^()]*)\)", lambda m: r"\sqrt{" + m.group(1) + "}", s)
     replacements = [
         (r"\bR\^3\b", r"\mathbb{R}^3"), (r"\bS\^2\b", r"\mathbb{S}^2"),
-        (r"\bDelta\b", r"\Delta "), (r"\bSigma\b", r"\Sigma "),
-        (r"\btheta\b", r"\theta "), (r"\balpha\b", r"\alpha "),
-        (r"\bbeta\b", r"\beta "), (r"\bgamma\b", r"\gamma "),
-        (r"\bomega\b", r"\omega "), (r"\blambda\b", r"\lambda "),
-        (r"\bepsilon\b", r"\epsilon "), (r"\bpi\b", r"\pi "),
-        (r"\bintegral\b", r"\int "), (r"\bsum\b", r"\sum "),
-        (r"\bunion\b", r"\cup "), (r"\bintersect\b", r"\cap "),
-        (r"\bconv\b", r"\operatorname{conv}"), (r"\bdot\b", r"\cdot "),
-        (r"\bcross\b", r"\times "), (r"\bin\b", r"\in "),
-        (r"\bneq\b", r"\ne "), (r">=", r"\ge "), (r"<=", r"\le "),
-        (r"!=", r"\ne "),
+        (r"\bDelta\b", r"\Delta{}"), (r"\bSigma\b", r"\Sigma{}"),
+        (r"\btheta\b", r"\theta{}"), (r"\balpha\b", r"\alpha{}"),
+        (r"\bbeta\b", r"\beta{}"), (r"\bgamma\b", r"\gamma{}"),
+        (r"\bomega\b", r"\omega{}"), (r"\blambda\b", r"\lambda{}"),
+        (r"\bepsilon\b", r"\epsilon{}"), (r"\bpi\b", r"\pi{}"),
+        (r"\bintegral\b", r"\int{}"), (r"\bsum\b", r"\sum{}"),
+        (r"\bunion\b", r"\cup{}"), (r"\bintersect\b", r"\cap{}"),
+        (r"\bconv\b", r"\operatorname{conv}"), (r"\bdot\b", r"\cdot{}"),
+        (r"\bcross\b", r"\times{}"), (r"\bin\b", r"\in{}"),
+        (r"\bneq\b", r"\ne{}"), (r">=", r"\ge{}"), (r"<=", r"\le{}"),
+        (r"!=", r"\ne{}"),
     ]
     for pattern, replacement in replacements:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
@@ -80,7 +80,7 @@ def legacy_multiline_set_to_tex(lines: list[str], start: int):
     closing = formula.rfind("}")
     formula = formula[:closing] + r"\right\}" + formula[closing + 1:]
     formula = re.sub(r"\bR\^3\b", lambda _m: r"\mathbb{R}^3", formula)
-    formula = re.sub(r"\bin\b", lambda _m: r"\in ", formula)
+    formula = re.sub(r"\bin\b", lambda _m: r"\in{}", formula)
     dollars = chr(36) * 2
     return dollars + "\n" + formula + "\n" + dollars, index
 
@@ -95,26 +95,26 @@ def legacy_inline_expression_to_tex(expression: str) -> str:
     replacements = [
         (r"\bR\^3\b", r"\mathbb{R}^3"),
         (r"\bS\^2\b", r"\mathbb{S}^2"),
-        (r"\bDelta\b", r"\Delta "),
-        (r"\bSigma\b", r"\Sigma "),
-        (r"\btheta\b", r"\theta "),
-        (r"\balpha\b", r"\alpha "),
-        (r"\bbeta\b", r"\beta "),
-        (r"\bgamma\b", r"\gamma "),
-        (r"\bomega\b", r"\omega "),
-        (r"\blambda\b", r"\lambda "),
-        (r"\bepsilon\b", r"\epsilon "),
-        (r"\bpi\b", r"\pi "),
-        (r"\bin\b", r"\in "),
-        (r"\bneq\b", r"\ne "),
-        (r"\bunion\b", r"\cup "),
-        (r"\bintersect\b", r"\cap "),
+        (r"\bDelta\b", r"\Delta{}"),
+        (r"\bSigma\b", r"\Sigma{}"),
+        (r"\btheta\b", r"\theta{}"),
+        (r"\balpha\b", r"\alpha{}"),
+        (r"\bbeta\b", r"\beta{}"),
+        (r"\bgamma\b", r"\gamma{}"),
+        (r"\bomega\b", r"\omega{}"),
+        (r"\blambda\b", r"\lambda{}"),
+        (r"\bepsilon\b", r"\epsilon{}"),
+        (r"\bpi\b", r"\pi{}"),
+        (r"\bin\b", r"\in{}"),
+        (r"\bneq\b", r"\ne{}"),
+        (r"\bunion\b", r"\cup{}"),
+        (r"\bintersect\b", r"\cap{}"),
         (r"\bconv\b", r"\operatorname{conv}"),
-        (r"\bdot\b", r"\cdot "),
-        (r"\bcross\b", r"\times "),
-        (r">=", r"\ge "),
-        (r"<=", r"\le "),
-        (r"!=", r"\ne "),
+        (r"\bdot\b", r"\cdot{}"),
+        (r"\bcross\b", r"\times{}"),
+        (r">=", r"\ge{}"),
+        (r"<=", r"\le{}"),
+        (r"!=", r"\ne{}"),
     ]
     for pattern, replacement in replacements:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
