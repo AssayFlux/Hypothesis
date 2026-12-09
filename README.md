@@ -19,10 +19,12 @@ The internal V0–V6 proof dossier establishes that the orientation projection f
 - **I–II:** support-face geometry; segment-stratum flow and holonomy.
 - **III–V:** explicit pairwise homotopy; component classification; central weak-homotopy theorem.
 - **VI:** mode-itinerary rigidity in synchronized hybrid J1.
-- **VII–IX:** open impact/energy, thermodynamic, and variable-mass/stability extensions.
+- **VII:** conditional multi-contact impact theorem and energy inequality; physical segment-impact law remains open.
+- **VIII:** bounded-temperature long-time entropy criterion; physical dissipation and thermal model remain open.
+- **IX:** density/inertia first variations and Lyapunov stability margin; oloid-specific dynamics remain open.
 - **X:** scale and frame covariance of the core path-space classification.
 
-Theorems VII–IX remain open research programmes. Their verification scripts are sanity checks, not proofs. The quantum/relativistic scale discussion is exploratory and is not a theorem in the ten-result chain.
+VII–IX now each have a conditional analytic theorem, a separate proof dossier, and a theorem-specific regression suite. These proofs apply only under their explicit mathematical assumptions; they do not yet establish the physical impact law, rolling dissipation law, or oloid-specific mass/stability dynamics. The verification scripts are regression checks, not proofs of those physical assumptions. The quantum/relativistic scale discussion is exploratory and is not a theorem in the ten-result chain.
 
 ## Research navigation
 
