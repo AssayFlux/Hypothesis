@@ -1,3 +1,7 @@
+# Manuscript plan — historical Theorem III-focused snapshot
+
+> **Superseded as the master publication roadmap.** This plan predates completion of Theorems IV and V and was focused on Theorem III. It is retained as a historical source-module outline only. The active publication roadmap covers all five theorems, I–V, in [SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md](SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md). Repository-wide audit: [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+
 # Manuscript plan
 
 > **Document status — historical planning snapshot.** This plan was written when Theorem IV was still open and the intended paper was focused on Theorem III. Theorem IV was subsequently proved at its declared finite-schedule, globally (C^1), uniform-(C^0) scope. The current integrated manuscript is [SABNAM_holonomy_homotopy_article_draft.md](SABNAM_holonomy_homotopy_article_draft.md), and the canonical document map is [RESEARCH_INDEX.md](../RESEARCH_INDEX.md). This plan remains useful only for a narrower Theorem III-focused article; its old "Theorem IV remains open" statements are historical.
