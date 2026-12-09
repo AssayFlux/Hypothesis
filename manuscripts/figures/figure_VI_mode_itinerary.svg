@@ -1,30 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
-<rect width="1000" height="520" rx="22" fill="#fbfcfe"/>
-<text x="48" y="52" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172b4d">A shrinking mode interval cannot vanish in synchronized hybrid J1</text>
-<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" fill="#52657a">Pose remains fixed; the discrete mode signal changes on a nonempty interval.</text>
-<g font-family="Arial,sans-serif" font-size="18" fill="#23344d">
-<text x="50" y="160" font-weight="700">Limit mode m₀ ∈ {P₁,P₂,S}</text>
-<text x="50" y="285" font-weight="700">Approximation mₙ ∈ {P₁,P₂,S}</text>
-</g>
+
 <g>
-<rect x="250" y="125" width="650" height="56" rx="9" fill="#dbeafe"/>
-<text x="575" y="160" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">P₁</text>
-<rect x="250" y="250" width="305" height="56" rx="9" fill="#dbeafe"/>
-<rect x="555" y="250" width="70" height="56" rx="7" fill="#fbbf24"/>
-<rect x="625" y="250" width="275" height="56" rx="9" fill="#dbeafe"/>
-<text x="400" y="285" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">P₁</text>
-<text x="590" y="285" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#713f12">P₂</text>
-<text x="760" y="285" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">P₁</text>
+<path d="M150 650 L260 570 L260 260 L150 340Z" fill="#dceafb" stroke="#4779a8" stroke-width="2"/><path d="M260 570 L880 650 L880 340 L260 260Z" fill="url(#blue)" stroke="#4779a8" stroke-width="2"/>
+<path d="M150 340 L260 260 L880 340 L770 420Z" fill="#e9f2fb" stroke="#9ab6d0" stroke-width="2"/>
+<path d="M210 590 L830 670" stroke="#2463a5" stroke-width="30" stroke-linecap="round"/>
+<path d="M210 590 L830 670" stroke="#9dc7ec" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M500 628 L575 638" stroke="#e39a39" stroke-width="34" stroke-linecap="round"/>
+<path d="M500 610 L500 465 M575 620 L575 475" stroke="#bd7a26" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="505" y="440" class="call">mode B interval</text><text x="505" y="470" class="math">[aₙ,bₙ], bₙ−aₙ→0</text>
+<text x="175" y="720" class="small">time t →</text><text x="880" y="720" class="small">t = 1</text>
+<path d="M150 340 L100 270" class="leader"/><text x="60" y="245" class="call">pose ribbon</text>
+<path d="M830 670 L950 580" class="leader"/><text x="950" y="575" class="call">limit mode A</text>
+<rect x="780" y="180" width="310" height="150" rx="15" fill="#fff" stroke="#cbd7e3" stroke-width="2"/><text x="805" y="220" class="call">Hybrid J1 metric</text><text x="805" y="260" class="math">d(mode A, mode B) ≥ 1</text><text x="805" y="295" class="small">time change cannot erase B</text>
+<text x="150" y="790" class="small">3D time–mode ribbon: pose convergence does not imply synchronized hybrid convergence.</text>
 </g>
-<g stroke="#64748b" stroke-width="2" fill="none">
-<path d="M250 202 H900"/>
-<path d="M555 316 V345 M625 316 V345"/>
-<path d="M555 335 H625"/>
-</g>
-<text x="590" y="375" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#92400e">duration εₙ → 0, but interval remains nonempty</text>
-<rect x="50" y="410" width="900" height="76" rx="14" fill="#eef2f7"/>
-<text x="78" y="442" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Pose-only J1:</text>
-<text x="235" y="442" font-family="Arial,sans-serif" font-size="18" fill="#334155">converges (the pose is unchanged).</text>
-<text x="78" y="470" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Hybrid J1:</text>
-<text x="235" y="470" font-family="Arial,sans-serif" font-size="18" fill="#334155">distance ≥ 1 because a time change cannot erase mode B.</text>
-</svg>
