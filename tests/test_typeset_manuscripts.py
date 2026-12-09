@@ -35,6 +35,19 @@ class LegacyMathTypesettingTests(unittest.TestCase):
                   + r"x &= y" + "\n" + r"\end{aligned}" + "\n" + slash + "]")
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
+    def test_multiline_set_definitions_are_one_display_equation(self):
+        dollars = chr(36) * 2
+        source = ("C_1 = { (X,Y,Z) in R^3 :\n"
+                  + "        X^2 + (Y+r/2)^2 = r^2, Z=0 },\n\n"
+                  + "C_2 = { (X,Y,Z) in R^3 :\n"
+                  + "        X=0, (Y-r/2)^2 + Z^2 = r^2 },")
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertEqual(result.count(dollars), 4)
+        self.assertIn(chr(92) + "left\\{", result)
+        self.assertIn(chr(92) + "mathbb{R}^3", result)
+        self.assertIn(chr(92) + "in", result)
+        self.assertIn(chr(92) + "right\\}", result)
+
     def test_single_line_dollar_display_math_does_not_capture_following_equations(self):
         dollars = chr(36) * 2
         source = dollars + "x = y" + dollars + "\n\nB_r = conv(C_1 union C_2)."
