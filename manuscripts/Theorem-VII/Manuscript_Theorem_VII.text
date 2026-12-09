@@ -64,7 +64,7 @@ Let \(b_0,b_1\) be the body-frame endpoints of the exposed tie segment, \(c\) th
 \[
 d_w=r_1-r_0=R(b_1-b_0),\qquad d_w\cdot n=0,\qquad |d_w|=\sqrt3\,r>0.
 \]
-For centre-of-mass twist \(u=(v_C,\omega)\), the endpoint normal rows are
+For centre-of-mass pre-impact twist \(u^-=(v_C^-,\omega^-)\), use the rigid-body generalized mass matrix \(M_6=\operatorname{diag}(m\mathrm{Id}_3,I_C)>0\). The endpoint normal rows are
 \[
 a_i^T=[n^T,(r_i\times n)^T].
 \]
