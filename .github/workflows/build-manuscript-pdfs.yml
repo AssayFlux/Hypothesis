@@ -75,8 +75,16 @@ jobs:
             echo "Typeset PDFs are already current."
           else
             git commit -m "Rebuild SABNAM manuscripts with XeLaTeX math typesetting"
-            git fetch origin Alpha
-            git rebase origin/Alpha
-            git push origin HEAD:Alpha
+            for attempt in 1 2 3 4 5; do
+              git fetch origin Alpha
+              git rebase origin/Alpha
+              if git push origin HEAD:Alpha; then
+                exit 0
+              fi
+              echo "Alpha moved during PDF publication; retrying push ($attempt/5)."
+              sleep 2
+            done
+            echo "Could not publish generated PDFs after five ref-race retries."
+            exit 1
           fi
 
