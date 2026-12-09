@@ -45,8 +45,9 @@
 
 - [Theorem V proof programme and adversarial gates](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — conjectural weak-equivalence statement, V0–V7 proof obligations, stop rules and exact acceptance criteria.
 - [Theorem V targeted prior-art and literature audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — general endpoint-fibration precedents, oloid kinematics literature, model distinctions and novelty limitations.
+- [Theorem V initial adversarial audit](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — V0 model reconciliation, V1 tie-stopping proof, V2 rectangle identity, and the partial V3 uniform steering derivation.
 
-**Theorem V status:** conjectural; uniform steering is the critical unverified step. Theorem IV remains unchanged.
+**Theorem V status:** conjectural. V0 is reconciled; V1 and V2 are proved; the V3 cubic steering core and compact-side local IFT are established, but global cutoff/connector assembly remains open. V4–V6 remain open. Theorem IV remains unchanged.
 
 ## 4. Independent derivations and audits
 
