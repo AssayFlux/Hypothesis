@@ -31,7 +31,7 @@ This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../R
 
 **Gate 6.6:** convexity-alone transfer is refuted; positive transfer to a specified second body remains open. The finite-corner extension is separately proved by the corrected piecewise-cubic time change.
 
-## Theorem V — proved homotopy type
+## Theorem V — proved weak homotopy type
 
 - [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — theorem statement, V0–V6 completed proof architecture, V7 review plan and novelty boundary.
 - [Theorem V Gate V1 proof](../research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md) — continuous polynomial tie-stopping.
