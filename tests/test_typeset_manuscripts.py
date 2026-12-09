@@ -260,7 +260,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         for source_rel, _output_rel in MODULE.JOBS:
             source = root / "manuscripts" / source_rel
             body = source.read_text(encoding="utf-8")
-            refs = re.findall(r"!\\[[^\\]]*\\]\\(([^)]+\\.svg)\\)", body)
+            refs = re.findall(r"!\[[^\]]*\]\(([^)]+\.svg)\)", body)
             self.assertTrue(refs, f"No figure references in {source_rel}")
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")

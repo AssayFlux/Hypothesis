@@ -427,7 +427,7 @@ def main() -> None:
             raise FileNotFoundError(source)
         content = source.read_text(encoding="utf-8")
         with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False, dir=source.parent) as tmp:
-            tmp.write(make_markdown(re.sub(r"\\.svg\\)", ".pdf)", content)))
+            tmp.write(make_markdown(re.sub(r"\.svg\)", ".pdf)", content)))
             temp_path = Path(tmp.name)
         try:
             command = [
