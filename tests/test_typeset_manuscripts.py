@@ -25,7 +25,7 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
     def test_existing_dollar_display_math_is_not_double_wrapped(self):
-        source = "$\n" + "x = y\n" + "$"
+        source = chr(36) * 2 + "\n" + "x = y\n" + chr(36) * 2
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
     def test_existing_bracket_display_math_is_not_double_wrapped(self):
