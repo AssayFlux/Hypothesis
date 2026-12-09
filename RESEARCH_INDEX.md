@@ -7,6 +7,7 @@
 **Document purpose:** navigation, authority order, status control and publication workflow.
 
 ## 1. Start here
+0. [Final remaining-gates and prior-art audit (10 December 2026)](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) — theorem-specific status, targeted literature comparison, and external proof/physical-validation gates.
 
 1. [README](README.md) — public-facing overview and current theorem summary.
 2. [Ten-theorem research architecture](mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md) — central question, Theorem V, ten-result dependencies and proof gates.
