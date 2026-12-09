@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
 <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#29445d"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#193149}.h{font-size:34px;font-weight:750}.sub{font-size:18px;fill:#526b81}.head{font-size:21px;font-weight:700}.eq{font:22px Georgia,serif;fill:#183c5c}.sm{font-size:17px;fill:#50677d}.tiny{font-size:14px;fill:#71869a}</style></defs>
 <rect width="1600" height="1000" fill="url(#bg)"/><rect x="32" y="28" width="1536" height="944" rx="22" fill="#fff" stroke="#d7e1ea" stroke-width="2"/>
-<text x="76" y="88" class="h">THEOREM IV · FIXED-ENDPOINT PATH-COMPONENT CLASSIFICATION</text><text x="78" y="124" class="sub">Two components of the declared finite-schedule, globally C¹ hybrid no-slip path space</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
+<text x="76" y="88" class="h">FIXED-ENDPOINT PATH-COMPONENT CLASSIFICATION</text><text x="78" y="124" class="sub">Two components of the declared finite-schedule, globally C¹ hybrid no-slip path space</text><path d="M70 150H1530" stroke="#d9e3ec" stroke-width="2"/>
 <rect x="70" y="180" width="1460" height="650" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
 <text x="105" y="226" class="head">Relative orientation parity labels the two path components</text>
 <!-- component 0 -->
@@ -24,4 +24,4 @@
 <rect x="250" y="710" width="1100" height="85" rx="14" fill="#fff" stroke="#cbd7e3" stroke-width="2"/>
 <text x="285" y="760" class="eq">Invariant: relative orientation-path class in π₁(SO(3)) ≅ ℤ₂</text>
 <text x="105" y="870" class="tiny">Conceptual path-space components; the two regions are not physical regions of the oloid or subsets of its body.</text>
-<text x="1510" y="940" text-anchor="end" class="tiny">THEOREM IV · CONDITIONAL ON NONEMPTY PATH SPACE; THEOREM V SUPPLIES NONEMPTINESS</text></svg>
+<text x="1510" y="940" text-anchor="end" class="tiny">CONDITIONAL ON NONEMPTY PATH SPACE; NONEMPTINESS IS ESTABLISHED BY THE WEAK-HOMOTOPY RESULT</text></svg>
