@@ -168,11 +168,23 @@ Theorem III does not establish:
 - that no further invariant is carried by the finite mode schedule or segment-flow phase;
 - that the candidate two-component classification holds in \(C^1\), \(W^{1,p}\), or hybrid Skorohod topologies.
 
-## 8. Required proof gates for Theorem IV
+## 8. Reassigned proof gates for Theorem IV
 
 The candidate classification can be accepted only after the following lemmas are proved for the exact path space above.
 
-### Gate A — removal of positive-duration segment intervals (proved)
+### Gate 1 — relative orientation parity (proved)
+
+For fixed complete endpoints, concatenate an orientation path with the reverse of a fixed reference path. A fixed-endpoint homotopy induces a based homotopy of the resulting loops, so the class in
+\[
+\pi_1(SO(3))\cong\mathbb Z_2
+\]
+is invariant. This is a necessary invariant only; it does not establish equal-parity connectivity.
+
+### Gate 0 — path-space definition (complete)
+
+The exact finite-schedule, globally \(C^1\) path space, point/segment kinematics, instantaneous tie rule, complete \(SE(3)\) endpoints and uniform \(C^0\) topology are fixed in this document and consistency-audited in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md). Gate 0 is a definition gate, not a proof of classification.
+
+### Gate 2 — removal of positive-duration segment intervals (proved)
 
 **Lemma.** Every path in the declared finite-schedule path space is fixed-complete-endpoint homotopic to a path with no positive-duration segment interval.
 
@@ -184,21 +196,27 @@ R_s(t)=\Phi_{s\rho(t)}(R(t))
 \]
 for sufficiently small \(s\ge0\). Outside the segment intervals the path is unchanged. On the interior of each former segment interval, \(F(R(t))=0\) and \(dF(V)>0\), so \(F(R_s(t))>0\) for every sufficiently small \(s>0\). At interval endpoints, \(R_s=R\) and \(\dot R_s=\dot R\), because \(\rho=\rho'=0\). The original segment compatibility therefore remains valid at every remaining tie instant. Each perturbed path is globally \(C^1\) and has only finitely many isolated tie instants; all positive-duration segment intervals have been replaced by strict point intervals.
 
-Let \(\omega_s\) be the spatial angular velocity of \(R_s\). The family \((R_s,\omega_s)\) is jointly continuous, and every tie-time velocity satisfies the segment constraint. By the Gate B continuity lemma, the active-point no-slip velocity \(\nu_s\) extends continuously through \(s=0\) and all tie instants. Define
+Let \(\omega_s\) be the spatial angular velocity of \(R_s\). The family \((R_s,\omega_s)\) is jointly continuous, and every tie-time velocity satisfies the segment constraint. By the Gate 3a continuity lemma, the active-point no-slip velocity \(\nu_s\) extends continuously through \(s=0\) and all tie instants. Define
 \[
 p_s(t)=p_0+\int_0^t\nu_s(u)\,du.
 \]
 Then \(p_s\) is \(C^1\), depends continuously on \((s,t)\), and preserves exact contact: the contact gap has zero derivative on each point or segment interval and is continuous at the finite junction set. The orientation endpoints are fixed, so the terminal translation discrepancy \(D(s)=p_s(1)-p_1\) is continuous and lies in \(n^\perp\), with \(D(0)=0\).
 
-Before inserting the correction, endpoint-flat reparameterize the lifted path so its initial twist is zero; this scalar reparameterization preserves contact, no-slip, tie compatibility, and the complete endpoint poses. Use the proved Gate C construction to insert at the initial pose a based point-mode loop with translation \(-D(s)\) and zero net orientation change. A finite subdivision keeps every local rectangle in its strict chart. The connector and every rectangle edge are endpoint-paused, so the insertion is globally \(C^1\). Before concatenation, reparameterize the lifted path to have zero twist at its initial endpoint; endpoint-flat increasing reparameterization is an admissible fixed-endpoint homotopy. Reparameterize the correction loop to have zero twist at both ends as well.
+Before inserting the correction, endpoint-flat reparameterize the lifted path so its initial twist is zero; this scalar reparameterization preserves contact, no-slip, tie compatibility, and the complete endpoint poses. Use the proved Gate 3b construction to insert at the initial pose a based point-mode loop with translation \(-D(s)\) and zero net orientation change. A finite subdivision keeps every local rectangle in its strict chart. The connector and every rectangle edge are endpoint-paused, so the insertion is globally \(C^1\). Before concatenation, reparameterize the lifted path to have zero twist at its initial endpoint; endpoint-flat increasing reparameterization is an admissible fixed-endpoint homotopy. Reparameterize the correction loop to have zero twist at both ends as well.
+
+**Parametric boundary-collar gluing (required part of this proof).** Fix the same endpoint-paused, tie-stopped connector \(\gamma\) for every value of the correction vector. The local rectangle widths depend continuously on \(D(s)\) and vanish as \(D(s)\to0\), so the correction family
+\[
+L(-D(s))=\gamma*\operatorname{Rect}(-D(s))*\gamma^{-1}
+\]
+converges to the connector retrace \(\gamma*\gamma^{-1}\), not to the constant loop. To obtain the exact original path as the initial boundary, use two homotopies in sequence. First insert the zero-translation retrace continuously: with a smooth increasing \(\sigma\) satisfying \(\sigma(0)=0\), \(\sigma(1)=1\), and \(\sigma'(0)=\sigma'(1)=0\), the loop that follows \(t\mapsto\gamma(\lambda\sigma(2t))\) on the first half and its reverse on the second half varies from the constant loop at \(\lambda=0\) to \(\gamma*\gamma^{-1}\) at \(\lambda=1\). Every slice is admissible and has zero net translation. Second, begin the normal push-off/correction family at the full retrace; at its initial parameter \(D(0)=0\), its correction is exactly that same retrace. The two families therefore glue at the common boundary. This is the parametric reason the endpoint correction preserves the exact original boundary path; pointwise existence of a correction loop alone would not suffice.
 
 At \(s=0\), the zero-width rectangle and connector-out-and-back form a retraced null loop. The zero-width rectangle edges contract by shrinking their height inside the strict chart. The connector retrace contracts explicitly: if \(\gamma\) is the endpoint-paused connector and \(\sigma:[0,1]\to[0,1]\) is smooth, increasing, with \(\sigma(0)=0\), \(\sigma(1)=1\), and \(\sigma'(0)=\sigma'(1)=0\), use the loop that follows \(t\mapsto\gamma(\lambda\sigma(2t))\) on the first half and its reverse on the second half. At \(\lambda=0\) this is constant; at \(\lambda=1\) it is the connector retrace. Every loop is endpoint-paused, admissible, and has zero net translation. This supplies the exact boundary collar rather than merely matching endpoints. The resulting homotopy has the original path as its exact initial boundary and fixes both complete \(SE(3)\) endpoints for every parameter. Thus all positive-duration segment intervals are removable in the declared path space. \(\square\)
 
-**Separate check still required:** verify line by line that the existing Theorem III construction belongs to this stricter globally-\(C^1\), finite-schedule path space.
+**Theorem III inclusion:** the specified winding-1/winding-3 construction is recorded as included in this path space: every slice has a finite tie set under the stated simple/fold hypotheses, tie-stopping makes its tie-time twist segment-compatible, the pose slices are globally \(C^1\), and the complete endpoints are fixed. This verification is specific to that pair and those hypotheses; it does not establish regularization for arbitrary boundary paths.
 
 This lemma does not yet provide a generic orientation homotopy between arbitrary pairs of paths.
 
-### Gate B — continuous translation lift through segment intervals
+### Gate 3a — conditional continuity of the translation lift
 
 The local continuity lemma is proved for homotopy families whose orientation and spatial angular velocity depend jointly continuously on \((s,t)\), and whose every tie-time velocity satisfies the segment constraint.
 
@@ -223,9 +241,9 @@ p_s(t)=p_0+\int_0^t\nu(R_s(u),\omega_s(u))\,du
 \]
 depends continuously on \((s,t)\). This proves the translation-lift continuity needed once such a regular orientation family has been constructed.
 
-**Remaining part of Gate B:** the path-space topology is only uniform \(C^0\), and that topology alone does not control angular velocities. A genericizing homotopy with the required joint velocity continuity must still be constructed for arbitrary boundary paths containing positive-duration segment intervals. The lemma above does not assert continuity for every abstract \(C^0\)-continuous family.
+**Limitation of Gate 3a:** the path-space topology is only uniform \(C^0\), and that topology alone does not control angular velocities. A genericizing homotopy with the required joint velocity continuity must still be constructed for arbitrary boundary paths containing positive-duration segment intervals. The lemma above does not assert continuity for every abstract \(C^0\)-continuous family.
 
-### Gate C — endpoint-translation correction at an arbitrary base pose
+### Gate 3b — endpoint-translation correction at an arbitrary base pose
 
 **Lemma (arbitrary-base translation correction).** Under the audited strict-chart rectangle-holonomy calculation, every vector \(v\in n^\perp\) is the exact translation displacement of a no-slip contact loop based at any prescribed orientation \(R_b\), while the loop returns to \(R_b\).
 
@@ -238,30 +256,43 @@ Choose a smooth orientation connector \(\gamma\) from \(R_b\) to \(R_*\) whose i
 \]
 This is strictly increasing and \(C^1\), fixes the endpoints, and has \(\lambda'(t_j)=0\) at every tie preimage (and at the endpoints). Thus \(\gamma\circ\lambda\) has zero twist at each tie and at both ends. Its point-mode no-slip lift is an admissible contact path. Follow it by the local rectangle loop realizing \(v\), then follow the exact reverse of the connector. The no-slip translation differential depends on orientation and angular velocity, not on the current value of \(p\); reversing the connector therefore cancels its translation displacement exactly. The rectangle loop returns the orientation to \(R_*\) and contributes exactly \(v\). The concatenated loop is based at \(R_b\), has zero net orientation change, and has net translation \(v\). The endpoint pauses make the concatenation globally \(C^1\), and \(v\in n^\perp\) preserves the contact equation. \(\square\)
 
-Thus Gate C is closed for the declared model. This lemma does not by itself close Gate D: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
+Thus Gate 3b is proved pointwise for the declared model; its use in a parameterized family must retain the connector-retrace collar described below. This lemma does not by itself close Gate D: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
 
 ### Remaining orientation-homotopy gate
 
-The unresolved part is to take two arbitrary finite-schedule boundary paths with the same relative orientation parity, remove their segment intervals by Gate A, and construct a relative orientation homotopy whose every slice can be made admissible by tie-stopping, with jointly continuous angular velocity. Relative transversality/Morse genericity is available for smooth homotopies, but the boundary-path regularization and the exact \(C^0\)-continuous lift through that construction still need a complete proof. This is the remaining content of Gate D.
+The unresolved part is to take two arbitrary finite-schedule boundary paths with the same relative orientation parity, remove their segment intervals by Gate 2, and construct a relative orientation homotopy whose every slice can be made admissible by tie-stopping, with jointly continuous angular velocity. Relative transversality/Morse genericity is available for smooth homotopies, but the boundary-path regularization and the exact \(C^0\)-continuous lift through that construction still need a complete proof. This is the remaining content of Gate 5.
 
-### Gate D — injectivity
+### Gate 5 — equal-parity injectivity
 
 Combine Gates A–C with a based orientation homotopy to prove that any two admissible paths with the same relative orientation parity are connected by an admissible fixed-endpoint homotopy.
 
-### Gate E — representation of both orientation parities (proved)
+### Gate 4 — representation of both orientation parities (proved)
 
 **Proposition.** If the declared path space is nonempty, both relative orientation parities are represented for the same complete endpoint poses.
 
-**Proof.** Fix the strict orientation \(R_*=QS\) from Gate C. The strict point-mode loop
+**Proof.** Fix the strict orientation \(R_*=QS\) from Gate 3b. The strict point-mode loop
 \[
 R_{\mathrm{odd}}(t)=Z_n(2\pi t)R_*
 \]
 has nontrivial class in \(\pi_1(SO(3))\cong\mathbb Z_2\) and, by the audited full-turn point-mode calculation, zero net translation. Reparameterize it to have zero twist at both endpoints; this changes neither its orientation class nor its net translation. For an arbitrary base orientation \(R_b\), conjugate this loop by the admissible endpoint-paused connector from \(R_b\) to \(R_*\) and its reverse. The connector translations cancel exactly, while the middle loop contributes zero translation and the nontrivial orientation parity. Reparameterize the given path to pause at the insertion endpoint, which is itself an admissible fixed-endpoint homotopy. The concatenation is globally \(C^1\). Inserting this based loop into any admissible path preserves both complete pose endpoints and flips its relative orientation parity. Therefore, whenever one parity is represented, so is the other. \(\square\)
 
 
-### Gate F — topology sensitivity
+### Gate 5 — equal-parity injectivity (open)
 
-Compare the result in the chosen \(C^0\) topology with \(C^1\), \(W^{1,p}\), and an explicitly defined hybrid trajectory topology. Do not transfer a theorem between topologies without proof.
+The remaining proof must connect arbitrary admissible paths with the same relative orientation parity. It is divided into the following obligations:
+
+1. **Boundary regularization:** control arbitrary isolated tie contacts of finite-schedule \(C^1\) paths, including tie zeros of order higher than the simple/fold cases treated in Theorem III.
+2. **Relative orientation homotopy:** choose a homotopy with exact original boundary paths and fixed orientation endpoints. Ordinary topological existence follows from equality of relative parity; an admissible regular family is not yet constructed.
+3. **Relative tie genericity:** control the zero set of \(f(s,t)=\Delta(R_s(t)^Tn)\), including boundary collars, finite slice-zero sets and simple/fold interior events.
+4. **Parameterized tie-stopping:** construct endpoint-fixing time changes continuous in the homotopy parameter and compatible with all tie events that remain in scope.
+5. **Joint velocity and translation lift:** prove the required joint continuity of \((R_s,\omega_s)\) for the chosen construction, then apply Gate 3a. Do not infer it from uniform \(C^0\) continuity.
+6. **Exact endpoint and boundary gluing:** apply Gate 3b with its connector-retrace collar and preserve the exact original boundary paths and complete \(SE(3)\) endpoints.
+
+Gate 5 is the only remaining core classification gate.
+
+### Gate 6 — optional topology-extension audit
+
+Compare the result in the chosen \(C^0\) topology with \(C^1\), \(W^{1,p}\), and an explicitly defined hybrid trajectory topology. This is a separate extension task, not a prerequisite for Theorem IV as currently stated. Never transfer a theorem between topologies without proof.
 
 ## 9. Current disposition
 
@@ -272,18 +303,17 @@ Compare the result in the chosen \(C^0\) topology with \(C^1\), \(W^{1,p}\), and
 | Positive-duration segment intervals | Included |
 | Junction regularity | Global \(C^1\), with instantaneous segment constraint at every tie time |
 | Path-space topology | Uniform \(C^0\) topology, explicitly chosen |
-| Relative \(SO(3)\) parity invariant | Proved |
-| Conditional translation-lift continuity for jointly continuous velocity families | Proved |
-| Arbitrary-base exact translation correction | Proved by connector-conjugation |
-| Theorem III inclusion in this stricter class | Verified by corrected family tie-stop and endpoint-flat rectangle concatenation |
-| Removal of arbitrary positive-duration segment intervals with complete endpoints fixed | Proved by normal push-off and exact translation correction |
-| Representation of both relative orientation parities when the space is nonempty | Proved by a zero-translation odd loop |
-| Relative orientation homotopy for arbitrary same-parity boundary paths | Open |
-| Continuity for arbitrary \(C^0\)-continuous homotopies | Not claimed; velocity control is absent |
-| Equal-parity injectivity | Open |
+| Gate 0 — exact path-space definition and topology | Complete |
+| Gate 1 — relative orientation parity invariant | Proved |
+| Gate 2 — removal of positive-duration segment intervals | Proved with the explicit two-stage connector-retrace collar above |
+| Gate 3a — translation-lift continuity for jointly continuous tie-compatible velocity families | Proved conditionally |
+| Gate 3b — arbitrary-base exact translation correction | Proved pointwise; parameterized use is relative to the fixed connector retrace |
+| Gate 4 — representation of both relative orientation parities when the space is nonempty | Proved |
+| Gate 5 — equal-parity injectivity for arbitrary admissible paths | Open; boundary regularization and parameterized tie-stopping are principal blockers |
+| Gate 6 — comparison with other path-space topologies | Deferred; not required for the uniform-\(C^0\) theorem |
 | Exact number of path components | At least two when nonempty; upper bound open |
 
-**Conclusion.** The main ambiguity that previously blocked Theorem IV—the meaning of “full admissible hybrid path space”—has been replaced by a precise finite-schedule \(C^1\) definition and a specified topology. A necessary \(\mathbb Z_2\) orientation invariant is proved. The proposed two-component classification remains a conjecture. Gate A (removal of positive-duration segment intervals with fixed complete endpoints), Gate C (arbitrary-base translation correction), Gate E (representation of both parities), and the conditional Gate B continuity lemma are now proved for the declared model. The remaining central task is Gate D: construct a relative orientation homotopy for arbitrary same-parity boundary paths and prove that its slices admit the required tie-stopped translation lift. This is a substantive narrowing of the problem, not a claim that the global theorem is finished.
+**Conclusion.** Gate 0 fixes the exact path space. Gate 1 proves parity invariance. Gate 2 removes positive-duration segment intervals with fixed complete endpoints, using the explicit two-stage connector-retrace collar. Gate 3a proves translation-lift continuity only for jointly continuous, tie-compatible velocity families; Gate 3b gives exact arbitrary-base correction with its parametric retrace-collar behavior stated explicitly. Gate 4 represents both parities whenever the space is nonempty. Gate 5—equal-parity injectivity for arbitrary admissible paths—remains open. Gate 6 is an optional comparison with other topologies and is not a prerequisite for the theorem in uniform \(C^0\). The candidate two-component classification remains a conjecture, not a theorem.
 
 ## 10. Literature boundary
 
