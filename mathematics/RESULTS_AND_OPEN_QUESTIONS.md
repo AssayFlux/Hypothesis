@@ -74,3 +74,8 @@ The controlling proof correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-
 - **Other convex bodies:** universal transfer from convexity alone is refuted by strict convexity (a ball has singleton exposed faces). Transfer to a specified second body remains open and requires all seven model-specific checks.
 
 These corrections do not alter Theorem IV's original finite-schedule, globally C1 oloid statement.
+
+
+## Theorem V — open homotopy-type conjecture
+
+The weak homotopy equivalence of the hybrid no-slip oloid path space with \(\Omega SO(3)\) is a new conjecture under audit, not an established result. The critical open step is a uniform exact small-translation steering construction valid at all orientations, including tie poses. The endpoint fibration and fibre comparison are downstream of that construction. Theorem IV remains unchanged. See the [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).
