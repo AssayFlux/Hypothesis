@@ -60,3 +60,6 @@ Gate 5.2–5.3 proof: research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERIC
 
 
 **Theorem IV proof closure (9 December 2026).** Gates 5.4–5.6 are proved in [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md). Equal-parity injectivity follows, so the parity invariant classifies exactly two components whenever the declared path space is nonempty. Remaining work is independent proof review, prior-art/novelty assessment, and optional extensions beyond the declared model—not an open Gate 5 proof obligation.
+
+
+**Gate 6 audit completed (9 December 2026).** Same-set C1/W1p and pose-only J1 comparisons, plus finite-corner extension, are proved in [the Gate 6 record](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). The remaining open questions concern genuinely different hybrid-mode or infinite-schedule spaces and new geometries.
