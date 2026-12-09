@@ -479,3 +479,8 @@ The previous Gate 6.3b statement “not transferred” remains correct for Theor
 ## Mathematical regression CI — 9 December 2026
 
 <badge color="success">Passed</badge> Run 48310635128 passed the base numerical formula suite, 20,000-pair Theorem I near-tie bound regression (19,222 certified branch-stability perturbations), and 4,096-step Theorem II quaternion-lift regression. Artifact 16287528419 contains all three scripts and JSON outputs. These checks supplement, but do not replace, analytic proof or independent review.
+
+
+## Bibliography structure check — 9 December 2026
+
+The central 40-entry BibTeX file now has unique keys and every entry has author/title/year, a venue/publishing route, and a stable DOI/URL/eprint/ISBN locator. Automated structural validation is included in CI. Full primary-source field verification and claim-to-reference semantic review remain open.

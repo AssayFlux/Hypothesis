@@ -11,6 +11,16 @@ class BibliographyIntegrityTests(unittest.TestCase):
         bib = (ROOT / "paper" / "references.bib").read_text(encoding="utf-8")
         keys = re.findall(r"@\w+\s*\{\s*([^,\s]+)", bib)
         self.assertEqual(len(keys), len(set(keys)), "Duplicate BibTeX keys")
+        entries = [entry for entry in re.split(r"(?=@\w+\s*\{)", bib) if entry.strip()]
+        self.assertEqual(len(entries), 40, "Expected 40 bibliography entries")
+        for entry in entries:
+            match = re.match(r"@(\w+)\s*\{\s*([^,\s]+)", entry)
+            self.assertIsNotNone(match, entry[:80])
+            key = match.group(2)
+            fields = set(re.findall(r"(?m)^\s*([A-Za-z][A-Za-z0-9_-]*)\s*=", entry))
+            self.assertTrue({"author", "title", "year"} <= fields, f"{key}: missing core metadata")
+            self.assertTrue({"doi", "url", "eprint", "isbn"} & fields, f"{key}: no stable locator")
+            self.assertTrue({"journal", "booktitle", "publisher", "institution", "howpublished"} & fields, f"{key}: no venue/publishing route")
         mapping = json.loads((ROOT / "paper" / "theorem_bibliography_crosswalk.json").read_text(encoding="utf-8"))
         for theorem, expected_keys in mapping["theorems"].items():
             source = ROOT / "manuscripts" / theorem / f"Manuscript_{theorem.replace('-', '_')}.text"

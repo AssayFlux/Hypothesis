@@ -28,6 +28,7 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 5. [Citation record](CITATION.md)
 6. [BibTeX citation](CITATION.bib)
 7. [Theorem bibliography crosswalk](paper/theorem_bibliography_crosswalk.json)
+- [Bibliography structural audit](research/BIBLIOGRAPHY_STRUCTURAL_AUDIT_2026-12-09.md)
 8. [Dedication](DEDICATION.md)
 
 ## Mathematical reading order
@@ -220,3 +221,6 @@ Both scripts run in the mathematical verification workflow, emit JSON results, a
 
 
 **Theorem II priority warning:** Dirnböck–Stachel (1997) Theorem 4 already gives the oloid's rolling pose matrix and centre path. The exact SABNAM translation vector may be derivable from their formulas; equivalence is not yet resolved. No novelty claim is made for the period, orbit, translation or SU(2) sign.
+
+
+**Bibliography structure:** all 40 entries now have author/title/year, a venue or publishing route, and a stable DOI/URL/eprint/ISBN locator. The new regression enforces these fields. Full field-by-field primary-source validation and claim-to-source review remain open.
