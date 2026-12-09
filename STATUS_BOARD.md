@@ -421,3 +421,12 @@ The live audit found and corrected two Theorem I equation-led prose lines being 
 | Scope | **LIMITED** | Support minima, local chart dominance, local curvature, rectangle holonomy, gauge identity; no theorem proof certification |
 
 The first diagnostic attempt exposed a reversed curvature derivative in the test and a shell-pipeline exit-code masking defect. Both were corrected; the corrected workflow uses `set -o pipefail` and passed. See the numerical results record for the full audit trail. The numerical checks do not establish global path-space results, novelty, or publication readiness.
+
+
+## Final manuscript build — 9 December 2026
+
+- [Alpha workflow run 48293994655](https://github.com/AssayFlux/Hypothesis/actions/runs/48293994655): **SUCCESS**.
+- Typesetting regression suite: **30 tests passed**.
+- Six A4 PDFs rebuilt: I 11 pp, II 11 pp, III 13 pp, IV 22 pp, V 31 pp, master 96 pp (184 total).
+- Master Appendix C contains the executable numerical test code and recorded seven-group results. The final code listing is synchronized with the executable file and no trailing near-empty page remains.
+- This confirms document production and selected numerical checks only; it does not certify all theorem proofs, novelty, peer review, or publication readiness.
