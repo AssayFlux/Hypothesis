@@ -92,17 +92,17 @@ Theorem VI is a topology extension of the same finite-mode model. Theorems VII�
 
 Theorem II is not silently assumed as a logical dependency of Theorems III–V. Theorem III is a constructive special case and is not the proof of Theorem IV. Theorem V strengthens the component-level conclusion of IV.
 
-## 6. Theorem VII — simultaneous impact theorem and physical extension gates
+## 6. Theorem VII — oloid tie-segment impact closure
 
-The conditional finite-contact theorem and proof are in [Theorem VII manuscript](../manuscripts/Theorem-VII/Manuscript_Theorem_VII.text) and [proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md). The declared Newton complementarity law has a unique impulse when the generalized mass matrix is positive definite and the normal contact rows are independent. For closing active contacts, the kinetic-energy jump is non-positive. This is not a universal simultaneous-impact law. Physical segment-contact validity, redundant rows, friction, compliance and repeated impacts remain open.
+Theorem VII's actual segment-contact rank gate is closed for the frictionless rigid-body line-contact model. The tie segment has two independent endpoint normal rows because their difference is the nonzero rotational row \((d_w\times n)^T\). Normal velocity is affine along the line, and a nonnegative distributed normal impulse reduces exactly to two endpoint barycentric impulse moments. The common-Newton-restitution complementarity system therefore has a unique rigid-body impulse and non-increasing kinetic energy. Material compliance, friction, unequal local restitution, and repeated impacts remain outside scope. See [physical closure dossier](../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
-## 7. Theorem VIII — long-time entropy theorem and physical extension gates
+## 7. Theorem VIII — rolling-resistance and thermal closure
 
-The bounded-temperature integral criterion is proved in [Theorem VIII manuscript](../manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text) and [proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md). Cumulative entropy generation is finite exactly when integrated dissipated power is finite, provided temperature is bounded above and away from zero. The rolling dissipation law, thermal coupling, temperature bounds and asymptotic power tail must still be derived for a physical oloid.
+A named one-coordinate rolling-resistance law \(Q_r=-c_r\dot\theta\) gives \(D=c_r\dot\theta^2\) and the mechanical power balance. A lumped body/reservoir model \(C\dot T=D-h(T-T_a)\) gives a nonnegative total entropy-production rate. The proved coast-down case has finite total entropy; maintained nonzero rolling speed has a positive asymptotic entropy rate and divergent cumulative entropy. The constitutive and thermal coefficients require material calibration; spatial temperature fields and nonlinear viscoelastic contact remain open. See [physical closure dossier](../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md).
 
-## 8. Theorem IX — density/inertia and stability theorem with physical extension gates
+## 8. Theorem IX — density/inertia and torque-free rotational stability
 
-The first-variation identities and Lyapunov stability-persistence bound are proved in [Theorem IX manuscript](../manuscripts/Theorem-IX/Manuscript_Theorem_IX.text) and [proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md). The sufficient stability margin is quantitative once the state-matrix sensitivity constants are known. The oloid-specific density transport, open-system momentum balance, coupled state matrix and sensitivity constants remain open; violating the sufficient bound does not prove instability.
+For a frozen density perturbation on a fixed body region, the exact central-inertia expansion is derived, and its perturbation norm gives a quantitative principal-moment gap-preservation bound. In a torque-free detached interval, the intermediate principal-axis spin has the classical exponential growth rate stated in the manuscript; the density-dependent inertia gives its speed and growth-rate sensitivity. This closes a physically specified flight-phase model, not continuous-contact rolling stability. Time-dependent mass transport, angular-momentum flux, and support-reaction torques remain separate open models. See [physical closure dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
 
 ## 9. Theorem X — scale and frame covariance
 
@@ -117,7 +117,7 @@ This is a model-covariance theorem, not a claim of a new general principle. It m
 ## 10. Scope separation and publication policy
 
 - Theorems I–VI form the established core and topology programme.
-- Theorems VII–IX are open physical extensions and must remain separate models until their equations and proof gates are complete.
+- Theorems VII–IX now have explicit, proved model-specific physical closures: frictionless rigid-body line impact; one-coordinate rolling resistance with lumped thermal dynamics; and density-dependent torque-free flight stability. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain outside their declared scopes.
 - Theorem X is a scale/frame covariance result for the core model.
 - Quantum-rotor, cosmological and strong-gravity estimates are exploratory future-model questions, not a theorem in the current ten-result chain. They must not be presented as consequences of the classical contact-path theorem.
 - Numerical scripts are falsification/regression aids. A passing test does not prove a theorem.
@@ -130,6 +130,6 @@ This is a model-covariance theorem, not a claim of a new general principle. It m
 2. Conduct fresh end-to-end adversarial proof audits of III, IV and V; independently review the V3–V6 steering/fibration chain.
 3. Complete claim-by-claim primary-source verification and citation reconciliation.
 4. Upgrade theorem-specific verification scripts so each tests the actual equations and hypotheses rather than tautological identities or preselected conclusions.
-5. Develop VII–IX only after their state spaces, constitutive laws and model boundaries are fixed.
+5. Obtain material data and independent validation for the already specified VII–IX physical models; develop frictional/compliant impact, spatial viscoelastic heat transfer, and continuous-contact mass-flux dynamics only as separate extensions.
 6. Obtain independent review of the completed Theorem X dilation/frame equivariance proof.
 7. Produce a ten-result master only after each included result has a complete statement, proof, prior-art boundary and honest status. Until then, the six-result master remains the core proved-results manuscript, not a ten-theorem completed paper.
