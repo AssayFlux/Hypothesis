@@ -93,7 +93,7 @@ The affine endpoint condition also guarantees the post-impact Newton residual is
 
 The result assumes: (i) the rigid-body impulse approximation; (ii) a stationary plane; (iii) frictionless normal impulse; (iv) both ends of the tie segment are closing; (v) a common scalar restitution coefficient; and (vi) no impulsive external couple. It does not derive the restitution coefficient from material properties. It does not cover a deformable contact patch with wave propagation, tangential friction, unequal local restitution, contact loss during the impulse, or a body whose shape changes. Those require a compliant/contact-mechanics model and measurements.
 
-The segment endpoint rows are proved independent for the stated oloid geometry. Redundant discretizations with more than two sample points can still have nonunique impulse distributions even when the resultant rigid-body velocity jump is unique.
+The segment endpoint rows are proved independent for the stated oloid geometry. Redundant discretizations with more than two sample points, or different continuous pressure measures with the same two barycentric moments, can have nonunique pressure distributions even when the resultant rigid-body velocity jump is unique.
 
 ## 6. Prior-art boundary
 
