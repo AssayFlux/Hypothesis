@@ -1,6 +1,6 @@
 # Segment-stratum flow and the hybrid-theorem extension
 
-**Status:** model-specific reduction recorded; independent full re-derivation and hybrid classification remain open
+**Status:** preliminary candidate reduction archived. The independent segment-stratum derivation is recorded separately; Theorem IV's finite-schedule classification was later proved. This file's broader regularity and trajectory-class extension questions remain open.
 
 ## 1. Research question
 
@@ -129,3 +129,8 @@ A piecewise-\(C^1\) convention allowing a one-sided velocity corner is a differe
 8. Determine whether proposed invariants are both homotopy-invariant and complete, or find counterexamples.
 
 **Conclusion:** this document records a candidate exact segment-flow reduction and the archived holonomy claims. It does not state or prove a complete global hybrid contact-path classification.
+
+
+## Supersession and current disposition — 9 December 2026
+
+The initial derivation obligations in §§2–5 were subsequently addressed in [INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md](INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md) and the integrated manuscript's §§2–4. Theorem IV was later proved for the frozen finite-schedule, globally C1 path space. This preliminary analysis remains useful for its discussion of junctions and broader regularity classes, but it is not the current proof/status authority. Infinite-switch/Zeno classification and positive transfer to another convex body remain open.
