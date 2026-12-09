@@ -409,3 +409,15 @@ Branch-policy incident (historical): three workflow-only PRs (#1, #2 and #3) wer
 ## Whole-repository audit and typesetting correction — 9 December 2026
 
 The live audit found and corrected two Theorem I equation-led prose lines being swallowed into display math, empty contents pages in Theorems I–II, spurious automatic numbering over manually numbered headings, a duplicate master contents list, and several stale/contradictory document-status statements. The corrected adapter and sources passed 29 tests; all six replacement PDFs were built and visually inspected in run 48273918125. No theorem mathematics or proof status was changed. See [the repository-wide audit](research/REPOSITORY_DEEP_AUDIT_2026-12-09.md).
+
+
+## Numerical verification pipeline — 9 December 2026
+
+| Item | Status | Record |
+|---|---|---|
+| Independent Python formula checks | **PASS** | [Workflow run 48290658577](https://github.com/AssayFlux/Hypothesis/actions/runs/48290658577) |
+| Executable code | **RECORDED** | `manuscripts/Mathematical-Verification/test_sabnam_formulas.py`; reproduced in master manuscript Appendix C |
+| Numerical results | **RECORDED** | `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md` |
+| Scope | **LIMITED** | Support minima, local chart dominance, local curvature, rectangle holonomy, gauge identity; no theorem proof certification |
+
+The first diagnostic attempt exposed a reversed curvature derivative in the test and a shell-pipeline exit-code masking defect. Both were corrected; the corrected workflow uses `set -o pipefail` and passed. See the numerical results record for the full audit trail. The numerical checks do not establish global path-space results, novelty, or publication readiness.
