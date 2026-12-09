@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Six-folder architecture established. Theorem I, II, and III text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorems IV–V remain pending.
+**Status:** Six-folder architecture established. Theorem I–IV text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorem V remains pending.
 
 ## 1. Mandatory repository architecture
 
@@ -73,6 +73,8 @@ State exactly the specified winding-1/winding-3 pair. Include based orientation 
 ### Theorem IV — Full fixed-endpoint hybrid path-component classification
 Directory: `manuscripts/Theorem-IV/`
 
+**Draft 1 created:** `Manuscript_Theorem_IV.text`, including the frozen P1–P6 path-space definition and complete Gate 0–5.6 proof record. Supporting gate-audit and prior-art files are included. The conclusion remains conditional on nonemptiness; Theorem V separately supplies nonemptiness for every endpoint pair in the same model. Independent specialist review remains open.
+
 Define the finite-schedule, globally C1, prescribed-control path space; instantaneous tie compatibility; complete SE(3) endpoints; and uniform C0 topology. Prove parity invariance, both parity representatives when nonempty, and equal-parity injectivity. Include connector-retrace collars, conditional Gate 3a velocity-family hypothesis, Gate 3b correction distinction, and Gates 5.1–5.6. State exactly two components **conditional on nonemptiness**. Keep Gate 6 extensions outside the theorem statement.
 
 ### Theorem V — Weak homotopy type
@@ -104,11 +106,11 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | B | Theorem I proof audit | Degeneracies and support-face proof checked | Internal recheck complete; draft 1 created; external review open |
 | C | Theorem II derivation/prior-art audit | Equations, phases, frames, translation and overlap checked | Two internal derivations reconciled; draft 1 created; novelty/external review open |
 | D | Theorem III proof audit | Pairwise homotopy and endpoint gluing checked | Internal dossier reconciled; draft 1 created; external review open |
-| E | Theorem IV proof audit | Classification gates checked; nonemptiness qualification retained | Pending fresh audit |
+| E | Theorem IV proof audit | Classification gates checked; nonemptiness qualification retained | Internal Gate 0–5.6 dossier reconciled; draft 1 created; external review open |
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Pending fresh audit |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I–III draft 1; IV–V pending |
+| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I–IV draft 1; V pending |
 | J | Five individual PDFs | Each validated against its text source | Not started |
 | K | Master text and PDF | All five integrated without scope drift; formats reconciled | Not started |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
