@@ -5,7 +5,7 @@
 <!-- geometry -->
 <rect x="70" y="180" width="650" height="680" rx="18" fill="#f9fbfd" stroke="#dce5ed" stroke-width="2"/>
 <text x="105" y="226" class="head">A. Two-endpoint line contact</text>
-<path d="M145 650H645" stroke="#9aabba" stroke-width="4"/><text x="610" y="690" class="sm">obstacle plane</text>
+<path d="M145 510H645" stroke="#9aabba" stroke-width="4"/><text x="560" y="545" class="sm">support plane</text>
 <path d="M245 510L545 510" stroke="#d18a25" stroke-width="13" stroke-linecap="round"/>
 <circle cx="245" cy="510" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/><circle cx="545" cy="510" r="11" fill="#fff" stroke="#d18a25" stroke-width="5"/>
 <path d="M245 510V365M545 510V365" stroke="#2869a2" stroke-width="4" marker-end="url(#arr)"/>
