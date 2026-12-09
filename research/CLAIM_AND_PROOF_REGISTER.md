@@ -118,3 +118,14 @@ The atomic claim register supports all six numbered theorems. Its theorem-level 
 
 | TH-I-10 | Quantitative near-tie support-margin bound and strict active-branch stability | ANALYTIC PROOF COMPLETE; DETERMINISTIC REGRESSION ADDED | Global 3r-Lipschitz estimate; zero-projection cases included for branch identity, not point-coordinate stability. |
 | TH-II-19 | Numerical quaternion integration of the Theorem II body-angular-velocity path confirms the negative SU(2) endpoint lift | REGRESSION ADDED; ANALYTIC HOLONOMY PROOF REMAINS PRIMARY | 4,096-step RK4, support closure and lift-sign checks at 1e-9; not a production orbit integrator. |
+
+
+
+| IMP-01 | Finite-contact Delassus matrix is positive definite under full-row-rank contact rows | Proved | Requires (M>0) and independent normal rows; see Theorem VII dossier |
+| IMP-02 | Declared simultaneous Newton complementarity law has a unique impulse | Proved conditionally | This is the selected mathematical law, not universal simultaneous-impact physics |
+| IMP-03 | Kinetic energy is non-increasing under the declared law for closing active contacts | Proved conditionally | (g^-\le0), common (e\in[0,1]); actual oloid segment-impact validation open |
+| ENT-01 | Bounded positive temperature makes ∫D/T finite iff ∫D finite | Proved | (D\ge0), (0<T_{min}\le T\le T_{max}<\infty) |
+| ENT-02 | Power-law dissipation tail has finite entropy exactly for exponent (p>1) | Proved conditionally | Requires the stated bounded-temperature model and (D_0>0) |
+| DEN-01 | First variations of mass, centre of mass and inertia under density perturbation | Proved | Fixed body region; perturbation remains nonnegative |
+| DEN-02 | Fixed-angular-momentum first-order angular-velocity response | Proved conditionally | No external torque or angular-momentum flux during variation |
+| STA-01 | Lyapunov stability persists under (2\|P\|_2\|E\|_2<\lambda_{min}(Q)) | Proved | Specified Hurwitz linearization; does not yield an oloid threshold until (A(\mu)) and sensitivity are derived |
