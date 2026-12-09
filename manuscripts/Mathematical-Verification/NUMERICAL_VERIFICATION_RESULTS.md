@@ -98,3 +98,8 @@ These are deterministic model-regression results. They do not measure (c_r,C,h),
 ## Expanded manuscript/figure integration verification — 9 December 2026
 
 **CI run:** [48334534977](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534977) — all 12 jobs succeeded. The core job passed all 43 repository unit tests. The typesetting tests now cover all nine theorem manuscripts, nine original SVG figures, the nine individual PDF build entries, and the retained six-theorem core master artifact. The separate physical VII–IX regression outputs are recorded above. The actual XeLaTeX PDF build for the expanded ten-file artifact set is tracked by the build workflow and is not inferred from these unit tests.
+
+
+## Final VII–IX physical closure and typesetting regression repeat — 9 December 2026
+
+**CI run:** [48335105766](https://github.com/AssayFlux/Hypothesis/actions/runs/48335105766) — all 12 jobs succeeded. The core job again passed all 43 repository unit tests. The VIII physical suite now additionally checks 500 deterministic variable-effective-inertia/conservative-potential energy-balance cases and the exact constant-speed drive needed to compensate both (J'(\theta)) and (V'(\theta)). All three physical VII–IX suites, the nine-manuscript/nine-figure integration tests, and the pre-existing theorem suites passed.
