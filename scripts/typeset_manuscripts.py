@@ -139,19 +139,27 @@ def legacy_inline_math(line: str) -> str:
     tick = chr(96)
     parts = re.split(r"(" + tick + r"[^" + tick + r"]*" + tick + r")", line)
     atom = (
-        r"(?:[A-Za-z][A-Za-z0-9]*(?:_[A-Za-z0-9]+|\^[0-9]+)?"
-        r"(?:\([^()]*\))?|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
+        r"(?:[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)?(?:\([^()]*\))?"
+        r"|[A-Za-z]+(?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)"
+        r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
+        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
+        r"|[0-9]+(?:/[0-9]+)?|\([^()]*\)|\|\|[^|]+\|\|)"
     )
     relation = re.compile(
         rf"(?<![A-Za-z0-9\\]){atom}"
-        rf"(?:\s*(?:>=|<=|!=|=|>|<|neq|in|union|cong|subset|[+*/])\s*{atom})+"
+        rf"(?:(?:\s*(?:>=|<=|!=|=|>|<|neq|in|union|cong|subset|[+*/-])\s*|\s+){atom})+"
         rf"(?![A-Za-z0-9])"
     )
     special_atom = re.compile(
         r"(?<![A-Za-z0-9\\])(?:"
-        r"[A-Za-z][A-Za-z0-9]*(?:_[A-Za-z0-9]+|\^[0-9]+)(?:\([^()]*\))?"
-        r"|(?:SO|SE)\([0-9]+\)|sqrt\([^()]*\)|\|\|[^|]+\|\|"
+        r"[A-Za-z]+(?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?"
+        r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
+        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
+        r"|\|\|[^|]+\|\|"
         r")(?![A-Za-z0-9])"
+    )
+    tuple_atom = re.compile(
+        r"(?<![A-Za-z0-9\\])\([^()]*?(?:pi|sqrt|_[A-Za-z0-9]+|\^[A-Za-z0-9]+|[=+*/])[^()]*\)(?![A-Za-z0-9])"
     )
     sqrt_product = re.compile(
         r"(?<![A-Za-z0-9\\])sqrt\([^()]*\)\s+[A-Za-z](?:_[A-Za-z0-9]+)?"
@@ -175,7 +183,7 @@ def legacy_inline_math(line: str) -> str:
                 match.start(), match.end(),
                 legacy_inline_expression_to_tex(expression),
             ))
-        for pattern in (sqrt_product, special_atom):
+        for pattern in (sqrt_product, special_atom, tuple_atom):
             for match in pattern.finditer(part):
                 if not any(match.start() < end and match.end() > start
                            for start, end, _ in candidates):
