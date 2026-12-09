@@ -77,12 +77,12 @@ No DOI deposit, release, external submission or professor-review package is auth
 - It is an internally assembled thesis edition. Independent specialist proof review, claim-specific novelty/priority review, and physical calibration remain open. Tests and PDF production verify software/document behaviour, not mathematical truth.
 
 
-### Final thesis build verification — 9 December 2026
+### Previous thesis build verification — 9 December 2026 (superseded by 10 December source edits)
 
 - Alpha build workflow run 48370758517 completed successfully and committed the final PDF.
-- Final output: manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf (32 A4 pages; 521,469 bytes).
-- Final visual checks: title page includes Md Safarujjaman and ORCID; dedication begins cleanly after the contents; figure captions have one numbering layer; all ten vector figures are embedded; the PDF text contains no Roman-number theorem labels.
-- Regression suite: 49 tests passed, including thesis metadata, numbered Vancouver references, and all ten figure links.
+- Previous output at that build: manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf (32 A4 pages; 521,469 bytes).
+- Visual checks recorded for that previous output: title page includes Md Safarujjaman and ORCID; dedication begins cleanly after the contents; figure captions have one numbering layer; all ten vector figures are embedded; the PDF text contains no Roman-number theorem labels.
+- Previous regression suite: 49 tests passed, including thesis metadata, numbered Vancouver references, and all ten figure links. The current post-audit suite has since passed 52 tests.
 - The PDF build and visual checks establish document integrity, not external proof verification, novelty, or physical-model validation. Those research gates remain as stated in the thesis.
 
 
