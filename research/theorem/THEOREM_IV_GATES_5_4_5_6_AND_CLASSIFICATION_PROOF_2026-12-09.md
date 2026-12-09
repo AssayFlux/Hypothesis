@@ -271,4 +271,4 @@ This theorem is only for the exact path space defined in the canonical specifica
 
 It does not classify \(C^1\), \(W^{1,p}\), Skorohod, infinite-switch, Zeno, force-driven, friction-selected, or no-slip-and-no-spin path spaces. It does not establish cryptographic security or a novelty/priority claim.
 
-The exact proof dependencies and scope restrictions are those in Gates 0–5.3 and the Gate 2/3a/3b records. Independent external specialist review remains a separate publication-hardening task.
+The exact proof dependencies and scope restrictions are those in Gates 0–5.6 and the Gate 2/3a/3b records. Independent external specialist review remains a separate publication-hardening task.
