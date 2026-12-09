@@ -3255,7 +3255,9 @@ The run passed the seven implemented check groups:
 
 | Check | Sample size | Maximum absolute error | Tolerance |
 |---|---:|---:|---:|
-| Tie-segment orthogonality and length | 84 sign/parameter samples | 4.440892098500626e-16 | 2e-12 |\n| Segment-orbit quartic and elliptic-period normalization | 101 quartic samples; independent integral comparison | 9.769962616701378e-15 (period) | 2e-12 |\n| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
+| Tie-segment orthogonality and length | 84 sign/parameter samples | 4.440892098500626e-16 | 2e-12 |
+| Segment-orbit quartic and elliptic-period normalization | 101 quartic samples; independent integral comparison | 9.769962616701378e-15 (period) | 2e-12 |
+| Support minima versus dense circle sampling | 240 circle/direction comparisons | 2.934838719825805e-7 | 2e-5 |
 | Strict support-branch dominance | 289 chart grid points | PASS | strict inequality |
 | Local curvature (F_{ac}) | 3 points | 6.477481745426061e-11 | 2e-8 |
 | Exact rectangle holonomy | 3 rectangles | 3.0005295123536335e-17 | 2e-10 |
