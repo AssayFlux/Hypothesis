@@ -29,7 +29,7 @@
 <path d="M785 525H1490" stroke="#d9e2eb" stroke-width="2"/>
 <text x="785" y="575" class="head">C. Unique effective impulse and energy inequality</text>
 <text x="785" y="625" class="eq">W = A M₆⁻¹ Aᵀ ≻ 0</text>
-<text x="785" y="675" class="eq">0 ≤ p ⟂ Wp + (1+e)g⁻ ≤ 0? </text>
+<text x="785" y="675" class="eq">0 ≤ p ⟂ Wp + (1+e)g⁻ ≥ 0 </text>
 <text x="785" y="720" class="eq">u⁺ = u⁻ + M₆⁻¹Aᵀp</text>
 <rect x="785" y="755" width="705" height="75" rx="12" fill="#fff6e8" stroke="#ead0a5"/>
 <text x="810" y="802" class="eq">ΔK = (1−e)/2 · pᵀg⁻ ≤ 0, 0 ≤ e ≤ 1</text>
