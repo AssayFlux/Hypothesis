@@ -40,9 +40,9 @@ manuscripts/
 | Theorem-III | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
 | Theorem-IV | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Gate audit summary and prior-art register created |
 | Theorem-V | <badge color="success">Draft 1 created</badge> | Pending text stabilization | V0–V6 audit summary and prior-art register created |
-| MASTER-MANUSCRIPT | Not created — waits for all five | Not created | **No supporting files permitted** |
+| MASTER-MANUSCRIPT | <badge color="success">Draft 1 created</badge> | Pending text stabilization | **No supporting files permitted** |
 
-The `MASTER-MANUSCRIPT/` directory will be created only when its actual master text is ready, so it will contain exactly the master `.text` and `.pdf` files and no supporting material.
+The `MASTER-MANUSCRIPT/` directory now contains only `Master_Manuscript_All_Five_Theorems.text`. Its PDF will be added after the master text is reconciled and validated; no supporting files will be placed there.
 
 ## Rules
 
