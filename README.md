@@ -148,3 +148,6 @@ A separate research programme is now open for **Theorem V — Homotopy Type of t
 
 
 **Theorem V — proved internally at declared scope (9 December 2026):** the orientation projection from the finite-schedule, globally C1 hybrid no-slip oloid path space to the ordinary orientation path space is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints. Every fibre is nonempty; there are two components, each simply connected with second homotopy group Z. The endpoint map is proved to be a Serre fibration; no Hurewicz upgrade is claimed. See the [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). Independent specialist verification and novelty review remain outstanding.
+
+
+**Model scope clarification:** Theorem V concerns the hybrid support-contact path space of the oloid convex hull (one active support point off the tie set, segment support face on the tie set). It does not classify the classical simultaneous two-contact, one-degree-of-freedom rolling model. See the [prior-art and model-comparison audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
