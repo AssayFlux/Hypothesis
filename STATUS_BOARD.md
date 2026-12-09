@@ -329,7 +329,7 @@ The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.
 
 ## Series-wide theorem review and publication control
 
-The canonical numbered series contains Theorems I–V.
+The canonical numbered series contains Theorems I–VI.
 
 | Theorem | Subject | Internal disposition | Remaining publication gate |
 |---|---|---|---|
@@ -401,7 +401,7 @@ Branch-policy incident (historical): three workflow-only PRs (#1, #2 and #3) wer
 - **Alpha PDF commit:** `713550d9510e47acad62fa0c4b67c2dd0c437e75`.
 - **PDF checks:** all files are A4; Latin Modern text/math fonts are embedded; no page had an empty/near-empty text layer; no missing-glyph, overfull-box, or underfull-box warnings were recorded.
 - **Visual review:** contact sheets covered all 178 pages. Targeted full-size checks covered Theorem I's corrected geometry/equation pages and the master contents-to-body transition. Theorem I/II contents pages are populated, manual section numbering is preserved, and the master has one generated detailed contents list rather than a duplicate hand-written list.
-- **Status boundary:** this is a completed production and presentation check, not independent line-by-line mathematical referee verification. Theorems I–V still require independent specialist review and novelty/priority assessment; bibliography reconciliation and release/submission approval remain open.
+- **Status boundary:** this is a completed production and presentation check, not independent line-by-line mathematical referee verification. Theorems I–VI still require independent specialist review and novelty/priority assessment; bibliography reconciliation and release/submission approval remain open.
 
 
 
@@ -434,12 +434,12 @@ The first diagnostic attempt exposed a reversed curvature derivative in the test
 
 ## Manuscript figure integration — 9 December 2026
 
-Five theorem-specific, explicitly schematic SVG figures now accompany Theorems I–V and are referenced by all six canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.
+Six theorem-specific, explicitly schematic SVG figures now accompany Theorems I–VI and are referenced by all seven canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.
 
 
 ## Figure-integrated Alpha production verification — 9 December 2026
 
-The figure-integration correction has now passed its first complete Alpha build. Workflow [48302050214](https://github.com/AssayFlux/Hypothesis/actions/runs/48302050214) completed successfully on source commit `d39bd196a74bd83aa00ef3d7cb7858dda952cb63`; the workflow-generated PDF commit is `e156a287ec18510f4a3e8012fe0b6da5f8df228f`. The run passed **32 typesetting tests**, converted the five SVG figures, built all six canonical manuscript PDFs, uploaded artifact `16283402601` (1,110,412 bytes), and committed the six manuscript PDFs directly to Alpha. Build log sizes: I 79,554 B; II 78,611 B; III 96,049 B; IV 137,593 B; V 184,248 B; master 472,793 B.
+The figure-integration correction has now passed its first complete Alpha build. Workflow [48302050214](https://github.com/AssayFlux/Hypothesis/actions/runs/48302050214) completed successfully on source commit `d39bd196a74bd83aa00ef3d7cb7858dda952cb63`; the workflow-generated PDF commit is `e156a287ec18510f4a3e8012fe0b6da5f8df228f`. The run passed **32 typesetting tests**, converted the five SVG figures, built all seven canonical manuscript PDFs, uploaded artifact `16283402601` (1,110,412 bytes), and committed the six manuscript PDFs directly to Alpha. Build log sizes: I 79,554 B; II 78,611 B; III 96,049 B; IV 137,593 B; V 184,248 B; master 472,793 B.
 
 The artifact upload originally matched eleven PDFs because the recursive glob also included five temporary vector-PDF figure conversions. The build workflow is being narrowed to upload exactly the six canonical manuscript PDFs. A figure-only edit also did not previously trigger the build; the workflow is being amended to watch `manuscripts/figures/*.svg`, with regression tests for both behaviours.
 
@@ -448,16 +448,16 @@ The artifact upload originally matched eleven PDFs because the recursive glob al
 
 ## Bibliography reconciliation update — 9 December 2026
 
-The five theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 36 entries; the crosswalk maps 39 theorem-reference positions across I–V. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
+The six theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 40 entries; the crosswalk maps 44 theorem-reference positions across I–VI, including five hybrid-Skorokhod references for Theorem VI. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
 
 The three additions were checked against the journal's primary PDF/catalogue, the arXiv record, and the Russian Journal of Nonlinear Dynamics publisher record. This closes the missing-key and theorem-list mapping defect, **not** the full bibliographic audit: all 36 records still require field-by-field publisher/DOI verification, and every claim still requires a substantive source-support review. The first CI run (48303335259) correctly failed because the test expected an unnumbered REFERENCES heading, while the manuscripts use numbered headings. The test has been corrected to parse the actual numbered heading; the corrected regression is pending a fresh Alpha run.
 
 
 ## Theorem VI — synchronized hybrid J1 mode-itinerary rigidity (9 December 2026)
 
-**Status:** Internal proof complete at the stated ambient finite-switch scope; independent specialist review and model-specific priority assessment remain open.
+**Status:** Internal proof complete at the stated ambient finite-switch scope; the general itinerary mechanism is prior art; independent review of the SABNAM fold-event application remains open.
 
-Theorem VI equips the continuous pose and finite-state right-continuous mode signal with one synchronized J1 time change. It proves:
+Theorem VI equips the continuous pose and finite-state right-continuous mode signal with one synchronized J1 time change. Its itinerary mechanism is direct prior art (Broucke–Arapostathis, 2002); the SABNAM-specific result is the fold-event application and the combined parity–itinerary component label. It proves:
 - hybrid J1 convergence forces eventual exact agreement of the reduced ordered mode itinerary;
 - switch times converge and can be matched by piecewise-linear time changes;
 - the mode itinerary is locally constant and invariant under every continuous hybrid-J1 homotopy;

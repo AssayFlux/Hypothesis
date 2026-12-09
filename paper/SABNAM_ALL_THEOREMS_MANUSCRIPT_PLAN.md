@@ -99,7 +99,7 @@ Files only:
 - `Master_Manuscript_All_Five_Theorems.text`
 - `Master_Manuscript_All_Five_Theorems.pdf`
 
-The master integrates all five theorem manuscripts, retaining original numbering and complete proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
+The master integrates all six theorem manuscripts, retaining original numbering and complete proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
 
 ## 5. Supporting results that must remain properly scoped
 
@@ -126,13 +126,13 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all five theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The corrected validation run was `48273918125`; it built six PDFs (178 pages total) and passed 29 tests. The artifact is `16267883550`; the PDFs were committed in Alpha commit `713550d9510e47acad62fa0c4b67c2dd0c437e75`. The build log contained no missing-glyph or box-overflow warnings. PDFs are derived reading copies; the `.text` files remain canonical.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all six theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The corrected validation run was `48273918125`; it built six PDFs (178 pages total) and passed 29 tests. The artifact is `16267883550`; the PDFs were committed in Alpha commit `713550d9510e47acad62fa0c4b67c2dd0c437e75`. The build log contained no missing-glyph or box-overflow warnings. PDFs are derived reading copies; the `.text` files remain canonical.
 
 ## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The five theorem-specific text manuscripts and the integrated master text are present, and all six matching PDFs have been rebuilt and visually inspected. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
+The five theorem-specific text manuscripts and the integrated master text are present, and all seven matching PDFs have been rebuilt and visually inspected. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
 

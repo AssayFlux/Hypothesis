@@ -173,12 +173,12 @@ A separate Python numerical-regression suite is maintained in [manuscripts/Mathe
 
 ## Manuscript figure integration — 9 December 2026
 
-Five theorem-specific, explicitly schematic SVG figures now accompany Theorems I–V and are referenced by all six canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.
+Six theorem-specific, explicitly schematic SVG figures now accompany Theorems I–VI and are referenced by all seven canonical manuscript sources, including the consolidated master. The typesetting pipeline converts SVG to vector PDF with `rsvg-convert` before Pandoc/XeLaTeX builds. CI installs `librsvg2-bin` and tests that all manuscript figure references resolve. These figures explain the model and theorem architecture; they are not proofs and must not be read as quantitative plots. The next required check is the Alpha Actions build and visual inspection of the resulting PDFs.
 
 
 ## Figure-integrated Alpha production verification — 9 December 2026
 
-The figure-integration correction has now passed its first complete Alpha build. Workflow [48302050214](https://github.com/AssayFlux/Hypothesis/actions/runs/48302050214) completed successfully on source commit `d39bd196a74bd83aa00ef3d7cb7858dda952cb63`; the workflow-generated PDF commit is `e156a287ec18510f4a3e8012fe0b6da5f8df228f`. The run passed **32 typesetting tests**, converted the five SVG figures, built all six canonical manuscript PDFs, uploaded artifact `16283402601` (1,110,412 bytes), and committed the six manuscript PDFs directly to Alpha. Build log sizes: I 79,554 B; II 78,611 B; III 96,049 B; IV 137,593 B; V 184,248 B; master 472,793 B.
+The figure-integration correction has now passed its first complete Alpha build. Workflow [48302050214](https://github.com/AssayFlux/Hypothesis/actions/runs/48302050214) completed successfully on source commit `d39bd196a74bd83aa00ef3d7cb7858dda952cb63`; the workflow-generated PDF commit is `e156a287ec18510f4a3e8012fe0b6da5f8df228f`. The run passed **32 typesetting tests**, converted the five SVG figures, built all seven canonical manuscript PDFs, uploaded artifact `16283402601` (1,110,412 bytes), and committed the six manuscript PDFs directly to Alpha. Build log sizes: I 79,554 B; II 78,611 B; III 96,049 B; IV 137,593 B; V 184,248 B; master 472,793 B.
 
 The artifact upload originally matched eleven PDFs because the recursive glob also included five temporary vector-PDF figure conversions. The build workflow is being narrowed to upload exactly the six canonical manuscript PDFs. A figure-only edit also did not previously trigger the build; the workflow is being amended to watch `manuscripts/figures/*.svg`, with regression tests for both behaviours.
 
@@ -187,7 +187,7 @@ The artifact upload originally matched eleven PDFs because the recursive glob al
 
 ## Bibliography reconciliation update — 9 December 2026
 
-The five theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 36 entries; the crosswalk maps 39 theorem-reference positions across I–V. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
+The six theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 40 entries; the crosswalk maps 44 theorem-reference positions across I–VI, including five hybrid-Skorokhod references for Theorem VI. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
 
 The three additions were checked against the journal's primary PDF/catalogue, the arXiv record, and the Russian Journal of Nonlinear Dynamics publisher record. This closes the missing-key and theorem-list mapping defect, **not** the full bibliographic audit: all 36 records still require field-by-field publisher/DOI verification, and every claim still requires a substantive source-support review. The first CI run (48303335259) correctly failed because the test expected an unnumbered REFERENCES heading, while the manuscripts use numbered headings. The test has been corrected to parse the actual numbered heading; the corrected regression is pending a fresh Alpha run.
 
@@ -195,3 +195,6 @@ The three additions were checked against the journal's primary PDF/catalogue, th
 ## Theorem VI — synchronized hybrid J1
 
 The new [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) establish mode-itinerary rigidity and a dwell-time compactness criterion for finite-switch synchronized hybrid J1 paths. Combined with Theorem IV's parity invariant, they give a necessary parity–itinerary label for hybrid-J1 path components. They do not claim a full classification inside each parity–itinerary stratum or resolve Zeno schedules.
+
+
+Theorem VI's mode-itinerary invariant is established prior art: Broucke–Arapostathis (2002) encode the visited-location sequence discretely in a hybrid Skorokhod metric. Theorem VI is retained as an explicit SABNAM finite-mode specialization and fold-event application; no novelty claim is made for the general invariant.

@@ -209,9 +209,9 @@ These checks apply to all five theorems:
 - No numerical check or AI-generated derivation substitutes for a proof.
 - All claims about novelty are separate from mathematical validity.
 
-## 6. Active manuscript policy — all five theorems
+## 6. Active manuscript policy — all six theorems
 
-The active publication roadmap is a **single integrated SABNAM manuscript covering Theorems I–V**, with clearly separated model sections and proof appendices. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
+The active publication roadmap is a **single integrated SABNAM manuscript covering Theorems I–VI**, with clearly separated model sections and proof appendices. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
 
 Proposed manuscript architecture:
 1. Abstract and precise contribution summary.
@@ -226,7 +226,7 @@ Proposed manuscript architecture:
 10. Gate 6 extensions, limitations and open questions.
 11. References and appendices containing full calculations, sign checks, tie-stopping estimates, rectangle expansions and fibration lifting details.
 
-The manuscript must preserve Theorems I–V as named results unless the author explicitly approves a change. It must not inflate supporting derivations into additional theorems. It must explain that Theorem II's classical ingredients are prior art and that the exact novelty of its remaining claims is unresolved.
+The manuscript must preserve Theorems I–VI as named results unless the author explicitly approves a change. It must not inflate supporting derivations into additional theorems. It must explain that Theorem II's classical ingredients are prior art and that the exact novelty of its remaining claims is unresolved.
 
 ## 7. Publication gates — series-wide
 
