@@ -54,6 +54,7 @@ Theorem V is **PROVED at the declared scope**: the orientation projection from e
 - [Theorem V Gate V5 proof](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) — endpoint Serre fibration.
 - [Theorem V Gate V6 proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) — weak homotopy equivalence.
 - [Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — article structure, model boundary, appendices, proof checks and publication gates.
+- [Theorem V internal hostile-reader audit](research/theorem/THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) — internal proof-chain consistency review; external specialist verification remains open.
 
 **Consequences:** every endpoint fibre is nonempty; there are two path components; each component is simply connected and has \(\pi_2\cong\mathbb Z\).
 
