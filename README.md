@@ -44,7 +44,7 @@ Figures I–X have now been redrawn individually from the theorem manuscripts on
 The plates are theorem-specific explanatory vector diagrams, not numerical simulations or experimental evidence. Curves explicitly described as schematic are not claimed to be exact trajectories. XML validity and test-suite success do not establish mathematical correctness; visual PDF inspection remains a separate gate.
 ## Latest audit and publication boundary
 
-The 10 December 2026 [final remaining-gates audit](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) records the targeted prior-art review, theorem-specific model limits, and external proof/physical-validation gates. The thesis source and impact-reference correction have been updated; the post-audit PDF rebuild is pending. Internal proof status and passing CI are not peer review, priority evidence, or experimental validation.
+The 10 December 2026 [final remaining-gates audit](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) records the targeted prior-art review, theorem-specific model limits, and external proof/physical-validation gates. The thesis source and impact-reference correction have been updated; the post-audit PDF rebuild is in progress; the previously committed PDF predates the latest thesis edits. Internal proof status and passing CI are not peer review, priority evidence, or experimental validation.
 
 ## Research navigation
 
