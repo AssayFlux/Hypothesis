@@ -138,12 +138,14 @@ The atomic claim register supports all six numbered theorems. Its theorem-level 
 |---|---|---|---|
 | IMP-04 | Oloid tie-segment endpoint normal rows are independent | Proved | Rigid body, non-degenerate tie segment, stationary plane |
 | IMP-05 | Distributed nonnegative line-normal impulse reduces exactly to two endpoint barycentric impulses | Proved | Affine rigid-body normal velocity, frictionless line contact |
-| IMP-06 | Common-Newton-restitution impact has unique non-energy-increasing impulse | Proved conditionally | (M_6>0), both endpoints closing, common (ein[0,1]); no tangential impulse |
-| ENT-03 | Rolling-resistance couple (Q_r=-c_rdot	heta) dissipates (D=c_rdot	heta^2) | Proved | Declared one-coordinate phenomenological constitutive law |
-| ENT-04 | Coast-down plus lumped thermal reservoir has finite total entropy | Proved | (J_{min}>0,C,h,T_a,T_0>0), unforced motion |
-| ENT-05 | Maintained nonzero rolling speed has positive asymptotic entropy rate | Proved | (c_r>0), constant nonzero speed, lumped thermal model |
+| IMP-06 | Common-Newton-restitution impact has unique endpoint impulse moments and non-energy-increasing rigid-body velocity jump | Proved conditionally | \(M_6>0\), both endpoints closing, common \(e\in[0,1]\); no tangential impulse; line-pressure measure itself may be nonunique |
+| ENT-03 | Rolling-resistance couple \(Q_r=-c_r\dot\theta\) dissipates \(D=c_r\dot\theta^2\) | Proved | Declared one-coordinate phenomenological constitutive law |
+| ENT-04 | Coast-down plus lumped thermal reservoir has finite total entropy | Proved | \(J_{\min}>0,C,h,T_a,T_0>0\), unforced motion, and conservative potential bounded below |
+| ENT-05 | Maintained nonzero rolling speed has positive asymptotic entropy rate | Proved | \(c_r>0\), constant nonzero speed, lumped thermal model |
 | DEN-03 | Exact density-mode central-inertia expansion and norm remainder | Proved | Fixed body region; frozen density-profile comparison |
 | DEN-04 | Intermediate-axis torque-free flight growth exponent | Proved/classical | Distinct principal moments; detached torque-free interval |
-| DEN-05 | Density perturbation preserves principal-moment ordering inside the explicit gap bound | Proved | Frozen perturbation mode and (M_epsilonge M_{min}>0) |
+| DEN-05 | Density perturbation preserves principal-moment ordering inside the explicit gap bound | Proved | Frozen perturbation mode and \(M_\epsilon\ge M_{\min}>0\) |
+| DEN-06 | Fixed-angular-momentum intermediate-axis growth-rate sensitivity | Proved | Simple principal moments; frozen density-mode comparison |
+| DEN-07 | Exact adjacent-gap crossing for symmetric zero-first-moment diagonal density modes | Proved | \(\Delta I\) diagonal in the principal frame and \(\rho_\epsilon\ge0\) |
 
 These results close the stated physical-model gates only. They do not establish frictional/compliant impact, a material-specific rolling-resistance coefficient, time-dependent mass transport, or continuous-contact rolling stability.
