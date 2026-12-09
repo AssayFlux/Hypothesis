@@ -3,7 +3,7 @@
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** Alpha  
-**Disposition:** **V1 PROVED** for every nonzero real polynomial of degree at most two, including degree drops, simple/double roots, and roots at either endpoint.
+**Disposition:** **V1 INTERNALLY PROVED; INDEPENDENT SPECIALIST REVIEW OPEN** for every nonzero real polynomial of degree at most two, including degree drops, simple/double roots, and roots at either endpoint.
 
 ## 1. Statement
 
