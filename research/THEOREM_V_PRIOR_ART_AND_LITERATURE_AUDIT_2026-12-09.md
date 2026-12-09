@@ -186,6 +186,8 @@ Do not claim:
 - classification of the classical two-contact physical rolling system;
 - exhaustive novelty or priority.
 
+The technical bibliography also includes Carbery–Christ–Wright (1999) for degree-two sublevel estimates and Hatcher (2002) for the standard homotopy groups of (SO(3)).
+
 ### D. Remaining literature work
 
 The targeted searches have not found the exact Theorem V statement for this precise hybrid support-contact class. This remains a provisional negative search result. Complete MathSciNet and zbMATH searches, full citation-chain review for the works above, theses, patents, non-English sources, and specialist confirmation remain required before any priority claim.
