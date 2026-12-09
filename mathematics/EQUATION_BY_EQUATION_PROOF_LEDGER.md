@@ -661,7 +661,7 @@ See [VIII physical closure proof](../research/theorem/THEOREM_VIII_ROLLING_RESIS
 
 ## Theorem IX — density/inertia and torque-free flight stability
 
-**IX-P01.** With baseline centre at the origin, \(I_C(\epsilon)=I_0+\epsilon\Delta I-\epsilon^2(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T)/M_\epsilon\), where \(m_\eta=\int_B\eta x\,dV\) and \(\Delta I=\int_B\eta(|x|^2I_3-xx^T)\,dV\).
+**IX-P01.** With baseline centre at the origin, \(I_C(\epsilon)=I_0+\epsilon\Delta I-\epsilon^2(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T)/M_\epsilon\), where \(m_\eta=\int_B\eta x\,dV\) and \(\Delta I=\int_B\eta(|x|^2\mathrm{Id}_3-xx^T)\,dV\).
 
 **IX-P02.** A simple principal moment has derivative \(I_i'=e_i^T\Delta I e_i\); at fixed angular momentum its principal-axis spin derivative obeys \(\omega_i'/\omega_i=-I_i'/I_i\).
 
