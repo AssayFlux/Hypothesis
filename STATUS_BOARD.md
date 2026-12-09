@@ -51,7 +51,21 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
 | 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
 | 5 | Equal-parity injectivity for arbitrary admissible paths | **PROVED — Gates 5.1–5.6 closed** |
-| 6 | Topology and regularity extension audit | **COMPLETED — BOUNDED SCOPE** | Same-set C1/W1p and pose-only J1 proved; finite-corner extension proved; mode-labelled J1, infinite-schedule classification and other-body transfer explicitly bounded |
+| 6 | Topology and regularity extension audit | **AUDIT COMPLETED — SUBGATES MIXED** | The bounded audit is documented; this does not mean every optional extension is proved. See the subgate table immediately below. |
+
+### Gate 6 sub-gates — explicit closure status
+
+| Sub-gate | Scope | Status |
+|---|---|---|
+| 6.1 | Induced C1 topology on the same finite-schedule globally C1 path set | **PROVED** |
+| 6.2 | Induced W1p topology, 1≤p≤∞, on that same underlying set | **PROVED**; not a merely-W1p enlarged class |
+| 6.3a | Pose-only Skorohod J1 on continuous pose paths | **PROVED** equivalent to uniform topology |
+| 6.3b | Mode-labelled hybrid J1 | **NOT TRANSFERRED**; fold-excursion obstruction |
+| 6.4 | Finite-corner finite-schedule piecewise-C1 enlargement | **PROVED** by corrected piecewise-cubic time change |
+| 6.5 | Infinite-switch/Zeno regularization and component classification | **OPEN**; former distance-to-K lemma withdrawn |
+| 6.6 | Other convex rolling bodies | Convexity-alone transfer **REFUTED**; positive transfer to a specified second body **OPEN** |
+
+**Interpretation:** Gate 6 as a *bounded audit* is complete because the subquestions have been classified and their proof boundaries documented. Gates 6.5 and the positive per-body part of 6.6 are not completed theorems. The controlling record is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
 
 **Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) relative orientation homotopy with exact boundary paths **PROVED** by the S³ lift; (5.3) relative tie genericity **PROVED** for reduced finite-schedule boundaries, with simple/fold interior events and finite slices; (5.4) parameterized tie-stopping through simple/fold events with boundary-damped density **PROVED**; (5.5) joint angular-velocity continuity and translation lift **PROVED**; (5.6) exact translation correction and boundary gluing using endpoint-pause and connector-retrace collars **PROVED**.
 
@@ -271,3 +285,6 @@ Gate 6's bounded audit is recorded in [THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY
 ## 9 December 2026 — Gate 6.5/6.6 correction audit
 
 The controlling correction is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md). The earlier integral-distance flattening formula is invalid for arbitrary exceptional sets because it does not ensure zero derivative on the preimage of the switch set. The former infinite-switch Lemma 6.7 is withdrawn; Gate 6.5 is **OPEN**. The former finite-corner product-integral proof is also withdrawn, but the finite-corner theorem is **PROVED** by a piecewise-cubic time change fixing each finite exceptional time. Gate 6.6's universal transfer from convexity alone is **REFUTED** by strict convexity (e.g. a ball has only singleton exposed faces); a positive transfer to a specified second body remains **OPEN**. Theorem IV's original finite-schedule globally C1 oloid scope is unchanged.
+
+
+**Gate 6 status clarification:** "Audit completed — bounded scope" means the audit is documented, not that every extension target is solved. Gate 6.5 remains open; Gate 6.6's universal convexity-based transfer is refuted and its positive per-body version remains open. The finite-corner result is separately proved.
