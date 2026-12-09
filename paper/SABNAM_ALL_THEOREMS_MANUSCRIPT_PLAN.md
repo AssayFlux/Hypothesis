@@ -129,7 +129,8 @@ Before manuscript drafting:
 
 ## 8. Intended deliverables
 
-1. `SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` — the self-contained paper.
+1. `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` — the self-contained paper.
+2. `manuscripts/` will hold the final `.text` paper and, after typesetting and validation, its `.pdf` counterpart. The directory README defines naming and status rules.
 2. A theorem/proof dependency map.
 3. A short professor-facing cover note asking for mathematical criticism, not endorsement.
 4. A concise list of specific referee questions for the professor at the University of Calcutta.
