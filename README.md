@@ -28,8 +28,20 @@ VII–IX now each have a physical model closure, analytic proof dossier, separat
 
 ## Manuscript figure standard
 
-The figure set is undergoing a theorem-by-theorem mathematical redraw. The previous shared-template plates passed XML/annotation checks, but those checks did not establish that their geometry represented the stated theorems. They must not be treated as publication-ready. Figure I has now been replaced on Alpha with a source-derived construction showing the two perpendicular generating circles, the support minima, an explicit tie-direction example, the exposed segment, and its orthogonality/length identities. Figures II–X remain under mathematical audit and are not certified by the XML test. Refreshed PDFs must be rebuilt and visually checked only after each figure is validated against its manuscript.
+Figures I–X have now been redrawn individually from the theorem manuscripts on Alpha. Each plate uses a diagram appropriate to its mathematical object rather than a generic 3D body illustration:
 
+- I: perpendicular generating circles, support minima, explicit tie direction and exposed segment.
+- II: tie-curve flow on the unit sphere, quartic scalar first integral, elliptic period and SO(3)/SU(2)/translation return data.
+- III: the specified winding-1 to winding-3 endpoint-preserving homotopy, including tie-stopping and exact translation correction.
+- IV: the two fixed-endpoint path components distinguished by relative orientation parity.
+- V: orientation projection, its fibre over an orientation path, and the weak homotopy groups.
+- VI: shrinking mode pulse and synchronized hybrid J1 itinerary rigidity.
+- VII: tie-segment endpoint contact rows, affine line-pressure reduction, complementarity and energy inequality.
+- VIII: coast-down versus indefinitely driven dissipation and the lumped thermal/entropy balance.
+- IX: frozen density perturbation, central inertia variation, principal-moment gaps and intermediate-axis growth.
+- X: positive-radius dilation and proper world-frame covariance.
+
+The plates are theorem-specific explanatory vector diagrams, not numerical simulations or experimental evidence. Curves explicitly described as schematic are not claimed to be exact trajectories. XML validity and test-suite success do not establish mathematical correctness; visual PDF inspection remains a separate gate.
 ## Research navigation
 
 1. [Ten-theorem research architecture](mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md)
