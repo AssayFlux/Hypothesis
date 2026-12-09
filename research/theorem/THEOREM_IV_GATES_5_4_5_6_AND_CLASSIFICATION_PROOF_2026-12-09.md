@@ -5,6 +5,8 @@
 **Canonical branch:** `Alpha`  
 **Disposition:** **GATES 5.4–5.6 PROVED; THEOREM IV PROVED, CONDITIONAL ON THE DECLARED NONEMPTY PATH SPACE**
 
+> **Nonemptiness update (9 December 2026):** The conditional nonemptiness hypothesis is now discharged for every pair of contact poses by Theorem V Gate V5. See [THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md). Theorem IV's original path-space scope is unchanged.
+
 ## 1. Exact scope
 
 This proof closes the remaining construction after Gates 0–5.3. The path space is exactly the finite-schedule, globally \(C^1\), prescribed-control hybrid path space with the instantaneous segment-compatibility rule at every tie, fixed complete \(SE(3)\) endpoints, and the uniform \(C^0\) path topology.
