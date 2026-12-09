@@ -874,3 +874,10 @@ This theorem is only for the exact path space defined in the canonical specifica
 It does not classify \(C^1\), \(W^{1,p}\), Skorohod, infinite-switch, Zeno, force-driven, friction-selected, or no-slip-and-no-spin path spaces. It does not establish cryptographic security or a novelty/priority claim.
 
 The exact proof dependencies and scope restrictions are those in Gates 0–5.6 and the Gate 2/3a/3b records. Independent external specialist review remains a separate publication-hardening task.
+
+
+## Appendix C — Topology and regularity scope audit
+
+Theorem IV's parity classification is robust under the induced C1 and W1p topologies on the same finite-schedule globally C1 admissible set. It is also unchanged under pose-only Skorohod J1, which agrees with uniform convergence on continuous pose paths. The proof's parameterized homotopies have jointly continuous pose derivatives, including the fixed-connector rectangle correction and its endpoint collars. A finite-corner piecewise-C1 enlargement is also classified by parity after a monotone time change that stops at every corner and tie junction.
+
+These extensions do not classify a mode-labelled hybrid J1 topology: a fold-created excursion into a distinct discrete mode cannot disappear continuously in J1. A bounded-velocity path with a closed nowhere-dense switch/corner closure can be reparameterized to a globally C1 pose path, but this regularization does not establish equal-parity connectivity for arbitrary infinite-switch or Zeno schedules. No transfer to another convex body is claimed; the exact conditional transfer requirements are listed in the Gate 6 audit record. The complete scope and proofs are in `research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md`.
