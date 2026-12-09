@@ -1,0 +1,47 @@
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper"
+SOURCE = THESIS_DIR / "Thesis_Paper.text"
+
+class VancouverThesisTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.source = SOURCE.read_text(encoding="utf-8")
+
+    def test_author_orcid_and_dedication(self):
+        self.assertIn("Md Safarujjaman", self.source)
+        self.assertIn("0009-0003-0132-332X", self.source)
+        self.assertIn("To Sabnam Sultana", self.source)
+
+    def test_no_roman_theorem_labels_in_thesis(self):
+        self.assertIsNone(re.search(
+            r"\btheorem\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\b",
+            self.source, re.IGNORECASE
+        ))
+
+    def test_ten_vector_figures_are_embedded(self):
+        names = (
+            "figure_I_support_faces.svg", "figure_II_tie_orbit.svg",
+            "figure_III_homotopy.svg", "figure_IV_components.svg",
+            "figure_V_fibration.svg", "figure_VI_mode_itinerary.svg",
+            "figure_VII_segment_impact.svg", "figure_VIII_rolling_thermal.svg",
+            "figure_IX_density_stability.svg", "figure_X_scale_frame_covariance.svg",
+        )
+        for name in names:
+            self.assertIn("../figures/" + name, self.source)
+            self.assertTrue((ROOT / "manuscripts" / "figures" / name).is_file())
+
+    def test_vancouver_reference_numbers_are_contiguous(self):
+        refs = self.source.split("# References", 1)[1].split("# Appendix A", 1)[0]
+        numbers = [
+            int(match.group(1))
+            for line in refs.splitlines()
+            if (match := re.match(r"^(\d+)\.\s", line))
+        ]
+        self.assertEqual(numbers, list(range(1, 25)))
+
+if __name__ == "__main__":
+    unittest.main()
