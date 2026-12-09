@@ -596,7 +596,7 @@ a contradiction.
 
 ## Whole-series equation-to-theorem control
 
-The equation ledger supports the full Theorem I–V series, not Theorem V alone. Use the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) to map equations E01–E09 to Theorem I, E15–E23 to Theorem II, E30 and Appendix A to Theorem III, the Theorem IV Gate 0–6 records to Theorem IV, and V1–V6 records to Theorem V. The local point-contact connection and algebraic transport sections are supporting results, not additional numbered theorems.
+The equation ledger supports the ten-theorem programme I–X. Equations E01–E09 support Theorem I; E15–E23 support Theorem II; E30 and Appendix A support Theorem III; the Gate 0–6 records support Theorem IV; V1–V6 support Theorem V; the synchronized hybrid J1 record supports Theorem VI; and the final VII–IX sections record the physical model closures. Theorem X is the scale/frame covariance result. The local point-contact connection and algebraic transport sections are supporting results, not additional numbered theorems.
 
 
 ## J. Theorem VI — synchronized hybrid J1
