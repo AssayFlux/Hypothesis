@@ -71,7 +71,7 @@ Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does no
 1. Read the governance rules, status board, theorem series, proof register, equation ledger, Theorem III audit, Theorem IV path-space document, novelty audit and manuscript.
 2. Compare every theorem and gate label across those documents. Resolve duplicate IDs, conflicting statuses, stale references and incompatible regularity/topology conventions.
 3. Preserve every mathematical argument and correction history. Do not erase a failed proof; mark it withdrawn and point to the corrected construction.
-4. Freeze the exact theorem statements and model scope intended for the first manuscript. Keep Theorem IV open unless its completeness proof actually passes.
+4. Freeze the exact theorem statements and model scope intended for the first manuscript. Historical control rule: keep Theorem IV open unless its completeness proof actually passes; the proof later passed the internal Gate 5 closure and remains subject to independent review.
 5. Verify the remote tree, file links, branch count and resulting commit after each coherent change.
 
 **Deliverables**
@@ -86,7 +86,7 @@ Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does no
 - Theorem III and IV regularity, endpoint and topology conventions agree across the board, register and detailed proof records.
 - Every claimed proof status points to an actual proof record.
 
-**Status:** **COMPLETED** — 2026-12-08. Gate numbering A–F is normalized; HOM-08 is the canonical proved segment-removal claim; HOM-11 is withdrawn only as a duplicate register entry; Theorem III's path-space inclusion statement is reconciled with the detailed disposition. Theorem III remains pairwise only; Theorem IV remains open. Verification commits: gate-record reconciliation `d155ced398985d5c1bb6d66e11c702ce6455831c`, claim-register reconciliation `db8183173ed276e85ea6c4fa50e65dec20a227c2`, and this board/plan commit is recorded in the repository history.
+**Status:** **COMPLETED** — 2026-12-08. Gate numbering A–F is normalized; HOM-08 is the canonical proved segment-removal claim; HOM-11 is withdrawn only as a duplicate register entry; Theorem III's path-space inclusion statement is reconciled with the detailed disposition. Theorem III remains pairwise only; Theorem IV was still open at that historical checkpoint and was subsequently proved. Verification commits: gate-record reconciliation `d155ced398985d5c1bb6d66e11c702ce6455831c`, claim-register reconciliation `db8183173ed276e85ea6c4fa50e65dec20a227c2`, and this board/plan commit is recorded in the repository history.
 
 ### Stage 2 — Proof consolidation and mathematical verification
 
@@ -231,7 +231,7 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 
 - Added [FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
 - Updated the claim-to-prior-art matrix, literature/novelty audit and adversarial review record with the exact closure, selection, smooth-system and topology hypotheses.
-- No theorem status was upgraded. Theorem III remains a specified-pair result; Theorem IV remains open.
+- At this historical checkpoint, no theorem status was upgraded. Theorem III remains a specified-pair result; Theorem IV was subsequently proved in the 9 December Gate 5 completion.
 - Stage 3 is complete only as a targeted primary-source assessment. Exhaustive priority search and independent novelty opinion remain unavailable.
 - Stage 4 remains partial because independent human specialist review and final PDF production/page-by-page inspection cannot be truthfully marked complete without those events.
 
