@@ -1,5 +1,5 @@
 {
-  "description": "Maps the numbered REFERENCES entries in each canonical theorem manuscript to paper/references.bib keys. Number order follows each manuscript bibliography.",
+  "description": "Maps the numbered REFERENCES entries in all six canonical theorem manuscripts to the corresponding key in paper/references.bib. Number order follows each manuscript bibliography.",
   "theorems": {
     "Theorem-I": [
       "DirnboeckStachel1997",
