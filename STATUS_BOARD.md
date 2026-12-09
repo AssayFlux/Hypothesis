@@ -50,10 +50,10 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 3a | Translation-lift continuity for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
 | 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
 | 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
-| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN** |
+| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN — Gate 5.1 proved; 5.2–5.6 open** |
 | 6 | Compare with (C^1), (W^{1,p}), and hybrid trajectory topologies | **DEFERRED / OPTIONAL** |
 
-**Gate 5 sub-gates:** (5.1) regularize arbitrary boundary paths and isolated tie contacts; (5.2) construct a relative orientation homotopy retaining exact boundary paths; (5.3) control the relative tie zero set and finite-slice property; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
+**Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) construct a relative orientation homotopy retaining exact boundary paths; (5.3) control the relative tie zero set and finite-slice property; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
 
 **Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 would establish that equal-parity paths are connected and hence yield exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
 
