@@ -6,6 +6,8 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 ABSTRACT
 We separate frozen density-profile redistribution from mass exchange and derive the exact central-inertia perturbation, principal-moment and fixed-angular-momentum spin sensitivities. For a torque-free detached rigid-body interval, we derive the intermediate-axis instability exponent and a rigorous density-mode bound preserving the principal-moment ordering. The earlier Lyapunov matrix-perturbation estimate is retained as a general auxiliary stability tool, but the physical closure here is the explicit Euler-top flight model. The result replaces a universal total-mass destabilization ratio with a computable, density-mode-dependent inertia-gap criterion.
 
+![Figure IX. Density perturbations, principal inertia gaps and intermediate-axis growth.](../figures/figure_IX_density_stability.svg)
+
 1. CONTINUUM MASS PROPERTIES
 Let B be a fixed bounded body region and rho(x)>=0 an integrable density with M=int_B rho dV>0. Define
 M=int_B rho dV,
