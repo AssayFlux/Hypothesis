@@ -10,7 +10,7 @@
 
 ## 1. Objective and boundary
 
-The purpose of this audit is to freeze one precise mathematical object whose path components Theorem IV is intended to classify. It does not prove that the path space has exactly two components, does not prove equal-parity injectivity, and does not upgrade Theorem IV from OPEN.
+The purpose of this audit is to freeze one precise mathematical object whose path components Theorem IV is intended to classify. It formalizes and checks the existing definition in [FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md](FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md); it does not silently replace that canonical proof record. It does not prove that the path space has exactly two components, does not prove equal-parity injectivity, and does not upgrade Theorem IV from OPEN.
 
 The model is the ideal prescribed-control rolling model of the specified convex body on a fixed plane. It is not a force-driven, friction-selected, impact, or no-slip-and-no-spin model.
 
