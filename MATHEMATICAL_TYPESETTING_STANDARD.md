@@ -62,6 +62,8 @@ The build pins Latin Modern OpenType files explicitly rather than relying on fon
 
 The legacy-source adapter may convert only unambiguous inline math fragments in prose (indexed/superscripted symbols, common spaces, simple relations, radicals, norms and named operators). It protects inline code and existing TeX math. It is not a general parser; uncertain expressions must be marked manually in the canonical `.text` source and reviewed against the mathematical argument.
 
+The canonical manuscript regression audit also rejects raw TeX commands appearing outside inline/display math delimiters or literal code. Mathematical symbols in prose must be explicitly enclosed in `\\(...\\)`; display derivations must use `\\[...\\]` or `$...$`.
+
 Required PDF qualities:
 
 - Latin Modern text and mathematics fonts (or a documented equivalent).
