@@ -63,9 +63,17 @@ Set
 
 When rho_1>0 and rho_2>0, define
 
-b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
 
+\[
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
+\]
+
+
+
+\[
 b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
+\]
+
 
 These are the unique minimizers on C_1 and C_2, respectively, when the corresponding projected radius is nonzero.
 
@@ -116,22 +124,38 @@ where u^2+v^2=1.
 
 Then
 
+
+\[
 L_q(w_1)=-\frac{rb}{2}+r(au+bv).
+\]
+
 
 If rho_1>0, Cauchy–Schwarz gives
 \[
 au+bv\ge-\sqrt{a^2+b^2}=-\rho_1,
 \]
 with equality if and only if
+
+\[
 (u,v)=(-a/\rho_1,-b/\rho_1).
+\]
+
 
 Consequently the minimum on C_1 is
 
+
+\[
 m_1(q)=-\frac{rb}{2}-\rho_1,
+\]
+
 
 and its unique minimizer is
 
+
+\[
 b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right).
+\]
+
 
 If rho_1=0, then a=b=0. The functional is identically zero on C_1, so its minimum there is zero and every point of C_1 is a minimizer on that circle.
 
@@ -144,22 +168,38 @@ where u^2+v^2=1.
 
 Then
 
+
+\[
 L_q(w_2)=\frac{rb}{2}+r(bu+cv).
+\]
+
 
 If rho_2>0, Cauchy–Schwarz gives
 \[
 bu+cv\ge-\sqrt{b^2+c^2}=-\rho_2,
 \]
 with equality if and only if
+
+\[
 (u,v)=(-b/\rho_2,-c/\rho_2).
+\]
+
 
 Thus
 
+
+\[
 m_2(q)=\frac{rb}{2}-\rho_2,
+\]
+
 
 and the unique minimizer is
 
+
+\[
 b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
+\]
+
 
 If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimum there is zero and every point of C_2 minimizes on that circle.
 
@@ -240,7 +280,11 @@ The tie equation m_1=m_2 is
 
 equivalently
 
+
+\[
 B-A=y. \qquad (4.1)
+\]
+
 
 Also
 
@@ -253,7 +297,11 @@ A^2+(A+y)^2=1+y^2,
 
 Therefore
 
+
+\[
 AB=\frac12. \qquad (4.3)
+\]
+
 
 In particular A and B are strictly positive on the tie set. The formulae for b_1 and b_2 are therefore valid everywhere on the tie set.
 
@@ -276,7 +324,11 @@ where (4.1) was used in the final equality. For radius r, the segment vector is 
 
 Again take r=1 initially. From (4.1) and (4.3),
 
+
+\[
 \frac1A-\frac1B=\frac{B-A}{AB}=2y.
+\]
+
 
 Hence the second coordinate of d is
 

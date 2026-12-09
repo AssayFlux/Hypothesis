@@ -132,9 +132,17 @@ Set
 
 When rho_1>0 and rho_2>0, define
 
-b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
 
+\[
+b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right),
+\]
+
+
+
+\[
 b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
+\]
+
 
 These are the unique minimizers on C_1 and C_2, respectively, when the corresponding projected radius is nonzero.
 
@@ -185,22 +193,38 @@ where u^2+v^2=1.
 
 Then
 
+
+\[
 L_q(w_1)=-\frac{rb}{2}+r(au+bv).
+\]
+
 
 If rho_1>0, Cauchy–Schwarz gives
 \[
 au+bv\ge-\sqrt{a^2+b^2}=-\rho_1,
 \]
 with equality if and only if
+
+\[
 (u,v)=(-a/\rho_1,-b/\rho_1).
+\]
+
 
 Consequently the minimum on C_1 is
 
+
+\[
 m_1(q)=-\frac{rb}{2}-\rho_1,
+\]
+
 
 and its unique minimizer is
 
+
+\[
 b_1(q)=\left(-\frac{ra}{\rho_1},-\frac r2-\frac{rb}{\rho_1},0\right).
+\]
+
 
 If rho_1=0, then a=b=0. The functional is identically zero on C_1, so its minimum there is zero and every point of C_1 is a minimizer on that circle.
 
@@ -213,22 +237,38 @@ where u^2+v^2=1.
 
 Then
 
+
+\[
 L_q(w_2)=\frac{rb}{2}+r(bu+cv).
+\]
+
 
 If rho_2>0, Cauchy–Schwarz gives
 \[
 bu+cv\ge-\sqrt{b^2+c^2}=-\rho_2,
 \]
 with equality if and only if
+
+\[
 (u,v)=(-b/\rho_2,-c/\rho_2).
+\]
+
 
 Thus
 
+
+\[
 m_2(q)=\frac{rb}{2}-\rho_2,
+\]
+
 
 and the unique minimizer is
 
+
+\[
 b_2(q)=\left(0,\frac r2-\frac{rb}{\rho_2},-\frac{rc}{\rho_2}\right).
+\]
+
 
 If rho_2=0, then b=c=0. The functional is identically zero on C_2, so its minimum there is zero and every point of C_2 minimizes on that circle.
 
@@ -309,7 +349,11 @@ The tie equation m_1=m_2 is
 
 equivalently
 
+
+\[
 B-A=y. \qquad (4.1)
+\]
+
 
 Also
 
@@ -322,7 +366,11 @@ A^2+(A+y)^2=1+y^2,
 
 Therefore
 
+
+\[
 AB=\frac12. \qquad (4.3)
+\]
+
 
 In particular A and B are strictly positive on the tie set. The formulae for b_1 and b_2 are therefore valid everywhere on the tie set.
 
@@ -345,7 +393,11 @@ where (4.1) was used in the final equality. For radius r, the segment vector is 
 
 Again take r=1 initially. From (4.1) and (4.3),
 
+
+\[
 \frac1A-\frac1B=\frac{B-A}{AB}=2y.
+\]
+
 
 Hence the second coordinate of d is
 
@@ -532,7 +584,11 @@ Set
 \[
 A=\sqrt{x^2+y^2},
 \]
+
+\[
 B_*=\sqrt{y^2+z^2}.
+\]
+
 
 To avoid confusion between the body B and the scalar B_*, the latter is used throughout. The two support minima are
 
@@ -541,7 +597,11 @@ m_2= y/2-B_*.
 
 The tie set is
 
+
+\[
 \Sigma=\{q\in S^2:m_1(q)=m_2(q)\}.
+\]
+
 
 On Sigma,
 
@@ -558,7 +618,11 @@ b_2=(0,1/2-y/B_*,-z/B_*),
 
 and the segment vector is d=b_2-b_1. The identities
 
+
+\[
 d\cdot q=0,
+\]
+
 \[
 \|d\|=\sqrt{3}
 \]
@@ -586,7 +650,11 @@ THEOREM II
 
 For the unit-radius oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
 
+
+\[
 \tau(t)=r\int_{t_0}^t\kappa(s)\,ds.
+\]
+
 
 Then, wherever tau is used as an increasing orbit parameter, the support direction satisfies
 
@@ -695,8 +763,16 @@ The radicands are nonnegative exactly for -1/2<=y<=1/2. The four sign choices fo
 
 A global angular parameter is defined by
 
+
+\[
 y=\frac12\sin\theta,
+\]
+
+
+\[
 xz=\frac12\cos\theta.
+\]
+
 
 The second component of q'=q cross d is
 
@@ -729,7 +805,11 @@ P=\int_0^{4\pi}\frac{d\theta}{\sqrt{8+\sin^2\theta}}
 \]
 
 Here the parameter convention is explicit:
+
+\[
 K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\,d\theta.
+\]
+
 Thus -1/8 is the elliptic parameter, not the modulus.
 
 Equivalently, the scalar first integral is
@@ -788,7 +868,11 @@ using A B_*=1/2 and B_*-A=y. Hence
 
 d alpha/dtau=4y.
 
+
+\[
 Using \(y=\frac12\sin\theta\) and (\theta'=\sqrt{8+\sin^2\theta}) gives
+\]
+
 
 \[
 \frac{d\alpha}{d\theta}=\frac{2\sin\theta}{\sqrt{9-\cos^2\theta}}.
@@ -832,7 +916,11 @@ p'=-R(d cross b_1)
 
 in normalized time (unit radius). Its horizontal projection is
 
+
+\[
 \Pi_{n^\perp}p'=hR(q\times d)=h(n\times e).
+\]
+
 
 In complex coordinates in the oriented support plane, this is
 
@@ -840,10 +928,22 @@ In complex coordinates in the oriented support plane, this is
 i\sqrt3\,h e^{i\alpha}\,d\tau.
 \]
 
-From (\theta'=2\sqrt{2+y^2}), one has
 
+\[
+From (\theta'=2\sqrt{2+y^2}), one has
+\]
+
+
+
+\[
 h=-\frac{\theta'}4,
+\]
+
+
+\[
 h\,d\tau=-\frac{d\theta}{4}.
+\]
+
 
 Therefore the full-cycle horizontal displacement is
 
@@ -856,7 +956,11 @@ Substitute the angle formula:
 \[
 e^{i\alpha(\theta)}
 \]
+
+\[
 =e^{i\alpha_*}e^{-2i\arcsin(\cos\theta/3)}.
+\]
+
 
 Using
 
@@ -866,8 +970,16 @@ e^{-2i\arcsin u}=1-2u^2-2iu\sqrt{1-u^2},
 
 the odd-in-\(\cos\theta\) term integrates to zero over \(0\le\theta\le4\pi\). The remaining integral is
 
+
+\[
 \int_0^{4\pi}\left(1-\frac29\cos^2\theta\right)\,d\theta
+\]
+
+
+\[
 =\frac{32\pi}{9}.
+\]
+
 
 Thus
 
@@ -890,11 +1002,19 @@ For the reference pose
 \[
 q_0=\frac1{\sqrt2}(1,0,1),
 \]
+
+\[
 R_0=R_y\left(-\frac\pi4\right),
+\]
+
 
 the initial world segment direction is \(e_0=(\sqrt2,1,0)\), with \(\alpha_0=\arctan(1/\sqrt2)\). At \(\theta=0\),
 
+
+\[
 \alpha_*=\alpha_0+2\arcsin(1/3).
+\]
+
 
 Exact trigonometry gives
 

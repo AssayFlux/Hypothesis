@@ -42,7 +42,11 @@ Set
 \[
 A=\sqrt{x^2+y^2},
 \]
+
+\[
 B_*=\sqrt{y^2+z^2}.
+\]
+
 
 To avoid confusion between the body B and the scalar B_*, the latter is used throughout. The two support minima are
 
@@ -51,7 +55,11 @@ m_2= y/2-B_*.
 
 The tie set is
 
+
+\[
 \Sigma=\{q\in S^2:m_1(q)=m_2(q)\}.
+\]
+
 
 On Sigma,
 
@@ -68,7 +76,11 @@ b_2=(0,1/2-y/B_*,-z/B_*),
 
 and the segment vector is d=b_2-b_1. The identities
 
+
+\[
 d\cdot q=0,
+\]
+
 \[
 \|d\|=\sqrt{3}
 \]
@@ -96,7 +108,11 @@ THEOREM II
 
 For the unit-radius oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
 
+
+\[
 \tau(t)=r\int_{t_0}^t\kappa(s)\,ds.
+\]
+
 
 Then, wherever tau is used as an increasing orbit parameter, the support direction satisfies
 
@@ -205,8 +221,16 @@ The radicands are nonnegative exactly for -1/2<=y<=1/2. The four sign choices fo
 
 A global angular parameter is defined by
 
+
+\[
 y=\frac12\sin\theta,
+\]
+
+
+\[
 xz=\frac12\cos\theta.
+\]
+
 
 The second component of q'=q cross d is
 
@@ -239,7 +263,11 @@ P=\int_0^{4\pi}\frac{d\theta}{\sqrt{8+\sin^2\theta}}
 \]
 
 Here the parameter convention is explicit:
+
+\[
 K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\,d\theta.
+\]
+
 Thus -1/8 is the elliptic parameter, not the modulus.
 
 Equivalently, the scalar first integral is
@@ -298,7 +326,11 @@ using A B_*=1/2 and B_*-A=y. Hence
 
 d alpha/dtau=4y.
 
+
+\[
 Using \(y=\frac12\sin\theta\) and (\theta'=\sqrt{8+\sin^2\theta}) gives
+\]
+
 
 \[
 \frac{d\alpha}{d\theta}=\frac{2\sin\theta}{\sqrt{9-\cos^2\theta}}.
@@ -342,7 +374,11 @@ p'=-R(d cross b_1)
 
 in normalized time (unit radius). Its horizontal projection is
 
+
+\[
 \Pi_{n^\perp}p'=hR(q\times d)=h(n\times e).
+\]
+
 
 In complex coordinates in the oriented support plane, this is
 
@@ -350,10 +386,22 @@ In complex coordinates in the oriented support plane, this is
 i\sqrt3\,h e^{i\alpha}\,d\tau.
 \]
 
-From (\theta'=2\sqrt{2+y^2}), one has
 
+\[
+From (\theta'=2\sqrt{2+y^2}), one has
+\]
+
+
+
+\[
 h=-\frac{\theta'}4,
+\]
+
+
+\[
 h\,d\tau=-\frac{d\theta}{4}.
+\]
+
 
 Therefore the full-cycle horizontal displacement is
 
@@ -366,7 +414,11 @@ Substitute the angle formula:
 \[
 e^{i\alpha(\theta)}
 \]
+
+\[
 =e^{i\alpha_*}e^{-2i\arcsin(\cos\theta/3)}.
+\]
+
 
 Using
 
@@ -376,8 +428,16 @@ e^{-2i\arcsin u}=1-2u^2-2iu\sqrt{1-u^2},
 
 the odd-in-\(\cos\theta\) term integrates to zero over \(0\le\theta\le4\pi\). The remaining integral is
 
+
+\[
 \int_0^{4\pi}\left(1-\frac29\cos^2\theta\right)\,d\theta
+\]
+
+
+\[
 =\frac{32\pi}{9}.
+\]
+
 
 Thus
 
@@ -400,11 +460,19 @@ For the reference pose
 \[
 q_0=\frac1{\sqrt2}(1,0,1),
 \]
+
+\[
 R_0=R_y\left(-\frac\pi4\right),
+\]
+
 
 the initial world segment direction is \(e_0=(\sqrt2,1,0)\), with \(\alpha_0=\arctan(1/\sqrt2)\). At \(\theta=0\),
 
+
+\[
 \alpha_*=\alpha_0+2\arcsin(1/3).
+\]
+
 
 Exact trigonometry gives
 
