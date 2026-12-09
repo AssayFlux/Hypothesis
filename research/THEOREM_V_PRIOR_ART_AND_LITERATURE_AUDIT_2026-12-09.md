@@ -158,6 +158,8 @@ Theorem V has since been proved internally at the exact finite-schedule globally
 The full text of Kuleshov, Hubbard, Peterson and Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics 7(4) (2011), 825–835, DOI [10.20537/nd1104006](https://doi.org/10.20537/nd1104006), has now been inspected.
 
 The paper explicitly assumes that the rigid oloid has **two simultaneous contact points** \(A,B\) with the plane at every instant and that both contact-point velocities vanish. It states that this rolling system has one degree of freedom. Its abstract describes the no-slip constraints as integrable/essentially holonomic. This is materially different from the path space in Theorem V.
+The MathNet record for Kuleshov et al. currently lists four citing scientific papers. That indexed count is useful for following the citation chain but is not exhaustive and does not replace a full MathSciNet/zbMATH or database search.
+
 
 Theorem V uses the support face of the convex hull for **every orientation**:
 - \(F<0\): one active point \(b_1\);
@@ -173,6 +175,7 @@ This distinction is a central scope statement, not a minor technical caveat. The
 1. Boarotto–Lerario (2017), DOI [10.4310/CAG.2017.v25.n2.a1](https://doi.org/10.4310/CAG.2017.v25.n2.a1), prove Hurewicz-fibration results for endpoint maps of certain affine control systems in \(W^{1,p}\) topologies and homotopy-equivalence results for horizontal path spaces in the sub-Riemannian case. This establishes that the endpoint-fibration architecture is classical. Theorem V's path class and topology are different: finite-schedule globally \(C^1\) hybrid paths with uniform \(C^0\) topology.
 2. Lerario–Mondino (2019), DOI [10.1090/btran/33](https://doi.org/10.1090/btran/33), study homotopy properties of horizontal loop spaces and applications to closed sub-Riemannian geodesics. This is another relevant general path-space precedent.
 3. Caponio–Masiello–Suhr (2025), DOI [10.1051/cocv/2024094](https://doi.org/10.1051/cocv/2024094), prove loop-space homotopy results for a class of differential inclusions defined by open half-spaces under a step-2 nonholonomicity hypothesis, in \(W^{1,p}\) topology. The hypotheses are not the hybrid oloid support-contact laws.
+4. Costa-Villegas–García-Naranjo (2025), DOI [10.1134/S1560354725510021](https://doi.org/10.1134/S1560354725510021), study affine generalizations of the nonholonomic convex-body rolling-without-slipping problem, including integrability and dynamical behaviour. This is relevant rolling-mechanics context, but it is not a path-space weak-homotopy classification of the Theorem V model.
 
 ### C. Revised novelty wording
 
