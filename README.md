@@ -136,24 +136,15 @@ Gate 6's bounded audit is complete, but its optional extensions have mixed statu
 The controlling audit is [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md). The finite-corner extension is proved using a piecewise-cubic time change that fixes each finite exceptional time. The prior product-integral argument is withdrawn. The former infinite-switch/Zeno regularization lemma is withdrawn due to a time-change preimage error; Gate 6.5 remains open. Convexity-alone transfer is refuted by strictly convex bodies, while a positive transfer to a specified second body remains open. Theorem IV's original finite-schedule, globally C1 oloid classification is unchanged.
 
 
-## Theorem V — active research conjecture
+## Theorem V — internal proof dossier and review status
 
-A separate research programme is now open for **Theorem V — Homotopy Type of the No-Slip Oloid Path Space**. Its proposed weak homotopy equivalence is conjectural and under adversarial audit; it does not replace Theorem IV. The critical uniform steering lemma is not yet verified. See the [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [targeted prior-art audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
+The V0–V6 proof dossier is internally assembled for the **hybrid support-contact path space of the oloid convex hull**, with finite mode schedules, globally (C^1) pose paths, instantaneous tie compatibility, exact complete (SE(3)) endpoints, and uniform (C^0) topology. The internal argument concludes that the orientation projection is a weak homotopy equivalence. V5 is a Serre-fibration argument, not a Hurewicz-fibration claim.
 
+**Independent specialist verification remains OPEN.** The result is not peer-reviewed, publication-ready, or a classification of the classical simultaneous two-contact, one-degree-of-freedom rolling model. Novelty and priority remain unresolved.
 
-**Theorem V update — 9 December 2026:** the model is reconciled with Theorem IV; its polynomial tie-stopping lemma and strict-chart rectangle identity are proved in the initial audit. The cubic steering core and compact-side local implicit-function theorem are established, but global cutoff/connector assembly remains open. The weak-homotopy-equivalence statement remains conjectural. See the [initial adversarial audit](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) and [Theorem V programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md).
+- [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md)
+- [Theorem V deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md)
+- [Theorem V prior-art and model-comparison audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md)
+- [Active Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md)
 
-
-**Theorem V update — Gate V3:** the uniform small-translation steering lemma is now proved, including tie orientations, exact displacement and continuous cutoff/connector assembly. Theorem V remains conjectural until tie-inclusive local steering (V4), the endpoint fibration (V5), and the weak-equivalence argument (V6) are proved. See the [Gate V3 proof](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md).
-
-
-**Theorem V — proved internally at declared scope (9 December 2026):** the orientation projection from the finite-schedule, globally C1 hybrid no-slip oloid path space to the ordinary orientation path space is a weak homotopy equivalence for every complete endpoint pair, including tie endpoints. Every fibre is nonempty; there are two components, each simply connected with second homotopy group Z. The endpoint map is proved to be a Serre fibration; no Hurewicz upgrade is claimed. See the [Theorem V proof programme](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) and [V6 proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). Independent specialist verification and novelty review remain outstanding.
-
-
-**Model scope clarification:** Theorem V concerns the hybrid support-contact path space of the oloid convex hull (one active support point off the tie set, segment support face on the tie set). It does not classify the classical simultaneous two-contact, one-degree-of-freedom rolling model. See the [prior-art and model-comparison audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md).
-
-
-**Theorem V publication plan:** [THEOREM_V_MANUSCRIPT_PLAN.md](paper/THEOREM_V_MANUSCRIPT_PLAN.md) records the referee-ready article structure, model-scope wording, proof checks, appendices and publication gates. The manuscript is not yet typeset or submitted.
-
-
-**Theorem V internal audit:** [THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md](research/theorem/THEOREM_V_INTERNAL_HOSTILE_READER_AUDIT_2026-12-09.md) records the internal adversarial review. External specialist verification remains outstanding.
+The earlier conjectural and partial-progress entries are superseded historical checkpoints, not current theorem status.
