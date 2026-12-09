@@ -55,3 +55,8 @@ The plates are theorem-specific explanatory vector diagrams, not numerical simul
 9. [Mathematical verification notes](manuscripts/Mathematical-Verification/README.md)
 
 All canonical work is maintained directly on Alpha. No alternate working branch, pull request, release, DOI deposit or external submission is authorized by this README.
+
+
+## Integrated Vancouver-style thesis
+
+The unified thesis paper is maintained in [Vancouver Style Thesis Paper](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.text), with its generated PDF at [Thesis_Paper.pdf](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.pdf). It integrates the ten research results with descriptive chapter headings, the ten vector figures, author ORCID, dedication, and one numbered Vancouver-style reference list. The thesis preserves proof-status and physical-model limitations; it is not a claim of independent peer review or publication acceptance.
