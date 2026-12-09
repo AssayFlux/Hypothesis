@@ -577,7 +577,7 @@ For a finite corner/tie set \(K=\{a_1,\ldots,a_m\}\), put
 w(t)=\prod_{j=1}^m(t-a_j)^2,\qquad
 \phi(t)=\frac{\int_0^t w(u)\,du}{\int_0^1w(u)\,du}.
 \]
-This gives \(\phi'>=0\), strictly increasing, with \(\phi'=0\) on \(K\). Composition removes every finite bounded-velocity corner and stops every isolated tie/junction.
+This gives \(\phi'\geq0\), strictly increasing, with \(\phi'=0\) on \(K\); if \(K=\varnothing\), take \(\phi(t)=t\). Composition removes every finite bounded-velocity corner and stops every isolated tie/junction.
 
 For a closed nowhere-dense switch/corner closure \(K\), the infinite-set analogue is
 \[
