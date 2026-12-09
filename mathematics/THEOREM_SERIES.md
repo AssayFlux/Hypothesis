@@ -79,9 +79,9 @@ is a weak homotopy equivalence.
 
 **Review boundary:** the proof argument is internally complete, but independent specialist verification has not been obtained. The result is not peer-reviewed or submission-ready; exhaustive priority assessment and final bibliography reconciliation remain outstanding. Theorem V is only one part of the six-result series. The master paper must also contain Theorems I–IV; see [the all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) and [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). See the [deep audit and documentation reconciliation](../research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
 
-## Later theorems
+## Ten-theorem architecture
 
-Theorem VII and later may address generalization to other convex bodies, support-stratum geometries, or higher-dimensional settings. They require separate precise statements and proofs.
+The controlling ten-result structure, central research question, model boundaries, dependencies and open proof gates are recorded in [TEN_THEOREM_RESEARCH_ARCHITECTURE.md](TEN_THEOREM_RESEARCH_ARCHITECTURE.md). Theorem V is the central weak-homotopy result. Theorems VII–IX are open physical extensions; Theorem X is the scale/frame covariance proof target. The former quantum/relativistic scale questions are exploratory only.
 
 ## Publication and naming safeguards
 
@@ -135,3 +135,28 @@ For the support gap \(\Delta_r(q)=r(B(q)-A(q)-y)\), the reverse triangle inequal
 |\Delta_r(q)-\Delta_r(q')|\le3r\|q-q'\|_2.
 \]
 A strict margin larger than \(3r\delta\) certifies the same active generating circle for all unit directions within chordal distance \(\delta\). This branch-stability estimate remains valid at zero projected radii, but does not bound active-point coordinates there. The deterministic regression is in the Mathematical-Verification directory.
+
+
+## Theorem VII — Impact transitions and energy exchange
+
+**Target model.** A rigid body with positive-definite generalized mass matrix, an explicitly defined contact Jacobian, a fixed obstacle, a frictionless unilateral impact law and Newton restitution. The single-contact impulse and energy-loss formulas are standard mechanics identities. The original research target is the correct impact/reset law for the point/segment support strata, including multi-contact segment impacts, complementarity, uniqueness/nonuniqueness and impact-induced mode schedules.
+
+**Status:** OPEN. The current draft does not prove an oloid-specific collision theorem. Its numerical suite checks sampled single-contact algebra only.
+
+## Theorem VIII — Entropy production under indefinitely sustained rolling
+
+**Target model.** A fully specified thermodynamic system coupled to a rolling body, contact substrate and any heat reservoirs, with a constitutive dissipation law and a defined forcing regime. The entropy balance must include matter/entropy flux whenever the chosen system is open. Long-time entropy production is determined by the integral of dissipated power divided by the relevant temperature under the declared heat-conversion assumptions.
+
+**Status:** OPEN. Infinite duration alone implies neither finite nor divergent entropy production. The existing script checks bookkeeping only.
+
+## Theorem IX — Variable mass, density, inertia and stability
+
+**Target model.** A specified density transport or mass-flux law on the body, with consistent centre-of-mass, inertia, momentum and coupled rolling equations. Stability must refer to a defined equilibrium or trajectory and a proved spectral or nonlinear stability criterion.
+
+**Status:** OPEN. There is no universal mass-change/destabilization ratio independent of geometry, flux, forcing and dynamics. The existing script checks selected discrete inertia and elementary matrix examples only.
+
+## Theorem X — Scale and frame covariance of the hybrid path-space classification
+
+**Target statement.** For every radius r>0, dilation D_r(R,p)=(R,rp) should induce a homeomorphism between the corresponding radius-one and radius-r contact-pose spaces and finite-schedule globally C1 hybrid path spaces, with corresponding complete endpoints. The proof must verify support scaling, contact height, point no-slip, segment no-slip, mode schedules, regularity and the uniform C0 topology. A rigid world-frame change must transform the support plane together with the pose.
+
+**Status:** PROOF TARGET. The exact proof and independent regression are pending. This is a model-specific covariance result, not a novelty claim for general scaling principles.

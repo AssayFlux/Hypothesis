@@ -9,6 +9,7 @@
 ## 1. Start here
 
 1. [README](README.md) — public-facing overview and current theorem summary.
+2. [Ten-theorem research architecture](mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md) — central question, Theorem V, ten-result dependencies and proof gates.
 2. [Status board](STATUS_BOARD.md) — operational status, theorem gates, publication stages and history.
 3. [Research scope and questions](mathematics/RESEARCH_SCOPE_AND_QUESTIONS.md) — current mathematical boundaries and open work.
 4. [Theorem series](mathematics/THEOREM_SERIES.md) — authoritative statements and theorem dependencies.

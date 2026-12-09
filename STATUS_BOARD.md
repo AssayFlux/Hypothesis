@@ -1,12 +1,52 @@
+# Research Status Board
 
+**Repository:** AssayFlux/Hypothesis  
+**Canonical branch:** Alpha  
+**Author:** Md Safarujjaman  
+**Last architecture review:** 9 December 2026
 
-## New research programmes — 9 December 2026
+## Central mathematical result
 
-| ID | Programme | Status | Scope boundary |
+**Theorem V — WEAK HOMOTOPY TYPE:** the internal V0–V6 proof dossier establishes a weak homotopy equivalence between the declared finite-schedule, globally C1 hybrid point/segment no-slip path space and the ordinary orientation path space. Independent specialist verification and exhaustive novelty/priority review remain open.
+
+## Ten-theorem status
+
+| No. | Theorem | Status | Main remaining gate |
 |---|---|---|---|
-| VII | Collision and energy exchange | **OPEN** | Single-contact frictionless impact algebra only; friction, simultaneous impacts and oloid-specific dynamics open |
-| VIII | Entropy and indefinite rolling | **OPEN** | Entropy bookkeeping only; constitutive law and long-time asymptotics open |
-| IX | Variable mass, density, inertia and stability | **OPEN** | Discrete inertia and elementary linear stability only; coupled dynamics and threshold open |
-| X | Quantum, cosmological and strong-gravity scales | **OPEN** | Dimensional estimates only; quantum and GR models open |
+| I | Point/segment support-face classification | INTERNALLY PROVED | Independent review; full bibliography check |
+| II | Segment-stratum flow and one-cycle holonomy | DERIVED | Exact priority/novelty assessment; independent review |
+| III | Specified winding-1/winding-3 homotopy | INTERNALLY PROVED FOR ONE PAIR | Fresh adversarial proof review; specialist review |
+| IV | Fixed-endpoint path-component classification | INTERNALLY PROVED AT DECLARED SCOPE | Fresh adversarial proof review; specialist review |
+| V | Weak homotopy type of hybrid path space | INTERNAL V0–V6 DOSSIER COMPLETE | Independent specialist verification; exhaustive prior-art review |
+| VI | Synchronized hybrid J1 itinerary rigidity | INTERNAL PROOF COMPLETE | Specialist review; model-specific priority assessment |
+| VII | Collision transitions and energy exchange | OPEN | Contact Jacobians; segment multi-contact impact law; complementarity and energy proof |
+| VIII | Entropy under indefinitely sustained rolling | OPEN | Closed/open system definition; constitutive dissipation; long-time asymptotics |
+| IX | Variable mass, density, inertia and stability | OPEN | Density/flux law; coupled dynamics; quantitative stability threshold |
+| X | Scale/frame covariance of the core path space | NEW PROOF TARGET | Complete dilation/frame proof and regression |
 
-A separate CI matrix job runs each theorem III–X formula suite; I–II/core regressions remain. Numerical success is not proof acceptance. The integrated master remains I–VI pending full proofs and review.
+## Model boundaries
+
+- I–VI use the prescribed kinematic support-contact model, not a force-selected rolling dynamics.
+- VII introduces an explicit impact/reset model.
+- VIII introduces a thermodynamic system and constitutive dissipation.
+- IX introduces density transport, mass properties and a specified dynamical stability problem.
+- X concerns geometric scaling and coordinate covariance of the base kinematic model.
+- Infinite/Zeno schedules, arbitrary convex-body transfer, and mode-labelled J1 component classification remain open.
+
+## Verification and manuscript production
+
+- The latest theorem-verification workflow passed on commit 86ab94b604ce838304d4f5cfa403c33699fdd16b: core I–II regressions and separate III–X formula scripts all exited successfully.
+- The latest PDF workflow also passed on that commit and generated the six individual PDFs I–VI plus the six-result master PDF.
+- These workflows establish execution and typesetting only. They do not prove the mathematical statements.
+- VII–IX are text-only open drafts; X is being re-scoped as a scale/frame covariance theorem. No ten-result master manuscript exists yet.
+
+## Publication gates still open
+
+1. Fresh end-to-end adversarial proof audits of III–V.
+2. Independent specialist verification of the central theorem and its fibration/steering arguments.
+3. Claim-specific exhaustive prior-art and citation-chain search.
+4. Field-by-field bibliographic verification and final citation reconciliation.
+5. Stronger mathematical tests for VII–IX and the new X theorem.
+6. A validated ten-result manuscript only after the theorem proofs and status gates are satisfied.
+
+No DOI deposit, release, external submission or professor-review package is authorized without explicit approval.
