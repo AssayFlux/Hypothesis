@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
-<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
-<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Oloid tie-segment impact model</text>
-<line x1="90" y1="218" x2="630" y2="218" stroke="#64748b" stroke-width="4"/>
-<line x1="180" y1="170" x2="540" y2="170" stroke="#2563eb" stroke-width="12" stroke-linecap="round"/>
-<circle cx="180" cy="170" r="11" fill="#1d4ed8"/><circle cx="540" cy="170" r="11" fill="#1d4ed8"/>
-<text x="157" y="145" font-family="sans-serif" font-size="18" fill="#1e3a8a">r₀</text><text x="532" y="145" font-family="sans-serif" font-size="18" fill="#1e3a8a">r₁</text>
-<path d="M180 255 L180 190 M540 255 L540 190" stroke="#dc6b2f" stroke-width="5" stroke-linecap="round"/>
-<path d="M168 205 L180 187 L192 205 M528 205 L540 187 L552 205" fill="none" stroke="#dc6b2f" stroke-width="5"/>
-<text x="139" y="286" font-family="sans-serif" font-size="16" fill="#9a3412">p₀</text><text x="541" y="286" font-family="sans-serif" font-size="16" fill="#9a3412">p₁</text>
-<path d="M360 170 L360 78" stroke="#0f766e" stroke-width="4"/><path d="M349 94 L360 75 L371 94" fill="none" stroke="#0f766e" stroke-width="4"/>
-<text x="375" y="92" font-family="sans-serif" font-size="17" fill="#0f766e">plane normal n</text>
-<text x="360" y="198" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#fff">s ∈ [0,1]</text>
-<text x="360" y="320" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Line pressure measure μ reduces to endpoint barycentric moments</text>
-</svg>
+
+<g>
+<path d="M135 625 L355 480 L785 575 L565 720Z" fill="#d8e2ec" stroke="#526b83" stroke-width="3"/><path d="M135 625 L135 660 L565 755 L565 720Z" fill="#9eafc0" stroke="#526b83" stroke-width="2"/><path d="M565 720 L785 575 L785 610 L565 755Z" fill="#71879e" stroke="#526b83" stroke-width="2"/>
+<path d="M225 445 C235 335 355 260 505 275 C655 290 740 390 700 485 C660 575 490 610 340 560 C260 535 215 490 225 445Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
+<path d="M225 445 C335 465 520 445 700 485 M280 350 C400 390 560 385 680 420 M340 560 C425 490 570 470 700 485" fill="none" stroke="#9cc4e7" stroke-width="2"/>
+<path d="M355 480 L565 525" stroke="#e69a35" stroke-width="13" stroke-linecap="round"/>
+<circle cx="355" cy="480" r="11" fill="#fff" stroke="#bb7525" stroke-width="4"/><circle cx="565" cy="525" r="11" fill="#fff" stroke="#bb7525" stroke-width="4"/>
+<path d="M355 480 L355 365 M565 525 L565 405" stroke="#d65b45" stroke-width="5"/><path d="M342 385 L355 360 L368 385 M552 425 L565 400 L578 425" fill="none" stroke="#d65b45" stroke-width="4"/>
+<text x="300" y="345" class="call">p₀ n</text><text x="575" y="395" class="call">p₁ n</text>
+<path d="M460 500 L460 310" stroke="#0b8b86" stroke-width="4"/><path d="M448 330 L460 305 L472 330" fill="none" stroke="#0b8b86" stroke-width="4"/><text x="475" y="305" class="call">n (obstacle normal)</text>
+<path d="M355 480 L230 570" class="leader"/><text x="90" y="590" class="call">endpoint r₀</text><path d="M565 525 L720 620" class="leader"/><text x="715" y="650" class="call">endpoint r₁</text>
+<text x="405" y="555" class="math">ℓ = √3 r</text><text x="410" y="590" class="small">tie-contact segment</text>
+<rect x="815" y="265" width="260" height="290" rx="15" fill="#fff" stroke="#cbd7e3" stroke-width="2"/><text x="840" y="305" class="call">Impulse reduction</text><text x="840" y="350" class="math">μ ≥ 0 on [0,1]</text><text x="840" y="390" class="small">affine normal velocity</text><text x="840" y="430" class="math">p₀ = ∫(1−s)dμ</text><text x="840" y="470" class="math">p₁ = ∫s dμ</text><text x="840" y="515" class="small">same generalized impulse</text>
+<text x="140" y="805" class="small">Frictionless rigid-body impact model; the surface and contact frame are schematic.</text>
+</g>
