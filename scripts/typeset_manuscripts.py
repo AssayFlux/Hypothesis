@@ -167,7 +167,7 @@ def legacy_inline_math(line: str) -> str:
         r"(?<![A-Za-z0-9\\])(?:"
         r"[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)(?:\([^()]*\))?|(?:rho|theta|omega|alpha|beta|gamma|lambda|epsilon|pi|Delta|Sigma|sum|min)_[A-Za-z0-9]+"
         r"|(?:SO|SE|sqrt|conv)\([^()]*\)"
-        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho|sum|min)"
+        r"|(?:theta|omega|alpha|beta|gamma|Delta|Sigma|lambda|epsilon|pi|rho)"
         r"|\|\|[^|]+\|\|"
         r")(?![A-Za-z0-9])"
     )
