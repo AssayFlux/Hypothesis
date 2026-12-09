@@ -51,7 +51,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 
 **Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 proves equal-parity connectivity. Combined with parity invariance (Gate 1) and representation of both parities (Gate 4), this yields exactly two path components whenever the path space is nonempty. Theorem IV is **PROVED** at the stated scope.
 
-## Theorem V — Homotopy Type of the No-Slip Oloid Path Space
+## Theorem V — Weak Homotopy Type of the Hybrid Support-Contact Path Space of the Oloid
 
 **Theorem statement.** Let \(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1)\) be the canonical finite-schedule, globally \(C^1\), point/segment no-slip path space with instantaneous tie compatibility, exact complete \(SE(3)\) endpoints and uniform \(C^0\) topology. Let \(\mathcal Q(R_0,R_1)\) be the ordinary continuous orientation path space with the same orientation endpoints. For every pair of contact poses \(g_0=(R_0,p_0)\), \(g_1=(R_1,p_1)\), including endpoints on the tie surface, the orientation projection
 \[
