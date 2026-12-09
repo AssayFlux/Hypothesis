@@ -98,3 +98,16 @@ No claim of external specialist verification, publication readiness, novelty, or
 ## 6. 9 December 2026 — Gate 5.2–5.3 proof record
 
 The exact proof and limitations are now recorded in [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md). Gate 5.2 uses the S³ double cover to obtain a relative homotopy for equal-parity paths and relative smoothing to obtain jointly continuous t-velocity. Gate 5.3 first uses Gate 2 and Gate 5.1 on the boundary paths, then uses sign-controlled boundary collars and relative transversality/Morse projection in the interior. This does not establish the instantaneous hybrid tie rule or translation endpoint correction. Gates 5.4–5.6 remain open.
+
+
+## 7. 9 December 2026 — Superseding final proof disposition
+
+The earlier OPEN disposition in §§3–5 is superseded by the completed proof record [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+- **Gate 5.4 — PROVED:** boundary-damped singular-density time changes stop all simple/fold interior ties and converge to the identity at arbitrary-order tie-stopped boundary paths.
+- **Gate 5.5 — PROVED:** the reparameterized angular velocity is jointly continuous; the translation lift is jointly continuous by Gate 3a.
+- **Gate 5.6 — PROVED:** fixed-connector correction loops, endpoint pauses, and retrace insertion/removal collars preserve exact boundary paths and complete endpoints.
+- **Gate 5 — PROVED:** equal-parity paths in the declared hybrid path space are fixed-endpoint homotopic.
+- **Theorem IV — PROVED:** if the path space is nonempty, its path-component set is in bijection with \\(\\mathbb Z_2\\), distinguished by relative orientation parity.
+
+This status is a mathematical proof claim at the exact scope of the frozen path-space definition. It is not an external specialist certification, novelty/priority opinion, or publication-readiness claim.
