@@ -123,6 +123,8 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 
 ## 7. Production sequence
 
+**Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
+
 Audit Theorems I, II, III, IV, V in order. Draft each theorem's text manuscript in its own folder only after reconciling its proof and references. Produce the matching PDF only after its text is stable. Once all five are audited, create the master text and its PDF in the output-only master directory. Finally perform a cross-document consistency check. Update `manuscripts/README.md` whenever file status changes.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
