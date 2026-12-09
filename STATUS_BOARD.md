@@ -24,7 +24,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | Segment-stratum kinematics | **DERIVED** | Exact orbit and constrained flow derivations are recorded |
 | One-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Model-specific calculation audited; priority comparison remains incomplete |
 | Restricted hybrid homotopy | **PROVED FOR ONE PAIR** | One specified winding-1 / winding-3 pair only |
-| Full hybrid path classification | **OPEN** | Equal-parity injectivity and complete classification remain unproved |
+| Full hybrid path classification | **PROVED — CONDITIONAL ON NONEMPTY PATH SPACE** | Exactly two components distinguished by relative orientation parity in the declared finite-schedule globally (C^1), uniform (C^0) model |
 | Publication novelty | **UNRESOLVED** | Broader prior-art comparison remains required |
 | Cryptographic application/security | **NOT ESTABLISHED** | No hardness or security theorem |
 
