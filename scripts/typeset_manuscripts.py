@@ -52,7 +52,7 @@ def legacy_formula_to_tex(line: str) -> str:
         tex = re.sub(pattern, lambda _m, value=replacement: value, tex)
     tex = re.sub(r"\brho_([0-9]+)\b", lambda m: r"\rho_{" + m.group(1) + "}", tex)
     tex = re.sub(r"\|\|([^|]+)\|\|", lambda m: r"\lVert " + m.group(1) + r" \rVert", tex)
-    return r"\[" + tex + r"\]"
+    return "$\n" + tex + "\n$"
 
 
 def typeset_legacy_ascii_math(body: str) -> str:
