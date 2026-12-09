@@ -1,10 +1,10 @@
-THEOREM IX — DENSITY PERTURBATION, INERTIA RESPONSE AND A ROBUST STABILITY MARGIN
+THEOREM IX — DENSITY-DEPENDENT INERTIA, ROTATIONAL SPEED AND INTERMEDIATE-AXIS STABILITY
 Author: Md Safarujjaman
 Status: DENSITY-TO-INERTIA AND TORQUE-FREE ROTATIONAL STABILITY THEOREMS PROVED FOR A FIXED-SHAPE RIGID BODY; CONTINUOUS-CONTACT ROLLING AND MASS-FLUX DYNAMICS OUTSIDE SCOPE.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
-We separate density redistribution from mass exchange and derive first-order changes in mass, centre of mass and inertia. We then prove a quantitative Lyapunov bound: for a specified linearly exponentially stable reduced dynamics, sufficiently small induced changes in its state matrix preserve asymptotic stability. The result replaces a universal mass-destabilization ratio—which cannot exist without a dynamics—with a computable model-dependent margin.
+We separate frozen density-profile redistribution from mass exchange and derive the exact central-inertia perturbation, principal-moment and fixed-angular-momentum spin sensitivities. For a torque-free detached rigid-body interval, we derive the intermediate-axis instability exponent and a rigorous density-mode bound preserving the principal-moment ordering. The earlier Lyapunov matrix-perturbation estimate is retained as a general auxiliary stability tool, but the physical closure here is the explicit Euler-top flight model. The result replaces a universal total-mass destabilization ratio with a computable, density-mode-dependent inertia-gap criterion.
 
 1. CONTINUUM MASS PROPERTIES
 Let B be a fixed bounded body region and rho(x)>=0 an integrable density with M=int_B rho dV>0. Define
@@ -49,12 +49,12 @@ For the explicit torque-free flight model, stability is controlled by the orderi
 6. LIMITATIONS
 The new rotational-stability theorem applies to a frozen density profile during a torque-free detached flight interval. It does not model the transient internal flow while density is being redistributed, mass entering or leaving the body, or continuous support-constrained rolling. Open-system mass exchange requires momentum-flux terms and a transport theorem. Continuous rolling stability requires a separate contact-constrained Euler/Lagrange linearization.
 
-7. OPEN GATES
-(A) Choose a material density transport law or boundary mass-flux law.
-(B) Derive mass, centre, inertia and momentum balances with consistent moving-frame conventions.
-(C) Derive the actual reduced oloid/contact dynamics and identify its reference equilibrium or trajectory.
-(D) Compute or rigorously bound K_M,K_c,K_I and the Lyapunov margin.
-(E) Check the sufficient bound against nonlinear simulation and independent analysis; do not equate loss of the sufficient bound with instability.
+7. REMAINING PHYSICAL GATES
+(A) The frozen-profile density-to-inertia map and torque-free intermediate-axis flight stability are now proved.
+(B) A time-dependent density transport law, internal relative-momentum contribution and open-system boundary mass flux are not included; derive them before treating density as a dynamic state.
+(C) Continuous-contact rolling stability requires the actual oloid support-reaction and friction torques in Euler/Lagrange equations.
+(D) The exact density-mode threshold requires a specified admissible density field eta; obtain measured or independently justified material density modes for a physical specimen.
+(E) Validate the flight-phase model against a rigid-body simulation or experiment; a numerical match does not replace the analytical scope conditions.
 
 8. VERIFICATION
 The dedicated suite checks density-variation identities on discrete quadrature, fixed-angular-momentum response, Lyapunov inequalities and stability preservation for deterministic matrix perturbations. It is numerical regression, not proof of a physical oloid stability threshold.
