@@ -283,7 +283,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             self.assertNotRegex(prose_text, r"(?<!\\)\bpi/", source.name)
             self.assertNotIn("\\\\(", text, source.name)
 
-    def test_all_nine_manuscripts_reference_existing_svg_figures(self):
+    def test_all_ten_manuscripts_reference_existing_svg_figures(self):
         root = Path(__file__).resolve().parents[1]
         for source_rel, _output_rel in MODULE.JOBS:
             source = root / "manuscripts" / source_rel
@@ -293,9 +293,9 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
 
-    def test_nine_canonical_vector_figure_sources_exist(self):
+    def test_ten_canonical_vector_figure_sources_exist(self):
         root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"
-        self.assertEqual(len(list(root.glob("figure_*.svg"))), 9)
+        self.assertEqual(len(list(root.glob("figure_*.svg"))), 10)
         for svg in root.glob("figure_*.svg"):
             self.assertIn("<svg", svg.read_text(encoding="utf-8"))
 
@@ -313,6 +313,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
             "Theorem-VII/Manuscript_Theorem_VII.text": "figure_VII_segment_impact.svg",
             "Theorem-VIII/Manuscript_Theorem_VIII.text": "figure_VIII_rolling_thermal.svg",
             "Theorem-IX/Manuscript_Theorem_IX.text": "figure_IX_density_stability.svg",
+            "Theorem-X/Manuscript_Theorem_X.text": "figure_X_scale_frame_covariance.svg",
         }
         for source_rel, figure_name in expected.items():
             source = root / "manuscripts" / source_rel
@@ -320,7 +321,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
             self.assertIn(figure_name, body, f"{source_rel} does not reference {figure_name}")
             self.assertTrue((root / "manuscripts" / "figures" / figure_name).is_file())
 
-    def test_svg_changes_trigger_build_and_artifact_contains_nine_individual_pdfs_plus_core_master(self):
+    def test_svg_changes_trigger_build_and_artifact_contains_ten_individual_pdfs_plus_core_master(self):
         root = Path(__file__).resolve().parents[1]
         workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
         self.assertIn('"manuscripts/figures/*.svg"', workflow)
@@ -328,7 +329,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
-        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 10)
+        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 11)
 
 
 class DisplayMathIntegrityTests(unittest.TestCase):
