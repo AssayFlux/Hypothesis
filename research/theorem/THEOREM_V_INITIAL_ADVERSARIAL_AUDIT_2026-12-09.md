@@ -1,5 +1,7 @@
 # Theorem V — Initial adversarial audit of the model, tie-stopping, and rectangle steering
 
+> **Supersession notice (9 December 2026):** This initial checkpoint recorded V3 as partial. That status is superseded by the complete [Gate V3 uniform small-translation steering proof](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md). V3 is now PROVED. The calculations and V0–V2 dispositions below remain controlling.
+
 **Author:** Md Safarujjaman  
 **Date:** 2026-12-09  
 **Canonical branch:** `Alpha`  
@@ -161,3 +163,8 @@ Until these six items are written and checked, HOM-31 remains **OPEN — analyti
 - The analytic-core IFT does not prove the connector cutoff construction.
 - No fibration, weak equivalence, nonemptiness for all endpoint pairs, or homotopy-group conclusion is established by this audit.
 - Theorem IV remains unchanged at its previously proved scope.
+
+
+## Superseding Gate V3 result
+
+The former V3 partial disposition in §4–§7 is superseded by [THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md](THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md). The complete cutoff/connector family, strict-contact inequalities, exact translation, finite-schedule admissibility and continuity at zero have now been proved. HOM-31 is PROVED.
