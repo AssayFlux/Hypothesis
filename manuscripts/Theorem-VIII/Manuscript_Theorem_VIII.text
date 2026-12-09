@@ -1,6 +1,6 @@
 THEOREM VIII — LONG-TIME ENTROPY CRITERION FOR DISSIPATIVE ROLLING
 Author: Md Safarujjaman
-Status: CONDITIONAL ANALYTIC THEOREM PROVED; CONSTITUTIVE ROLLING MODEL AND PHYSICAL INPUTS OPEN.
+Status: ANALYTIC ROLLING-RESISTANCE AND LUMPED-THERMAL THEOREMS PROVED UNDER THE DECLARED CONSTITUTIVE MODEL; MATERIAL CALIBRATION OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
@@ -39,12 +39,17 @@ In ideal rigid rolling with a stationary instantaneous contact and static fricti
 6. FIRST-LAW COMPATIBILITY
 For a closed subsystem, use E_dot=W_dot+sum_k Q_dot_k with heat entering positive. The entropy balance is S_dot_sys=sum_k Q_dot_k/T_k+sigma_dot, sigma_dot>=0. D must be accounted for as conversion from mechanical to internal energy, not double-counted as external heat input. If the body, substrate or environment are separated into different system boundaries, their heat and entropy transfers must be tracked consistently.
 
-7. OPEN GATES
-(A) Derive D(t) from a specified contact/rolling constitutive law.
-(B) Specify thermal capacity, spatial temperature field, heat partition and reservoir coupling.
-(C) Prove global existence and temperature bounds for the coupled mechanical-thermal trajectory.
-(D) Determine D(t) asymptotics for specified forcing and rolling regimes.
-(E) Extend to open systems with mass and entropy fluxes only after defining the control volume.
+7. REMAINING PHYSICAL LIMITS
+(A) The minimal constitutive law is now specified as a measurable linear generalized rolling-resistance couple Q_r=-c_r theta_dot, with D=c_r theta_dot^2.
+(B) The lumped thermal model, reservoir conductance, entropy balance and global positive temperature bounds are proved in the new closure dossier.
+(C) Calibrate c_r, C and h for the actual oloid/substrate/material pair; the theorem does not infer them from geometry.
+(D) Spatially varying temperature, nonlinear viscoelasticity, microslip, wear, and switching between contact strata require richer models.
+(E) Open-system mass/entropy fluxes remain outside the closed body-plus-reservoir thermal model.
 
 8. VERIFICATION
 The dedicated suite tests the integral comparison, power-law convergence threshold and zero-dissipation limit over deterministic parameter grids. It cannot validate a constitutive law or establish an actual oloid temperature field.
+
+
+9. PHYSICAL CLOSURE — COAST-DOWN AND INDEFINITELY DRIVEN ROLLING
+
+The new [rolling-resistance and thermal closure](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) specifies the effective inertia J(theta), dissipative generalized torque -c_r theta_dot, dissipated power D=c_r theta_dot^2, and lumped heat equation C T_dot=D-h(T-T_a). It proves finite total entropy for unforced coast-down and linearly divergent entropy for indefinitely driven nonzero rolling speed. Thus the infinite-duration question now has two distinct physically interpretable answers under a calibrated constitutive model. The new independent physical regression is `test_theorem_viii_rolling_thermal_physical.py`.
