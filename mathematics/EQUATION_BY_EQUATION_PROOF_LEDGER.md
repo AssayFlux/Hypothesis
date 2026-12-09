@@ -597,3 +597,18 @@ a contradiction.
 ## Whole-series equation-to-theorem control
 
 The equation ledger supports the full Theorem I–V series, not Theorem V alone. Use the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) to map equations E01–E09 to Theorem I, E15–E23 to Theorem II, E30 and Appendix A to Theorem III, the Theorem IV Gate 0–6 records to Theorem IV, and V1–V6 records to Theorem V. The local point-contact connection and algebraic transport sections are supporting results, not additional numbered theorems.
+
+
+## J. Theorem VI — synchronized hybrid J1
+
+For \(G=SE(3)\), finite discrete \(M=\{P_1,P_2,S\}\), and \(E=G\times M\) with
+\[
+d_E((g,a),(\tilde g,b))=\max\{\min(1,d_0(g,\tilde g)),\mathbf1_{a\ne b}\},
+\]
+the synchronized J1 metric is
+\[
+d_{\mathrm{hJ1}}(z,\tilde z)=\inf_{\lambda\in\Lambda}
+\left(\|\lambda-\mathrm{id}\|_\infty\vee
+\sup_t d_E(z(\lambda(t)),\tilde z(t))\right).
+\]
+If \(d_{\mathrm{hJ1}}(z_n,z)\to0\), then eventually the reduced mode words agree exactly and corresponding jump times converge. The converse holds when the same words agree and the pose components converge uniformly after the piecewise-linear switch-matching time changes. The proof is in [Theorem VI](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). This is a topological theorem; finite regression tests are consistency checks only.

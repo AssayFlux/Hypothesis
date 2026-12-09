@@ -49,6 +49,10 @@
       "CostaVillegasGarciaNaranjo2025AffineRolling",
       "BorisovMamaevBizyaev2013RubberRolling",
       "Hatcher2002AlgebraicTopology"
+    ],
+    "Theorem-VI": [
+      "Kern2024SkorokhodTopologies",
+      "FreemanSwart2026SkorokhodPathSpace"
     ]
   }
 }

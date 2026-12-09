@@ -255,7 +255,7 @@ if __name__ == "__main__":
 
 
 class ManuscriptFigureIntegrationTests(unittest.TestCase):
-    def test_all_six_manuscripts_reference_existing_svg_figures(self):
+    def test_all_seven_manuscripts_reference_existing_svg_figures(self):
         root = Path(__file__).resolve().parents[1]
         for source_rel, _output_rel in MODULE.JOBS:
             source = root / "manuscripts" / source_rel
@@ -265,9 +265,9 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
 
-    def test_five_canonical_vector_figure_sources_exist(self):
+    def test_six_canonical_vector_figure_sources_exist(self):
         root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"
-        self.assertEqual(len(list(root.glob("figure_*.svg"))), 5)
+        self.assertEqual(len(list(root.glob("figure_*.svg"))), 6)
         for svg in root.glob("figure_*.svg"):
             self.assertIn("<svg", svg.read_text(encoding="utf-8"))
 
@@ -281,6 +281,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
             "Theorem-III/Manuscript_Theorem_III.text": "figure_III_homotopy.svg",
             "Theorem-IV/Manuscript_Theorem_IV.text": "figure_IV_components.svg",
             "Theorem-V/Manuscript_Theorem_V.text": "figure_V_fibration.svg",
+            "Theorem-VI/Manuscript_Theorem_VI.text": "figure_VI_mode_itinerary.svg",
         }
         for source_rel, figure_name in expected.items():
             source = root / "manuscripts" / source_rel
@@ -293,5 +294,5 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
         self.assertIn('"manuscripts/figures/*.svg"', workflow)
         self.assertIn("manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
-        self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf", workflow)
+        self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)

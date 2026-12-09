@@ -36,7 +36,7 @@ jobs:
       - name: Test mathematical typesetting adapter
         run: python3 -m unittest discover -s tests -v
 
-      - name: Build all six PDFs with mathematical typesetting
+      - name: Build all seven PDFs with mathematical typesetting
         run: python3 scripts/typeset_manuscripts.py
 
       - name: Upload generated PDFs for visual review
@@ -49,7 +49,8 @@ jobs:
             manuscripts/Theorem-III/Manuscript_Theorem_III.pdf
             manuscripts/Theorem-IV/Manuscript_Theorem_IV.pdf
             manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
-            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf
+            manuscripts/Theorem-VI/Manuscript_Theorem_VI.pdf
+            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf
           if-no-files-found: error
           retention-days: 14
 
@@ -62,6 +63,7 @@ jobs:
           git add manuscripts/Theorem-III/Manuscript_Theorem_III.pdf
           git add manuscripts/Theorem-IV/Manuscript_Theorem_IV.pdf
           git add manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
+          git add manuscripts/Theorem-VI/Manuscript_Theorem_VI.pdf
           git add manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf
           if git diff --cached --quiet; then
             echo "Typeset PDFs are already current."

@@ -117,3 +117,12 @@ The requested all-theorems paper must contain I–V, their complete hypotheses a
 
 
 **Logical hierarchy for the integrated paper:** Theorem III is a specified pairwise instance subsumed by Theorem IV's equal-parity connectivity (with matching hypotheses); retain it as an explicit constructive result, not as a full classification. Theorem V strengthens IV and implies its nonempty two-component conclusion if V is accepted. Theorem II remains a separate segment-stratum holonomy result, not an assumed dependency of the path-space theorems. See [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+
+
+## Theorem VI — Mode-itinerary rigidity and compactness in synchronized hybrid J1
+
+**State space.** Finite-switch hybrid paths \(z=(g,m)\), with continuous \(SE(3)\)-valued pose \(g\), right-continuous finite-state mode signal \(m\in\{P_1,P_2,S\}\), and one common Skorokhod time change for the product state.
+
+**Statement.** Hybrid J1 convergence is equivalent to eventual equality of the reduced ordered mode itinerary, convergence of the corresponding switch times, and uniform convergence of the pose after the same switch-matching time changes. Consequently the itinerary is locally constant and invariant under continuous hybrid-J1 homotopies. A fold that creates or deletes a nonempty mode interval is not hybrid-J1 continuous. Families with uniformly bounded switch count, a positive dwell-time lower bound, and relatively compact pose components are relatively compact in the ambient hybrid-J1 space.
+
+**Status:** Internal proof complete for the finite-switch ambient model and its restriction to the stated admissible subset. The theorem gives a necessary itinerary invariant, not a complete component classification within each itinerary. Infinite-switch/Zeno schedules remain open. The general J1 machinery is established mathematics; no novelty claim is made for it. See [Theorem VI manuscript](../manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).

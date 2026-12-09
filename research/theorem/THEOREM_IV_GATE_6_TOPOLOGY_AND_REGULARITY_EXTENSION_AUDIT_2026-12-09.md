@@ -165,7 +165,7 @@ If these hypotheses are proved for a particular body, the architecture of Gates 
 | 6.1 | Same admissible set, induced \(C^1\) topology | **PROVED — Theorem 6.2** |
 | 6.2 | Same admissible set, induced \(W^{1,p}\), \(1\le p\le\infty\) | **PROVED — Theorem 6.3** |
 | 6.3a | Pose-only Skorohod \(J_1\) | **PROVED equivalent to uniform \(C^0\)** |
-| 6.3b | Mode-labelled hybrid \(J_1\) | **NOT TRANSFERRED — fold excursion obstruction** |
+| 6.3b | Mode-labelled hybrid \(J_1\) | **PARTIALLY CLOSED BY THEOREM VI — itinerary invariant proved; full classification not transferred** |
 | 6.4 | Finite velocity corners, finite piecewise-\(C^1\) schedules | **PROVED — Theorem 6.6** |
 | 6.5 | Infinite switches / Zeno | **OPEN — former Lemma 6.7 withdrawn; preimage defect** |
 | 6.6 | Other convex rolling bodies | **Convexity-alone transfer refuted; per-body transfer open** |
@@ -187,3 +187,8 @@ No claim is made for the mode-labelled hybrid \(J_1\) topology, merely-\(W^{1,p}
 ## Correction notice — 9 December 2026
 
 The detailed correction in [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md) is controlling wherever an earlier paragraph in this audit conflicts with it. The finite-corner conclusion survives with a piecewise-cubic time change fixing each exceptional time. The former infinite-switch Lemma 6.7 is withdrawn because it does not flatten the preimage of the exceptional set. Gate 6.5 is open; convexity-alone transfer in Gate 6.6 is refuted, while a positive per-body transfer remains open.
+
+
+## Theorem VI follow-up — 9 December 2026
+
+The former Proposition 6.5 fold-excursion obstruction is now strengthened by Theorem VI. The synchronized hybrid J1 convergence criterion forces eventual exact agreement of the reduced finite mode itinerary; hence itinerary is locally constant and invariant under every continuous hybrid-J1 homotopy. The theorem also gives a dwell-time compactness criterion and a shrinking-pulse noncompactness example. This closes the topological mechanism behind the fold obstruction, but **does not** classify the components inside each fixed itinerary stratum or transfer Theorem IV's parity classification to hybrid J1. The exact proof and hypotheses are in [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).

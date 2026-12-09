@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the six canonical SABNAM manuscripts with Pandoc + XeLaTeX."""
+"""Build six theorem manuscripts and the canonical SABNAM master with Pandoc + XeLaTeX."""
 from pathlib import Path
 import re
 import shutil
@@ -14,8 +14,9 @@ JOBS = [
     ("Theorem-III/Manuscript_Theorem_III.text", "Theorem-III/Manuscript_Theorem_III.pdf"),
     ("Theorem-IV/Manuscript_Theorem_IV.text", "Theorem-IV/Manuscript_Theorem_IV.pdf"),
     ("Theorem-V/Manuscript_Theorem_V.text", "Theorem-V/Manuscript_Theorem_V.pdf"),
-    ("MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text",
-     "MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.pdf"),
+    ("Theorem-VI/Manuscript_Theorem_VI.text", "Theorem-VI/Manuscript_Theorem_VI.pdf"),
+    ("MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text",
+     "MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf"),
 ]
 
 

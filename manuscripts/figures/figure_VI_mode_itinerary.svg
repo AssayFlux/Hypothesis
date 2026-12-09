@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="1000" height="520" rx="22" fill="#fbfcfe"/>
+<text x="48" y="52" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172b4d">A shrinking mode interval cannot vanish in synchronized hybrid J1</text>
+<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" fill="#52657a">Pose remains fixed; the discrete mode signal changes on a nonempty interval.</text>
+<g font-family="Arial,sans-serif" font-size="18" fill="#23344d">
+<text x="50" y="160" font-weight="700">Limit mode m₀</text>
+<text x="50" y="285" font-weight="700">Approximation mₙ</text>
+</g>
+<g>
+<rect x="250" y="125" width="650" height="56" rx="9" fill="#dbeafe"/>
+<text x="575" y="160" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">A</text>
+<rect x="250" y="250" width="305" height="56" rx="9" fill="#dbeafe"/>
+<rect x="555" y="250" width="70" height="56" rx="7" fill="#fbbf24"/>
+<rect x="625" y="250" width="275" height="56" rx="9" fill="#dbeafe"/>
+<text x="400" y="285" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">A</text>
+<text x="590" y="285" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#713f12">B</text>
+<text x="760" y="285" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#1e40af">A</text>
+</g>
+<g stroke="#64748b" stroke-width="2" fill="none">
+<path d="M250 202 H900"/>
+<path d="M555 316 V345 M625 316 V345"/>
+<path d="M555 335 H625"/>
+</g>
+<text x="590" y="375" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#92400e">duration εₙ → 0, but interval remains nonempty</text>
+<rect x="50" y="410" width="900" height="76" rx="14" fill="#eef2f7"/>
+<text x="78" y="442" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Pose-only J1:</text>
+<text x="235" y="442" font-family="Arial,sans-serif" font-size="18" fill="#334155">converges (the pose is unchanged).</text>
+<text x="78" y="470" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Hybrid J1:</text>
+<text x="235" y="470" font-family="Arial,sans-serif" font-size="18" fill="#334155">distance ≥ 1 because a time change cannot erase mode B.</text>
+</svg>

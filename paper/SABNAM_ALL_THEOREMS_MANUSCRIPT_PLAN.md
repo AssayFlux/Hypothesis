@@ -1,4 +1,4 @@
-# SABNAM — six-manuscript production plan for Theorems I–V
+# SABNAM — theorem manuscript production plan for Theorems I–VI
 
 **Author:** Md Safarujjaman  
 **Programme:** SABNAM  
@@ -132,3 +132,9 @@ The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all five theor
 The five theorem-specific text manuscripts and the integrated master text are present, and all six matching PDFs have been rebuilt and visually inspected. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
+
+## 9 December 2026 — Theorem VI and seven-PDF production update
+
+Theorem VI is added as a separate theorem-specific source in the manuscripts/Theorem-VI directory. It formalizes synchronized mode-labelled J1 convergence, exact itinerary matching, homotopy invariance of the reduced mode word, and a dwell-time compactness criterion. It is not a full component classification inside an itinerary stratum, and it does not resolve Zeno schedules. The master manuscript is extended to Theorems I–VI and renamed Master_Manuscript_All_Six_Theorems.text.
+
+The typesetting pipeline now builds seven PDFs: six theorem-specific manuscripts plus the integrated master. The earlier six-PDF production records remain historical and are superseded for the current seven-document set. All PDFs must be rebuilt and the new Theorem VI/master PDFs inspected before the production stage can be called complete.

@@ -11,7 +11,7 @@
 
 ## 1. Executive inventory
 
-The canonical numbered series currently contains five results. Their numbering is preserved.
+The canonical numbered series now contains six results. Theorem VI is a separate topology theorem and does not alter the statements or hypotheses of Theorems I–V.
 
 | Result | Canonical subject | Current internal disposition | Exact boundary / publication issue |
 |---|---|---|---|
@@ -20,6 +20,7 @@ The canonical numbered series currently contains five results. Their numbering i
 | Theorem III | Endpoint-preserving homotopy for one specified winding-1/winding-3 pair | Internal proof recorded for that pair | Pairwise result only. It is not a classification of all admissible paths. Independent specialist review remains open. |
 | Theorem IV | Full fixed-complete-endpoint hybrid path-component classification | Internal proof recorded, conditional on nonempty path space | Exactly two components, distinguished by relative orientation parity, for the declared finite-schedule, globally \(C^1\), uniform-\(C^0\) model, conditional on nonemptiness. Theorem V internally supplies nonemptiness for every complete endpoint pair in the same model. |
 | Theorem V | Weak homotopy type of the hybrid support-contact path space | V0–V6 internal proof dossier assembled | Orientation projection is internally argued to be a weak homotopy equivalence; V5 is Serre, not Hurewicz. Independent specialist review and priority assessment remain open. |
+| Theorem VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | Internal proof recorded at finite-switch scope | Itinerary is a homotopy invariant; compactness requires bounded switches, positive dwell time and relatively compact poses. No within-itinerary classification. |
 
 Theorem III, IV and V form a hierarchy, not three unrelated novelty claims:
 - III is the explicit winding-1/winding-3 pairwise construction. Since the two loops have the same relative parity, the stronger equal-parity connectivity conclusion of IV subsumes this pairwise existence statement when all hypotheses match. Keep III in the series as the explicit constructive example and historical proof module; do not double-count it as an independent classification result.
@@ -284,3 +285,8 @@ Theorem II is a separate segment-stratum dynamics/holonomy result; its full-cycl
 ## Current production addendum — 9 December 2026
 
 The all-five-theorem master text and its PDF are now present. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.
+
+
+## Theorem VI addition — 9 December 2026
+
+Theorem VI is a separate finite-mode topology result. In the synchronized J1 topology on \(SE(3)\times\{P_1,P_2,S\}\), convergence forces eventual exact agreement of the reduced mode itinerary after a common time change. The itinerary is locally constant and invariant under continuous homotopy. A positive dwell-time lower bound, a uniform switch-count bound and relative compactness of poses give ambient relative compactness. This result explains the fold-excursion obstruction in Gate 6.3b; it does **not** classify components within a fixed itinerary stratum and does not transfer Theorem IV's parity classification to mode-labelled J1. Infinite-switch/Zeno schedules remain open. The proof dossier is [here](theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).

@@ -37,7 +37,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; internal inclusion audit is recorded, external specialist review remains desirable |
 | IV | Full fixed-endpoint hybrid path classification | **INTERNALLY PROVED; NONEMPTY FOR EVERY ENDPOINT PAIR VIA V5** | Exactly two components, distinguished by relative orientation parity, in the declared finite-schedule globally (C^1), uniform (C^0) model; independent review open |
 | V | Weak homotopy type of the hybrid support-contact path space of the oloid | **INTERNAL PROOF DOSSIER COMPLETE; REVIEW OPEN** | Weak equivalence with the ordinary orientation path space for every complete endpoint pair, including tie endpoints; V5 is Serre, not Hurewicz; novelty unresolved |
-| V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
+| VI | Mode-itinerary rigidity and compactness in synchronized hybrid J1 | **INTERNALLY PROVED AT STATED SCOPE; REVIEW OPEN** | Exact finite-mode convergence criterion, itinerary homotopy invariant, and dwell-time compactness; no within-itinerary component classification |
 
 ## Theorem V — internal proof dossier and review status
 
@@ -451,3 +451,19 @@ The artifact upload originally matched eleven PDFs because the recursive glob al
 The five theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 36 entries; the crosswalk maps 39 theorem-reference positions across I–V. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
 
 The three additions were checked against the journal's primary PDF/catalogue, the arXiv record, and the Russian Journal of Nonlinear Dynamics publisher record. This closes the missing-key and theorem-list mapping defect, **not** the full bibliographic audit: all 36 records still require field-by-field publisher/DOI verification, and every claim still requires a substantive source-support review. The first CI run (48303335259) correctly failed because the test expected an unnumbered REFERENCES heading, while the manuscripts use numbered headings. The test has been corrected to parse the actual numbered heading; the corrected regression is pending a fresh Alpha run.
+
+
+## Theorem VI — synchronized hybrid J1 mode-itinerary rigidity (9 December 2026)
+
+**Status:** Internal proof complete at the stated ambient finite-switch scope; independent specialist review and model-specific priority assessment remain open.
+
+Theorem VI equips the continuous pose and finite-state right-continuous mode signal with one synchronized J1 time change. It proves:
+- hybrid J1 convergence forces eventual exact agreement of the reduced ordered mode itinerary;
+- switch times converge and can be matched by piecewise-linear time changes;
+- the mode itinerary is locally constant and invariant under every continuous hybrid-J1 homotopy;
+- pose projection is continuous, but pose-only J1 convergence does not imply hybrid J1 convergence;
+- bounded switch count, positive dwell time, and relative compactness of poses imply relative compactness in the ambient hybrid J1 space.
+
+The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The theorem does not classify components within one itinerary stratum and does not settle Zeno schedules. See [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) and [proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
+
+The previous Gate 6.3b statement “not transferred” remains correct for Theorem IV's full equal-parity classification. Theorem VI now proves a necessary discrete itinerary invariant; it does not establish the full component classification in hybrid J1.

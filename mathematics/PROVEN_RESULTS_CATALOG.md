@@ -175,3 +175,10 @@ This is an internal proof disposition, not peer review, exhaustive novelty confi
 ## Whole-series audit and manuscript control
 
 This catalogue is subordinate to the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). It records model-specific results, standard dependencies and exact non-claims; it is not a claim of external peer review. The active manuscript must include Theorems I–V under the [all-theorems plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+
+
+## H. Theorem VI — synchronized hybrid J1
+
+For finite-switch hybrid paths with continuous pose and finite discrete right-continuous mode signal, the synchronized J1 metric forces exact mode matching after a small common time change. The reduced ordered mode itinerary is therefore locally constant and invariant under continuous homotopy. A positive dwell-time lower bound, a uniform switch-count bound, and relative compactness of the pose family imply relative compactness in the ambient hybrid J1 path space.
+
+**Boundary:** the result does not classify components within a fixed itinerary, does not imply that Theorem IV's equal-parity classification transfers to hybrid J1, and does not settle Zeno schedules. The compactness result for an admissible subset requires that subset to be closed in the ambient hybrid J1 space. See the [Theorem VI proof dossier](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).

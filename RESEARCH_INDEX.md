@@ -144,3 +144,12 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Python test code](manuscripts/Mathematical-Verification/test_sabnam_formulas.py) — independent numerical regression checks for selected explicit identities.
 - [Recorded results](manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md) — successful expanded run 48293406033 (run 8; seven check groups) and the corrected diagnostic history.
 - [Master manuscript Appendix C](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text) — code listing and numerical results.
+
+
+## 4. Theorem VI — synchronized hybrid J1
+
+- [Theorem VI manuscript](manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) — exact convergence criterion, mode-itinerary rigidity, and dwell-time compactness.
+- [Theorem VI proof dossier](research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) — detailed proof and non-claims.
+- [Figure VI](manuscripts/figures/figure_VI_mode_itinerary.svg) — shrinking mode interval obstruction.
+
+Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity classification to synchronized hybrid J1.

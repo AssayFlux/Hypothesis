@@ -107,3 +107,8 @@ HOM-29 through HOM-35 have internal proof records at the exact finite-schedule g
 ## Whole-series review control
 
 The atomic claim register supports all five numbered theorems. Its theorem-level proof status must be read together with [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). Internal proof records are not external specialist verification. The active publication target is the all-theorems manuscript in paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md.
+
+
+| HOM-36 | Synchronized hybrid J1 convergence forces eventual exact reduced mode-itinerary agreement and convergent matched switch times | INTERNAL PROOF COMPLETE — Theorem VI | Finite-switch càdlàg mode signals in finite discrete alphabet; same time change acts on pose and mode. |
+| HOM-37 | Reduced mode itinerary is invariant under continuous synchronized hybrid-J1 homotopy | INTERNAL PROOF COMPLETE — Theorem VI | Local constancy from discrete mode metric; not a complete component invariant. |
+| HOM-38 | Bounded switch count, positive dwell time and relatively compact pose family imply ambient hybrid-J1 relative compactness | INTERNAL PROOF COMPLETE — Theorem VI | Closed admissible subfamilies inherit compactness only if closed in ambient hybrid J1. |

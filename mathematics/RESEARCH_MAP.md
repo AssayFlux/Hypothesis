@@ -91,3 +91,6 @@ These specialized audits preserve their original checkpoints. If a historical st
 ## Scope rule
 
 Every formula in the theorem series must have a declared domain, assumptions, notation and proof status. Supporting material may be retained separately when relevant but outside the current theorem. Numerical implementations, experiments and cryptographic claims are not part of the pure-mathematics theorem unless separately defined and proved.
+
+- [Theorem VI manuscript](../manuscripts/Theorem-VI/Manuscript_Theorem_VI.text) — synchronized hybrid J1 mode-itinerary rigidity and compactness.
+- [Theorem VI proof dossier](../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md) — exact convergence criterion, homotopy invariant and compactness proof.

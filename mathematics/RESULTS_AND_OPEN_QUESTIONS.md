@@ -91,3 +91,10 @@ Independent specialist review, exhaustive novelty/priority assessment and public
 The canonical series has five numbered theorems, I–V. Theorem I (support faces), II (segment-stratum flow and holonomy), III (one specified pairwise homotopy), IV (two-component classification conditional on nonemptiness), and V (weak homotopy type) must all be included in the final all-theorems manuscript. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
 
 See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [active all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+
+
+## Theorem VI — mode-labelled hybrid J1
+
+Theorem VI proves that synchronized hybrid J1 convergence preserves the reduced finite mode itinerary eventually, with matching switch times. The itinerary is a homotopy invariant. Pose-only J1 remains equivalent to uniform convergence on continuous pose paths, but it is strictly weaker than the synchronized mode-labelled topology. A positive dwell-time and bounded-switch compactness criterion is proved in the ambient path space.
+
+**Still open:** component classification within each fixed itinerary stratum; infinite-switch/Zeno schedules; closure of the exact globally-C1 no-slip admissible subset under hybrid J1. Theorem VI does not upgrade Theorem IV to hybrid J1.
