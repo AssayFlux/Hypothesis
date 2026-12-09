@@ -55,6 +55,10 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(chr(92) + "(C_1" + chr(92) + ")", result)
         already_math = r"Already \(B_r\) and \(\mathbb{R}^3\)."
         self.assertEqual(MODULE.legacy_inline_math(already_math), already_math)
+        link = "See [V5 endpoint proof](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md)."
+        self.assertEqual(MODULE.legacy_inline_math(link), link)
+        path = "- research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md"
+        self.assertEqual(MODULE.legacy_inline_math(path), path)
 
     def test_qed_inline_math_delimiter_is_preserved(self):
         slash = chr(92)
