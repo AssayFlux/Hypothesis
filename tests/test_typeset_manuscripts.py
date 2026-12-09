@@ -268,6 +268,9 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             self.assertNotIn("P=2 sqrt(2)", text, source.name)
             self.assertNotIn("U X U dagger", text, source.name)
             self.assertNotIn("U -> -U", text, source.name)
+            self.assertNotIn("40 pi/27", text, source.name)
+            self.assertNotIn("8 sqrt(3) pi", text, source.name)
+            self.assertNotIn("\\\\(", text, source.name)
 
     def test_all_seven_manuscripts_reference_existing_svg_figures(self):
         root = Path(__file__).resolve().parents[1]

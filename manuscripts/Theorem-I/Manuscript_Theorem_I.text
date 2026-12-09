@@ -9,7 +9,7 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-Let B_r be the convex hull of two equal-radius circles in perpendicular planes, with the centre of each circle lying on the other circle. This manuscript determines the exposed face selected by every nonzero linear support direction. The support minimum is the smaller of two explicit circle minima. If the two minima are unequal, the exposed face is a single point on the uniquely active circle. If they are equal, both circles have unique active points and the exposed face is the closed segment joining them. The proof includes the cases in which one projected support direction vanishes; in those cases the corresponding whole circle is not active. On the tie set, the segment is orthogonal to the support direction and has length \\(\\sqrt{3}r\\). The constant segment length is a classical oloid property and is included as a consistency result, not claimed as new. The main contribution of this manuscript is a complete support-face classification for the stated coordinate model, with all degeneracies made explicit.
+Let B_r be the convex hull of two equal-radius circles in perpendicular planes, with the centre of each circle lying on the other circle. This manuscript determines the exposed face selected by every nonzero linear support direction. The support minimum is the smaller of two explicit circle minima. If the two minima are unequal, the exposed face is a single point on the uniquely active circle. If they are equal, both circles have unique active points and the exposed face is the closed segment joining them. The proof includes the cases in which one projected support direction vanishes; in those cases the corresponding whole circle is not active. On the tie set, the segment is orthogonal to the support direction and has length \(\sqrt{3}r\). The constant segment length is a classical oloid property and is included as a consistency result, not claimed as new. The main contribution of this manuscript is a complete support-face classification for the stated coordinate model, with all degeneracies made explicit.
 
 KEYWORDS
 
@@ -102,8 +102,8 @@ B-A-y=0.
 
 On the tie set, the segment vector d_r=b_2-b_1 satisfies
 
-\\(d_r\\cdot q=0\\),
-\\(\\|d_r\\|=\\sqrt{3}r\\).
+\(d_r\cdot q=0\),
+\(\|d_r\|=\sqrt{3}r\).
 
 4. PROOF OF THEOREM I
 
@@ -307,7 +307,7 @@ Substitution yields
 
 Scaling both circles by r scales the endpoint difference by r. Therefore
 
-\\(\\|d_r\\|=\\sqrt{3}r\\).
+\(\|d_r\|=\sqrt{3}r\).
 
 This completes the proof. QED.
 
@@ -336,7 +336,7 @@ The theorem gives a complete active-face classification for every nonzero suppor
 
 6.2 Segment geometry
 
-On the tie set, the segment is tangent to the support plane because \\(d_r\\cdot q=0\\), and its length is sqrt(3)r. These are geometric facts about this particular oloid model.
+On the tie set, the segment is tangent to the support plane because \(d_r\cdot q=0\), and its length is \(\sqrt{3}r\). These are geometric facts about this particular oloid model.
 
 6.3 Quantitative near-tie branch stability
 
@@ -370,7 +370,7 @@ The later segment-stratum and hybrid path-space theorems require additional hypo
 
 7. RELATION TO PRIOR WORK AND NOVELTY BOUNDARY
 
-The body B_r is the classical oloid. Dirnböck and Stachel define the oloid as the convex hull of two unit circles in perpendicular planes, use the same coordinate equations, and prove that the generators of the bounding torse have constant length \\(\\sqrt{3}\\) (Journal for Geometry and Graphics 1 (1997), 105–118). Their result makes clear that the constant segment-length identity in this manuscript is established prior geometry, not a new discovery.
+The body B_r is the classical oloid. Dirnböck and Stachel define the oloid as the convex hull of two unit circles in perpendicular planes, use the same coordinate equations, and prove that the generators of the bounding torse have constant length \(\sqrt{3}\) (Journal for Geometry and Graphics 1 (1997), 105–118). Their result makes clear that the constant segment-length identity in this manuscript is established prior geometry, not a new discovery.
 
 Kuleshov, Hubbard, Peterson, and Gede study the oloid as the convex hull of two equal-radius disks in perpendicular planes and analyze its no-slip motion on a horizontal plane (Russian Journal of Nonlinear Dynamics 7 (2011), no. 4, 825–835, DOI 10.20537/nd1104006). Bäsel (2018) studies integral-geometric properties of the same convex body.
 

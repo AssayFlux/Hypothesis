@@ -80,7 +80,7 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-Let B_r be the convex hull of two equal-radius circles in perpendicular planes, with the centre of each circle lying on the other circle. This manuscript determines the exposed face selected by every nonzero linear support direction. The support minimum is the smaller of two explicit circle minima. If the two minima are unequal, the exposed face is a single point on the uniquely active circle. If they are equal, both circles have unique active points and the exposed face is the closed segment joining them. The proof includes the cases in which one projected support direction vanishes; in those cases the corresponding whole circle is not active. On the tie set, the segment is orthogonal to the support direction and has length \\(\\sqrt{3}r\\). The constant segment length is a classical oloid property and is included as a consistency result, not claimed as new. The main contribution of this manuscript is a complete support-face classification for the stated coordinate model, with all degeneracies made explicit.
+Let B_r be the convex hull of two equal-radius circles in perpendicular planes, with the centre of each circle lying on the other circle. This manuscript determines the exposed face selected by every nonzero linear support direction. The support minimum is the smaller of two explicit circle minima. If the two minima are unequal, the exposed face is a single point on the uniquely active circle. If they are equal, both circles have unique active points and the exposed face is the closed segment joining them. The proof includes the cases in which one projected support direction vanishes; in those cases the corresponding whole circle is not active. On the tie set, the segment is orthogonal to the support direction and has length \(\sqrt{3}r\). The constant segment length is a classical oloid property and is included as a consistency result, not claimed as new. The main contribution of this manuscript is a complete support-face classification for the stated coordinate model, with all degeneracies made explicit.
 
 KEYWORDS
 
@@ -171,8 +171,8 @@ B-A-y=0.
 
 On the tie set, the segment vector d_r=b_2-b_1 satisfies
 
-\\(d_r\\cdot q=0\\),
-\\(\\|d_r\\|=\\sqrt{3}r\\).
+\(d_r\cdot q=0\),
+\(\|d_r\|=\sqrt{3}r\).
 
 4. PROOF OF THEOREM I
 
@@ -376,7 +376,7 @@ Substitution yields
 
 Scaling both circles by r scales the endpoint difference by r. Therefore
 
-\\(\\|d_r\\|=\\sqrt{3}r\\).
+\(\|d_r\|=\sqrt{3}r\).
 
 This completes the proof. QED.
 
@@ -405,9 +405,25 @@ The theorem gives a complete active-face classification for every nonzero suppor
 
 6.2 Segment geometry
 
-On the tie set, the segment is tangent to the support plane because \\(d_r\\cdot q=0\\), and its length is sqrt(3)r. These are geometric facts about this particular oloid model.
+On the tie set, the segment is tangent to the support plane because \(d_r\cdot q=0\), and its length is \(\sqrt{3}r\). These are geometric facts about this particular oloid model.
 
-6.3 What does not follow
+6.3 Quantitative near-tie branch stability
+
+Define the support-minimum gap for radius \(r>0\) by
+\[
+\Delta_r(q)=m_1(q)-m_2(q)=r(B(q)-A(q)-y),
+\quad
+A(q)=\sqrt{x^2+y^2},\quad B(q)=\sqrt{y^2+z^2}.
+\]
+For any unit directions \(q,q'\in S^2\),
+\[
+|\Delta_r(q)-\Delta_r(q')|\le 3r\|q-q'\|_2.
+\]
+Indeed, \(A\) and \(B\) are norms of orthogonal coordinate projections and are each 1-Lipschitz; the coordinate function \(y\) is also 1-Lipschitz. The triangle inequality gives the stated bound.
+
+Consequently, if \(|\Delta_r(q)|>3r\delta\), then every unit direction \(q'\) with \(\|q-q'\|_2\le\delta\) has the same strict sign of \(\Delta_r\), and therefore the same active generating circle. Positive \(\Delta_r\) means circle 2 is active; negative \(\Delta_r\) means circle 1 is active. This estimate remains valid when \(A=0\) or \(B=0\), since the projection norms remain Lipschitz. It controls branch identity and support-minimum margin only; it does not assert a uniform Lipschitz bound for the active point coordinates near a zero projection.
+
+6.4 What does not follow
 
 The theorem does not determine:
 - a time-dependent angular velocity;
@@ -422,7 +438,7 @@ The later segment-stratum and hybrid path-space theorems require additional hypo
 
 7. RELATION TO PRIOR WORK AND NOVELTY BOUNDARY
 
-The body B_r is the classical oloid. Dirnböck and Stachel define the oloid as the convex hull of two unit circles in perpendicular planes, use the same coordinate equations, and prove that the generators of the bounding torse have constant length \\(\\sqrt{3}\\) (Journal for Geometry and Graphics 1 (1997), 105–118). Their result makes clear that the constant segment-length identity in this manuscript is established prior geometry, not a new discovery.
+The body B_r is the classical oloid. Dirnböck and Stachel define the oloid as the convex hull of two unit circles in perpendicular planes, use the same coordinate equations, and prove that the generators of the bounding torse have constant length \(\sqrt{3}\) (Journal for Geometry and Graphics 1 (1997), 105–118). Their result makes clear that the constant segment-length identity in this manuscript is established prior geometry, not a new discovery.
 
 Kuleshov, Hubbard, Peterson, and Gede study the oloid as the convex hull of two equal-radius disks in perpendicular planes and analyze its no-slip motion on a horizontal plane (Russian Journal of Nonlinear Dynamics 7 (2011), no. 4, 825–835, DOI 10.20537/nd1104006). Bäsel (2018) studies integral-geometric properties of the same convex body.
 
@@ -444,7 +460,7 @@ Review status:
 - Internal adversarial re-derivation recorded on 9 December 2026.
 - No external specialist review has been obtained.
 - No exhaustive novelty or priority review has been completed.
-- No numerical near-tie error bound is claimed.
+- The global 3r-Lipschitz near-tie support-margin bound is proved in §6.3; deterministic regression checks are recorded in the verification directory.
 - This draft is not peer-reviewed and is not submission-ready.
 
 9. REFERENCES
@@ -485,7 +501,7 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-For the convex-hull support model generated by two equal-radius perpendicular circles, the support tie set is a closed curve on the unit sphere of body-frame support directions. On a positive-duration segment-contact interval, no-slip at both endpoints forces the spatial angular velocity to be parallel to the world segment. With a prescribed scalar control, the support direction therefore follows a fixed one-dimensional vector field on the tie curve, up to time reparameterization. This manuscript derives a global angular parameter, the quartic first integral, and the normalized elliptic period \\(P=2\\sqrt{2}K(-1/8)\\), where K uses the elliptic parameter convention. It also derives the ruling-direction angular rate, the orientation return in SO(3), the continuous SU(2) sign change, and the exact full-cycle horizontal translation. The reference-pose translation is (40 pi/27, -8 sqrt(2) pi/27, 0) for unit radius. The calculations are model-specific prescribed-control kinematics, not a force-driven rolling law. The underlying oloid geometry, constant ruling length, and classical rolling mechanics are prior art; no priority claim is made for the residual closed-cycle expressions.
+For the convex-hull support model generated by two equal-radius perpendicular circles, the support tie set is a closed curve on the unit sphere of body-frame support directions. On a positive-duration segment-contact interval, no-slip at both endpoints forces the spatial angular velocity to be parallel to the world segment. With a prescribed scalar control, the support direction therefore follows a fixed one-dimensional vector field on the tie curve, up to time reparameterization. This manuscript derives a global angular parameter, the quartic first integral, and the normalized elliptic period \(P=2\sqrt{2}K(-1/8)\), where K uses the elliptic parameter convention. It also derives the ruling-direction angular rate, the orientation return in SO(3), the continuous SU(2) sign change, and the exact full-cycle horizontal translation. The reference-pose translation is \((40\pi/27,-8\sqrt{2}\pi/27,0)\) for unit radius. The calculations are model-specific prescribed-control kinematics, not a force-driven rolling law. The underlying oloid geometry, constant ruling length, and classical rolling mechanics are prior art; no priority claim is made for the residual closed-cycle expressions.
 
 KEYWORDS
 
@@ -507,7 +523,7 @@ C_1 = { (x,y,0) : x^2+(y+1/2)^2=1 },
 C_2 = { (0,y,z) : (y-1/2)^2+z^2=1 },
 B = conv(C_1 union C_2).
 
-The physical radius is r>0; the unit-radius model is scaled by \\(r\\). Let \\(n\\) be a fixed unit world support-plane normal, \\(R\\in\\mathrm{SO}(3)\\) the body-to-world rotation, and
+The physical radius is r>0; the unit-radius model is scaled by \(r\). Let \(n\) be a fixed unit world support-plane normal, \(R\in\mathrm{SO}(3)\) the body-to-world rotation, and
 
 q=R^T n=(x,y,z) in S^2.
 
@@ -582,7 +598,7 @@ The vector field is smooth and nonvanishing along the closed tie curve. Its scal
 
 One complete forward traversal has normalized period
 
-\\(P=2\\sqrt{2}K(-1/8)\\),
+\(P=2\sqrt{2}K(-1/8)\),
 
 where K(m)=integral_0^(pi/2) (1-m sin^2(theta))^(-1/2) dtheta uses the elliptic parameter m.
 
@@ -590,7 +606,7 @@ If e=R d is the world segment direction and alpha is its oriented angle in the f
 
 d alpha/dtau=4y.
 
-One complete traversal returns the orientation to its initial value in \\(\\mathrm{SO}(3)\\), while its continuous \\(\\mathrm{SU}(2)\\) lift changes sign. The horizontal translation after one complete traversal has magnitude \\(8\\sqrt{3}\\pi r/9\\). More precisely, if theta is the global tie-curve parameter defined below and alpha_* is the phase constant in
+One complete traversal returns the orientation to its initial value in \(\mathrm{SO}(3)\), while its continuous \(\mathrm{SU}(2)\) lift changes sign. The horizontal translation after one complete traversal has magnitude \(8\sqrt{3}\pi r/9\). More precisely, if theta is the global tie-curve parameter defined below and alpha_* is the phase constant in
 
 \[
 alpha(theta)=alpha_*-2 arcsin(cos(theta)/3),
@@ -788,7 +804,7 @@ where alpha_* is constant along the orbit. This formula is continuous through al
 
 7. ORIENTATION HOLONOMY AND THE SPINOR LIFT
 
-The lift R(t) is horizontal for the standard bundle \\(\\mathrm{SO}(3)\\to S^2\\) given by \\(R\\mapsto R^Tn\\). Indeed the spatial angular velocity \\(\\omega_s\\) is perpendicular to \\(n\\) because \\(\\omega_s=\\kappa rRd\\) and \\(d\\cdot q=0\\). This is precisely the no-spin horizontal condition for the segment mode.
+The lift R(t) is horizontal for the standard bundle \(\mathrm{SO}(3)\to S^2\) given by \(R\mapsto R^Tn\). Indeed the spatial angular velocity \(\omega_s\) is perpendicular to \(n\) because \(\omega_s=\kappa rRd\) and \(d\cdot q=0\). This is precisely the no-spin horizontal condition for the segment mode.
 
 The tie set is a simple closed curve. The proper rotation
 
@@ -796,11 +812,11 @@ S(x,y,z)=(z,-y,x)
 
 has determinant +1, exchanges the two generating circles, and sends Delta to -Delta. It therefore exchanges the two complementary regions bounded by Sigma. Since the regions partition S^2 and S preserves spherical area, each has area 2 pi.
 
-By the standard spherical parallel-transport holonomy theorem, transport around Sigma rotates the tangent frame by the enclosed area modulo 2 pi. The resulting SO(3) holonomy is the identity. Its continuous lift to SU(2), however, records the unreduced \\(2\\pi\\) rotation. If U(t) is the lift with prescribed initial value U(0), then
+By the standard spherical parallel-transport holonomy theorem, transport around Sigma rotates the tangent frame by the enclosed area modulo 2 pi. The resulting SO(3) holonomy is the identity. Its continuous lift to SU(2), however, records the unreduced \(2\pi\) rotation. If U(t) is the lift with prescribed initial value U(0), then
 
 U(P)=-U(0).
 
-This is the standard nontrivial loop in \\(\\mathrm{SO}(3)\\) and its lift to the double cover; it is not claimed as a new fact about SU(2).
+This is the standard nontrivial loop in \(\mathrm{SO}(3)\) and its lift to the double cover; it is not claimed as a new fact about SU(2).
 
 8. EXACT ONE-CYCLE TRANSLATION
 
@@ -865,7 +881,7 @@ for unit radius. Scaling the geometry by r scales the segment vector and transla
 Delta p_parallel=-i (8 sqrt(3) pi r/9) exp(i alpha_*).
 \]
 
-Its magnitude is 8 sqrt(3) pi r/9.
+Its magnitude is \(8\sqrt{3}\pi r/9\).
 
 The vertical displacement vanishes: the support gap is maintained at zero and the orientation/support direction returns to its initial value, so the support height at the end equals its initial value.
 
@@ -901,11 +917,11 @@ for unit radius, and the stated vector multiplied by r for radius r.
 
 The oloid's geometric definition and its classical rolling motion are established prior work.
 
-Dirnböck and Stachel (1997) define the oloid using the same two perpendicular unit circles, describe the common tangent plane and its ruling generators, prove the generator length sqrt(3), and derive an explicit rolling development. Kuleshov, Hubbard, Peterson, and Gede (2011) define the oloid as the convex hull of two equal-radius disks in perpendicular planes and analyze its no-slip motion on a horizontal plane. Levi (1993) develops geometric-phase methods for rigid-body motion.
+Dirnböck and Stachel (1997) define the oloid using the same two perpendicular unit circles, describe the common tangent plane and ruling generators, prove the generator length \(\sqrt{3}\), derive the rolling development, and in Theorem 4 (pp. 114–115) give an explicit pose matrix and the centre path for the rolling motion. Kuleshov, Hubbard, Peterson, and Gede (2011) define the oloid as the convex hull of two equal-radius disks in perpendicular planes and give analytic no-slip contact trajectories, describing the constraints as integrable and essentially holonomic. Levi (1993) develops geometric-phase methods for rigid-body motion.
 
-The equation-level comparison in the internal prior-work audit identifies the support geometry, constant ruling length, segment no-slip axis, tie-orbit parameterization, and ruling-angle law as established mechanics or reparameterizations of classical formulas. The elliptic period is a convenient closed normalized-time expression; it does not represent a new physical orbit. The exact full-cycle translation vector and the explicit SO(3)/SU(2) endpoint extraction are not stated explicitly in the two oloid papers checked, but their priority remains unresolved. Absence from two sources is not evidence of first discovery.
+The standalone reference RK4 quaternion-lift regression is in manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py. The equation-level comparison in the internal prior-work audit identifies the support geometry, constant ruling length, segment no-slip axis, tie-orbit parameterization, and ruling-angle law as established mechanics or reparameterizations of classical formulas. The elliptic period is a closed expression in the chosen normalized time parameter, but the classical arc-length parameterization may convert to it. The exact full-cycle translation vector is not printed verbatim in the sources checked, but it may follow from Dirnböck–Stachel's explicit pose matrix and the correct gluing of the contact arcs. Until that conversion is completed, the orbit, period, translation and endpoint-lift formulas are not claimed as novel. Absence of a verbatim vector is not evidence of first discovery.
 
-The result is therefore presented as a model-specific derivation and exact holonomy calculation, with conservative novelty language. No “first”, “novel theory”, or priority claim is made.
+The result is therefore presented as a model-specific derivation/reparameterization candidate with an exact internal holonomy calculation. The classical rolling pose and centre path are direct prior art; the unresolved task is to prove or disprove exact equivalence after parameter and frame conversion. No “first”, “novel theory”, or priority claim is made.
 
 10. LIMITATIONS AND NON-CLAIMS
 
@@ -917,7 +933,7 @@ This theorem does not establish:
 - a theorem for other convex bodies;
 - cryptographic hardness, security, or a cryptographic application.
 
-The spinor sign is a lift-dependent topological endpoint datum. The adjoint matrix action \\(UXU^\\dagger\\) is unchanged under \\(U\\mapsto -U\\). It must not be presented as an additional observable state variable without a separate model.
+The spinor sign is a lift-dependent topological endpoint datum. The adjoint matrix action \(UXU^\dagger\) is unchanged under \(U\mapsto -U\). It must not be presented as an additional observable state variable without a separate model.
 
 11. VERIFICATION STATUS
 
@@ -933,7 +949,6 @@ Internal derivation status:
 Remaining checks:
 - External specialist review has not been obtained.
 - Exhaustive novelty/priority search remains open.
-- The code-level mapping from an integrated rolling angular-velocity path into the generic SU(2) helper has not been regression-tested.
 - No production segment-orbit integrator is established by this manuscript.
 
 This draft is an internal mathematical presentation, not a peer-review certificate and not submission-ready.
@@ -1488,7 +1503,7 @@ The exact-contact pose set is
 \[
 \mathcal C_{n,r}=\{(R,p):n\cdot p+h^-_{\mathcal B_r}(R^Tn)=0\}.
 \]
-On Delta<0 the active support point is b_{1,r}; on Delta>0 it is b_{2,r}; on Sigma={Delta=0} the exposed support face is the segment joining them. On the tie set the segment vector d_r=b_{2,r}-b_{1,r} satisfies q dot d_r=0 and norm sqrt(3)r. Projection-degenerate directions are handled by Theorem I: the inactive circle is never evaluated.
+On \(\Delta<0\) the active support point is \(b_{1,r}\); on \(\Delta>0\) it is \(b_{2,r}\); on \(\Sigma=\{\Delta=0\}\) the exposed support face is the segment joining them. On the tie set the segment vector \(d_r=b_{2,r}-b_{1,r}\) satisfies \(q\cdot d_r=0\) and \(\|d_r\|=\sqrt{3}r\). Projection-degenerate directions are handled by Theorem I: the inactive circle is never evaluated.
 
 Use the spatial convention
 \[
