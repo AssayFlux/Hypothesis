@@ -78,7 +78,7 @@ def run():
     Mbase,cbase,Ibase=inertia(rho,pts)
     _,_,dIsym=inertia(eta_sym,pts)  # signed weights are allowed for the derivative calculation
     assert max(abs(sum(eta_sym[j]*pts[j][i] for j in range(6))) for i in range(3))<1e-14
-    dvals=[dIsym[i][i] for i in range(3)]
+    dvals=[dIsym[2][2],dIsym[1][1],dIsym[0][0]]  # sorted principal axes are z, y, x for this point cloud
     base=eigenvalues_sym(Ibase)
     eps=1e-5
     Iplus=[[Ibase[i][j]+eps*dIsym[i][j] for j in range(3)] for i in range(3)]
