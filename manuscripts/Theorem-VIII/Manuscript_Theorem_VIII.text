@@ -4,7 +4,7 @@ Status: ANALYTIC ROLLING-RESISTANCE AND LUMPED-THERMAL THEOREMS PROVED UNDER THE
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
-Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove a precise equivalence between cumulative entropy production and cumulative dissipated power when the effective temperature remains bounded above and away from zero. This isolates the thermodynamic question from the kinematic path-space results.
+Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove the bounded-temperature equivalence between cumulative entropy production and cumulative dissipated power, then close a one-coordinate rolling-resistance and lumped-thermal model. With conservative potential bounded below, unforced coast-down has finite total entropy, whereas indefinitely driven nonzero speed has a positive asymptotic entropy-production rate and divergent cumulative entropy. The resistance and thermal coefficients require material calibration.
 
 ![Figure VIII. Rolling-resistance power and lumped thermal entropy balance.](../figures/figure_VIII_rolling_thermal.svg)
 
