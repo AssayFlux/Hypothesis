@@ -7,6 +7,10 @@ on:
       - "manuscripts/**/*.text"
       - "scripts/typeset_manuscripts.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
+  pull_request:
+    branches: [Alpha]
+    paths:
+      - ".github/workflows/build-manuscript-pdfs.yml"
   workflow_dispatch:
 
 permissions:
