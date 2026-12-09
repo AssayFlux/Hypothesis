@@ -113,53 +113,34 @@ The Gate 5.3–5.4 construction allows precisely such fold events in the scalar 
 
 **Disposition:** pose-only \(J_1\) is settled by Proposition 6.4; mode-labelled \(J_1\) is explicitly not covered, and parity completeness is not claimed.
 
-## 5. Finite velocity corners: a proved enlargement
+## 5. Finite velocity corners: corrected proof
 
-Define \(\mathcal P^{\mathrm{pc}1,\mathrm{fin}}\) to consist of continuous, finite-schedule admissible pose paths that are \(C^1\) on finitely many closed subintervals, have finite one-sided velocity limits at each corner, and satisfy the point/segment laws on each open mode interval. At a tie-corner, require each one-sided velocity to satisfy the tie compatibility condition. Equip this enlarged set with uniform \(C^0\) topology.
+The former product-integral construction (w(t)=\prod_{a\in K}(t-a)^2), followed by its normalized cumulative integral, is withdrawn as a proof of corner flattening. It zeros the derivative at source times (a\in K), but a corner of (g\circ\phi) occurs at (\phi^{-1}(a)); in general (\phi^{-1}(K)\ne K).
 
-### Theorem 6.6 — finite-corner extension
+The finite-corner result itself is valid with a different construction. Let (J=\{a_1,\ldots,a_m\}\subset(0,1)) be the finite set of corners, isolated ties and segment-interval endpoints, and set (a_0=0,a_{m+1}=1). On each ([a_i,a_{i+1}]), put
+[
+F(u)=3u^2-2u^3,qquad
+\phi(t)=a_i+(a_{i+1}-a_i)F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
+]
+This defines a strictly increasing (C^1) endpoint-fixing homeomorphism which fixes every (a_i) and has (\phi'(a_i)=0). For a finite-piecewise-(C^1) admissible pose path with bounded one-sided velocities, (g\circ\phi) is globally (C^1): at each (a_i), the one-sided derivatives tend to zero, and the derivative at (a_i) is zero by the local Lipschitz estimate. Because the map fixes every schedule junction and is increasing, each mode interval maps to itself; the homogeneous no-slip equations are preserved by the scalar time change, and zero twist at a tie is segment-compatible.
 
-If \(\mathcal P^{\mathrm{pc}1,\mathrm{fin}}\) is nonempty, its path components are exactly two and are distinguished by relative orientation parity.
+The homotopy (\phi_s=(1-s)\mathrm{id}+s\phi) fixes all partition points and remains within the finite-corner class. Thus every finite-corner path is homotopic, with complete endpoints fixed, to a path in the original globally (C^1) finite-schedule class. Theorem IV then gives exactly two components in this finite-corner enlargement whenever it is nonempty.
 
-**Proof.** Fix any \(g\in\mathcal P^{\mathrm{pc}1,\mathrm{fin}}\). Let \(K\) be the finite set consisting of all velocity-corner times, isolated tie times, and endpoints of positive-duration segment intervals. If \(K\ne\varnothing\), set
-\[
-w(t)=\prod_{a\in K}(t-a)^2,\qquad
-c=\int_0^1w(u)\,du,\qquad
-\phi(t)=c^{-1}\int_0^t w(u)\,du.
-\]
-If \(K=\varnothing\), take \(\phi(t)=t\). In either case \(\phi\) is a strictly increasing \(C^1\) endpoint-fixing homeomorphism and \(\phi'=0\) on \(K\).
+**Corrected status:** **PROVED — finite-corner extension**, using the piecewise-cubic map above. The previous product-integral proof is withdrawn.
 
-The path \(g\circ\phi\) is globally \(C^1\). Away from \(K\), this follows from the ordinary chain rule. At \(a\in K\), the one-sided derivatives of \(g\) are bounded and have finite limits, while \(\phi'(a)=0\); hence both one-sided derivatives of \(g\circ\phi\) tend to zero. The derivative at \(a\) is zero by the Lipschitz estimate for \(g\) near the corner. Thus the derivative extends continuously across every corner.
+## 6. Infinite schedules and Zeno accumulation: former lemma withdrawn
 
-On strict intervals, multiplying the original no-slip equation by \(\phi'\) preserves it. On segment intervals, the same scalar multiplication preserves the segment law. At each isolated tie or segment-interval endpoint, the new pose velocity is zero, which satisfies instantaneous tie compatibility. The schedule remains finite and both complete endpoints are unchanged.
+The former Lemma 6.7 proposed (w(t)=\operatorname{dist}(t,K)^2) and concluded that (g\circ\phi) is globally (C^1). This is not valid in general. For (g\circ\phi), the exceptional times are (\phi^{-1}(K)), so the necessary flattening condition is (\phi'=0) on (\phi^{-1}(K)), not merely on (K).
 
-The homotopy \(g\circ\phi_s\), where \(\phi_s=(1-s)\mathrm{id}+s\phi\), stays in the finite-piecewise-\(C^1\) class and is continuous in uniform \(C^0\). It joins \(g\) to a path in the original globally \(C^1\) path space. Every path in the enlarged space can therefore be moved into the original space. Two enlarged-space paths with equal parity can be moved into the original space and connected by Theorem IV; reversing the second regularization collar gives a homotopy between the original paths. Parity is invariant under any fixed-endpoint uniform homotopy. Theorem IV and its two-parity representation now give exactly two components. \(\square\)
+For an explicit one-corner failure, take (K=\{1/3\}), (w(t)=(t-1/3)^2), and normalize its cumulative integral. The resulting map has (\phi(1/3)=1/9\ne1/3). Hence (t_0=\phi^{-1}(1/3)\ne1/3) and (\phi'(t_0)>0). The Lipschitz path (g(t)=|t-1/3|) therefore retains a corner after composition, at (t_0).
 
-This extension covers finitely many velocity corners with bounded one-sided velocities. It does not cover arbitrary discontinuous poses, impacts, or force-selected collision laws.
+There is also a general obstruction for positive-measure exceptional sets. If (K\subset[0,1]) has positive Lebesgue measure and an increasing (C^1) homeomorphism satisfied (\phi'=0) on (E=\phi^{-1}(K)), the one-dimensional area formula would give
+[
+|K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
+]
+a contradiction. Closed nowhere-dense sets can have positive measure, so the former hypothesis “closed nowhere dense” is not enough for that strategy.
 
-## 6. Infinite schedules and Zeno accumulation: regularization only
-
-There is a useful one-path regularization fact, but it is not a classification theorem.
-
-### Lemma 6.7 — flattening a closed nowhere-dense switch set
-
-Suppose a continuous pose path is Lipschitz and is \(C^1\) off a closed nowhere-dense set \(K\subset[0,1]\), with a uniform bound \(M\) on its one-sided pose velocities. Suppose all mode switches, all isolated tie instants, all endpoints of positive-duration segment intervals, and all velocity corners lie in \(K\), and the point/segment laws hold on the complementary mode intervals. If \(K=\varnothing\), take \(\phi(t)=t\). Otherwise define
-\[
-w(t)=\operatorname{dist}(t,K)^2,\qquad
-c=\int_0^1w(u)\,du>0,\qquad
-\phi(t)=c^{-1}\int_0^t w(u)\,du.
-\]
-Then \(\phi\) is a strictly increasing \(C^1\) endpoint-fixing homeomorphism, \(\phi'=0\) on \(K\), and \(g\circ\phi\) is globally \(C^1\) with zero pose velocity on \(K\).
-
-**Proof.** Since \(K\) is closed nowhere dense, every nonempty interval contains an open subinterval outside \(K\), so \(w\) has positive integral on every interval and \(\phi\) is strictly increasing. The derivative is \(\phi'=w/c\), continuous and zero on \(K\). Off \(K\), the chain rule applies. At \(a\in K\), Lipschitz continuity gives
-\[
-\frac{d(g\circ\phi)(t)}{dt}
-\]
-a limiting bound \(M\phi'(t)\to0\) as \(t\to a\); the derivative at \(a\) is zero, and the derivative extends continuously. The no-slip laws are preserved on each complementary mode interval by scalar multiplication, and the zero velocity at every isolated tie and segment-interval endpoint satisfies the instantaneous tie condition. \(\square\)
-
-This includes bounded-velocity Zeno paths whose switch/corner closure is nowhere dense. It only regularizes an individual path. It does **not** connect arbitrary equal-parity infinite-schedule paths: the relative transversality/Morse step, finite-slice tie control, uniform parameter estimates, and exact schedule behavior in a two-parameter homotopy have not been proved for this class.
-
-**Disposition:** infinite-switch/Zeno regularization is partially settled under the lemma's explicit hypotheses; component classification remains open.
+**Corrected disposition:** **OPEN.** The earlier Lemma 6.7 is withdrawn. Infinite-switch/Zeno regularization and equal-parity component classification are not established. This does not prove that classification is false; it proves that the recorded flattening argument does not establish it. See [the corrected Gate 6.5–6.6 audit](THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
 
 ## 7. Other convex bodies: conditional transfer criterion, no universal claim
 
@@ -186,8 +167,8 @@ If these hypotheses are proved for a particular body, the architecture of Gates 
 | 6.3a | Pose-only Skorohod \(J_1\) | **PROVED equivalent to uniform \(C^0\)** |
 | 6.3b | Mode-labelled hybrid \(J_1\) | **NOT TRANSFERRED — fold excursion obstruction** |
 | 6.4 | Finite velocity corners, finite piecewise-\(C^1\) schedules | **PROVED — Theorem 6.6** |
-| 6.5 | Infinite switches / Zeno | **PARTIAL — regularization Lemma 6.7; classification open** |
-| 6.6 | Other convex rolling bodies | **CONDITIONAL CRITERIA GIVEN; no second body verified** |
+| 6.5 | Infinite switches / Zeno | **OPEN — former Lemma 6.7 withdrawn; preimage defect** |
+| 6.6 | Other convex rolling bodies | **Convexity-alone transfer refuted; per-body transfer open** |
 
 ### Gate 6 conclusion
 
@@ -201,3 +182,8 @@ Gate 6 is **completed as a bounded topology-and-regularity audit**. The exact tw
 No claim is made for the mode-labelled hybrid \(J_1\) topology, merely-\(W^{1,p}\) trajectories, arbitrary infinite-switch/Zeno classes, or other convex bodies. These are separate research problems, not hidden assumptions in Theorem IV.
 
 **Publication boundary:** Gate 6 completion does not certify novelty, priority, peer review, or submission readiness. Theorems I–IV retain their existing individual statements and scopes. Independent specialist review and final manuscript/PDF checks remain required.
+
+
+## Correction notice — 9 December 2026
+
+The detailed correction in [THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md](THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md) is controlling wherever an earlier paragraph in this audit conflicts with it. The finite-corner conclusion survives with a piecewise-cubic time change fixing each exceptional time. The former infinite-switch Lemma 6.7 is withdrawn because it does not flatten the preimage of the exceptional set. Gate 6.5 is open; convexity-alone transfer in Gate 6.6 is refuted, while a positive per-body transfer remains open.
