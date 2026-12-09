@@ -63,3 +63,28 @@ The dedicated suite checks density-variation identities on discrete quadrature, 
 9. PHYSICAL CLOSURE — DENSITY-DEPENDENT INERTIA AND INTERMEDIATE-AXIS STABILITY
 
 The new [density/inertia/intermediate-axis closure](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) derives an exact central-inertia expansion for a prescribed density mode, a rigorous principal-gap preservation margin, fixed-angular-momentum spin sensitivity, and the intermediate-axis growth exponent. This closes the frozen-parameter torque-free rotational stability question. It does not claim a mass-induced instability theorem for the oloid's continuous rolling phase. The new independent physical regression is `test_theorem_ix_density_spin_physical.py`.
+
+
+10. EXPLICIT GROWTH-RATE SENSITIVITY AND EXACT SYMMETRIC-MODE THRESHOLD
+
+For fixed angular momentum magnitude L along the continued intermediate principal axis, the logarithmic first variation of the instability exponent is
+\[
+\frac{\delta\lambda}{\lambda}
+=-\frac{\delta I_2}{I_2}
++\frac12\left[
+\frac{\delta I_3-\delta I_2}{I_3-I_2}
++\frac{\delta I_2-\delta I_1}{I_2-I_1}
+-\frac{\delta I_1}{I_1}
+-\frac{\delta I_3}{I_3}
+\right],
+\]
+where \(\delta I_i=e_i^T(\delta I_C)e_i\). This gives the leading fractional destabilization-rate change for a specified density perturbation.
+
+For a symmetric density mode with zero first moment and \(\delta I_C\) diagonal in the reference principal frame, the principal moments vary exactly affinely: \(I_i(\epsilon)=I_i+\epsilon\delta I_i\). The exact candidate crossings are
+\[
+\epsilon_{12}=-\frac{I_2-I_1}{\delta I_2-\delta I_1},\qquad
+\epsilon_{23}=-\frac{I_3-I_2}{\delta I_3-\delta I_2},
+\]
+when denominators are nonzero. The first candidate lying in the admissible interval where \(\rho_\epsilon\ge0\) is the exact stability-classification threshold for that density mode. The general nonsymmetric mode retains the rigorous sufficient gap bound in the physical closure dossier.
+
+The separate density-spin regression checks this logarithmic sensitivity by finite differences and verifies the exact affine crossing formulas in the symmetric-mode case.
