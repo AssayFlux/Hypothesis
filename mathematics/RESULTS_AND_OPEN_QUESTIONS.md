@@ -28,7 +28,7 @@ These are not claimed as new SABNAM discoveries.
 
 ## Restricted theorem
 
-The winding-1/winding-3 pairwise result is the only endpoint-preserving hybrid homotopy theorem currently recorded as proved in the active mathematical dossier. Its complete hypotheses and construction are in research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md.
+The winding-1/winding-3 result is the only theorem whose statement is restricted to one explicit pair of paths. It is not the only endpoint-preserving homotopy result in the series: Theorem IV proves the two-component classification at its declared scope, and Theorem V proves the weak homotopy type and endpoint-fibre nonemptiness. The pairwise construction is recorded in research/theorem/BASELINE_HOMOTOPY_INDEPENDENT_PROOF_AUDIT_2026-12-08.md.
 
 ## Theorem IV path-space result
 
@@ -49,7 +49,7 @@ No universal two-component classification beyond the declared oloid model, force
 
 ## Theorem-series designation
 
-The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV targets the full fixed-endpoint hybrid path classification. Theorem IV is now proved at its declared scope: exactly two components whenever the path space is nonempty. See mathematics/THEOREM_SERIES.md and the final Gate 5 proof record.
+The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology**. The numbered results form the SABNAM theorem series, authored by Md Safarujjaman and dedicated to Sabnam Sultana under the name SABNAM. SABNAM is expanded as **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Theorem I records support geometry; Theorem II records segment-stratum flow and exact holonomy; Theorem III records the restricted pairwise homotopy; Theorem IV records the full fixed-endpoint hybrid path classification. Theorem IV is internally proved at its declared scope: exactly two components whenever the path space is nonempty. See mathematics/THEOREM_SERIES.md and the final Gate 5 proof record.
 
 ## Equation control
 
