@@ -38,7 +38,7 @@ manuscripts/
 | Theorem-I | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
 | Theorem-II | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
 | Theorem-III | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Audit summary and prior-art register created |
-| Theorem-IV | Not created — audit pending | Not created | Workspace instructions only |
+| Theorem-IV | <badge color="success">Draft 1 created</badge> | Pending text stabilization | Gate audit summary and prior-art register created |
 | Theorem-V | Not created — audit pending | Not created | Workspace instructions only |
 | MASTER-MANUSCRIPT | Not created — waits for all five | Not created | **No supporting files permitted** |
 
