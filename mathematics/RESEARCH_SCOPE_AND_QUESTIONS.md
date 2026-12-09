@@ -1,123 +1,103 @@
-# Research scope and core questions
+# SABNAM — research scope, proved classification, and open questions
 
-**Research version:** `v0.1.0`
-
+**Research version:** `v0.1.0`  
 **Canonical title:** SABNAM: A Mathematical Framework for Hybrid Rolling Geometry, Geometric Phase, and Constrained Path-Space Topology  
 **Programme expansion:** Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
 **Author:** Md Safarujjaman  
 **Dedication:** Sabnam Sultana  
-**Status:** Research problem; Theorem IV is not proved.
+**Canonical repository/branch:** `AssayFlux/Hypothesis` / `Alpha`
 
-## 1. Objective
+## 1. Current mathematical disposition
 
-Determine the path components of the space of prescribed-control, no-slip hybrid contact paths for the oloid support model, with both complete endpoint poses fixed in \(SE(3)\).
+The original finite-schedule, globally (C^1), prescribed-control oloid hybrid path-space classification is **PROVED** as Theorem IV, conditional only on the declared fixed-endpoint path space being nonempty. The component set is in bijection with (mathbb Z_2), distinguished by relative orientation parity, under the uniform (C^0) topology.
 
-The research is not to prove \(\mathbb Z_2\) at all costs. It is to determine the correct classification, including any additional invariants caused by segment-flow intervals, switching rules, regularity, or translation holonomy.
+This result does **not** classify arbitrary infinite-switch/Zeno paths, mode-labelled hybrid (J_1) topology, merely-(W^{1,p}) enlarged path spaces, other convex rolling bodies, force-driven dynamics, or no-slip-and-no-spin models. The current exact statement and proof are in:
+- [Theorem series](THEOREM_SERIES.md)
+- [Theorem IV path-space specification](../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md)
+- [Final Gates 5.4–5.6 proof and classification](../research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md)
+- [Gate 6.5–6.6 correction audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md)
 
-## 2. Mathematical object
+## 2. Geometric model
 
-For unit radius, let
-\[
+For unit radius, define
+[
 C_1=\{(x,y,0):x^2+(y+\tfrac12)^2=1\},\qquad
 C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
-\]
-and \(B=\operatorname{conv}(C_1\cup C_2)\). For radius \(r>0\), let \(B_r=rB\).
+]
+and (B=\operatorname{conv}(C_1\cup C_2)\subset\mathbb R^3). For radius (r>0), (B_r=rB).
 
-Fix a unit world support normal \(n\). A pose is \(g=(R,p)\in SE(3)\), with body-to-world rotation \(R\), and \(q=R^Tn\). Define the lower support function
-\[
-h^-_{B_r}(q)=\min_{b\in B_r}q\cdot b.
-\]
-The unrestricted contact-pose set is
-\[
-\mathcal C_n=\{(R,p):n\cdot p+h^-_{B_r}(R^Tn)=0\}.
-\]
-For each \(R\), the contact equation fixes the normal component of \(p\), leaving two tangential translation coordinates free. Thus, as an ordinary topological space,
-\[
-\mathcal C_n\cong SO(3)\times\mathbb R^2.
-\]
-This ordinary contact-pose manifold is not the constrained no-slip trajectory space.
-
-## 3. Mode structure
-
-Write \(q=(x,y,z)\),
-\[
+Fix a unit world support-plane normal (n\in S^2). A pose is (g=(R,p)\in SE(3)), with body-to-world rotation (R\in SO(3)), and support direction (q=R^Tn=(x,y,z)\in S^2). Put
+[
 A=\sqrt{x^2+y^2},\qquad B_*=\sqrt{y^2+z^2},
-\]
-\[
-m_1=-\frac y2-A,\qquad m_2=\frac y2-B_*,
-\qquad \Delta=m_1-m_2=B_*-A-y.
-\]
-The strict regions \(\Delta<0\) and \(\Delta>0\) have distinct active point-support branches. On the tie set \(\Sigma=\{\Delta=0\}\), the exposed support face is the segment joining the two active minimizers, subject to the separately audited degeneracy cases.
+]
+[
+m_1=-\frac y2-A,\qquad m_2=\frac y2-B_*,qquad
+\Delta=m_1-m_2=B_*-A-y.
+]
+Strict signs select one of the two generating-circle support points; on the tie set (Sigma=\{q:\Delta(q)=0\}), the exposed face is the segment joining the active minimizers, including the separately audited degeneracy cases. The unrestricted contact-pose set is not the constrained no-slip trajectory space.
 
-On a strict point mode with active body point \(b_i(q)\), use the spatial convention
-\[
-\dot R=\widehat{\omega_s}R,\qquad
+Use the spatial convention
+[
+\dot R=\widehat{\omega_s}R.
+]
+At strict point contact (b_i(q)), impose
+[
 \dot p=-\omega_s\times Rb_i(q).
-\]
-On a segment mode, let \(d=b_2-b_1\) be the unit-radius segment vector. Simultaneous no-slip at both endpoints gives
-\[
-\omega_s\times R(rd)=0,\qquad
-\omega_s=\kappa(t)R(rd),\qquad
+]
+At segment contact with (d=b_2-b_1), impose
+[
+\omega_s\times R(rd)=0,qquad
 \dot p=-\omega_s\times R(rb_1).
-\]
-The scalar \(\kappa\) is a prescribed kinematic control, not a force law or friction-selection rule.
+]
+The scalar segment control is prescribed kinematics, not a force/friction law.
 
-## 4. Chosen Theorem IV path space
+## 3. Theorem series — current status
 
-The active Theorem IV target is no longer left as an undefined symbol. It is the finite-schedule, globally \(C^1\) path space
-\[
-\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1),
-\]
-with:
-- strict point intervals and positive-duration segment intervals;
-- finitely many mode intervals for each path;
-- the segment instantaneous no-slip constraint at every tie time;
-- exact contact with the fixed support plane;
-- complete \(SE(3)\) endpoints fixed throughout a homotopy; and
-- the uniform \(C^0\) topology on pose paths.
+| Result | Status | Exact boundary |
+|---|---|---|
+| Theorem I — support-face classification | **PROVED** | Declared equal-radius perpendicular-circle convex-hull model; known oloid properties are not claimed as novel |
+| Theorem II — segment-stratum flow, period and holonomy | **DERIVED / MODEL-SPECIFIC** | Exact derivations under declared conventions; priority and novelty unresolved |
+| Theorem III — winding-1/winding-3 hybrid homotopy | **PROVED FOR ONE SPECIFIED PAIR** | Point-mode no-slip model; normal spin allowed; not a classification |
+| Theorem IV — full fixed-endpoint hybrid path classification | **PROVED AT DECLARED SCOPE** | Finite schedule, globally (C^1) pose paths, point/segment prescribed no-slip, instantaneous tie compatibility, fixed complete (SE(3)) endpoints, uniform (C^0) topology; conditional on nonempty path space |
 
-The complete formal definition and the proof gates are in research/theorem/FULL_HYBRID_PATH_SPACE_AND_CLASSIFICATION_GATE_2026-12-08.md. This is one carefully selected class. It does not include velocity-corner paths, infinitely accumulating switches, or every possible hybrid Skorohod convention.
+Theorem IV's proof dependencies are:
+- Gate 0: freeze the exact path space and topology.
+- Gate 1: prove relative orientation parity invariant.
+- Gate 2: remove positive-duration segment intervals with fixed-complete-endpoint collars.
+- Gate 3a: translation-lift continuity for jointly continuous tie-compatible velocity families (conditional statement).
+- Gate 3b: pointwise exact translation correction, with parameterized use relative to the connector-retrace collar.
+- Gate 4: represent both parities whenever the path space is nonempty.
+- Gates 5.1–5.6: boundary tie stopping, relative orientation homotopy, relative tie genericity, parameterized tie stopping, joint velocity/translation lift, and exact endpoint/boundary gluing.
 
-## 5. Necessary invariant and candidate classification
+Theorem IV's conclusion is not a claim about force-driven rolling, friction-selected motion, no-slip-and-no-spin, or cryptographic security.
 
-For any fixed reference orientation path between \(R_0\) and \(R_1\), concatenate an admissible orientation path with the reverse reference path. Its class in
-\[
-\pi_1(SO(3))\cong\mathbb Z_2
-\]
-is invariant under every fixed-endpoint hybrid homotopy in the chosen path space. The proof is recorded in the path-space audit.
+## 4. Gate 6 — topology and regularity extensions
 
-This is only a necessary invariant. Positive-duration segment intervals are now removable by a fixed-endpoint normal push-off homotopy; arbitrary-base translation correction and representation of both parities when the space is nonempty are proved. A conditional translation-lift continuity lemma is also proved for jointly continuous tie-compatible velocity families. The candidate that parity is complete, giving exactly two components, remains a conjecture. Equal-parity injectivity remains unresolved.
+| Sub-gate | Current status |
+|---|---|
+| 6.1 — induced (C^1) topology on the same finite-schedule globally (C^1) set | **PROVED** |
+| 6.2 — induced (W^{1,p}), (1\le p\le\infty), on that same underlying set | **PROVED**; not a merely-(W^{1,p}) enlargement |
+| 6.3a — pose-only Skorohod (J_1) | **PROVED** equivalent to uniform topology on continuous pose paths |
+| 6.3b — mode-labelled hybrid (J_1) | **NOT TRANSFERRED**; fold-created discrete-mode excursions obstruct the proposed continuity |
+| 6.4 — finite-corner, finite-schedule piecewise-(C^1) enlargement | **PROVED** with the corrected piecewise-cubic time change fixing every exceptional time |
+| 6.5 — infinite switches / Zeno classification | **OPEN**; former distance-to-(K) flattening lemma withdrawn because it did not control the preimage of (K) |
+| 6.6 — other convex rolling bodies | Convexity-alone transfer **REFUTED**; a positive transfer theorem for a specified second body **OPEN** |
 
-## 6. Final research questions
+The correction audit is controlling wherever an older record conflicts with this table. In particular, the earlier product-integral finite-corner proof and distance-to-(K) infinite-switch lemma are withdrawn. The corrected finite-corner proof survives; no infinite-schedule classification is claimed. Strict convexity gives singleton exposed faces, so convexity alone cannot reproduce the oloid point/segment support structure.
 
-**RQ1 — Segment-interval removal.** Can arbitrary positive-duration segment-flow intervals be removed by a fixed-endpoint admissible homotopy?
+## 5. Active research questions
 
-**RQ2 — Translation lift.** Does the point-mode translation lift vary continuously as a path approaches a segment interval, and can this be proved uniformly over a homotopy?
+1. **Infinite-switch/Zeno path spaces:** Can a suitable admissible homotopy or a different method classify components without relying on the invalid distance-to-(K) flattening argument? The positive-measure obstruction must be respected.
+2. **Per-body generalization:** Which specific non-oloid body has a support stratification, tie geometry, junction law, tie-stopping construction, relative genericity theorem, translation correction and invariant-completeness proof sufficient for an analogous classification?
+3. **Mode-labelled hybrid (J_1):** What are the correct component invariants and continuity notions when discrete mode signals are part of the topology?
+4. **Enlarged Sobolev classes:** Does a path space containing merely-(W^{1,p}) trajectories admit a meaningful classification distinct from the induced topology on the existing (C^1) set?
+5. **Dynamics:** What changes under force-driven, friction-selected, compliant or impact models? These require separate state spaces and equations.
+6. **Novelty and priority:** Does a broader, exhaustive prior-art review change the contribution statement? Current priority remains unresolved pending specialist and database-level review.
 
-**RQ3 — Endpoint correction.** Can exact local point-mode rectangle holonomies correct every translation discrepancy at arbitrary endpoint orientations?
+## 6. Falsification and review rules
 
-**RQ4 — Completeness.** Is relative orientation parity sufficient for hybrid path homotopy, or do segment-flow phase, schedule, or translation effects give additional components?
+Continue to test, rather than assume, the classification. Search for equal-endpoint, equal-parity paths that cannot be joined by an admissible homotopy; verify all endpoint, tie, schedule and translation constraints. A valid counterexample to the declared theorem would require reopening the theorem and all dependent claims.
 
-**RQ5 — Representation.** Are both relative orientation parities represented for every nonempty complete-endpoint path space?
+For every extension, record the exact path space, topology, admissibility law, regularity, exceptional-set assumptions, endpoint conditions, proof, counterexamples, and downstream files. Do not promote a conditional result to an unconditional theorem. Do not call a result novel solely because a limited search did not find it.
 
-**RQ6 — Regularity sensitivity.** Does the classification change for velocity-corner paths, infinitely many switches, or other path-space topologies?
-
-**RQ7 — Generalization.** Which hypotheses on a stratified convex support body guarantee the same classification, and which conclusions are special to the oloid?
-
-## 7. Primary theorem target
-
-> **SABNAM Hybrid Path Classification Theorem IV (proposed).** Give necessary and sufficient conditions for two admissible finite-schedule hybrid no-slip paths in the declared path space to be homotopic while their complete \(SE(3)\) endpoints remain fixed.
-
-A two-component \(\mathbb Z_2\) classification is a conjectural possible answer, not part of the theorem's definition.
-
-## 8. Falsification programme
-
-Before attempting a completeness proof, search for pairs of paths with:
-- equal complete \(SE(3)\) endpoints and equal orientation parity but distinct hybrid path components;
-- equal complete endpoints but different orientation parity;
-- the same orientation lift but incompatible translation holonomy;
-- positive-duration segment circuits that cannot be removed by admissible homotopy;
-- junctions that exist piecewise \(C^1\) but not globally \(C^1\);
-- Zeno or grazing sequences that obstruct compactness or homotopy extension.
-
-A single rigorously verified counterexample disproves the proposed two-component conjecture for the stated class and may reveal the correct finer invariant.
+**Publication boundary:** internal proof records are not peer review. Independent human specialist review, exhaustive novelty/priority assessment, final bibliography and venue-policy checks, and page-by-page inspection of the final typeset PDF remain outstanding.
