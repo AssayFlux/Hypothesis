@@ -56,6 +56,8 @@ Every theorem must retain its exact scope and hypotheses. Proof-ending marks are
 
 The six canonical manuscript PDFs are generated from their corresponding `.text` sources using Pandoc and XeLaTeX. This replaces the previous ReportLab paragraph renderer, which treated most mathematical expressions as ordinary text and therefore did not provide book-quality equation layout.
 
+The Pandoc reader must enable `raw_tex`, `tex_math_dollars`, and `tex_math_single_backslash`. The last extension is required because the canonical manuscripts already use `\\[...\\]` and `\\(...\\)` delimiters. A build that parses these delimiters as literal punctuation is invalid even if XeLaTeX completes.
+
 Required PDF qualities:
 
 - Latin Modern text and mathematics fonts (or a documented equivalent).
