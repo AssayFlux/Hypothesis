@@ -71,8 +71,11 @@ def typeset_legacy_ascii_math(body: str) -> str:
         if in_fence:
             output.append(line)
             continue
-        if stripped.startswith("$$") or stripped.startswith(chr(92) + "["):
-            in_display_math = True
+        if stripped.startswith("$") or stripped.startswith(chr(92) + "["):
+            if stripped.startswith("$"):
+                in_display_math = not stripped.endswith("$") or stripped == "$"
+            else:
+                in_display_math = not stripped.endswith(chr(92) + "]") or stripped == chr(92) + "["
             output.append(line)
             continue
         if in_display_math:
