@@ -327,3 +327,16 @@ The present theorem target is therefore limited to the exact finite-schedule sup
 The earlier open-gate wording above is superseded by the following proved orientation-stage results. **Gate 5.2 is proved:** equal relative parity yields an exact-boundary homotopy of orientation paths, by lifting both paths to S³ with common endpoints, using simple connectivity, and projecting; a relative smoothing choice gives jointly continuous t-velocity. **Gate 5.3 is proved for the Gate-2-reduced finite-schedule boundary class:** the finite boundary tie set is handled by sign-preserving collars (simple continuation for sign-changing ties; push-off for same-side ties; one-sided endpoint collars), and relative transversality plus Morse projection gives finite slice tie sets with only simple/fold interior events. Full proof: [THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md](THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md).
 
 These results concern the orientation family only. They do not make transversal tie crossings satisfy the instantaneous segment rule. Gates 5.4–5.6 remain open; Theorem IV and the exactly-two-components conjecture remain open.
+
+
+## 12. 9 December 2026 — Final Gate 5 closure and Theorem IV
+
+The former OPEN status in §§8–9 is superseded by the final proof [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+
+Gate 5.4 is proved by the boundary-damped singular-density reparameterization. For interior parameter values the tie zeros are simple or nondegenerate folds, so `|f|^{-1/4}` is integrable. The damping factor `α(s)=min(s,1-s)/(1+I(s))` makes the reparameterization tend uniformly to the identity at either boundary even if the original boundary tie zeros have arbitrary order. Gate 5.5 proves joint continuity of the product angular velocity and applies Gate 3a to lift translation. Gate 5.6 corrects the terminal translation with a fixed-connector loop family and explicit endpoint-pause/retrace collars.
+
+Therefore equal-parity paths are connected in the declared path space. Gates 1 and 4 give parity invariance and representation of both parity values. **Theorem IV is proved:** whenever the path space is nonempty,
+\[
+\pi_0(\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1))\cong\mathbb Z_2.
+\]
+No extension to other topologies, infinite schedules, force-driven models, or cryptographic security is claimed.
