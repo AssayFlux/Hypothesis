@@ -103,3 +103,7 @@ See the [equation-by-equation proof ledger](../mathematics/EQUATION_BY_EQUATION_
 ## Theorem V current proof disposition — 9 December 2026
 
 HOM-29 through HOM-35 have internal proof records at the exact finite-schedule globally C1 and uniform C0 scope. This is an internal proof disposition, not independent verification. The controlling records are V1 tie-stopping, V2 strict-chart rectangle identity, V3 uniform small-translation steering, V4 tie-inclusive local endpoint steering, V5 endpoint Serre fibration, and V6 weak homotopy equivalence. The earlier partial V3 checkpoint is superseded. Independent specialist review, exhaustive novelty assessment, and final bibliography reconciliation remain open. See [Theorem V deep audit](theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md).
+
+## Whole-series review control
+
+The atomic claim register supports all five numbered theorems. Its theorem-level proof status must be read together with [WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md](WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md). Internal proof records are not external specialist verification. The active publication target is the all-theorems manuscript in paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md.
