@@ -357,11 +357,14 @@ The requested paper will include Theorems I–V. It has not yet been created. In
 
 This pass is not a peer review or final proof certification. See [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [Theorem I recheck](research/theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md).
 
-## Manuscript deliverables — directory established
+## Manuscript deliverables — theorem workspaces established
 
 - **Directory:** [`manuscripts/`](manuscripts/)
-- **Primary deliverable:** `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.text` — not yet created.
-- **Reading copy:** `manuscripts/SABNAM_All_Theorems_I_to_V_Md_Safarujjaman.pdf` — not yet created; to be generated after the text is reviewed and validated.
-- **Policy:** [manuscripts/README.md](manuscripts/README.md).
+- **Theorem I:** [`Manuscript_Theorem_I.text`](manuscripts/Theorem-I/Manuscript_Theorem_I.text) — **draft 1 created**; internal support-face recheck found no defect. Supporting audit and prior-art files are in `manuscripts/Theorem-I/Supporting/`.
+- **Theorem I PDF:** not yet produced; it will follow text stabilization and validation.
+- **Theorems II–V:** theorem-specific workspace instructions exist; their manuscripts and PDFs are not yet created.
+- **Master manuscript:** not yet created. Its directory will be output-only and contain only the integrated text and PDF.
+- **Production plan:** [six-manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+- **Directory policy:** [manuscripts/README.md](manuscripts/README.md).
 
-This directory setup is organizational only. It does not mean the paper is complete, independently verified, deposited on Zenodo, or submitted to the University of Calcutta.
+Theorem I's constant sqrt(3)r generator length is established oloid geometry, not a novelty claim. External specialist review and exhaustive novelty/priority review remain open. This update does not mean the series is submission-ready, deposited on Zenodo, or submitted to the University of Calcutta.
