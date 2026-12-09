@@ -41,7 +41,11 @@ For a measurable set \(E\subset[0,1]\) of measure \(m>0\), a degree-two Remez es
 \|P\|_{L^\infty[0,1]}
 \le C\,m^{-2}\sup_E|P|.
 \]
-For completeness, choose three points of \(E\), up to arbitrarily small approximation, with pairwise separations bounded below by a fixed multiple of \(m\). Lagrange interpolation at those points bounds each denominator below by a constant multiple of \(m^2\), while all numerator factors on \([0,1]\) are at most one. This yields the displayed estimate with an absolute constant \(C\).
+Here is the elementary degree-two argument. Choose \(x_1\in E\). Since an interval of radius \(m/5\) has length at most \(2m/5\), there is \(x_2\in E\) outside that interval. The union of the two radius-\(m/5\) intervals around \(x_1,x_2\) has measure at most \(4m/5\), so there is \(x_3\in E\) outside their union. Thus all three pairwise separations are at least \(m/5\). Lagrange interpolation at these points bounds every denominator below by \(m^2/25\), while all numerator factors on \([0,1]\) are at most one. Therefore
+\[
+\|P\|_\infty\le 75m^{-2}\sup_E|P|,
+\]
+which gives the required estimate with an absolute constant.
 
 Apply it to \(E_\varepsilon=\{u:|P(u)|\le\varepsilon\}\). Since \(\|P\|_\infty\ge c_0\),
 \[
