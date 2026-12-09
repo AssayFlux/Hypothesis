@@ -51,11 +51,11 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
 | 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
 | 5 | Equal-parity injectivity for arbitrary admissible paths | **PROVED — Gates 5.1–5.6 closed** |
-| 6 | Compare with (C^1), (W^{1,p}), and hybrid trajectory topologies | **DEFERRED / OPTIONAL** |
+| 6 | Topology and regularity extension audit | **COMPLETED — BOUNDED SCOPE** | Same-set C1/W1p and pose-only J1 proved; finite-corner extension proved; mode-labelled J1, infinite-schedule classification and other-body transfer explicitly bounded |
 
 **Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) relative orientation homotopy with exact boundary paths **PROVED** by the S³ lift; (5.3) relative tie genericity **PROVED** for reduced finite-schedule boundaries, with simple/fold interior events and finite slices; (5.4) parameterized tie-stopping through simple/fold events with boundary-damped density **PROVED**; (5.5) joint angular-velocity continuity and translation lift **PROVED**; (5.6) exact translation correction and boundary gluing using endpoint-pause and connector-retrace collars **PROVED**.
 
-**Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 establishes that equal-parity paths are connected and hence yields exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
+**Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 establishes that equal-parity paths are connected and hence yields exactly two components. Gate 6 is now completed as a bounded audit: same-set C1 and W1p classifications, pose-only J1 equivalence, and finite-corner extension are proved. Mode-labelled J1, infinite-schedule/Zeno classification, and other-body generalization remain separate open problems.
 
 Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV is now **PROVED**, conditional on the declared path space being nonempty; its component set is in bijection with \(\mathbb Z_2\). The full Gate 5.4–5.6 proof is linked in the 9 December 2026 proof addendum.
 
@@ -261,3 +261,8 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Gate 5.6: fixed-connector correction loops, endpoint pauses, and explicit retrace-insertion/removal collars preserve exact original boundary paths and complete endpoints.
 - Equal-parity injectivity follows. Together with Gates 1 and 4, the parity map gives exactly two path components whenever the declared path space is nonempty.
 - Theorem IV is **PROVED at its stated scope**. No extension to other path-space topologies, infinite schedules, dynamics, or cryptographic security is claimed. Independent specialist review and publication hardening remain separate.
+
+
+## 9 December 2026 — Gate 6 completion
+
+Gate 6's bounded audit is recorded in [THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md](research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). It proves the same-underlying-set C1 and W1p (1≤p≤∞) extensions, pose-only Skorohod J1 equivalence on continuous paths, and the finite-corner piecewise-C1 extension. It also gives a mode-labelled J1 fold-excursion obstruction, a bounded-velocity nowhere-dense switch-set regularization lemma, and explicit transfer hypotheses for other bodies. It does not claim classification of mode-labelled J1, arbitrary infinite/Zeno schedules, merely-W1p trajectories, or another body.
