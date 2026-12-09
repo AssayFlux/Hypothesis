@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        script: [test_theorem_iii_pairwise.py, test_theorem_iv_parity.py, test_theorem_v_weak_homotopy.py, test_theorem_vi_j1_formula.py, test_theorem_vii_collision.py, test_theorem_viii_entropy.py, test_theorem_ix_mass_stability.py, test_theorem_x_scales.py]
+        script: [test_theorem_iii_pairwise.py, test_theorem_iv_parity.py, test_theorem_v_weak_homotopy.py, test_theorem_vi_j1_formula.py, test_theorem_vii_collision.py, test_theorem_vii_segment_physical.py, test_theorem_viii_entropy.py, test_theorem_viii_rolling_thermal_physical.py, test_theorem_ix_mass_stability.py, test_theorem_ix_density_spin_physical.py, test_theorem_x_scales.py]
     steps:
       - uses: actions/checkout@v4
         with:
