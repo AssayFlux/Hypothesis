@@ -102,3 +102,10 @@ The figure-integration correction has now passed its first complete Alpha build.
 The artifact upload originally matched eleven PDFs because the recursive glob also included five temporary vector-PDF figure conversions. The build workflow is being narrowed to upload exactly the six canonical manuscript PDFs. A figure-only edit also did not previously trigger the build; the workflow is being amended to watch `manuscripts/figures/*.svg`, with regression tests for both behaviours.
 
 **Verification boundary:** this run proves successful conversion, typesetting, upload, and Alpha commit. The newly figure-integrated PDFs have not yet received a fresh visual page-by-page inspection in this audit. Do not infer that visual review occurred from the artifact's existence. The previous 178/184-page contact-sheet reviews apply to earlier PDF revisions, not this figure-integrated build.
+
+
+## Bibliography reconciliation update — 9 December 2026
+
+The five theorem-specific numbered reference lists are now mapped to the central `paper/references.bib` by `paper/theorem_bibliography_crosswalk.json`. The audit found three previously unmapped items: Bäsel (2018), Bäsel–Dirnböck (2015, arXiv:1503.07399), and Borisov–Mamaev–Bizyaev (2013). Their BibTeX entries have been added. The central bibliography now has 36 entries; the crosswalk maps 39 theorem-reference positions across I–V. A new standard-library regression test checks unique BibTeX keys, contiguous numbered lists, and existence of every mapped key.
+
+The three additions were checked against the journal's primary PDF/catalogue, the arXiv record, and the Russian Journal of Nonlinear Dynamics publisher record. This closes the missing-key and theorem-list mapping defect, **not** the full bibliographic audit: all 36 records still require field-by-field publisher/DOI verification, and every claim still requires a substantive source-support review. The new CI test is included in the bibliography commit; its dedicated Actions run 48303335259 is still in progress, so its outcome is not yet recorded as a pass.
