@@ -10,13 +10,13 @@
 
 1. [README](README.md) — public-facing overview and current theorem summary.
 2. [Ten-theorem research architecture](mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md) — central question, Theorem V, ten-result dependencies and proof gates.
-2. [Status board](STATUS_BOARD.md) — operational status, theorem gates, publication stages and history.
-3. [Research scope and questions](mathematics/RESEARCH_SCOPE_AND_QUESTIONS.md) — current mathematical boundaries and open work.
-4. [Theorem series](mathematics/THEOREM_SERIES.md) — authoritative statements and theorem dependencies.
-5. [Proven-results catalogue](mathematics/PROVEN_RESULTS_CATALOG.md) — accepted internal results and non-claims.
-6. [Results and open questions](mathematics/RESULTS_AND_OPEN_QUESTIONS.md) — concise mathematical disposition.
-7. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md) — equation IDs, derivations, assumptions, corrections and statuses.
-8. [Claim-and-proof register](research/CLAIM_AND_PROOF_REGISTER.md) — atomic claims and their proof references.
+3. [Status board](STATUS_BOARD.md) — operational status, theorem gates, publication stages and history.
+4. [Research scope and questions](mathematics/RESEARCH_SCOPE_AND_QUESTIONS.md) — current mathematical boundaries and open work.
+5. [Theorem series](mathematics/THEOREM_SERIES.md) — authoritative statements and theorem dependencies.
+6. [Proven-results catalogue](mathematics/PROVEN_RESULTS_CATALOG.md) — accepted internal results and non-claims.
+7. [Results and open questions](mathematics/RESULTS_AND_OPEN_QUESTIONS.md) — concise mathematical disposition.
+8. [Equation-by-equation proof ledger](mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md) — equation IDs, derivations, assumptions, corrections and statuses.
+9. [Claim-and-proof register](research/CLAIM_AND_PROOF_REGISTER.md) — atomic claims and their proof references.
 
 ## 2. Mathematical foundations and models
 

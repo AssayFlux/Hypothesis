@@ -22,7 +22,7 @@
 | VII | Collision transitions and energy exchange | OPEN | Contact Jacobians; segment multi-contact impact law; complementarity and energy proof |
 | VIII | Entropy under indefinitely sustained rolling | OPEN | Closed/open system definition; constitutive dissipation; long-time asymptotics |
 | IX | Variable mass, density, inertia and stability | OPEN | Density/flux law; coupled dynamics; quantitative stability threshold |
-| X | Scale/frame covariance of the core path space | NEW PROOF TARGET | Complete dilation/frame proof and regression |
+| X | Scale/frame covariance of the core path space | INTERNALLY PROVED | Independent specialist review and priority assessment |
 
 ## Model boundaries
 
@@ -46,7 +46,7 @@
 2. Independent specialist verification of the central theorem and its fibration/steering arguments.
 3. Claim-specific exhaustive prior-art and citation-chain search.
 4. Field-by-field bibliographic verification and final citation reconciliation.
-5. Stronger mathematical tests for VII–IX and the new X theorem.
+5. Stronger mathematical tests for VII–IX and independent review of Theorem X.
 6. A validated ten-result manuscript only after the theorem proofs and status gates are satisfied.
 
 No DOI deposit, release, external submission or professor-review package is authorized without explicit approval.

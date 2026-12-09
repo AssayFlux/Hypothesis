@@ -3,66 +3,126 @@ HYPOTHESIS — THEOREM X MANUSCRIPT
 Scale and Frame Covariance of the Hybrid Support-Contact Path Space
 
 Author: Md Safarujjaman
-Status: PROOF TARGET — model-specific equivariance statement; full proof and independent verification pending.
+Status: INTERNALLY PROVED at the declared kinematic model scope; independent specialist review pending.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-We study how the fixed-endpoint hybrid support-contact path space changes when the radius of the generating body is rescaled or the world frame is changed. The candidate dilation sends a pose (R,p) for the unit body to (R,rp) for the radius-r body. Since support points and support segments scale linearly, this map is expected to preserve point no-slip, segment no-slip, the support-mode schedule, and complete endpoint correspondence. The target is a homeomorphism of the corresponding finite-schedule globally C1 path spaces in the uniform C0 topology. This theorem would show that the weak-homotopy classification is independent of the chosen positive radius normalization.
+We prove that the fixed-endpoint hybrid support-contact path spaces of the radius-r and unit-radius versions of the specified convex body are homeomorphic under the pose dilation (R,p) -> (R,rp). We also prove equivariance under proper rigid changes of world frame when the support plane is transformed together with the pose. The homeomorphisms preserve support modes, point and segment no-slip, finite mode schedules, global C1 regularity, complete endpoint correspondence and the uniform C0 topology. Consequently the path-component and homotopy-group conclusions of the core classification are independent of positive radius normalization and world-frame choice. This is a model-specific covariance theorem; no novelty claim is made for general similarity or Euclidean equivariance.
 
-1. DEFINITIONS
+1. MODEL AND PATH SPACE
 
-Let B_1 be the unit-radius convex support body and B_r=rB_1 for r>0. Let h^-_r(q) be its lower support function. For a pose g=(R,p), define q=R^T n and the contact-height equation
+Let B_1 be the unit-radius convex support body and B_r=rB_1 for r>0. Let h^-_r(q) be its lower support function and F^-_r(q) its exposed lower support face. For a pose g=(R,p), define q=R^T n. The contact plane is n·x=0 and the contact-height condition is
 \[
 n\cdot p+h^-_r(q)=0.
 \]
-Let P_r(g_0,g_1) be the finite-schedule, globally C1 hybrid path space for B_r, with the prescribed point/segment no-slip laws, instantaneous tie compatibility, exact complete SE(3) endpoints, and uniform C0 topology.
+Let P_r(g_0,g_1) be the finite-schedule, globally C1 hybrid path space for B_r, with the prescribed point/segment no-slip laws, instantaneous tie compatibility, exact complete SE(3) endpoints and uniform C0 topology.
 
-2. CANDIDATE DILATION
+2. DILATION OF THE SUPPORT MODEL
+
+For every q and r>0,
+\[
+h^-_r(q)=\min_{b\in rB_1}q\cdot b
+=r\min_{c\in B_1}q\cdot c
+=rh^-_1(q).
+\]
+The exposed face satisfies
+\[
+F^-_r(q)=rF^-_1(q).
+\]
+In particular, each active support point and the tie-segment vector scale by r. The support discriminator also scales by r, so its sign and zero set are unchanged. Thus the point/segment mode and every tie time are preserved.
 
 Define
 \[
 D_r:SE(3)\to SE(3),\qquad D_r(R,p)=(R,rp).
 \]
-The target statement is that D_r restricts to a homeomorphism
-\[
-D_r:\mathcal P_1(g_0,g_1)\longrightarrow
-\mathcal P_r(D_rg_0,D_rg_1).
-\]
-
-3. PROOF OBLIGATIONS
-
-3.1 Support geometry. Prove h^-_r(q)=r h^-_1(q), and prove that every active point and segment vector scales by r. The support discriminator scales by r, so the strict modes and tie set are unchanged.
-
-3.2 Contact height. Show
+The contact-height condition transforms as
 \[
 n\cdot(rp)+h^-_r(q)
 =r\bigl(n\cdot p+h^-_1(q)\bigr).
 \]
+Therefore D_r maps the radius-one contact-pose manifold bijectively onto the radius-r contact-pose manifold, with inverse D_{1/r}.
 
-3.3 Point no-slip. If
+3. PRESERVATION OF THE NO-SLIP LAWS
+
+3.1 Point contact
+
+Let b_i^{(1)}(q) be the active point for radius one. The corresponding radius-r point is b_i^{(r)}(q)=r b_i^{(1)}(q). If
 \[
 \dot p=-\omega_s\times Rb_i^{(1)}(q),
 \]
 then
 \[
 \frac{d}{dt}(rp)
-=-\omega_s\times R\bigl(rb_i^{(1)}(q)\bigr),
+=r\dot p
+=-\omega_s\times Rb_i^{(r)}(q).
 \]
-which is exactly the radius-r point no-slip law.
+Thus the point no-slip law is preserved.
 
-3.4 Segment no-slip. If d_r=rd_1, then
+3.2 Segment contact
+
+Let d_r=rd_1 be the radius-r tie-segment vector. Then
 \[
-\omega_s\times R d_r=0
-\quad\Longleftrightarrow\quad
-\omega_s\times R d_1=0.
+\omega_s\times R d_r
+=r(\omega_s\times R d_1).
 \]
-The segment translation law scales by the same factor r. Thus segment compatibility is preserved.
+Consequently the segment compatibility condition is preserved in both directions. The segment translation equation scales by r in the same way as the point translation equation. Instantaneous tie compatibility is also preserved because the angular-velocity axis is unchanged by positive scaling of the segment vector.
 
-3.5 Path regularity and topology. D_r is linear in p and leaves R unchanged. It preserves global C1 regularity, finite mode schedules, tie times and complete endpoint correspondence. In the uniform C0 topology it is continuous, with continuous inverse D_{1/r}.
+3.3 Path regularity and topology
 
-3.6 Consequence. Once the preceding steps are accepted, the path spaces are homeomorphic. Hence their path components and all homotopy groups agree. Theorem IV and Theorem V therefore have the same conclusions for every positive radius after the corresponding endpoint scaling.
+The map D_r leaves R unchanged and multiplies p by a positive constant. It therefore preserves global C1 regularity, finite mode schedules, all switching times and exact endpoint correspondence. In the uniform C0 topology, D_r is continuous and its inverse D_{1/r} is continuous. Hence
+\[
+D_r:\mathcal P_1(g_0,g_1)\longrightarrow
+\mathcal P_r(D_rg_0,D_rg_1)
+\]
+is a homeomorphism.
 
-4. STATUS AND LIMITATIONS
+It follows that the two path spaces have bijective path-component sets and isomorphic homotopy groups at corresponding base paths. In particular, the conclusions of Theorems IV and V are independent of the positive radius normalization.
 
-This is a model-specific scaling result, not a new general principle of similarity covariance. It does not introduce forces, impacts, friction, mass redistribution, thermodynamics, quantum mechanics or general relativity. The proof must be checked against every endpoint and tie convention before the status is upgraded to PROVED.
+4. RIGID WORLD-FRAME COVARIANCE
+
+Let Q in SO(3) and a in R3 define a proper rigid change of world coordinates
+\[
+x'=Qx+a.
+\]
+Transform the support plane n·x=0 into the plane
+\[
+n'\cdot x'=c',\qquad n'=Qn,\quad c'=n'\cdot a.
+\]
+Transform a pose by
+\[
+\Phi_{Q,a}(R,p)=(QR,Qp+a).
+\]
+The body-frame support direction is unchanged:
+\[
+(QR)^T(Qn)=R^Tn=q.
+\]
+The transformed contact-height equation is
+\[
+n'\cdot(Qp+a)+h^-_r(q)
+=n\cdot p+h^-_r(q)+n'\cdot a
+=c',
+\]
+so contact is preserved.
+
+For a body point b, its world contact position x_c=p+Rb transforms to x'_c=Qx_c+a. Since a and Q are constant, \(\dot x'_c=Q\dot x_c\). Therefore a stationary contact point remains stationary. Equivalently, proper rotations preserve cross products:
+\[
+Q(\omega_s\times Rb)=(Q\omega_s)\times(QRb).
+\]
+The same identity gives
+\[
+(Q\omega_s)\times Q(Rd)=Q(\omega_s\times Rd),
+\]
+so segment no-slip and instantaneous tie compatibility are preserved. The map \(\Phi_{Q,a}\) has continuous inverse
+\[
+(R',p')\longmapsto(Q^TR',Q^T(p'-a)).
+\]
+It preserves the mode schedule, regularity and uniform path-space topology, and therefore induces a homeomorphism of the corresponding path spaces with transformed support planes and endpoints.
+
+5. CONCLUSION
+
+Positive radius dilation and proper rigid world-frame changes induce homeomorphisms of the declared hybrid contact-pose and fixed-endpoint path spaces. Their path components and homotopy groups are invariant under these transformations. This proves scale and frame covariance for the stated support-contact model.
+
+6. SCOPE AND NON-CLAIMS
+
+The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.

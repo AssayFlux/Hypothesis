@@ -159,4 +159,4 @@ A strict margin larger than \(3r\delta\) certifies the same active generating ci
 
 **Target statement.** For every radius r>0, dilation D_r(R,p)=(R,rp) should induce a homeomorphism between the corresponding radius-one and radius-r contact-pose spaces and finite-schedule globally C1 hybrid path spaces, with corresponding complete endpoints. The proof must verify support scaling, contact height, point no-slip, segment no-slip, mode schedules, regularity and the uniform C0 topology. A rigid world-frame change must transform the support plane together with the pose.
 
-**Status:** PROOF TARGET. The exact proof and independent regression are pending. This is a model-specific covariance result, not a novelty claim for general scaling principles.
+**Status:** INTERNALLY PROVED. The dilation and rigid-frame equivariance proof is in the Theorem X manuscript and its supporting proof audit. This is a model-specific covariance result, not a novelty claim for general scaling principles.

@@ -72,7 +72,7 @@ Any change to one of these choices defines a different path space and requires a
 | VII | Impact transitions and energy exchange | Extends the kinematic path model by an explicitly defined impact/reset law | Open; current single-contact identity is standard mechanics |
 | VIII | Entropy production during indefinitely sustained rolling | Couples a specified dissipative rolling law to a defined thermodynamic system | Open; no universal entropy conclusion follows from infinite duration |
 | IX | Mass redistribution, density, inertia and stability | Couples density evolution and mass properties to a specified rolling dynamics | Open; no universal mass-change destabilization ratio exists |
-| X | Scale and frame covariance of the hybrid path-space classification | Proves the radius and rigid-frame invariance of the central classification | New proof target in this programme; proof and independent check required |
+| X | Scale and frame covariance of the hybrid path-space classification | Proves the radius and rigid-frame invariance of the central classification | Internally proved; external review remains open |
 
 ## 5. Dependency map
 
@@ -143,13 +143,13 @@ Mass exchange and redistribution at fixed total mass are distinct models. A deri
 \]
 A stability threshold is meaningful only after a dynamical system, reference solution, perturbation class and stability notion have been specified. No universal destabilization ratio follows from mass change alone.
 
-## 9. Theorem X — scale and frame covariance: proof target
+## 9. Theorem X — scale and frame covariance
 
 For radius \(r>0\), let \(B_r=rB_1\). The support function and every active support point/segment scale by \(r\). The candidate dilation is
 \[
 D_r: (R,p)\longmapsto(R,rp).
 \]
-The theorem target is that \(D_r\) induces a homeomorphism between the radius-one and radius-\(r\) contact-pose spaces and between their corresponding finite-schedule globally \(C^1\) hybrid path spaces, preserving mode schedules, complete endpoint correspondence and the uniform path-space topology. The proof must check point no-slip, segment no-slip, contact height and inverse scaling explicitly. A rigid change of world frame should be treated as a second equivariance statement with the support plane transformed at the same time.
+The theorem states that \(D_r\) induces a homeomorphism between the radius-one and radius-\(r\) contact-pose spaces and between their corresponding finite-schedule globally \(C^1\) hybrid path spaces, preserving mode schedules, complete endpoint correspondence and the uniform path-space topology. The proof must check point no-slip, segment no-slip, contact height and inverse scaling explicitly. A rigid world-frame change, with the support plane transformed at the same time, also induces a homeomorphism of the corresponding path spaces. The full proof is recorded in the Theorem X manuscript.
 
 This is a model-covariance theorem, not a claim of a new general principle. It makes the radius normalization used elsewhere mathematically transparent.
 
@@ -170,5 +170,5 @@ This is a model-covariance theorem, not a claim of a new general principle. It m
 3. Complete claim-by-claim primary-source verification and citation reconciliation.
 4. Upgrade theorem-specific verification scripts so each tests the actual equations and hypotheses rather than tautological identities or preselected conclusions.
 5. Develop VII–IX only after their state spaces, constitutive laws and model boundaries are fixed.
-6. Prove and test X's dilation/frame equivariance, then add its full proof to the theorem manuscript.
+6. Obtain independent review of the completed Theorem X dilation/frame equivariance proof.
 7. Produce a ten-result master only after each included result has a complete statement, proof, prior-art boundary and honest status. Until then, the six-result master remains the core proved-results manuscript, not a ten-theorem completed paper.
