@@ -40,8 +40,8 @@ Theorem IV is now proved at its declared scope. Positive-duration segment interv
 
 1. Independently verify the Gate 5.4 boundary-damped density estimates and Gate 5.6 collar gluing with an external specialist.
 2. Compare the result with \(C^1\), \(W^{1,p}\), and hybrid Skorohod topologies.
-4. Determine the classification for paths with velocity corners, infinitely many switches, or Zeno accumulation.
-5. Determine whether the classification generalizes beyond the oloid.
+3. Determine the classification for paths with velocity corners, infinitely many switches, or Zeno accumulation.
+4. Determine whether the classification generalizes beyond the oloid.
 
 ## Explicit non-claims
 
