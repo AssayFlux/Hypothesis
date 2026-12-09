@@ -45,7 +45,11 @@
 
 - [Theorem V proof programme and adversarial gates](research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — conjectural weak-equivalence statement, V0–V7 proof obligations, stop rules and exact acceptance criteria.
 - [Theorem V targeted prior-art and literature audit](research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — general endpoint-fibration precedents, oloid kinematics literature, model distinctions and novelty limitations.
-- [Theorem V initial adversarial audit](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — V0 model reconciliation, V1 tie-stopping proof and V2 rectangle identity.
+- [Theorem V initial audit checkpoint](research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — historical record superseded by the individual gate proofs.
+- [Theorem V Gate V1 proof](research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md) — continuous polynomial tie stopping.
+- [Theorem V Gate V4 proof](research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md) — tie-inclusive local endpoint steering.
+- [Theorem V Gate V5 proof](research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) — endpoint Serre fibration.
+- [Theorem V Gate V6 proof](research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md) — weak homotopy equivalence.
 - [Theorem V Gate V3 uniform small-translation steering proof](research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md) — exact all-orientation small-translation loops, quantitative IFT, strictness and connector assembly.
 
 **Theorem V status:** conjectural. V0 is reconciled; V1–V3 are proved. V4 tie-inclusive local steering and V5–V6 (fibration and weak equivalence) remain open. Theorem IV remains unchanged.
