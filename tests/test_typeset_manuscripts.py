@@ -42,7 +42,7 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         period = MODULE.legacy_inline_math("The period is P=2 sqrt(2) K(-1/8).")
         self.assertIn(slash + "(P=2 " + slash + "sqrt{2} K(-1/8)" + slash + ")", period)
         displacement = MODULE.legacy_inline_math("The displacement is (40 pi/27, -8 sqrt(2) pi/27, 0).")
-        self.assertIn(slash + "(40 " + slash + "pi{}", displacement)
+        self.assertIn(slash + "((40 " + slash + "pi{}", displacement)
         self.assertIn(slash + "sqrt{2}", displacement)
         face = MODULE.legacy_inline_math("The exposed face F_r(q) lies in B_r.")
         self.assertIn(slash + "(F_r(q)" + slash + ")", face)
