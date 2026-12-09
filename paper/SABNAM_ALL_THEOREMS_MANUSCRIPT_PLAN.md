@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Six-folder architecture established. Theorem I and II text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorems III–V remain pending.
+**Status:** Six-folder architecture established. Theorem I, II, and III text manuscript draft 1 files created with theorem-specific supporting audit and prior-art registers; Theorems IV–V remain pending.
 
 ## 1. Mandatory repository architecture
 
@@ -66,6 +66,8 @@ Derive segment no-slip constraint and support-direction vector field; prove the 
 ### Theorem III — Restricted endpoint-preserving hybrid homotopy
 Directory: `manuscripts/Theorem-III/`
 
+**Draft 1 created:** `Manuscript_Theorem_III.text`, including the full Appendix A construction and a supporting proof-audit summary and prior-art register. The theorem remains strictly pairwise: the specified winding-1 and winding-3 loops only. It uses the corrected inverse-singular-density tie stop; the earlier direct-cumulative formula is withdrawn. External specialist review and novelty/priority assessment remain open.
+
 State exactly the specified winding-1/winding-3 pair. Include based orientation homotopy, relative tie analysis, tie-stopping, point-mode translation lift, exact local correction, and global C1 gluing. State that the point-mode law is no-slip-only and normal spin is allowed. Do not claim classification of all paths. Reconcile the integrated article Appendix A and baseline proof audit.
 
 ### Theorem IV — Full fixed-endpoint hybrid path-component classification
@@ -101,12 +103,12 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | A | Freeze global definitions and notation | One consistent model, frames, signs, path classes, tie rules | In progress across series |
 | B | Theorem I proof audit | Degeneracies and support-face proof checked | Internal recheck complete; draft 1 created; external review open |
 | C | Theorem II derivation/prior-art audit | Equations, phases, frames, translation and overlap checked | Two internal derivations reconciled; draft 1 created; novelty/external review open |
-| D | Theorem III proof audit | Pairwise homotopy and endpoint gluing checked | Pending fresh audit |
+| D | Theorem III proof audit | Pairwise homotopy and endpoint gluing checked | Internal dossier reconciled; draft 1 created; external review open |
 | E | Theorem IV proof audit | Classification gates checked; nonemptiness qualification retained | Pending fresh audit |
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Pending fresh audit |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I and II draft 1; III–V pending |
+| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | Theorems I–III draft 1; IV–V pending |
 | J | Five individual PDFs | Each validated against its text source | Not started |
 | K | Master text and PDF | All five integrated without scope drift; formats reconciled | Not started |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
