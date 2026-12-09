@@ -60,6 +60,7 @@ def typeset_legacy_ascii_math(body: str) -> str:
     output = []
     in_fence = False
     in_math_environment = False
+    in_display_math = False
     for line in body.splitlines():
         stripped = line.strip()
         if stripped.startswith("```") or stripped.startswith("~~~"):
@@ -68,6 +69,15 @@ def typeset_legacy_ascii_math(body: str) -> str:
             continue
         if in_fence:
             output.append(line)
+            continue
+        if stripped.startswith("$$") or stripped.startswith(r"\\["):
+            in_display_math = True
+            output.append(line)
+            continue
+        if in_display_math:
+            output.append(line)
+            if stripped.endswith("$$") or stripped.endswith(r"\\]"):
+                in_display_math = False
             continue
         if re.search(r"\\begin\s*\{(?:equation|align|aligned|gather|multline|split|cases|matrix|pmatrix|bmatrix)\*?\}", line):
             in_math_environment = True
