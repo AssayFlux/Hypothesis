@@ -256,7 +256,7 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Updated the claim-to-prior-art matrix, literature/novelty audit and adversarial review record with the exact closure, selection, smooth-system and topology hypotheses.
 - At this historical checkpoint, no theorem status was upgraded. Theorem III remains a specified-pair result; Theorem IV was subsequently proved in the 9 December Gate 5 completion.
 - Stage 3 is complete only as a targeted primary-source assessment. Exhaustive priority search and independent novelty opinion remain unavailable.
-- Stage 4 remains partial because independent human specialist review and final PDF production/page-by-page inspection cannot be truthfully marked complete without those events.
+- Historical checkpoint: Stage 4 was partial at this point because final PDF production and page-by-page inspection had not yet occurred. The later six-PDF run completed production and visual inspection; independent human specialist review remains open.
 
 
 ## 9 December 2026 — Theorem IV definition and gate reassignment
@@ -344,7 +344,7 @@ Supporting local connection, algebraic transport, conditional connection and red
 **Active master audit:** [Whole-series deep audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).  
 **Active master manuscript plan:** [All-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
-The requested paper will include Theorems I–V. It has not yet been created. Independent specialist review and exhaustive novelty assessment are not complete.
+Historical checkpoint: the requested paper was still pending at this stage. The all-five-theorem master .text and .pdf now exist in manuscripts/MASTER-MANUSCRIPT/; independent specialist review and exhaustive novelty assessment remain incomplete.
 
 
 ## First whole-series proof-review pass — 9 December 2026
@@ -403,3 +403,8 @@ Branch-policy incident (historical): three workflow-only PRs (#1, #2 and #3) wer
 - **Alpha PDF commit:** `7b9518a0fa352267bf8fa8f0c4ff7c0ff527e121`.
 - **Current status:** <badge color="success">Six-PDF typesetting build and visual audit completed</badge>. This does not certify theorem correctness, novelty, independent review, or publication readiness. Those remain governed by the separate proof and publication gates above.
 
+
+
+## Whole-repository audit and typesetting correction — 9 December 2026
+
+The live audit confirms that Alpha is the only branch. The previous six-PDF build was successful and visually scanned, but the deeper inspection found that two Theorem I prose lines beginning with equations were swallowed into display math by the legacy adapter. It also found empty contents pages for Theorems I–II and spurious automatic prefixes (0.1, 0.1.1) in PDFs whose headings already carry manual numbering. The adapter, regression tests, Theorem I source, and master copy are being corrected without changing theorem mathematics. The replacement build must pass before its PDFs are marked current. See [the repository-wide audit](research/REPOSITORY_DEEP_AUDIT_2026-12-09.md).

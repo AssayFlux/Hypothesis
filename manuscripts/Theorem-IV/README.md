@@ -6,7 +6,7 @@
 
 ## Manuscript deliverables
 - [`Manuscript_Theorem_IV.text`](Manuscript_Theorem_IV.text) — canonical text manuscript, draft 1.
-- `Manuscript_Theorem_IV.pdf` — not yet produced; it will follow text stabilization and validation.
+- `Manuscript_Theorem_IV.pdf` — generated and committed to Alpha; replacement build pending after the repository-wide typography/TOC corrections.
 
 ## Supporting material
 - [Proof audit summary](Supporting/Proof_Audit_Summary.md)

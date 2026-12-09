@@ -25,6 +25,12 @@ def legacy_formula_to_tex(line: str) -> str:
         return line
     if s.endswith(":") or s.startswith(("#", "- ", "* ", "> ")):
         return line
+    prose_markers = re.compile(
+        r"\b(?:and|or|where|respectively|each|the|are|then|which|that|for|with|if|when|on|of|to|from|by|as|is|it|we|let|both|this|these|there|such)\b",
+        re.IGNORECASE,
+    )
+    if prose_markers.search(s):
+        return line
     equation_start = re.match(
         r"^(?:[A-Za-z\\][A-Za-z0-9_{}\\]*(?:\([^)]*\))?|\|\|[^|]+\|\|)"
         r"\s*(?:=|>=|<=|!=|\bneq\b|\bin\b|\bsubset\b|\bcong\b|\\in|\\subset|\\cong)", s
@@ -318,6 +324,37 @@ def typeset_legacy_ascii_math(body: str) -> str:
     return "\n".join(output)
 
 
+def markdownize_headings(body: str) -> str:
+    """Promote plainly numbered manuscript section titles to Markdown headings."""
+    output = []
+    for line in body.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            output.append(line)
+            continue
+        if re.match(r"^(?:PART [IVX]+ —|THEOREM [IVX]+ —|APPENDIX [A-Z] —)", stripped, re.IGNORECASE):
+            output.append("# " + stripped)
+            continue
+        if stripped in {"ABSTRACT", "KEYWORDS", "REFERENCES"}:
+            output.append("## " + stripped)
+            continue
+        match = re.match(r"^(\d+(?:\.\d+)*\.?)\s+(.+)$", stripped)
+        if match:
+            number, heading = match.groups()
+            depth = len(re.findall(r"\d+", number))
+            is_heading = (
+                len(heading) <= 110
+                and not heading.endswith((".", ":", ";", "!", "?"))
+                and not re.search(r"\\", heading)
+                and (heading.isupper() or depth > 1)
+            )
+            if is_heading:
+                output.append("#" * min(4, depth + 1) + " " + stripped)
+                continue
+        output.append(line)
+    return "\n".join(output)
+
+
 def make_markdown(source: str) -> str:
     lines = source.splitlines()
     if len(lines) < 2:
@@ -325,6 +362,7 @@ def make_markdown(source: str) -> str:
     title = lines[0].replace('"', '\\"')
     subtitle = lines[1].replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(lines[2:]))
+    body = markdownize_headings(body)
     metadata = (
         "---\n"
         f'title: "{title}"\n'
@@ -370,7 +408,7 @@ def main() -> None:
             command = [
                 "pandoc", str(temp_path),
                 f"--from={PANDOC_FROM}",
-                "--pdf-engine=xelatex", "--toc", "--number-sections",
+                "--pdf-engine=xelatex", "--toc",
                 "--standalone", "--output", str(output),
             ]
             subprocess.run(command, check=True, cwd=ROOT)

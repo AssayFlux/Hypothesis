@@ -21,8 +21,6 @@ Hypothesis is the self-contained mathematical research repository for SABNAM. It
 - [Whole-series theorem audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — covers Theorems I–V, supporting results, proof dependencies and publication gates.
 - [Active all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master plan for the single requested paper covering Theorems I–V.
 
-## Repository control documents
-
 1. [Hard research and repository rules](GOVERNANCE.md)
 2. [Live theorem and research status board](STATUS_BOARD.md)
 3. [Contribution and change protocol](CONTRIBUTING.md)
@@ -71,9 +69,12 @@ The 9 December Theorem IV specification audit freezes the finite-schedule, globa
 
 ## Current research status
 
-- **Theorem III:** proved for the specified winding-1/winding-3 pair. Its complete proof is in Appendix A of the integrated manuscript. The targeted prior-art assessment is recorded; novelty/priority remains unresolved. External specialist review and final PDF inspection are still pending.
-- **Theorem IV:** proved at its declared finite-schedule, globally C1, uniform C0 scope. The parity map classifies exactly two components whenever the path space is nonempty. Gate 6 additionally proves same-set C1/W1p and pose-only J1 comparisons, plus the finite-corner extension; see the Gate 6 audit for exclusions.
-- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment, claim matrix, and provisional journal-scope shortlist are complete. Lawson–Kizil's admissible-path results and Boarotto–Lerario's horizontal-path results have been compared theorem-by-theorem in [the formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). The result is no direct reduction currently shown—not universal non-applicability—and novelty/priority remains unresolved. Stage 4's internal hostile-reader review, second Appendix A read-through, theorem-level comparator analysis and source-level hardening are complete; the manuscript bibliography has also been deduplicated and corrected against primary metadata. Independent human specialist review and final typeset-PDF page inspection remain outstanding. Stage 5 has not started.
+- **Theorem I:** internal support-face recheck recorded for the specified convex-hull model; external specialist review and exhaustive novelty review remain open.
+- **Theorem II:** segment-stratum flow and one-cycle holonomy are recorded as model-specific derivations; novelty/priority and external review remain unresolved.
+- **Theorem III:** proved internally for the specified winding-1/winding-3 pair only. The targeted prior-art assessment is recorded; novelty/priority and independent specialist review remain open.
+- **Theorem IV:** internally proved at its declared finite-schedule, globally C1, uniform C0 scope. Exactly two components are classified whenever the path space is nonempty; Theorem V supplies nonemptiness in the same model. Independent specialist review remains open.
+- **Theorem V:** V0–V6 internal proof dossier complete at the declared hybrid support-contact scope; V5 is Serre, not Hurewicz. Independent specialist review and exhaustive novelty/priority review remain open.
+- **Publication plan:** Stages 1 and 2 are complete. Stage 3's targeted prior-art assessment, claim matrix, and provisional journal-scope shortlist are complete. Lawson–Kizil's admissible-path results and Boarotto–Lerario's horizontal-path results have been compared theorem-by-theorem in [the formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md). The result is no direct reduction currently shown—not universal non-applicability—and novelty/priority remains unresolved. Stage 4's internal hostile-reader review, second Appendix A read-through, theorem-level comparator analysis and source-level hardening are recorded. The six PDFs have been built and visually inspected; this repository-wide audit identified residual Theorem I prose/math separation and table-of-contents numbering defects, which are being corrected in the current rebuild. Independent human specialist review, final bibliography reconciliation, and venue-specific preparation remain outstanding. Stage 5 has not started.
 - **Archival status:** no release or DOI is claimed by this README.
 
 ## Scope boundary
@@ -156,7 +157,7 @@ The earlier conjectural and partial-progress entries are superseded historical c
 
 ## Manuscript deliverables
 
-The consolidated all-theorems paper's canonical `.text` source and generated XeLaTeX `.pdf` are present in [`manuscripts/MASTER-MANUSCRIPT/`](manuscripts/MASTER-MANUSCRIPT/). The PDF is a build output awaiting correction of identified math-rendering defects and complete page-by-page acceptance; it is not a validated final reading copy. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
+All six canonical `.text` sources and their generated PDF counterparts are present under [`manuscripts/`](manuscripts/). The PDFs are derived reading copies; the `.text` files remain authoritative. The previous production run passed its regression suite and visual review, but this deeper audit found a residual prose-as-math conversion and inconsistent contents numbering. The corrected Alpha-only rebuild is the acceptance gate for the replacement PDFs. See [manuscript directory policy](manuscripts/README.md) and the [status board](STATUS_BOARD.md).
 
 
 ## Mathematical typesetting

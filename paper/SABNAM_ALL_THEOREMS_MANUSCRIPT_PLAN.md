@@ -35,7 +35,7 @@ manuscripts/
     └── Master_Manuscript_All_Five_Theorems.pdf
 ```
 
-Each theorem folder owns its own manuscript and supporting documents. The master folder is output-only and must contain exactly the integrated master text and PDF; no README or supporting material. Create it only when the master text is ready. Plain text is canonical; PDFs are derived and must be checked against their matching text.
+Each theorem folder owns its own manuscript and supporting documents. The master folder is output-only and contains exactly the integrated master text and PDF; no README or supporting material belongs there. Plain text is canonical; PDFs are derived and must be checked against their matching text.
 
 ## 2. Common publication controls
 
@@ -88,7 +88,7 @@ Every individual manuscript must include its own title, author, abstract, keywor
 
 ## 4. Master manuscript specification
 
-**Master text draft 1 created:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text`. It compiles the five full theorem chapters with a dependency map and consolidated scope controls. The folder currently contains only this text file.
+**Master text draft 1 created:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text`. It compiles the five full theorem chapters with a dependency map and consolidated scope controls. The matching PDF is also present; the folder contains only these two permitted files.
 
 Output directory: `manuscripts/MASTER-MANUSCRIPT/`
 
@@ -115,20 +115,20 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
 | I | Five individual text manuscripts | Each self-contained, proof and references reconciled | All five draft 1 files created; text audits continue |
-| J | Five individual PDFs | Each validated against its text source | Not started |
-| K | Master text and PDF | All five integrated without scope drift; formats reconciled | Master text draft 1 created; cross-document audit and PDF pending |
+| J | Five individual PDFs | Each built from its matching text; TOC, equations, typography and page breaks visually checked | Prior six-PDF build inspected; replacement rebuild pending after this audit's adapter/source corrections |
+| K | Master text and PDF | All five integrated without scope drift; formats reconciled | Master text and PDF present; replacement rebuild pending after this audit's adapter/TOC corrections |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` built all five theorem PDFs and the master PDF directly from their canonical `.text` files using ReportLab, then committed each PDF beside its source on `Alpha`. The run completed successfully (run ID `48234702797`). The six PDF paths and nonzero file sizes were verified in the Alpha tree. PDFs are derived reading copies; the `.text` files remain canonical.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all five theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The previous successful validation run was `48251003580`; it built six PDFs and passed 26 tests. This audit found residual prose/math and TOC-numbering defects, so the corrected Alpha-only rebuild is pending. PDFs are derived reading copies; the `.text` files remain canonical.
 
 ## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all five theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-Audit Theorems I, II, III, IV, V in order. Draft each theorem's text manuscript in its own folder only after reconciling its proof and references. Produce the matching PDF only after its text is stable. Once all five are audited, create the master text and its PDF in the output-only master directory. Finally perform a cross-document consistency check. Update `manuscripts/README.md` whenever file status changes.
+The five theorem-specific text manuscripts and the integrated master text are present, and all six matching PDFs have been generated. The current work is to close the residual typesetting/TOC defects, rebuild and re-inspect all six PDFs, then reconcile bibliography metadata and obtain independent specialist review. Update `manuscripts/README.md` and `STATUS_BOARD.md` after the replacement run.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.

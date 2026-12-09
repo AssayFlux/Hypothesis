@@ -133,9 +133,7 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\cup", result)
 
     def test_standalone_equation_renders_indexed_summation_and_greek(self):
-        result = MODULE.legacy_formula_to_tex(
-            "w=sum_j lambda_j s_j, where s_j in S, lambda_j>=0 and sum_j lambda_j=1."
-        )
+        result = MODULE.legacy_formula_to_tex("w=sum_j lambda_j s_j")
         self.assertIn(r"\sum_{j}", result)
         self.assertIn(r"\lambda_{j}", result)
         self.assertIn(r"\min", MODULE.legacy_formula_to_tex("m=min_j rho_j."))
@@ -156,6 +154,27 @@ class LegacyMathTypesettingTests(unittest.TestCase):
     def test_plain_prose_is_not_wrapped(self):
         prose = "The minimizing face is the convex hull of the active subsets."
         self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
+
+    def test_equation_followed_by_prose_is_not_wrapped_as_display_math(self):
+        source = "c_1=(0,-r/2,0) and c_2=(0,r/2,0), respectively. Each centre lies on the other circle."
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertFalse(result.startswith("$"))
+        self.assertIn("respectively. Each centre lies on the other circle.", result)
+        self.assertIn(chr(92) + "(", result)
+
+    def test_equation_with_explanatory_clause_keeps_prose_outside_math(self):
+        source = "A=sqrt(x^2+y^2), B=sqrt(y^2+z^2). The support minima are then"
+        result = MODULE.typeset_legacy_ascii_math(source)
+        self.assertFalse(result.startswith("$"))
+        self.assertIn("The support minima are then", result)
+        self.assertIn(chr(92) + "(", result)
+
+    def test_plain_numbered_sections_become_toc_headings(self):
+        markdown = MODULE.make_markdown(
+            "Title\nSubtitle\n1. PURPOSE AND SCOPE\n\n1.1 The convex body and support rule"
+        )
+        self.assertIn("## 1. PURPOSE AND SCOPE", markdown)
+        self.assertIn("### 1.1 The convex body and support rule", markdown)
 
     def test_existing_aligned_display_math_is_preserved(self):
         slash = chr(92)

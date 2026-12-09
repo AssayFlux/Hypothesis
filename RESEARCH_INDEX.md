@@ -60,7 +60,7 @@ Theorem V's V0–V6 proof dossier is internally complete at the declared scope, 
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull (one active point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model.
 
-**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation, final typesetting and author approval before release or submission.
+**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The six PDFs have been produced and visually inspected; the current repository audit is correcting residual presentation issues before the replacement build. Author approval remains required before release or submission.
 
 ## 4. Independent derivations and audits
 
@@ -85,7 +85,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 - [Claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md).
 - [Formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
 - [Adversarial review and manuscript hardening](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md).
-- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — current full Theorem I–IV draft with Appendices A–C.
+- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the all-five-theorem master manuscript is now the consolidated deliverable.
 - [Theorem III-only manuscript framework](paper/SABNAM_mathematical_manuscript_draft.md) — archival/narrower draft; not the integrated full-classification manuscript.
 - [Historical manuscript plan](paper/MANUSCRIPT_PLAN.md) — planning snapshot, superseded by the integrated draft for current Theorem IV coverage.
 - [References bibliography source](paper/references.bib) — BibTeX source pool; the integrated Markdown draft currently carries a manually numbered bibliography, so reconcile them before typesetting.
@@ -104,7 +104,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - independent human specialist review of Theorems I–V and the critical analytic/topological steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
-- production and page-by-page inspection of the final typeset PDF;
+- final confirmation of the corrected PDF build and its visual review (the previous six-PDF build was inspected; a replacement build is pending after the current audit);
 - explicit author approval before any release, tag, DOI action or submission.
 
 ## 8. Repository organization policy
@@ -123,7 +123,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
 - [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The integrated Theorems I–IV draft is a source module to be reconciled into the active Theorems I–V manuscript.
+The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-five-theorem master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
 
 ## Whole-series audit — Theorems I–V
 
@@ -133,6 +133,6 @@ The initial adversarial audit is historical. The integrated Theorems I–IV draf
 
 ## 9. Manuscript deliverables
 
-- [Manuscripts directory](manuscripts/README.md) — location and rules for the final all-theorems `.text` manuscript and its later `.pdf` copy. Neither file has been created yet.
+- [Manuscripts directory](manuscripts/README.md) — location and rules for the five theorem-specific `.text`/PDF pairs and the integrated all-five-theorem master `.text`/PDF pair; all twelve deliverables are present.
 - [Master manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - [Whole-series audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).

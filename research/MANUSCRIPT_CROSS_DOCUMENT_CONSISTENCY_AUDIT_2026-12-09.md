@@ -1,3 +1,5 @@
+> **Historical checkpoint notice:** this audit's file-status table records the state before the six-PDF production workflow completed. Its statements that PDFs had not yet been created are not current. See the addendum below for the later production and current correction status.
+
 # SABNAM manuscript cross-document consistency audit
 
 **Date:** 9 December 2026  
@@ -69,3 +71,15 @@ The master manuscript preserves this dependency order and does not reclassify Th
 ## 6. Important publication boundary
 
 The current files are mathematically structured drafts, not publication-certified papers. “Internally proved” describes the state of the repository's proof work only. It does not mean peer-reviewed, independently verified, novel, accepted, or ready for deposit.
+
+
+## Addendum — later PDF production and current correction pass
+
+The subsequent Alpha-only workflow run 48251003580 generated all six PDF counterparts (159 pages in that build) and passed 26 regression tests. The PDF artifacts were committed to Alpha. A later whole-repository inspection confirmed A4 page size and embedded Latin Modern fonts, but also found residual presentation defects not caught by the earlier regression suite:
+
+1. Theorem I contained two prose lines beginning with equations; the adapter treated each entire line as display mathematics, swallowing explanatory words into math italics.
+2. Theorem I and II had empty generated contents pages because their numbered section titles were not Markdown headings.
+3. The PDFs for Theorems III–V and the master contained spurious 0.1 / 0.1.1 TOC prefixes because Pandoc automatic section numbering was layered over manual numbering already present in the sources.
+4. The master manuscript reproduces the theorem-specific sources; Theorems I–IV were found as exact source copies. Theorem V uses link-formatting differences in its integrated copy; its theorem content and scope must remain synchronized.
+
+The adapter, regression suite, Theorem I source and master copy have been corrected on Alpha. A replacement six-PDF build and visual reinspection are required before the new PDFs are accepted. None of these presentation corrections changes theorem mathematics or proof status. Independent specialist review and exhaustive novelty/priority review remain open.

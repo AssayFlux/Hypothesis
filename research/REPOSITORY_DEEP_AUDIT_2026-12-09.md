@@ -117,3 +117,25 @@ The repository's core Theorem IV claim and its declared scope are now consistent
 ## 9 December 2026 — bibliography update
 
 Theorem V prior-art work added four verified entries to `paper/references.bib`: Smale (1958), Sarychev (1991 English translation), Lerario–Mondino (2019 journal version), and Caponio–Masiello–Suhr (2025). The BibTeX file now contains 30 entries after also adding Carbery–Christ–Wright (1999) for sublevel estimates and Hatcher (2002) for standard homotopy-group computations. The integrated Markdown article still requires bibliography-key reconciliation and a final typeset bibliography; no claim is made that every entry is cited in the current manuscript.
+
+
+## Current-state addendum — 9 December 2026
+
+**Live snapshot:** branch Alpha, HEAD 722770c0dc75de78c08d05d4fc58cd25026d5df5. The repository default branch is Alpha, and the live branch listing returns only Alpha. The repository tree contains 122 entries (files and directories). The six theorem-specific/master .text sources and six corresponding PDFs are present. The earlier inventory above describes commit 1ad9ab11739c60db4e9426982da63a850c4a0e25; its statements that no workflow, no tests, and no PDFs existed are historical facts about that earlier snapshot, not the current tree.
+
+### Current production state before this correction commit
+
+- The Alpha-only Pandoc/XeLaTeX workflow is active.
+- The previous successful run 48251003580 passed 26 tests and generated six PDFs totalling 159 pages.
+- The artifact was uploaded and the generated PDFs were committed to Alpha.
+- A contact-sheet scan and targeted full-size checks had been recorded, but this deeper audit found defects missed by that acceptance pass: two Theorem I equation-led prose lines were incorrectly rendered as full display math; Theorem I/II had empty TOC pages; and automatic section numbering introduced spurious 0.1 prefixes over manually numbered headings.
+- The root README had a duplicate control-documents heading and a stale PDF-readiness paragraph. The manuscripts README, theorem workspace READMEs, research index, cross-document audit, and active production plan still contained pre-build "PDF not created/pending" statements. The mathematical typesetting standard itself contained a duplicated/truncated copy.
+- Theorem I and the master source contained identical equation-led prose lines. The master includes the full Theorem I–IV source chapters exactly; Theorem V's integrated chapter uses link-formatting differences that must not alter its mathematical content.
+
+### Corrections in this pass
+
+The prose/math adapter now rejects equation-led lines containing ordinary explanatory prose, while leaving the inline-math pass available for the actual equation fragments. Regression tests cover the exact Theorem I failure mode. Plain numbered section titles are promoted to PDF headings, and automatic section renumbering is disabled so the manually authored numbering remains authoritative. The two affected Theorem I passages are explicitly separated into display mathematics and ordinary prose in both the individual source and the master copy. The duplicated/truncated typesetting standard is replaced with one complete standard. The READMEs, research index, status board, and manuscript plan now distinguish the previous successful PDF build from the corrected replacement build.
+
+### Verification boundary
+
+This is a repository structure, source-consistency, typesetting, and documentation audit. It is not a complete independent mathematical referee report. It does not certify every proof line, establish novelty, or replace external specialist review. Theorem II's priority, the Theorems I–V specialist review, bibliography reconciliation, and venue-specific publication checks remain open. No branch, PR, tag, release, DOI, or external submission was created by this audit.
