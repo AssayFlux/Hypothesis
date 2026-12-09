@@ -54,6 +54,12 @@ This is the mathematics-folder navigation map. The root [RESEARCH_INDEX.md](../R
 
 These specialized audits preserve their original checkpoints. If a historical status conflicts with the current theorem series or a later controlling correction, the current theorem series and later correction govern.
 
+## Theorem V — homotopy-type conjecture
+
+- [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md) — conjectural weak homotopy equivalence and proof gates.
+- [Theorem V initial adversarial audit](../research/theorem/THEOREM_V_INITIAL_ADVERSARIAL_AUDIT_2026-12-09.md) — V0 reconciliation, V1/V2 proofs and partial V3 steering analysis.
+- [Theorem V prior-art audit](../research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md) — related path-space and oloid literature.
+
 ## Manuscripts and references
 
 - [Integrated article draft](../paper/SABNAM_holonomy_homotopy_article_draft.md) — current full Theorem I–IV manuscript draft with Appendices A–C.
