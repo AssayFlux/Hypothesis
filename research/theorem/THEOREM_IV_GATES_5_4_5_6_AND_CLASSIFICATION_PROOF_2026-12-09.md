@@ -63,7 +63,7 @@ where \(\delta\) is a local parameter transverse to the fold. At the fold itself
 \]
 is finite and continuous in \(\delta\): on \(|x|\le 2\sqrt{|\delta|}\) its contribution is \(O(|\delta|^{1/4})\), while on the complement dominated convergence applies with an integrable majorant proportional to \(|x|^{-1/2}\). Simple zeros away from the fold are handled by the inverse-function coordinate. Away from the finite zero set the integrand is continuous and bounded.
 
-A finite cover of the compact parameter strip therefore shows that \(I(s)<\infty\) for every \(0<s<1\), and that \(I\) is continuous on \((0,1)\). It need not remain bounded as \(s\) approaches a boundary path with an arbitrary-order tie zero. The construction explicitly allows this.
+A finite cover of each compact substrip \([\varepsilon,1-\varepsilon]\times[0,1]\) therefore shows that \(I(s)<\infty\) for every \(0<s<1\), and that \(I\) is continuous on \((0,1)\). It need not remain bounded as \(s\) approaches a boundary path with an arbitrary-order tie zero. The construction explicitly allows this.
 
 ### 2.3 A boundary-damped singular density
 
@@ -202,15 +202,15 @@ D(0)=D(1)=0.
 
 ### 4.1 A fixed-connector correction family
 
-Use the same endpoint-paused, tie-stopped connector \(\gamma\) from Gate 3b for every \(s\), from the initial orientation to the fixed strict chart. The image \(D([0,1])\) is compact. Choose once and for all a finite rectangle subdivision sufficient for every vector in this bounded set. The exact rectangle widths depend continuously on \(D(s)\) and vanish when \(D(s)=0\).
+Use the same endpoint-paused, tie-stopped connector \(\gamma\) from Gate 3b for every \(s\), from the initial orientation to the fixed strict chart. Fix a smooth increasing endpoint-paused map \(\sigma\) and write \(\widetilde\gamma=\gamma\circ\sigma\). Use this same reparameterized connector in both the correction loop and the retrace-insertion collar, so their common boundary paths agree literally. The image \(D([0,1])\) is compact. Choose once and for all a finite rectangle subdivision sufficient for every vector in this bounded set. The exact rectangle widths depend continuously on \(D(s)\) and vanish when \(D(s)=0\).
 
 Let
 \[
-L_s=\gamma*\operatorname{Rect}(-D(s))*\gamma^{-1}.
+L_s=\widetilde\gamma*\operatorname{Rect}(-D(s))*\widetilde\gamma^{-1}.
 \]
 By Gate 3b, this is an admissible based point-mode loop with zero net orientation change and translation displacement \(-D(s)\). Its dependence on \(s\) is continuous. Crucially,
 \[
-L_0=L_1=\gamma*\gamma^{-1},
+L_0=L_1=\widetilde\gamma*\widetilde\gamma^{-1},
 \]
 not the constant loop.
 
@@ -233,7 +233,7 @@ The central corrected family has the full connector retrace at \(s=0\) and \(s=1
    \chi_\lambda(t)=(1-\lambda)t+\lambda\chi(t)
    \]
    from \(\lambda=0\) to \(1\). This preserves admissibility and changes the path to its endpoint-paused version. Use the reverse collar at the final boundary.
-2. **Retrace-insertion collar.** For \(0\le\lambda\le1\), insert before the paused boundary path the loop that follows \(\gamma(\lambda\sigma(2t))\) on its first half and its reverse on its second half, where \(\sigma\) is smooth, increasing, endpoint-fixing, and endpoint-paused. At \(\lambda=0\) this is the constant loop; at \(\lambda=1\) it is exactly \(\gamma*\gamma^{-1}\). Every member has zero net translation, and all joins are paused. Use the reverse collar at the other end to remove the retrace.
+2. **Retrace-insertion collar.** For \(0\le\lambda\le1\), insert before the paused boundary path the loop that follows \(\gamma(\lambda\sigma(2t))\) on its first half and its reverse on its second half, using the same fixed \(\sigma\) as above. At \(\lambda=0\) this is the constant loop; at \(\lambda=1\) it is exactly \(\widetilde\gamma*\widetilde\gamma^{-1}\), the zero-vector member of the central correction family. Every member has zero net translation, and all joins are paused. Use the reverse collar at the other end to remove the retrace.
 3. **Central correction family.** Between the two full-retrace boundaries use \(L_s\) above. Since \(D(0)=D(1)=0\), the central family agrees exactly with the retrace-insertion collars at both ends.
 
 The endpoint-pause and retrace-insertion collars are admissible fixed-complete-endpoint homotopies. The central correction family is continuous in the uniform pose topology, and every slice is globally \(C^1\), finite-schedule, exactly in contact, and satisfies the instantaneous tie rule. The three pieces therefore concatenate to a continuous homotopy whose boundary paths are the exact original reduced paths, not merely reparameterized representatives.
