@@ -9,6 +9,9 @@ SPEC.loader.exec_module(MODULE)
 
 
 class LegacyMathTypesettingTests(unittest.TestCase):
+    def test_pandoc_input_enables_single_backslash_math_delimiters(self):
+        self.assertIn("tex_math_single_backslash", MODULE.PANDOC_FROM)
+
     def test_ascii_conv_equation_becomes_display_math(self):
         result = MODULE.legacy_formula_to_tex("B_r = conv(C_1 union C_2).")
         self.assertTrue(result.startswith("$$\n"))
