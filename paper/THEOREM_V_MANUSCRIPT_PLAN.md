@@ -7,9 +7,9 @@
 
 ## 1. Recommended title
 
-**Homotopy Type of the Hybrid Support-Contact Path Space of the Oloid**
+**Weak Homotopy Type of the Hybrid Support-Contact Path Space of the Oloid**
 
-The shorter research title “Homotopy Type of the No-Slip Oloid Path Space” may be retained as a running title, but the publication title should make the hybrid support-contact model explicit. This prevents confusion with the classical simultaneous two-contact, one-degree-of-freedom rolling model.
+The shorter research title “Homotopy Type of the No-Slip Oloid Path Space” may be retained as an informal running title, but every theorem statement must continue to say weak homotopy equivalence, but the publication title should make the hybrid support-contact model explicit. This prevents confusion with the classical simultaneous two-contact, one-degree-of-freedom rolling model.
 
 ## 2. Abstract — required content
 
