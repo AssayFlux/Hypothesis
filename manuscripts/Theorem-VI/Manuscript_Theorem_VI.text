@@ -210,7 +210,7 @@ The theorem applies to finite-switch right-continuous mode signals and continuou
 - trajectories with a different mode alphabet or a different event-record topology;
 - merely-W1p or impulsive trajectories;
 - force-driven, impact, compliant-contact, or no-slip-and-no-spin models;
-- the components within each fixed-itinerary admissible stratum;
+- the components within each fixed parity–itinerary admissible stratum;
 - the full mode-labelled J1 path space beyond the stated rigidity and compactness results.
 
 6. PRIOR WORK AND MATHEMATICAL BOUNDARY

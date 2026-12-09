@@ -57,7 +57,7 @@ Directory: `manuscripts/Theorem-I/`
 
 **Draft 1 created:** `Manuscript_Theorem_I.text`. It defines the exact convex hull, derives the support minima, proves the point/segment exposed-face classification, treats zero-projection cases, proves tie-segment orthogonality and length, and states the prior-art boundary. Supporting proof-audit and bibliography files are in `Supporting/`.
 
-The internal recheck found no algebraic or logical defect in the declared model. A quantitative 3r-Lipschitz near-tie branch-stability bound is now proved in §6.3 and tested; it certifies the active circle, not active-point coordinates near zero projection. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: perform the symbol/notation check against the full source ledger, expand the literature search, reconcile references, and obtain independent review. The PDF has been rebuilt and visually inspected.
+The internal recheck found no algebraic or logical defect in the declared model. A quantitative 3r-Lipschitz near-tie branch-stability bound is now proved in §6.3 and tested; it certifies the active circle, not active-point coordinates near zero projection. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: complete the full symbol/notation check, expand the literature search, reconcile references, and obtain independent review; the near-tie branch-margin bound is now analytically proved and regression-tested. The PDF has been rebuilt and visually inspected.
 
 ### Theorem II — Segment-stratum flow and one-cycle holonomy
 Directory: `manuscripts/Theorem-II/`

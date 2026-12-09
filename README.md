@@ -206,3 +206,11 @@ Theorem VI's mode-itinerary invariant is established prior art: Broucke–Arapos
 - [Theorem II SU(2) lift test](manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py) — 4,096-step reference RK4 integration of the body angular velocity and quaternion lift.
 
 Both are supplementary numerical checks; neither replaces the analytic proofs or independent review.
+
+
+## New independent Python regression scripts
+
+- [Theorem I near-tie support-margin test](manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py)
+- [Theorem II SU(2) path-lift test](manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py)
+
+Both scripts run in the mathematical verification workflow, emit JSON results, and are uploaded with their source code. They are numerical regression checks, not substitutes for analytic proof or independent review.

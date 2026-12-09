@@ -262,7 +262,7 @@ No theorem is to be deleted, renumbered, merged, or silently demoted. If an audi
 
 ### Theorem I — initial recheck completed
 
-A fresh derivation was recorded in [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). It rechecks the two circle support minima, the convex-hull minimization step, the zero-projection degeneracies, the equality/tie case, and the constant segment length. No algebraic or logical defect was identified in that argument under the stated model. This is an internal re-derivation, not external specialist verification. The numerical near-tie error bound remains unproved.
+A fresh derivation was recorded in [THEOREM_I_INTERNAL_RECHECK_2026-12-09.md](theorem/THEOREM_I_INTERNAL_RECHECK_2026-12-09.md). It rechecks the two circle support minima, the convex-hull minimization step, the zero-projection degeneracies, the equality/tie case, and the constant segment length. No algebraic or logical defect was identified in that argument under the stated model. This is an internal re-derivation, not external specialist verification. The 3r-Lipschitz near-tie support-margin bound is now proved in Theorem I §6.3 and has a deterministic regression test.
 
 ### Theorem II — phase correction and remaining checks
 

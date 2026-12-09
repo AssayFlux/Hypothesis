@@ -74,7 +74,7 @@ For \(m_n=A\) before \(1/2\), \(B\) on \([1/2,1/2+1/n)\), and \(A\) thereafter, 
 
 ## 8. Application and boundary
 
-The Gate 5.3–5.4 fold construction creates or removes a nonempty interval of a strict mode. Such a family cannot be continuous in hJ1 at the fold parameter. Therefore the uniform-pose proof of Theorem IV does not transfer to hJ1. The itinerary invariant is necessary but not sufficient to classify components inside a fixed itinerary stratum. Infinite-switch/Zeno schedules, alternative event encodings, and other rolling models remain outside this theorem.
+The Gate 5.3–5.4 fold construction creates or removes a nonempty interval of a strict mode. Such a family cannot be continuous in hJ1 at the fold parameter. Therefore the uniform-pose proof of Theorem IV does not transfer to hJ1. The itinerary invariant is necessary but not sufficient to classify components inside a fixed parity–itinerary stratum. Infinite-switch/Zeno schedules, alternative event encodings, and other rolling models remain outside this theorem.
 
 The ambient J1 mechanism is standard. The theorem's contribution is its explicit finite-mode consequence and its application to the SABNAM fold construction. The result must not be advertised as a new general Skorokhod topology.
 

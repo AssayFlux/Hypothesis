@@ -349,8 +349,8 @@ Historical checkpoint: the requested paper was still pending at this stage. The 
 
 ## First whole-series proof-review pass — 9 December 2026
 
-- **Theorem I:** fresh internal re-derivation of support minima, convex-hull exposed face, zero-projection cases and segment length completed; no defect found. External review and numerical near-tie error bound remain open.
-- **Theorem II:** phase convention correction identified and recorded in the comparison audit; exact full-cycle novelty/priority and code-level spinor-path integration remain open.
+- **Theorem I:** fresh internal re-derivation completed; the global 3r-Lipschitz near-tie support-margin bound is now proved and tested. External specialist review remains open.
+- **Theorem II:** phase convention correction recorded; standalone 4,096-step quaternion-lift regression passes. Exact full-cycle translation priority and external specialist review remain open; no production orbit integrator is claimed.
 - **Theorem III:** internal pairwise proof exists; fresh end-to-end recheck and external specialist review remain open.
 - **Theorem IV:** internal conditional classification proof exists; fresh end-to-end recheck and external specialist review remain open. Its nonempty-path hypothesis is internally discharged by Theorem V for the same model.
 - **Theorem V:** V0–V6 internal proof dossier exists; fresh end-to-end recheck and external specialist review remain open.
