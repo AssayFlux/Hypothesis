@@ -98,3 +98,15 @@ See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION
 Theorem VI proves that synchronized hybrid J1 convergence preserves the reduced finite mode itinerary eventually, with matching switch times. The itinerary is a homotopy invariant. Pose-only J1 remains equivalent to uniform convergence on continuous pose paths, but it is strictly weaker than the synchronized mode-labelled topology. A positive dwell-time and bounded-switch compactness criterion is proved in the ambient path space.
 
 **Still open:** component classification within each fixed parity–itinerary stratum; infinite-switch/Zeno schedules; closure of the exact globally-C1 no-slip admissible subset under hybrid J1. Combining Theorem VI with Theorem IV yields a necessary parity–itinerary label on hybrid-J1 components, but does not upgrade Theorem IV's full classification to hybrid J1.
+
+
+
+## Theorems VII–IX — conditional physical extensions
+
+**VII — Multi-contact impact.** For a finite active contact set with (M>0), full-row-rank normal matrix (A), closing pre-impact normal velocities (g^-=Au^-\le0), and the declared simultaneous Newton complementarity law, the impulse is unique and the kinetic-energy jump is non-positive. The law's physical validity for the oloid segment support, friction, redundant contacts and repeated impacts remain open. See [Theorem VII proof](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
+
+**VIII — Long-time entropy.** If (D(t)\ge0) and (T(t)) is bounded above and away from zero, cumulative internal entropy generation ∫D/T is finite exactly when ∫D is finite. For a power-law dissipation tail (D(t)=D_0(1+t/\tau)^{-p}), convergence occurs exactly for (p>1). The physical dissipation law and thermal model remain open. See [Theorem VIII proof](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
+
+**IX — Density and stability.** The first variations of mass, centre of mass and inertia under ρε=ρ0+εη are derived. At fixed angular momentum the first-order angular-velocity change is δω=−I₀⁻¹(δI)I₀⁻¹L. For a specified Hurwitz linearization, the Lyapunov inequality gives a sufficient norm margin preserving stability under a matrix perturbation. The oloid-specific density transport, dynamics and sensitivity constants remain open. See [Theorem IX proof](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
+
+These are conditional analytic results. They do not yet establish a physical oloid impact law, entropy-production trajectory, or mass-induced destabilization threshold.
