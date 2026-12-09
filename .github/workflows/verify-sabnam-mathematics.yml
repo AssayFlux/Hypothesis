@@ -1,5 +1,6 @@
 name: SABNAM theorem-by-theorem verification
 # Physical closure suites for VII-IX are intentionally separate jobs in the script matrix.
+# The IX physical suite also checks density-mode growth-rate sensitivity and exact crossing thresholds.
 on:
   push:
     branches: [Alpha]
