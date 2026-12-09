@@ -137,23 +137,35 @@ For the support gap \(\Delta_r(q)=r(B(q)-A(q)-y)\), the reverse triangle inequal
 A strict margin larger than \(3r\delta\) certifies the same active generating circle for all unit directions within chordal distance \(\delta\). This branch-stability estimate remains valid at zero projected radii, but does not bound active-point coordinates there. The deterministic regression is in the Mathematical-Verification directory.
 
 
-## Theorem VII — Impact transitions and energy exchange
+## Theorem VII — Simultaneous multi-contact impact and energy inequality
 
-**Target model.** A rigid body with positive-definite generalized mass matrix, an explicitly defined contact Jacobian, a fixed obstacle, a frictionless unilateral impact law and Newton restitution. The single-contact impulse and energy-loss formulas are standard mechanics identities. The original research target is the correct impact/reset law for the point/segment support strata, including multi-contact segment impacts, complementarity, uniqueness/nonuniqueness and impact-induced mode schedules.
+**Statement.** Let (M=M^T>0), let the finite normal-contact matrix (A) have full row rank, let (g^-=Au^-\le0), and let (e\in[0,1]). For the explicitly declared simultaneous Newton complementarity law
+[
+0\le p\perp AM^{-1}A^Tp+(1+e)g^-\ge0,
+qquad u^+=u^-+M^{-1}A^Tp,
+]
+the impulse exists uniquely and
+[
+T(u^+)-T(u^-)=\frac{1-e}{2}p^Tg^-\le0.
+]
 
-**Status:** OPEN. The current draft does not prove an oloid-specific collision theorem. Its numerical suite checks sampled single-contact algebra only.
+**Status:** Conditional analytic theorem proved for this complementarity model. It is not a universal law for simultaneous physical impacts. Actual oloid contact Jacobians, segment-contact law, friction, redundant contacts and repeated impacts remain open. See [Theorem VII proof dossier](../research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md).
 
-## Theorem VIII — Entropy production under indefinitely sustained rolling
+## Theorem VIII — Bounded-temperature long-time entropy criterion
 
-**Target model.** A fully specified thermodynamic system coupled to a rolling body, contact substrate and any heat reservoirs, with a constitutive dissipation law and a defined forcing regime. The entropy balance must include matter/entropy flux whenever the chosen system is open. Long-time entropy production is determined by the integral of dissipated power divided by the relevant temperature under the declared heat-conversion assumptions.
+**Statement.** If dissipated power (D(t)\ge0) and effective temperature satisfies (0<T_{min}\le T(t)\le T_{max}<\infty), then
+[
+\frac1{T_{max}}\int_0^tD(s)ds\le\int_0^t\frac{D(s)}{T(s)}ds\le\frac1{T_{min}}\int_0^tD(s)ds.
+]
+Hence cumulative internal entropy production is finite exactly when cumulative dissipated energy is finite. For (D(t)=D_0(1+t/\tau)^{-p}), (D_0>0), the threshold is (p>1).
 
-**Status:** OPEN. Infinite duration alone implies neither finite nor divergent entropy production. The existing script checks bookkeeping only.
+**Status:** Conditional analytic theorem proved. Deriving the dissipation law, thermal model and temperature bounds for actual rolling remains open. Infinite duration alone implies neither finite nor divergent entropy. See [Theorem VIII proof dossier](../research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md).
 
-## Theorem IX — Variable mass, density, inertia and stability
+## Theorem IX — Density variation, inertia response and Lyapunov stability margin
 
-**Target model.** A specified density transport or mass-flux law on the body, with consistent centre-of-mass, inertia, momentum and coupled rolling equations. Stability must refer to a defined equilibrium or trajectory and a proved spectral or nonlinear stability criterion.
+**Statement.** For a fixed body region and perturbation ρε=ρ0+εη, the first variations of mass, centre of mass and inertia are derived explicitly. At fixed angular momentum, δω=−I₀⁻¹(δI)I₀⁻¹L. For a specified Hurwitz matrix (A_0) with Lyapunov solution (A_0^TP+PA_0=-Q<0), a perturbed matrix (A=A_0+E) remains Hurwitz whenever (2\|P\|_2\|E\|_2<\lambda_{min}(Q)). A model-specific Lipschitz estimate converts this into a sufficient mass-property stability margin.
 
-**Status:** OPEN. There is no universal mass-change/destabilization ratio independent of geometry, flux, forcing and dynamics. The existing script checks selected discrete inertia and elementary matrix examples only.
+**Status:** Conditional analytic theorem proved. The actual oloid density transport, coupled dynamics, sensitivity constants and destabilization threshold remain open; leaving the sufficient stability region does not prove instability. See [Theorem IX proof dossier](../research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md).
 
 ## Theorem X — Scale and frame covariance of the hybrid path-space classification
 
