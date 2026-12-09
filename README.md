@@ -153,3 +153,7 @@ The V0–V6 proof dossier is internally assembled for the **hybrid support-conta
 - [Active Theorem V manuscript plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md)
 
 The earlier conjectural and partial-progress entries are superseded historical checkpoints, not current theorem status.
+
+## Manuscript deliverables
+
+The consolidated all-theorems paper will be stored in [`manuscripts/`](manuscripts/). The primary `.text` file and validated `.pdf` reading copy are planned but **not yet created**. See [manuscript directory policy](manuscripts/README.md), the [all-theorems manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md), and the [whole-series audit](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
