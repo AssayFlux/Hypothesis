@@ -171,7 +171,7 @@ For a torque-free detached rigid body with distinct ordered principal moments \(
 \[
 \lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}.
 \]
-The density mode changes each simple principal moment at first order by \(e_i^T\Delta I e_i\), changes fixed-angular-momentum spin by \(\delta\omega_i/\omega_i=-\delta I_i/I_i\), and preserves the principal-axis ordering whenever
+The density mode changes each simple principal moment at first order by \(e_i^T\Delta I e_i\), changes fixed-angular-momentum spin by \(\delta\omega_i/\omega_i=-\delta I_i/I_i\), gives an explicit logarithmic sensitivity of the intermediate-axis growth exponent, and (for symmetric zero-first-moment modes diagonal in the principal frame) gives exact adjacent-gap crossing values. It preserves the principal-axis ordering whenever
 \[
 2\left(|\epsilon|\|\Delta I\|_2+
 \frac{\epsilon^2|m_\eta|^2}{M_{\min}}\right)
