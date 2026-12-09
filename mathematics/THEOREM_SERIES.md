@@ -47,7 +47,7 @@ The canonical research title is **SABNAM: A Mathematical Framework for Hybrid Ro
 - **Gate 3b — arbitrary-base exact translation correction:** proved pointwise; its parameterized use is relative to the connector retrace.
 - **Gate 4 — representation of both parities when the path space is nonempty:** proved.
 - **Gate 5 — equal-parity injectivity for arbitrary admissible paths:** **PROVED**. Gates 5.1–5.6 are closed. Gate 5.4 uses a boundary-damped singular density to handle simple/fold interior ties and arbitrary-order boundary ties; Gate 5.5 proves joint angular-velocity continuity and applies Gate 3a; Gate 5.6 applies Gate 3b with endpoint-pause and connector-retrace collars.
-- **Gate 6 — topology and regularity extension audit:** **COMPLETED AT A BOUNDED SCOPE**. Same-set C1 and W1p (1≤p≤∞), pose-only J1, and finite-corner piecewise-C1 extensions are proved; mode-labelled J1, arbitrary infinite/Zeno schedules, and other bodies remain outside the claim.
+- **Gate 6 — topology and regularity extension audit:** **COMPLETED AT A BOUNDED SCOPE**. Same-set C1 and W1p (1≤p≤∞), pose-only J1, and finite-corner piecewise-C1 extension is proved using a corrected piecewise-cubic time change; mode-labelled J1 and arbitrary infinite/Zeno schedules remain outside the claim. The former infinite-switch flattening lemma is withdrawn. Convexity-alone transfer is refuted; per-body transfer remains open.
 
 **Current result.** If the path space is nonempty, Gates 1 and 4 imply at least two path components. Gate 5 proves equal-parity connectivity. Combined with parity invariance (Gate 1) and representation of both parities (Gate 4), this yields exactly two path components whenever the path space is nonempty. Theorem IV is **PROVED** at the stated scope.
 
@@ -72,3 +72,6 @@ The complete final proof is [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2
 
 
 **Gate 6 proof record:** [THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md](../research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md). Gate 6 is an extension audit, not a fifth theorem and not a universal rolling-body classification.
+
+
+**Gate 6 correction:** The finite-corner extension is proved by a piecewise-cubic time change fixing every exceptional time. The earlier product-integral proof is withdrawn. The earlier infinite-switch/Zeno flattening lemma is withdrawn because it did not control the preimage of the switch set; classification remains open. Convexity alone cannot transfer the theorem, as strictly convex bodies have singleton exposed faces. A particular second-body theorem remains open. See [the corrected Gate 6.5/6.6 audit](../research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
