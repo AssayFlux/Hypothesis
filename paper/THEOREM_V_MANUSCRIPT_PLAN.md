@@ -2,7 +2,7 @@
 
 **Author:** Md Safarujjaman  
 **Research project:** SABNAM  
-**Status:** Proof gates V0–V6 internally closed; manuscript not yet typeset or submitted  
+**Status:** Internal proof dossier V0–V6 assembled; independent specialist verification, novelty review, and manuscript preparation remain open; not submission-ready  
 **Canonical theorem record:** [Theorem V proof programme](../research/theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md)
 
 ## 1. Recommended title
@@ -129,3 +129,24 @@ Do not claim that the fibration method is new or that this is the first topology
 6. Obtain explicit author approval before creating a release, tag, DOI deposit or submission.
 
 **Current status:** proof gates V0–V6 are internally closed. Independent review and all publication gates remain open.
+
+
+## 7. Plain-text manuscript and external-review workflow
+
+The intended deliverable is a self-contained plain-text file with the requested \`.text\` extension, provisionally titled:
+
+\`Theorem_V_Weak_Homotopy_Type_Md_Safarujjaman.text\`
+
+It will be created only after the following are complete:
+
+1. Freeze the theorem statement and path-space definition against the controlling proof records.
+2. Obtain an independent mathematical review, especially of V2, V3, V4, V5 and the \(\pi_0\) step in V6.
+3. Resolve objections and update the proof records, claim register, theorem series, status board and manuscript.
+4. Finish the MathSciNet/zbMATH, citation-chain, thesis, dissertation and non-English literature checks; keep novelty wording conservative.
+5. Reconcile every in-text citation with the final reference list and verify DOI, author, title, journal, year, volume and pages against primary records.
+6. Write the paper as a self-contained article: abstract, definitions, model boundary, theorem, complete lemmas and proofs, prior work, limitations, acknowledgements/AI disclosure if required, and references.
+7. Validate the plain-text file for missing symbols, broken equations, missing references and encoding errors. A separate typeset PDF may be produced later if needed.
+8. Prepare a professor-facing cover note that asks for mathematical criticism, not endorsement.
+9. Prepare Zenodo metadata (title, author, description, keywords, version, rights/licence statement and related GitHub repository) for the author's approval.
+
+**No Zenodo upload, DOI reservation, release, or professor email is part of this plan.** The author will review and approve the final text and metadata before any external action.
