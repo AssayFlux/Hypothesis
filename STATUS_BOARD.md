@@ -35,7 +35,7 @@ This board is the authoritative high-level status. A result's status is limited 
 | I | Point-or-segment support-face classification | **PROVED** | Declared oloid convex-hull model; ruling length itself is known prior art |
 | II | Segment-stratum flow and exact one-cycle holonomy | **DERIVED; NOVELTY UNRESOLVED** | Local rolling kinematics and angle law match classical literature; exact full-cycle extraction remains to be compared more broadly |
 | III | Restricted endpoint-preserving hybrid homotopy | **PROVED FOR ONE PAIR** | Winding-1 and winding-3 loops in the no-slip-only point-mode model (normal spin is allowed); not a no-slip-and-no-spin theorem; internal inclusion audit is recorded, external specialist review remains desirable |
-| IV | Full fixed-endpoint hybrid path classification | **OPEN** | Finite-schedule globally (C^1) model with uniform (C^0) topology; parity invariance and both-parity representation do not prove equal-parity completeness |
+| IV | Full fixed-endpoint hybrid path classification | **PROVED — CONDITIONAL ON NONEMPTY PATH SPACE** | Exactly two components, distinguished by relative orientation parity, in the declared finite-schedule globally (C^1), uniform (C^0) model |
 | V+ | Generalizations | **NOT STARTED** | No theorem statement approved |
 
 ## Theorem IV proof gates — reassigned architecture (9 December 2026)
@@ -50,14 +50,14 @@ The previous A–F labels are superseded. The path-space definition is Gate 0; t
 | 3a | Translation-lift continuity for jointly continuous, tie-compatible velocity families | **PROVED CONDITIONALLY** |
 | 3b | Exact arbitrary-base translation correction | **PROVED POINTWISE; PARAMETRIC USE RELATIVE TO RETRACE COLLAR** |
 | 4 | Represent both relative orientation parities whenever the path space is nonempty | **PROVED** |
-| 5 | Equal-parity injectivity for arbitrary admissible paths | **OPEN — Gates 5.1, 5.2, 5.3 proved; 5.4–5.6 open** |
+| 5 | Equal-parity injectivity for arbitrary admissible paths | **PROVED — Gates 5.1–5.6 closed** |
 | 6 | Compare with (C^1), (W^{1,p}), and hybrid trajectory topologies | **DEFERRED / OPTIONAL** |
 
-**Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) relative orientation homotopy with exact boundary paths **PROVED** by the S³ lift; (5.3) relative tie genericity **PROVED** for reduced finite-schedule boundaries, with simple/fold interior events and finite slices; (5.4) construct parameterized tie-stopping beyond the already-treated simple/fold cases if required; (5.5) prove joint velocity continuity for the chosen family and apply Gate 3a; (5.6) apply Gate 3b with its connector-retrace collar while preserving exact complete endpoints.
+**Gate 5 sub-gates:** (5.1) boundary tie-stopping by monotone integral reparameterization **PROVED** (arbitrary finite-order isolated ties; segment-interval junctions); (5.2) relative orientation homotopy with exact boundary paths **PROVED** by the S³ lift; (5.3) relative tie genericity **PROVED** for reduced finite-schedule boundaries, with simple/fold interior events and finite slices; (5.4) parameterized tie-stopping through simple/fold events with boundary-damped density **PROVED**; (5.5) joint angular-velocity continuity and translation lift **PROVED**; (5.6) exact translation correction and boundary gluing using endpoint-pause and connector-retrace collars **PROVED**.
 
 **Classification logic:** if the path space is nonempty, Gates 1 and 4 give at least two components. Gate 5 would establish that equal-parity paths are connected and hence yield exactly two components. Gate 6 is not a prerequisite: Theorem IV is stated in the uniform (C^0) topology, and no classification in another topology is claimed.
 
-Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV remains **OPEN** until Gate 5 is proved or a counterexample changes the classification.
+Gate 3a is conditional exactly as stated; uniform (C^0) continuity alone does not control angular velocities. Gate 3b's pointwise existence must not be mistaken for a family converging to the constant loop: with a fixed connector, its zero-vector member is the connector retrace. The explicit two-stage collar in Gate 2 handles this boundary behavior. Theorem IV is now **PROVED**, conditional on the declared path space being nonempty; its component set is in bijection with \\(\\mathbb Z_2\\). The full Gate 5.4–5.6 proof is linked in the 9 December 2026 proof addendum.
 
 ## Five-stage publication execution plan
 
@@ -251,3 +251,13 @@ If this board conflicts with a detailed proof audit, stop and reconcile the docu
 - Gate 5.2 is proved: equal relative parity gives an exact-boundary orientation homotopy, using the double cover S³ → SO(3), with jointly continuous t-velocity selected by relative smoothing.
 - Gate 5.3 is proved for the Gate-2-reduced finite-schedule boundary class: boundary collars resolve sign-changing ties into simple zeros and push same-side ties off; relative interior transversality and Morse projection give finite slice ties and only simple/fold interior events.
 - These are orientation-stage results only. They do not impose the instantaneous hybrid tie rule or solve translation endpoint correction. Gates 5.4–5.6 remain open; Theorem IV remains **OPEN**.
+
+
+## 9 December 2026 — Theorem IV completion
+
+- Added [THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md](research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md).
+- Gate 5.4: boundary-damped singular-density reparameterization stops all simple/fold interior ties while converging to the identity at arbitrary-order tie-stopped boundary paths.
+- Gate 5.5: the reparameterized angular velocity is jointly continuous (the product remains continuous at boundary ties even where the time-change derivative itself need not); Gate 3a supplies the continuous translation lift.
+- Gate 5.6: fixed-connector correction loops, endpoint pauses, and explicit retrace-insertion/removal collars preserve exact original boundary paths and complete endpoints.
+- Equal-parity injectivity follows. Together with Gates 1 and 4, the parity map gives exactly two path components whenever the declared path space is nonempty.
+- Theorem IV is **PROVED at its stated scope**. No extension to other path-space topologies, infinite schedules, dynamics, or cryptographic security is claimed. Independent specialist review and publication hardening remain separate.
