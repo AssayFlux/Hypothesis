@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
+<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Rolling resistance and thermal entropy balance</text>
+<rect x="42" y="105" width="190" height="120" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="137" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">Rolling coordinate</text>
+<text x="137" y="171" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#1e3a8a">θ, θ̇</text>
+<text x="137" y="198" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">J(θ), Qᵣ = −cᵣθ̇</text>
+<path d="M232 165 L315 165" stroke="#0f766e" stroke-width="4"/><path d="M300 154 L318 165 L300 176" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="274" y="143" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#0f766e">D = cᵣθ̇²</text>
+<rect x="320" y="105" width="165" height="120" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="402" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#92400e">Thermal node</text>
+<text x="402" y="171" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#92400e">C Ṫ = D − h(T−Tₐ)</text>
+<text x="402" y="198" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#92400e">temperature T</text>
+<path d="M485 165 L568 165" stroke="#0f766e" stroke-width="4"/><path d="M553 154 L571 165 L553 176" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="526" y="143" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#0f766e">h(T−Tₐ)</text>
+<rect x="572" y="105" width="112" height="120" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="628" y="148" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#166534">Reservoir</text>
+<text x="628" y="179" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#166534">Tₐ</text>
+<text x="360" y="280" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#334155">σ = D/T + h(T−Tₐ)²/(T Tₐ) ≥ 0</text>
+<text x="360" y="312" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Coast-down: finite entropy • driven nonzero speed: divergent total entropy</text>
+</svg>
