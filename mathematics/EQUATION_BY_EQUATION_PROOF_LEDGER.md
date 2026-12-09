@@ -525,7 +525,7 @@ At the boundary parameters set \(A_s=\theta_s=\mathrm{id}\). The fold estimate m
 \[
 0\le\alpha(s)I(s)\le d(s)\to0
 \]
-forces \(\theta_s\to\mathrm{id}\) uniformly at both boundary paths, even when their tie zeros have arbitrary order. At every interior tie, \(\theta_s'=0\); at a boundary tie, the original boundary angular velocity is already zero by E30/HOM-13. The product angular velocity
+forces \(\theta_s\to\mathrm{id}\) uniformly at both boundary paths, even when their tie zeros have arbitrary order. At every interior tie, \(\theta_s'=0\); at a boundary tie, the original boundary angular velocity is already zero by Gate 5.1/HOM-13. The product angular velocity
 \[
 \bar\omega(s,t)=\omega(s,\theta_s(t))\theta_s'(t)
 \]
