@@ -3,112 +3,133 @@
 **Date:** 2026-12-09  
 **Author:** Md Safarujjaman  
 **Canonical repository:** `AssayFlux/Hypothesis`  
-**Canonical branch:** `Alpha`  
-**Purpose:** close the two requested Gate 6 sub-audits without promoting an unproved classification or an unverified second-body theorem.
+**Canonical branch:** `Alpha`
 
 ## Executive disposition
 
-- **Gate 6.5 (infinite switches / Zeno):** the nowhere-dense-set regularization is strengthened to a homotopy *inside a precisely defined infinite-schedule class*. It proves that every path in that class can be deformed to a globally (C^1) pose path while preserving its exact endpoints and mode-law validity. It does **not** make the schedule finite, and therefore does not place the endpoint in Theorem IV's finite-schedule path space. Equal-parity classification for infinite schedules remains **OPEN**.
-- **Gate 6.6 (other convex bodies):** a rigorous obstruction is proved: convexity alone cannot transfer the oloid point/segment theorem or its proof architecture. A strictly convex body, such as a Euclidean ball, has a singleton exposed face in every nonzero direction and has no segment-contact stratum at all. The universal-transfer question is therefore **REFUTED as stated from convexity alone**. A positive transfer to a particular non-oloid body remains **OPEN until that body's support strata and all seven transfer obligations are verified**.
+- **Gate 6.5 (infinite switches / Zeno): OPEN.** The earlier nowhere-dense-set flattening lemma is invalid as stated: it zeros the derivative on the original switch set, whereas the nonsmooth times of (g\circ\phi) occur at the preimage of that set. A counterexample and a positive-measure obstruction are given below. No infinite-schedule classification is claimed.
+- **Finite-corner correction (formerly Gate 6.4): PROVED with a corrected construction.** A piecewise cubic time change fixes every member of the finite corner/tie set and has zero derivative at those exact times. This repairs the finite-corner extension; the former product-integral formula is withdrawn.
+- **Gate 6.6: convexity-alone transfer REFUTED.** Strictly convex bodies (for example, a ball) have only singleton exposed faces, so convexity alone does not provide the oloid's point/segment support stratification. Transfer to any particular second body remains open pending a full model-specific audit.
 
-These are substantive closure results for the audit: they identify exactly what has been proved and rule out two invalid inferences. They do not enlarge Theorem IV.
+This record corrects the earlier proof defect instead of preserving an invalid lemma.
 
-## 1. Gate 6.5 — a precise infinite-schedule class
+## 1. The time-change preimage condition
 
-Let (Ksubset[0,1]) be closed and nowhere dense. Consider a continuous pose path (g=(R,p):[0,1]	o SE(3)) with the following properties:
-
-1. (g) is Lipschitz in a fixed smooth metric on (SE(3)), with Lipschitz constant at most (M<infty).
-2. (g) is (C^1) on every connected component of ([0,1]\setminus K), and its pose derivative is bounded there by (M).
-3. Every mode switch, isolated tie, endpoint of a positive-duration segment interval, and velocity-corner time lies in (K). On each complementary open interval, one declared strict point mode or segment mode is active and its corresponding kinematic equations hold.
-4. Exact contact holds at every time; complete endpoint poses are fixed.
-5. At every tie time where the declared model requires an instantaneous tie condition, that condition is imposed whenever a classical pose derivative exists. At points of (K) where no derivative exists, no instantaneous-velocity condition is silently inferred; this is an explicit limitation of this enlarged class.
-
-Call this the **bounded-velocity nowhere-dense-switch class**. This definition is deliberately not called the infinite-schedule extension of Theorem IV: it makes explicit the derivative issue at accumulation points.
-
-### Lemma 6.7A — endpoint-fixed flattening
-
-If (K\ne\varnothing), define
+Let (g) be continuous and (C^1) away from a closed exceptional set (K\subset[0,1]), and let (phi) be an increasing (C^1) homeomorphism. The possible nonsmooth times of (g\circ\phi) occur in
 [
-w(t)=\operatorname{dist}(t,K)^2,\qquad
-c=\int_0^1w(u)\,du>0,\qquad
+K_\phi=\phi^{-1}(K),
+]
+not in (K) itself. To force zero derivative at every such time, the relevant condition is
+[
+\phi'(t)=0\quad\text{for }t\in\phi^{-1}(K).
+]
+It is not enough to prove (\phi'=0) on (K), unless one has separately proved (\phi^{-1}(K)=K).
+
+### Counterexample to the former integral-distance formula
+
+Take (K=\{a\}) with (a=1/3), and define the previously proposed formula
+[
+w(t)=(t-a)^2,\quad
+c=\int_0^1w(u)\,du=1/9,\quad
 \phi(t)=c^{-1}\int_0^t w(u)\,du.
 ]
-If (K=\varnothing), let (phi(t)=t). Then (phi) is a strictly increasing (C^1) endpoint-fixing homeomorphism, (phi'(t)=0) on (K), and (g\circ\phi) is globally (C^1), with derivative zero on (K).
-
-**Proof.** The distance function to a closed set is continuous and 1-Lipschitz, so (w) is continuous. Since (K) is nowhere dense, every nonempty open interval contains a point outside (K), and hence a smaller interval on which (w>0). Thus the integral of (w) over every nonempty interval is positive; (phi) is strictly increasing. Also (phi(0)=0), (phi(1)=1), and (phi'=w/c), so (phi'=0) on (K).
-
-Off (K), the chain rule gives ((g\circ\phi)'(t)=g'(\phi(t))\phi'(t)), wherever the image time is off (K). If (t_0\in K), then (phi(t_0)\in K), and the Lipschitz bound gives
+Then
 [
-\frac{d_{SE(3)}(g(\phi(t)),g(\phi(t_0)))}{|t-t_0|}
-\le M\frac{|\phi(t)-\phi(t_0)|}{|t-t_0|}\longrightarrow M\phi'(t_0)=0.
+\phi(a)=\frac{1}{9}\ne a.
 ]
-Thus the derivative exists at (t_0) and is zero. On the complement, its norm is bounded by (M\phi'(t)), which tends to zero as (t\to K). Hence the derivative extends continuously by zero on (K). Exact endpoints are preserved because (phi) fixes 0 and 1. On each open mode interval, composition with an increasing time change multiplies both sides of the prescribed kinematic equations by the same scalar (phi'); the point- and segment-mode equations are therefore preserved. At flattened tie times the pose velocity is zero, so the instantaneous segment-compatibility equations hold wherever their geometric terms are defined. (square)
+Consequently the unique (t_0=\phi^{-1}(a)) is not (a), and (\phi'(t_0)>0). Let (g(t)=|t-a|), viewed as a scalar coordinate of a pose path in a local chart. It is Lipschitz and (C^1) off (K), but (g\circ\phi=|\phi(t)-a|) has a corner at (t_0), because (\phi'(t_0)>0). Thus the former formula does not generally regularize even a single corner. It cannot support the previous finite- or infinite-set conclusions.
 
-### Lemma 6.7B — the flattening is homotopic within the enlarged class
+## 2. Correct finite-corner result
 
-Set
+Let (J=\{a_1,\ldots,a_m\}\subset(0,1)) be the finite set of all velocity corners, isolated ties and segment-interval endpoints, listed in increasing order. Put (a_0=0), (a_{m+1}=1). On each interval ([a_i,a_{i+1}]), define
 [
-\phi_s(t)=(1-s)t+s\phi(t),\qquad
-H(s,t)=g(\phi_s(t)),\qquad 0\le s\le1.
+F(u)=3u^2-2u^3,\qquad
+\phi(t)=a_i+(a_{i+1}-a_i)
+F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
 ]
-Then (H) is a fixed-endpoint continuous homotopy in the bounded-velocity nowhere-dense-switch class, and (H(1,\cdot)=g\circ\phi) is globally (C^1).
-
-**Proof.** For every (s), (phi_s) is a strictly increasing endpoint-fixing (C^1) homeomorphism because
+Then (phi(a_i)=a_i) for every partition point, (phi) is strictly increasing, and its one-sided derivatives agree and equal zero at every (a_i). Hence (phi\in C^1([0,1])), fixes both endpoints and every exceptional time, and
 [
-\phi_s'(t)=(1-s)+s\phi'(t)>0
+\phi'(a_i)=0.
 ]
-for (s<1), while (phi_1=phi) is strictly increasing by Lemma 6.7A. The transformed exceptional set (K_s=\phi_s^{-1}(K)) is closed and nowhere dense. The composition remains Lipschitz with a uniform bound because the derivatives (phi_s') are uniformly bounded. The mode intervals and their order are carried monotonically to their inverse images; no-slip equations are preserved by the chain rule on each such interval. The map ((s,t)\mapsto g(\phi_s(t))) is continuous on the compact square, and its endpoints are (g(0),g(1)) for every (s). At (s=1), Lemma 6.7A applies. (square)
 
-### What this does and does not close
+### Theorem 6.6A — finite-corner flattening
 
-The homotopy preserves the infinite schedule's order and cardinality. It does not turn a countably infinite set of switches into a finite one. In particular, (g\circ\phi) is globally (C^1) but may still have infinitely many strict-mode intervals and infinitely many ties. It is therefore not necessarily an element of
+Suppose (g:[0,1]\to SE(3)) is continuous, is (C^1) on each of finitely many closed subintervals, and has bounded one-sided pose velocities at every corner in (J). Assume the point/segment kinematic equations hold on their respective mode intervals, and the tie compatibility rule holds at every tie. Then (g\circ\phi) is globally (C^1), preserves the exact complete endpoints and satisfies the same mode laws and tie rules.
+
+**Proof.** Away from (J), ordinary composition applies. At (a_i\in J), the map (phi) fixes (a_i) and has derivative zero there. On either side, the chain rule gives ((g\circ\phi)'=g'(\phi(t))\phi'(t)), whose norm tends to zero because the one-sided derivatives of (g) are bounded and (phi'(t)\to0). The derivative at (a_i) is zero by the local Lipschitz estimate, so it extends continuously. Since (phi) is increasing and fixes each mode junction, it maps every mode interval to itself. The prescribed no-slip equations are homogeneous in the time derivative and are preserved by multiplication by (phi'). At each tie the new pose velocity is zero, hence segment-compatible. Complete endpoints are fixed. (square)
+
+The homotopy
 [
-\mathcal P^{\mathrm{fin},C^1}_{\mathrm{hyb}}(g_0,g_1),
+\phi_s=(1-s)\operatorname{id}+s\phi,\qquad
+H(s,t)=g(\phi_s(t))
 ]
-the finite-schedule space classified by Theorem IV.
+is continuous in uniform (C^0), fixes every partition point and stays in the finite-corner admissible class. For (s<1), (\phi_s'>0); at (s=1), the flattened path is globally (C^1). Thus the finite-corner path can be moved into the original finite-schedule globally (C^1) class. Combining this with Theorem IV proves exactly two components for the explicitly defined finite-corner enlargement, whenever nonempty.
 
-Theorem IV's proof cannot be invoked at this point: its finite-schedule reduction, finite-slice tie control and parameterized tie-stopping arguments have not been established for arbitrary closed nowhere-dense switch sets. A two-parameter homotopy may also have parameter-dependent exceptional sets whose uniform control is not supplied by Lemmas 6.7A–B.
+**Corrected disposition:** finite-corner extension **PROVED** by this piecewise-cubic construction. The previous product-integral formula (w(t)=\prod_{a\in J}(t-a)^2) is withdrawn as a proof of this result because it need not map each exceptional time to itself.
 
-**Gate 6.5 status:** **PARTIALLY PROVED; classification OPEN.** The regularization and its within-class homotopy are proved under the explicit hypotheses above. No (mathbb Z_2) classification is claimed for infinite-schedule/Zeno paths.
+## 3. Gate 6.5 — why the arbitrary nowhere-dense claim remains open
 
-## 2. Gate 6.6 — convexity alone does not transfer the theorem
+The same correction is substantially harder for infinite (K). A time change must satisfy (\phi^{-1}(K)=K_\phi) and have derivative zero on (K_\phi). The formula (w(t)=\operatorname{dist}(t,K)^2) only ensures (\phi'=0) on (K); it does not ensure zero derivative on (\phi^{-1}(K)).
 
-### Proposition 6.8 — strict convexity eliminates nontrivial support segments
+There is also a genuine obstruction to this strategy for some closed nowhere-dense sets.
 
-Let (B\subset\mathbb R^3) be a compact strictly convex body. For every nonzero (q\in\mathbb R^3), the exposed face
+### Proposition 6.7 — positive-measure obstruction
+
+Let (K\subset[0,1]) be a closed set of positive Lebesgue measure. There is no increasing (C^1) homeomorphism (phi) satisfying
+[
+\phi'(t)=0\quad\text{for every }t\in\phi^{-1}(K).
+]
+
+**Proof.** Put (E=\phi^{-1}(K)). Since (phi(E)=K), the one-dimensional area formula for the monotone absolutely continuous map (phi) gives
+[
+|K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
+]
+contradicting (|K|>0). (square)
+
+Closed nowhere-dense sets can have positive measure (fat Cantor sets), so no theorem based only on “closed and nowhere dense” can use this zero-derivative time-change strategy for all such sets.
+
+This does not prove that every infinite-schedule classification is false. It proves that the earlier universal flattening argument is invalid and that a different construction or stronger hypotheses are required. Even for measure-zero Cantor switch sets, no suitable endpoint-fixed admissible homotopy and no parameterized tie-control theorem have yet been established.
+
+**Gate 6.5 disposition:** **OPEN.** The earlier Lemma 6.7 is withdrawn. Infinite-switch/Zeno regularization and equal-parity component classification are not proved by the present record.
+
+## 4. Gate 6.6 — convexity alone does not transfer the theorem
+
+### Proposition 6.8 — strict convexity forces singleton exposed faces
+
+Let (B\subset\mathbb R^3) be compact and strictly convex. For every nonzero (q\in\mathbb R^3), its exposed face
 [
 F_B(q)=\{x\in B:q\cdot x=\min_{y\in B}q\cdot y\}
 ]
-contains exactly one point.
+is a singleton.
 
-**Proof.** A linear functional attains its minimum on compact (B), so (F_B(q)) is nonempty. If it contained two distinct points (x\ne y), convexity would put the entire segment ([x,y]) in the supporting plane and in the boundary of (B). Every interior point of that segment would then be a boundary point. This contradicts strict convexity, which requires the open segment between any two distinct points of (B) to lie in the interior. Hence the exposed face is a singleton. (square)
+**Proof.** Compactness gives a minimizer. If two distinct minimizers existed, their joining segment would lie in the supporting plane and hence in the boundary. Strict convexity requires the open segment between distinct points of (B) to lie in the interior, a contradiction. (square)
 
-A Euclidean ball is compact and strictly convex. It is therefore a concrete convex-body counterexample to the inference that **convexity by itself** supplies the oloid's point-or-segment support stratification. For a ball, there is no nontrivial segment-contact stratum, no tie discriminator separating two active point branches, and no segment direction (d(q)) of the kind used in Theorems I–IV. The oloid proof architecture cannot be transferred to every convex body on the basis of convexity alone.
+A Euclidean ball is a compact strictly convex body. It has no nontrivial segment exposed face, no two-branch tie discriminator of the oloid type, and no segment-contact stratum of the type used in Theorems I–IV. Therefore convexity alone is insufficient to transfer the oloid support-face theorem or its hybrid path-classification proof architecture.
 
-This proposition does **not** say that a ball has no useful rolling theory, nor does it classify its own admissible path space. It only refutes the proposed universal transfer from convexity alone.
+This is not a classification of rolling a ball, nor a claim that no other body can support an analogous theorem. A positive result for a particular body still requires separate verification of:
 
-### Per-body transfer gate
+1. its support-face stratification;
+2. regularity and degeneracy of all tie strata;
+3. exact point- and higher-dimensional-face kinematic laws and junction compatibility;
+4. an endpoint-fixed tie-stopping construction;
+5. relative genericity for parameterized homotopies;
+6. a translation-holonomy correction map with a continuous local right inverse and exact boundary collars;
+7. the correct homotopy invariant and representatives of all claimed invariant values.
 
-A positive result for a particular other body (B) still requires a separate model and verification of all of the following:
+**Gate 6.6 disposition:** universal transfer from convexity alone **REFUTED**; transfer to any particular second body **OPEN**. No second-body theorem is claimed.
 
-1. **Support stratification:** explicit exposed-face types and a finite or otherwise controlled stratification over the relevant support directions.
-2. **Tie geometry:** a well-defined tie set with regularity and degeneracy information; if a tie defining function is used, its differential must be checked on the relevant strata.
-3. **Kinematic compatibility:** exact point- and higher-dimensional-face no-slip laws, including junction conditions and a continuous admissible tangent distribution.
-4. **Tie stopping:** an endpoint-fixed time-change lemma valid for the body's actual tie strata and path regularity.
-5. **Relative genericity:** a parameterized homotopy theorem controlling the tie preimage, including all singular events allowed by the model.
-6. **Translation correction:** a holonomy/correction map whose image spans the required endpoint-translation subspace, with a continuous local right inverse and exact boundary collars.
-7. **Invariant completeness:** identify the correct orientation or other invariant, prove its homotopy invariance, and construct representatives of every claimed value.
+## 5. Corrected Gate 6 table
 
-The oloid-specific formulas cannot be copied into this checklist as if they were universal. In particular, a body with polygonal faces, smooth strictly convex support, or several competing support branches can have different stratum dimensions and junction laws.
+| Sub-gate | Correct disposition |
+|---|---|
+| 6.1 same-set induced (C^1) topology | Proved, subject to its stated proof audit |
+| 6.2 same-set induced (W^{1,p}) topology | Proved, same underlying finite-schedule set only |
+| 6.3a pose-only (J_1) | Proved equivalent to uniform topology on continuous pose paths |
+| 6.3b mode-labelled hybrid (J_1) | Not transferred; fold-excursion obstruction |
+| 6.4 finite corners | **Proved by Theorem 6.6A; earlier product-integral proof withdrawn** |
+| 6.5 infinite switches / Zeno | **Open; former Lemma 6.7 withdrawn** |
+| 6.6 other convex bodies | **Convexity-alone transfer refuted; per-body transfer open** |
 
-**Gate 6.6 status:** **UNIVERSAL TRANSFER FROM CONVEXITY ALONE REFUTED; PARTICULAR-BODY TRANSFER OPEN.** No second body has passed the seven-part audit, so no second-body classification is claimed.
+## 6. Publication boundary
 
-## 3. Consequences for Theorem IV and publication
-
-1. Theorem IV remains proved only for its declared finite-schedule, globally (C^1), prescribed-control oloid path space with uniform (C^0) topology.
-2. Theorem 6.6's finite-corner extension and the same-set topology comparisons remain as previously recorded.
-3. Lemmas 6.7A–B add a stronger regularization result for a bounded-velocity nowhere-dense-switch class, but do not classify its components.
-4. Proposition 6.8 rules out a universal transfer based solely on convexity, but does not rule out a carefully selected second body with matching verified structure.
-5. Neither Gate 6.5 nor the per-body positive transfer problem is a prerequisite for publishing Theorems I–IV at their existing scopes. Both are separate generalization programmes.
-
-**Final audit result:** the two gates are now sharply resolved as far as the present hypotheses permit. Gate 6.5 has a proved regularization homotopy and an explicitly open classification problem. Gate 6.6 has a proved obstruction to universal convexity-based transfer and an explicitly open per-body transfer problem. Neither is to be labelled fully proved.
+Theorem IV remains proved only for its declared finite-schedule, globally (C^1), prescribed-control oloid path space with uniform (C^0) topology. The corrected finite-corner extension is a separate proved enlargement. No infinite-schedule classification and no second-body classification is asserted. These open generalizations do not, by themselves, invalidate Theorems I–IV at their existing scopes, but the manuscript and status board must use the corrected Gate 6 record and must not cite the withdrawn flattening arguments.
