@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520"><rect width="960" height="520" rx="24" fill="#f7fafc"/><text x="48" y="55" font-family="sans-serif" font-size="27" font-weight="700" fill="#172554">Theorem I · Exposed support face</text><text x="48" y="88" font-family="sans-serif" font-size="16" fill="#475569">Schematic support-minimum comparison for the two generating circles</text><ellipse cx="280" cy="265" rx="185" ry="82" fill="#dbeafe" stroke="#2563eb" stroke-width="4" transform="rotate(-20 280 265)"/><ellipse cx="430" cy="265" rx="82" ry="185" fill="#ccfbf1" stroke="#0f766e" stroke-width="4" transform="rotate(18 430 265)"/><path d="M345 190 L560 145" stroke="#d97706" stroke-width="5" stroke-dasharray="10 8"/><circle cx="345" cy="190" r="9" fill="#2563eb"/><circle cx="560" cy="145" r="9" fill="#0f766e"/><path d="M345 190 L560 145" stroke="#d97706" stroke-width="7"/><text x="580" y="145" font-family="sans-serif" font-size="18" fill="#92400e">tie: segment [b₁,b₂]</text><text x="92" y="430" font-family="sans-serif" font-size="18" fill="#1e40af">C₁ · m₁(q)</text><text x="390" y="475" font-family="sans-serif" font-size="18" fill="#0f766e">C₂ · m₂(q)</text><text x="625" y="240" font-family="sans-serif" font-size="17" fill="#334155">m₁ &lt; m₂ → point on C₁</text><text x="625" y="275" font-family="sans-serif" font-size="17" fill="#334155">m₂ &lt; m₁ → point on C₂</text><text x="625" y="310" font-family="sans-serif" font-size="17" fill="#334155">m₁ = m₂ → joining segment</text><text x="625" y="370" font-family="sans-serif" font-size="14" fill="#64748b">Not to scale; geometry schematic.</text></svg>
+
+<g>
+<path d="M180 590 C150 480 245 330 420 300 C560 275 660 365 675 475 C688 570 575 650 420 670 C285 688 205 650 180 590Z" fill="url(#blue)" stroke="#2463a5" stroke-width="3"/>
+<path d="M180 590 C220 520 320 480 450 465 C555 450 635 465 675 475" fill="none" stroke="#9fc8ec" stroke-width="2"/>
+<path d="M220 520 C280 420 430 365 575 390 M260 615 C365 565 535 540 650 560" fill="none" stroke="#8db7dd" stroke-width="2"/>
+<path d="M300 510 C310 390 390 270 505 225 C600 188 685 235 720 325 C755 415 700 515 610 570 C525 625 410 620 330 575Z" fill="url(#teal)" stroke="#087f82" stroke-width="3" opacity=".93"/>
+<path d="M300 510 C390 520 500 495 610 440 C680 405 715 360 720 325" fill="none" stroke="#9be0d8" stroke-width="2"/>
+<path d="M340 570 C430 560 545 515 650 455" fill="none" stroke="#8ad1c9" stroke-width="2"/>
+<path d="M442 420 L660 350" stroke="#e69a35" stroke-width="10" stroke-linecap="round"/>
+<circle cx="442" cy="420" r="9" fill="#fff" stroke="#c47a1d" stroke-width="4"/><circle cx="660" cy="350" r="9" fill="#fff" stroke="#c47a1d" stroke-width="4"/>
+<path d="M550 385 L740 275" stroke="#c47a1d" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="745" y="270" class="call">exposed tie segment</text><text x="745" y="296" class="math">F(q) = [b₁(q), b₂(q)]</text>
+<path d="M430 420 L300 280" class="leader"/><text x="170" y="250" class="call">support minimizer b₁</text>
+<path d="M660 350 L790 420" class="leader"/><text x="790" y="445" class="call">support minimizer b₂</text>
+<path d="M165 730 H870" class="axis"/><path d="M165 730 l18 -8 v16z" fill="#43566d"/><text x="875" y="738" class="small">x</text>
+<path d="M165 730 V620" class="axis"/><path d="M165 620 l-8 18 h16z" fill="#43566d"/><text x="145" y="610" class="small">z</text>
+<text x="190" y="785" class="small">C₁ and C₂ are the generating circular arcs; the convex hull is the body.</text>
+</g>
