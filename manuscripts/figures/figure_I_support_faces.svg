@@ -11,7 +11,7 @@
 </defs>
 <rect width="1600" height="1100" fill="url(#paper)"/>
 <rect x="34" y="30" width="1532" height="1040" rx="24" fill="#fff" stroke="#d5e0e9" stroke-width="2"/>
-<text x="78" y="92" class="h">THEOREM I · EXACT SUPPORT-FACE GEOMETRY</text>
+<text x="78" y="92" class="h">EXACT SUPPORT-FACE GEOMETRY</text>
 <text x="80" y="126" class="sub">Two perpendicular generating circles · convex-hull minimization · point/segment dichotomy</text>
 <path d="M70 155H1530" stroke="#d9e2eb" stroke-width="2"/>
 <!-- 3D generator construction -->
@@ -64,5 +64,5 @@
 <text x="90" y="955" class="lab">Tie-set identities</text>
 <text x="90" y="995" class="eq">q · (b₂ − b₁) = 0</text>
 <text x="500" y="995" class="eq">‖b₂ − b₁‖ = √3 r  (radius r)</text>
-<text x="1510" y="1035" text-anchor="end" class="tiny">THEOREM I · MODEL-SPECIFIC SUPPORT GEOMETRY · NOT A FORCE-DRIVEN ROLLING LAW</text>
+<text x="1510" y="1035" text-anchor="end" class="tiny">MODEL-SPECIFIC SUPPORT GEOMETRY · NOT A FORCE-DRIVEN ROLLING LAW</text>
 </svg>
