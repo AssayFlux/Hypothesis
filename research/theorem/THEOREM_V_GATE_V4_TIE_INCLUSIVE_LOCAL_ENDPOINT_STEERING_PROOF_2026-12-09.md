@@ -121,4 +121,4 @@ The local steering is for the same finite-schedule globally \(C^1\), instantaneo
 
 ## 7. Remaining dependencies
 
-V4 does not by itself prove the endpoint fibration. Gate V5 verifies the compact-parameter Serre homotopy lifting property; the stronger Hurewicz-fibration assertion in the source draft is not required. Gate V6 compares the endpoint fibrations and their fibres.
+V5 and V6 are now proved in their controlling records: [V5 endpoint Serre fibration](THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md) and [V6 weak homotopy equivalence](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md). The stronger Hurewicz-fibration assertion in the source draft is not claimed.
