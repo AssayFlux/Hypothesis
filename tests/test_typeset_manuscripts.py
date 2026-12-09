@@ -18,6 +18,22 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("fontsize: 11pt", markdown)
         self.assertIn("papersize: a4", markdown)
 
+    def test_inline_legacy_relations_and_subscripts_are_typeset(self):
+        slash = chr(92)
+        source = "For q=(a,b,c) in R^3, assume r>0 and rho_1>0."
+        result = MODULE.legacy_inline_math(source)
+        self.assertIn(slash + "(q=(a,b,c) " + slash + "in " + slash + "mathbb{R}^3" + slash + ")", result)
+        self.assertIn(slash + "(r>0" + slash + ")", result)
+        self.assertIn(slash + "(\\rho_{1}>0" + slash + ")", result)
+
+    def test_inline_math_preserves_code_and_existing_tex(self):
+        code = "Use `B_r` literally; the active face is C_1."
+        result = MODULE.legacy_inline_math(code)
+        self.assertIn("`B_r`", result)
+        self.assertIn(chr(92) + "(C_1" + chr(92) + ")", result)
+        already_math = r"Already \(B_r\) and \(\mathbb{R}^3\)."
+        self.assertEqual(MODULE.legacy_inline_math(already_math), already_math)
+
     def test_qed_inline_math_delimiter_is_preserved(self):
         slash = chr(92)
         source = "This proves the result. " + slash + "(" + slash + "square" + slash + ")"
