@@ -29,8 +29,10 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         prose = "The minimizing face is the convex hull of the active subsets."
         self.assertEqual(MODULE.legacy_formula_to_tex(prose), prose)
 
-    def test_existing_display_math_is_not_double_wrapped(self):
-        source = r"\begin{aligned}" + "\n" + r"x &= y" + "\n" + r"\end{aligned}"
+    def test_existing_aligned_display_math_is_preserved(self):
+        slash = chr(92)
+        source = (slash + "[\n" + r"\begin{aligned}" + "\n"
+                  + r"x &= y" + "\n" + r"\end{aligned}" + "\n" + slash + "]")
         self.assertEqual(MODULE.typeset_legacy_ascii_math(source), source)
 
     def test_single_line_dollar_display_math_does_not_capture_following_equations(self):
