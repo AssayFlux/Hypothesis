@@ -87,6 +87,7 @@ Do not claim that the fibration method is new or that this is the first topology
 - Boarotto–Lerario (2017): endpoint fibrations and horizontal path spaces in \(W^{1,p}\).
 - Lerario–Mondino (2019): horizontal loop spaces.
 - Caponio–Masiello–Suhr (2025): differential inclusions in \(W^{1,p}\).
+- Costa-Villegas–García-Naranjo (2025): affine generalizations of convex-body rolling without slipping.
 - Kuleshov et al. (2011): classical simultaneous two-contact oloid rolling, one degree of freedom.
 - Dirnböck–Stachel (1997): classical oloid development and rolling geometry.
 - State precisely that the present theorem concerns a different hybrid support-contact path space.
