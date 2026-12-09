@@ -234,3 +234,8 @@ The density mode gives the fixed-angular-momentum spin and growth-rate sensitivi
 ## Whole-series audit and manuscript control
 
 The canonical programme contains Theorems I–X. I–VI are the geometric/topological core, VII–IX are separate model-specific physical extensions, and X is the scale/frame covariance theorem. The six-result core master remains separate from the individually typeset VII–IX manuscripts. Independent specialist review and claim-specific novelty/priority assessment remain open.
+
+
+## L. Theorem X — scale and frame covariance
+
+For \(B_r=rB_1\), the support function and exposed support face scale by \(r\). The pose dilation \(D_r(R,p)=(R,rp)\) preserves contact height, point no-slip, segment compatibility, support-mode schedules, tie times, global \(C^1\) regularity, complete endpoint correspondence and the uniform \(C^0\) topology. Its inverse is \(D_{1/r}\), so the corresponding fixed-endpoint hybrid path spaces are homeomorphic. Proper rigid world-frame changes, with the support plane transformed consistently, act equivariantly. Thus the path-space homotopy invariants are independent of positive radius normalization and world-frame choice. See the [Theorem X manuscript](../manuscripts/Theorem-X/Manuscript_Theorem_X.text) and [proof audit](../manuscripts/Theorem-X/Supporting/Proof_Audit_Summary.md).
