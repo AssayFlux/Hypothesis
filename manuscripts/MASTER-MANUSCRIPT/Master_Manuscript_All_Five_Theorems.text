@@ -18,16 +18,6 @@ KEYWORDS
 
 Oloid; convex support geometry; exposed faces; segment no-slip; elliptic period; geometric phase; hybrid path spaces; endpoint fibration; weak homotopy equivalence; SO(3).
 
-CONTENTS
-
-Part I — Shared research framework and theorem dependencies
-Part II — Theorem I: point-or-segment support-face classification
-Part III — Theorem II: segment-stratum flow and one-cycle holonomy
-Part IV — Theorem III: restricted endpoint-preserving homotopy
-Part V — Theorem IV: full fixed-endpoint path-component classification
-Part VI — Theorem V: weak homotopy type
-Part VII — Consolidated status, model boundaries, and publication controls
-
 PART I — SHARED FRAMEWORK AND LOGICAL DEPENDENCIES
 
 1. Research model
@@ -100,7 +90,7 @@ C_1 = { (X,Y,Z) in R^3 :
 C_2 = { (X,Y,Z) in R^3 :
         X=0, (Y-r/2)^2 + Z^2 = r^2 },
 
-and
+The convex body is
 
 B_r = conv(C_1 union C_2).
 
