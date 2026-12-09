@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" rx="18" fill="#f7f9fc"/>
+<text x="34" y="38" font-family="sans-serif" font-size="20" font-weight="700" fill="#20304a">Scale and world-frame covariance</text>
+<rect x="48" y="105" width="190" height="125" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="143" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">Unit body B₁</text>
+<circle cx="143" cy="184" r="25" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<text x="143" y="221" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">pose (R,p)</text>
+<path d="M238 166 L310 166" stroke="#0f766e" stroke-width="4"/><path d="M295 155 L313 166 L295 177" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="274" y="143" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#0f766e">Dᵣ</text>
+<text x="274" y="195" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#0f766e">(R,rp)</text>
+<rect x="315" y="105" width="170" height="125" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="400" y="140" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#166534">Scaled body Bᵣ</text>
+<circle cx="400" cy="184" r="38" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<text x="400" y="221" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#166534">same support mode</text>
+<path d="M485 166 L555 166" stroke="#7c3aed" stroke-width="4"/><path d="M540 155 L558 166 L540 177" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<text x="520" y="143" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#6d28d9">frame change</text>
+<rect x="560" y="105" width="120" height="125" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="620" y="145" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#92400e">Q,a</text>
+<text x="620" y="178" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#92400e">new frame</text>
+<text x="360" y="278" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#334155">Dᵣ and rigid frame action are homeomorphisms of path spaces</text>
+<text x="360" y="310" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#475569">Switch schedules, no-slip constraints and homotopy type are preserved</text>
+</svg>
