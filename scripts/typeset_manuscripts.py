@@ -79,8 +79,8 @@ def legacy_multiline_set_to_tex(lines: list[str], start: int):
     formula = formula.replace("{", r"\left\{", 1)
     closing = formula.rfind("}")
     formula = formula[:closing] + r"\right\}" + formula[closing + 1:]
-    formula = re.sub(r"\bR\^3\b", r"\mathbb{R}^3", formula)
-    formula = re.sub(r"\bin\b", r"\in", formula)
+    formula = re.sub(r"\bR\^3\b", lambda _m: r"\mathbb{R}^3", formula)
+    formula = re.sub(r"\bin\b", lambda _m: r"\in", formula)
     dollars = chr(36) * 2
     return dollars + "\n" + formula + "\n" + dollars, index
 
