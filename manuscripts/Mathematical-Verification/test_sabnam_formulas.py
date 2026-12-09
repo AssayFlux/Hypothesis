@@ -146,7 +146,7 @@ def run_checks():
         ac_plus = connection_coefficients(a + h, b, c)[2]
         ac_minus = connection_coefficients(a - h, b, c)[2]
         numerical = tuple(
-            (aa_plus[i] - aa_minus[i] - ac_plus[i] + ac_minus[i]) / (2.0 * h)
+            (ac_plus[i] - ac_minus[i] - aa_plus[i] + aa_minus[i]) / (2.0 * h)
             for i in range(2)
         )
         expected = (-math.cos(c), -math.sin(c))
