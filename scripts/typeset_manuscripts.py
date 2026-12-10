@@ -374,8 +374,8 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
 def wrap_repository_path_bullets(body: str) -> str:
     """Use breakable TeX path formatting for repository paths in prose and lists."""
     pattern = re.compile(
-        r"(?<!\\]\\()((?:\\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
-        r"[A-Za-z0-9_./-]+\\.(?:md|text|py|svg|pdf|yml|bib|json))"
+        r"(?<!\]\()((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))"
     )
     output = []
     in_fence = False
@@ -388,8 +388,8 @@ def wrap_repository_path_bullets(body: str) -> str:
         if in_fence:
             output.append(line)
             continue
-        output.append(pattern.sub(lambda match: r"\\path{" + match.group(1) + "}", line))
-    return "\\n".join(output)
+        output.append(pattern.sub(lambda match: r"\path{" + match.group(1) + "}", line))
+    return "\n".join(output)
 
 def shorten_bare_urls(body: str) -> str:
     """Render bare source URLs as compact clickable labels to prevent line overflow."""
