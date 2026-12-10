@@ -649,7 +649,7 @@ where kappa is a scalar kinematic control. This is not a friction law or a dynam
 
 THEOREM II
 
-For the unit-radius oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
+For the radius-r oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
 
 
 \[
@@ -1045,7 +1045,6 @@ The result is therefore presented as a model-specific derivation/reparameterizat
 This theorem does not establish:
 
 - a force-driven or friction-selected rolling law;
-- existence of a production segment-orbit integrator;
 - a production segment-orbit integrator or end-to-end deployment; the standalone quaternion-lift regression is supplementary numerical evidence only;
 - a classification of the full hybrid path space (that is the subject of Theorems III–V);
 - a theorem for other convex bodies;
@@ -1062,10 +1061,9 @@ Internal derivation status:
 - Quartic first integral and elliptic period: re-derived.
 - Ruling-angle differential equation: independently checked in two derivations.
 - \(\mathrm{SO}(3)\) return and \(\mathrm{SU}(2)\) sign: derived from standard spherical holonomy and equal-area argument.
-- Standalone 4,096-step RK4 lift regression: support direction returns and the quaternion lift ends at the negative initial lift within \(10^{-9}\); this checks the body-angular-velocity/quaternion convention, not the analytic proof.
+- Standalone 4,096-step RK4 body-angular-velocity/quaternion-lift regression: support direction returns and the quaternion lift ends at the negative initial lift within \(10^{-9}\); this checks the body-angular-velocity/quaternion convention, not the analytic proof.
 - One-cycle translation: derived by an angular integral and cross-checked by a separate four-lobe phase assembly.
 - Reference-pose translation: exact phase correction reconciled.
-- Standalone body-angular-velocity to quaternion-lift RK4 regression: added; the numerical endpoint is the negative initial lift, consistent with the analytic \(2\pi\) lift argument.
 
 Remaining checks:
 
@@ -1095,8 +1093,6 @@ This draft is an internal mathematical presentation, not a peer-review certifica
 - research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md
 - manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
 - research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md
-
-
 # Chapter 3 — Theorem III: Restricted Endpoint-Preserving Homotopy Between Two Hybrid No-Slip Contact Paths
 
 ## Chapter abstract
@@ -1394,10 +1390,14 @@ On a strict point-mode interval the support function is differentiable with grad
 \[
 g_s(t)=n\cdot p_s(t)+h^-_{\mathcal B}(q_s(t)),
 \]
-the spatial/body twist convention gives
+the spatial/body twist convention gives, with body angular velocity \(\omega_{b,s}=R_s^T\omega_s\),
+\[
+\dot q_s=-\omega_{b,s}\times q_s=q_s\times\omega_{b,s},
+\]
+and hence
 \[
 \dot g_s=n\cdot\dot p_s+b_i\cdot\dot q_s
-=w_s\cdot(q_s\times b_i)-w_s\cdot(q_s\times b_i)=0.
+=\omega_{b,s}\cdot(q_s\times b_i)-\omega_{b,s}\cdot(q_s\times b_i)=0.
 \]
 Since \(g_s(0)=0\), continuity across the finite tie set gives \(g_s(t)=0\) for all \(t\).
 
@@ -1563,8 +1563,6 @@ Bibliographic verification note: details were checked against the existing resea
 - research/theorem/TIE_STOPPING_REPARAMETERIZATION_CORRECTION_2026-12-08.md
 - research/theorem/SPINOR_PATH_LIFT_AND_CONTACT_POSE_TOPOLOGY_AUDIT_2026-12-08.md
 - research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md
-
-
 # Chapter 4 — Theorem IV: Full Fixed-Endpoint Path-Component Classification
 
 ## Chapter abstract
