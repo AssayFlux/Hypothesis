@@ -224,3 +224,27 @@ This is a four-record verification tranche only. The remaining bibliography reco
 The previously identified `sabnam-typeset-pdfs` Actions artifact (artifact ID `16366034968`) was downloaded again and unpacked. All 12 PDFs were rendered page-by-page to thumbnail images and assembled into five contact sheets. The sweep covered all 377 pages (master 107; Vancouver thesis 143; ten theorem PDFs 127 combined). At contact-sheet scale, the page sequence, text blocks, equation regions, figure placement, and gross clipping/overflow were visually surveyed. No obvious page-wide clipping, missing-page sequence, or gross layout failure was apparent in this low-resolution sweep.
 
 **This does not close the full visual gate.** Contact-sheet thumbnails are not adequate to certify individual mathematical glyphs, subscripts, equation alignment, small figure labels, hyperlinks, or fine typography. The previously recorded full-size inspection of master page 16 remains the only specific page-level close inspection noted here. All pages requiring equation-heavy or figure-heavy review still need full-resolution inspection. The artifact is also tied to the earlier verified source revision; a final rebuild and inspection must follow source freeze.
+
+## 10. Current-head reconciliation — 10 December 2026, 11:13 IST
+
+The live `Alpha` branch was re-read after the previous visual-sweep note. Its current HEAD is `807a0c7082c133ea5be52df66b6e244e117fe121` (tree `807a0c7082c133ea5be52df66b6e244e117fe121`). The recursive tree response is complete and contains 162 blobs. Extension counts: `{"yml":2,"gitignore":1,"bib":2,"md":100,"[no extension]":1,"pdf":12,"text":12,"py":19,"svg":12,"json":1}`. This supersedes earlier commit pointers in Sections 1 and 9; the 162-file count remains current.
+
+A current-head Actions lookup for push-triggered workflow runs returned no runs for this exact SHA. Therefore previously reported successful CI and PDF artifact remain evidence for the earlier verified source revision only; they are not evidence that this latest HEAD has been tested or typeset. A fresh run on the current head is still required.
+
+### 10.1 Bibliography/crosswalk static integrity check
+
+The current `paper/references.bib` has 40 BibTeX entries and 316 source lines. A static key scan found 0 duplicate entry keys; the theorem crosswalk contains 23 distinct cited keys, with 0 missing keys and 17 bibliography entries not listed by that six-theorem crosswalk. Exact-string duplicate DOI count: 0. These parser-level checks do not verify metadata against publisher records or whether each citation supports its manuscript claim.
+
+Missing crosswalk keys: none.
+Bib entries not used by this six-theorem crosswalk: MarigoBicchi2000RollingBodies, LerarioMondino2015HorizontalLoops, GodoyMolinaGrong2014Rolling, Grong2012RollingControl, SobolevEtAl2023Trajectoids, KellyMurray1995GeometricPhase, Montgomery1991RigidBodyPhase, Hall2015LieGroups, LynchPark2017ModernRobotics, Rockafellar1970ConvexAnalysis, Lee2012SmoothManifolds, Huisman2026OloidInertia, LerarioMondino2019HorizontalLoops, CarberyChristWright1999Sublevel, AgrachevBoarottoLerario2017SingularCurves, CaponioJavaloyesMasiello2023RandersKropina, CaponioJavaloyesMasiello2025Corrigendum.
+
+### 10.2 Current targeted source tranche
+
+Current-branch retrieval included the audit register, final remaining-gates audit, equation proof ledger, theorem-series index, claim/proof register, claim-to-prior-art matrix, `paper/references.bib`, `paper/theorem_bibliography_crosswalk.json`, Theorem III–VI manuscript sources, the Theorem IV relative-genericity dossier, and the Theorem VI synchronized-J1 dossier. This confirms access and permits targeted review; it does not convert the historical reviewed-file list into a 162-file line-by-line sign-off. The Theorem IV genericity dossier distinguishes orientation-only gates from later hybrid admissibility, translation lift and exact-endpoint correction. Theorem VI explicitly limits the parity–itinerary map to a necessary invariant, not a classification.
+
+### 10.3 Disposition
+
+- Current recursive inventory: reconciled at 162 blobs.
+- Bibliography key/crosswalk static check: performed; counts above.
+- Current-head CI/PDF build: not yet run for `807a0c7082c133ea5be52df66b6e244e117fe121`.
+- Full file-by-file review, independent specialist sign-off, specimen-specific experiments, exhaustive prior-art search, and full-resolution inspection of all 377 PDF pages: remain open.
