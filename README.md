@@ -44,7 +44,7 @@ Figures I–X have now been redrawn individually from the theorem manuscripts on
 The plates are theorem-specific explanatory vector diagrams, not numerical simulations or experimental evidence. Curves explicitly described as schematic are not claimed to be exact trajectories. XML validity and test-suite success do not establish mathematical correctness; visual PDF inspection remains a separate gate.
 ## Latest audit and publication boundary
 
-The 10 December 2026 [final remaining-gates audit](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) records the targeted prior-art review, theorem-specific model limits, and external proof/physical-validation gates. The thesis source and impact-reference correction have been updated; the post-audit PDF rebuild is in progress; the previously committed PDF predates the latest thesis edits. Internal proof status and passing CI are not peer review, priority evidence, or experimental validation.
+The 10 December 2026 [final remaining-gates audit](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) records the targeted prior-art review, theorem-specific model limits, and external proof/physical-validation gates. The complete SABNAM ten-theorem thesis source and PDF have now been generated and committed on Alpha. Internal proof status and passing CI are not peer review, priority evidence, or experimental validation.
 
 ## Research navigation
 
@@ -63,4 +63,4 @@ All canonical work is maintained directly on Alpha. No alternate working branch,
 
 ## Integrated Vancouver-style thesis
 
-The unified thesis paper is maintained in [Vancouver Style Thesis Paper](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.text), with its generated PDF at [Thesis_Paper.pdf](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.pdf). It integrates the ten research results with descriptive chapter headings, the ten vector figures, author ORCID, dedication, and one numbered Vancouver-style reference list. The thesis preserves proof-status and physical-model limitations; it is not a claim of independent peer review or publication acceptance.
+The complete thesis is titled **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Its source is maintained in [Thesis_Paper.text](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.text), and its generated [Thesis_Paper.pdf](manuscripts/Vancouver%20Style%20Thesis%20Paper/Thesis_Paper.pdf) contains all ten complete theorem manuscript bodies, detailed proofs, ten theorem-specific figures and eight supplementary proof dossiers. Vancouver numeric references are retained chapter-locally to preserve traceability. The thesis states its model boundaries and external review/calibration gates; it is not a claim of independent peer review or publication acceptance.
