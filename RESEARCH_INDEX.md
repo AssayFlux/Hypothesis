@@ -6,7 +6,7 @@
 **Research version:** `v0.1.0`  
 **Document purpose:** navigation, authority order, status control and publication workflow.
 
-**Document status note (10 December 2026):** This index contains historical production checkpoints. The active audit branch and draft PR #4 carry source corrections; the latest PDF rebuild and visual inspection remain pending. Do not treat older six-/seven-PDF run records below as verification of the current audit-branch source.
+**Document status note (10 December 2026):** PR #4 has been merged into the canonical `Alpha` branch. The latest verified 12-PDF typesetting run is 48474139017 at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d`. Later commits through the current branch head changed documentation/audit records but not manuscript `.text` sources, SVG figures, tests, or the typesetting adapter. The 377-page PDF set has received text-extraction checks and a contact-sheet survey, plus a close inspection of master page 16; full-resolution inspection of every page and figure remains open. Do not treat older production runs as validation of later source revisions.
 
 ## 1. Start here
 0. [Final remaining-gates and prior-art audit (10 December 2026)](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) — theorem-specific status, targeted literature comparison, and external proof/physical-validation gates.
@@ -64,7 +64,7 @@ Theorem V's V0–V6 proof dossier is internally complete at the declared scope, 
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull (one active point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model.
 
-**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The corrected six-PDF build and visual review are complete. Author approval remains required before release or submission.
+**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The 12-PDF build succeeded at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` (run 48474139017). Text extraction and a contact-sheet survey cover all 377 pages, but full-resolution inspection of every page and figure remains open. Author approval remains required before release or submission.
 
 ## 4. Independent derivations and audits
 
@@ -108,7 +108,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - independent human specialist review of Theorems I–VI and the critical analytic/topological steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
-- final PDF production and visual review are complete (run 48273918125); independent mathematical review, bibliography reconciliation and venue checks remain open;
+- the 12-PDF typesetting build succeeded at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` (run 48474139017); full-resolution inspection of every page and figure, independent mathematical review, bibliography reconciliation and venue checks remain open;
 - explicit author approval before any release, tag, DOI action or submission.
 
 ## 8. Repository organization policy
@@ -173,7 +173,7 @@ Theorem VI strengthens Gate 6.3b but does not transfer Theorem IV's full parity 
 ## Theorems VII–X — physical and covariance closures
 
 - [Theorem VII physical tie-segment impact closure](research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md) — proves the actual two-endpoint rank, affine line-contact kinematics and exact reduction of nonnegative line impulse measures. [Typeset PDF (current Alpha build)](manuscripts/Theorem-VII/Manuscript_Theorem_VII.pdf).
-- [Theorem VIII rolling-resistance and thermal closure](research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) — derives a dissipative rolling model and lumped heat/entropy balance, distinguishing free coast-down from driven perpetual rolling. [Prior-build PDF — expanded proof rebuild pending](manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf).
+- [Theorem VIII rolling-resistance and thermal closure](research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) — derives a dissipative rolling model and lumped heat/entropy balance, distinguishing free coast-down from driven perpetual rolling. [PDF built in verified 12-file artifact run 48474139017](manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf).
 - [Theorem IX density/inertia/intermediate-axis closure](research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) — derives the exact density-to-inertia perturbation, rotational speed response, intermediate-axis growth exponent and principal-gap stability margin. [Prior-build PDF — expanded proof rebuild pending](manuscripts/Theorem-IX/Manuscript_Theorem_IX.pdf).
 - [Theorem X scale/frame covariance manuscript](manuscripts/Theorem-X/Manuscript_Theorem_X.text) and [typeset PDF](manuscripts/Theorem-X/Manuscript_Theorem_X.pdf) — proved homeomorphism under positive radius dilation and proper world-frame change.
 - [Independent physical regression scripts](manuscripts/Mathematical-Verification/) — `test_theorem_vii_segment_physical.py`, `test_theorem_viii_rolling_thermal_physical.py`, and `test_theorem_ix_density_spin_physical.py`; these are regression checks, not experimental validation.
