@@ -110,3 +110,10 @@ No global “all clear” is issued. No independent peer review, exhaustive nove
 - Visual review found and repaired long repository-path clipping, a long hybrid-path bibliography URL, code-line clipping in the integrated master, and a crowded thesis running header. The shared PDF builder now wraps path bullets and code blocks and uses concise running headers. The corrected 12-PDF build is tracked by [run 48562103332](https://github.com/AssayFlux/Hypothesis/actions/runs/48562103332); do not treat an earlier artifact as the final publication copy until this run succeeds and its PDFs are inspected.
 - Targeted primary-source checks were added to the final remaining-gates audit, including recent 2026 oloid dynamics literature. They do not constitute exhaustive novelty/priority or complete bibliography verification.
 - Still open: full semantic line-by-line review of every repository file; independent external specialist review; exhaustive citation-chain/database/priority searches; specimen-specific calibration and experiments for VII–IX; and full-resolution inspection of every page and figure in the final rebuilt PDFs. These require external expertise, physical specimens/data, or additional manual review. No peer-review, novelty, experiment, or publication-ready claim is made.
+
+
+## Final rebuild checkpoint — 10 December 2026, 14:15 IST
+
+- Latest theorem-verification run [48564853675](https://github.com/AssayFlux/Hypothesis/actions/runs/48564853675) passed all 12 jobs at source commit 242e4eb03884cb8a06975fb81cb6f1568d48a462; the core suite ran 73 tests.
+- The final URL/relative-proof-path cleanup is included in that source revision. The matching PDF build [48564853646](https://github.com/AssayFlux/Hypothesis/actions/runs/48564853646) is running. Earlier PDFs are not the final source-matched artifact.
+- The final rebuild must still be checked for empty pages, text overflow, clipped code/URLs/paths, and page/header collisions. Full-resolution inspection of every equation and figure remains a separate manual gate.
