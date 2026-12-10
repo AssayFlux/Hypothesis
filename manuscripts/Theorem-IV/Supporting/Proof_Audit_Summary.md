@@ -17,7 +17,7 @@ The path space consists of globally C1 pose paths with a finite point/segment sc
 | 3a | Translation-lift continuity | Proved for jointly continuous tie-compatible orientation/velocity families only |
 | 3b | Exact arbitrary-base translation correction | Pointwise proved; parametric use requires fixed-connector retrace collar |
 | 4 | Represent both parities when nonempty | Proved |
-| 5.1 | Stop arbitrary finite-order boundary ties | Proved by monotone integral reparameterization |
+| 5.1 | Stop arbitrary finite-order boundary ties | Proved by a piecewise-cubic smoothstep fixing every tie time and zeroing its derivative |
 | 5.2 | Exact-boundary orientation homotopy for equal parity | Proved using S3 lift and relative smoothing |
 | 5.3 | Relative tie genericity | Proved for reduced finite-schedule boundary class; simple/fold interior events |
 | 5.4 | Parameterized tie-stopping through simple/fold events | Proved using boundary-damped singular density |
