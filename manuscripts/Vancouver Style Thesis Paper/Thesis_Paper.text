@@ -443,7 +443,7 @@ This completes the proof. QED.
 
 For unit q=(x,y,z), define
 
-Delta(q)=m_1(q)-m_2(q)=B-A-y.
+Delta(q)=(m_1(q)-m_2(q))/r=B-A-y.
 
 Then:
 - \(\Delta<0\): \(C_1\) supplies the unique active support point.
