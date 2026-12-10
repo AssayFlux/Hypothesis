@@ -164,8 +164,6 @@ The support minima are then
 m_1=-y/2-A,\qquad m_2=y/2-B.
 \]
 
-3. MAIN THEOREM
-
 THEOREM I — POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION
 
 For every nonzero q=(a,b,c) in R^3, the exposed minimizing face F_r(q) of B_r is exactly one of the following:
