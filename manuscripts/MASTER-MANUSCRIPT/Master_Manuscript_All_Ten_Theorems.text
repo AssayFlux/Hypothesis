@@ -74,7 +74,7 @@ The kinematic model is prescribed-control. In strict point mode, the active supp
 
 3. Shared scope restrictions
 
-The core kinematic/topological results (I–VI and X) concern the stated convex-hull support model and prescribed-control contact laws. They do not automatically transfer to another convex body or to classical simultaneous two-contact oloid rolling. Infinite-switch/Zeno schedules, mode-labelled hybrid J1 topology, force/friction-selected dynamics, and cryptographic security are not established by these theorems. Theorems IV and V use the exact finite-schedule globally C1 path class and uniform C0 topology; no topology transfer is made without a separate proof.
+The core kinematic/topological results (I–VI and X) concern the stated convex-hull support model and prescribed-control contact laws. They do not automatically transfer to another convex body or to classical simultaneous two-contact oloid rolling. Infinite-switch/Zeno schedules, force- or friction-selected rolling dynamics, and cryptographic security are not established by these theorems. Theorem VI does address the finite-switch synchronized hybrid J1 topology and its reduced-itinerary invariant; it does not extend that result to Zeno schedules or classify every component within a fixed parity–itinerary stratum. Theorem VII separately treats frictionless impact, not frictional contact dynamics. Theorems IV and V use the exact finite-schedule globally C1 path class and uniform C0 topology; no topology transfer is made without a separate proof.
 
 4. How to read the theorem chapters
 
