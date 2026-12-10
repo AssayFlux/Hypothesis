@@ -169,6 +169,20 @@ class VancouverThesisTests(unittest.TestCase):
             "Use \\[ and \\] for display mathematics in source text",
         )
 
+    def test_root_dedication_preserves_the_personal_tribute(self):
+        dedication = (ROOT / "DEDICATION.md").read_text(encoding="utf-8")
+        for phrase in (
+            "Sabnam Sultana",
+            "kind heart",
+            "nurse",
+            "artist",
+            "quiet intelligence",
+            "SABNAM",
+            "not a love letter",
+            "not represented as an author",
+        ):
+            self.assertIn(phrase.lower(), dedication.lower())
+
     def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
