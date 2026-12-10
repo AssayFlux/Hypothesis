@@ -220,7 +220,7 @@ The endpoint map is a **Serre fibration**, not a Hurewicz fibration. Uniform \(C
 
 # 6. Synchronized hybrid Skorokhod topology and mode-itinerary rigidity
 
-Let \(G=SE(3)\) and \(M=\{P_1,P_2,S\}\) be the finite mode set. A hybrid path is \(z=(g,m)\), with continuous pose \(g\) and a right-continuous finite-switch mode signal \(m\). Use a bounded pose metric \(d_G\) and
+Let \(G=SE(3)\) and \(M=\{P_1,P_2,S\}\) be the finite mode set. A hybrid path is \(z=(g,m)\), with continuous pose \(g\) and a right-continuous finite-switch mode signal \(m\). We impose the endpoint convention \(m(1)=m(1-)\), so no mode jump is permitted at the terminal time; right-continuity fixes the initial mode at \(t=0\). Use a bounded pose metric \(d_G\) and
 \[
 d_E((g,a),(\widetilde g,b))
 =\max\{d_G(g,\widetilde g),\mathbf1_{\{a\ne b\}}\}.
@@ -232,9 +232,9 @@ d_{\mathrm{hJ1}}(z,\widetilde z)=
 \left(\|\lambda-\mathrm{id}\|_\infty
 \vee\sup_t d_E(z(\lambda(t)),\widetilde z(t))\right),
 \]
-where the same increasing homeomorphism aligns pose and mode. The use of a discrete metric to retain the ordered sequence of visited modes has direct precedent in hybrid-trajectory metrics; Broucke and Arapostathis explicitly combine a Skorokhod metric with a discrete location-sequence metric and discuss the obstruction caused by a zero-duration intermediate step [16]. The present statement is a finite-mode specialization for the declared synchronized pose/mode product metric, not a priority claim for itinerary rigidity [17,18].
+where the same increasing homeomorphism aligns pose and mode. The use of a discrete metric to retain the ordered sequence of visited modes has direct precedent in hybrid-trajectory metrics; Broucke and Arapostathis explicitly combine a Skorokhod metric with a discrete location-sequence metric and discuss the obstruction caused by a zero-duration intermediate step [15]. The present statement is a finite-mode specialization for the declared synchronized pose/mode product metric, not a priority claim for itinerary rigidity [17,18].
 
-For distinct switch times \(0<\tau_1<\cdots<\tau_N<1\), define
+For distinct interior switch times \(0<\tau_1<\cdots<\tau_N<1\), under the terminal no-jump convention above, define
 \[
 \mathfrak I(m)=(m(0),m(\tau_1),\ldots,m(\tau_N)).
 \]
@@ -244,7 +244,7 @@ If \(z_n\to z\) in synchronized hybrid \(J_1\), then eventually
 \]
 The switch count and ordered labels are eventually identical, switch times converge under the same time changes, and poses converge uniformly after those changes. Conversely, eventual itinerary agreement, switch-time alignment, and pose convergence characterize convergence.
 
-A nonempty mode pulse cannot disappear under a synchronized time change, even if its duration tends to zero and the pose-only paths converge uniformly. The no-terminal-jump condition is part of the theorem's domain: without it, a càdlàg signal can change label only at \\(t=1\\), a switch that is not represented by the interior itinerary, and the stated itinerary criterion would be incomplete. The itinerary is locally constant and invariant under continuous homotopy in this topology. Combined with relative orientation parity, it gives a necessary label
+A nonempty mode pulse cannot disappear under a synchronized time change, even if its duration tends to zero and the pose-only paths converge uniformly. The no-terminal-jump condition is part of the theorem's domain: without it, a càdlàg signal can change label only at \(t=1\), a switch that is not represented by the interior itinerary, and the stated itinerary criterion would be incomplete. The itinerary is locally constant and invariant under continuous homotopy in this topology. Combined with relative orientation parity, it gives a necessary label
 \[
 \Phi:\pi_0(\mathcal P^{\mathrm{hJ1}})\longrightarrow
 \mathbb Z_2\times\mathcal W(M),
@@ -507,7 +507,8 @@ The contribution is the explicit separation of these assumptions and the derivat
 12. Boarotto F, Lerario A. Homotopy properties of horizontal path spaces and a theorem of Serre in sub-Riemannian geometry. Commun Anal Geom. 2017;25(2):269-301. doi:10.4310/CAG.2017.v25.n2.a1.
 13. Lawson J, Kizil E. Homotopy path spaces for families of admissible paths. J Dyn Control Syst. 2017;23:635-654. doi:10.1007/s10883-016-9346-3.
 14. Smale S. Regular curves on Riemannian manifolds. Trans Am Math Soc. 1958;87(2):492-512. doi:10.2307/1993113.
-16. Broucke M, Arapostathis A. Continuous selections of trajectories of hybrid systems. Syst Control Lett. 2002;47(2):149-157. doi:10.1016/S0167-6911(02)00185-8.\n16. Freeman N, Swart JM. Skorohod's topologies on path space. arXiv [Preprint]. 2023. Available from: https://arxiv.org/abs/2301.05637
+15. Broucke M, Arapostathis A. Continuous selections of trajectories of hybrid systems. Syst Control Lett. 2002;47(2):149-157. doi:10.1016/S0167-6911(02)00185-8.
+16. Freeman N, Swart JM. Skorohod's topologies on path space. arXiv [Preprint]. 2023. Available from: https://arxiv.org/abs/2301.05637
 17. Kern J. Skorokhod topologies: what they are and why we should care. Math Semesterber. 2024. doi:10.1007/s00591-023-00353-2.
 18. Stronge WJ. Impact Mechanics. Cambridge: Cambridge University Press; 2000. doi:10.1017/CBO9780511626432.
 19. Johansson L. A Newton method for rigid body frictional impact with multiple simultaneous impact points. Comput Methods Appl Mech Eng. 2001;191:239-254. doi:10.1016/S0045-7825(01)00272-9.
