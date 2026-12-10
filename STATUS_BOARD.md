@@ -130,3 +130,14 @@ No global “all clear” is issued. No independent peer review, exhaustive nove
 - The targeted prior-art check re-confirms existing work on classical oloid rolling, hybrid Skorokhod trajectory spaces, horizontal path-space fibrations, and simultaneous-impact complementarity. The manuscripts distinguish their declared model-specific results; exhaustive priority is not established.
 
 No global “all clear” or publication-ready certification is issued.
+
+
+## Live production and audit correction — 10 December 2026, 15:48 UTC
+
+This dated addendum supersedes earlier production bullets above where they describe an older six-result master or older workflow runs. The current Alpha branch contains `Master_Manuscript_All_Ten_Theorems.text` and its PDF. The latest recorded all-ten typesetting and PDF-publication workflow is [48577835580](https://github.com/AssayFlux/Hypothesis/actions/runs/48577835580); both build and sync jobs passed. The latest recorded theorem regression workflow is [48577767021](https://github.com/AssayFlux/Hypothesis/actions/runs/48577767021); all 12 jobs passed and the core suite reported 75 tests.
+
+**Open gates remain:** semantic review of every tracked file/line; independent external proof review; exhaustive novelty/priority research; primary-source verification of every bibliography record and citation-to-claim support; physical experiments and calibration for the bounded models in VII–IX; and full-resolution inspection of every page, equation and raw SVG in the current publication set.
+
+**New bibliography finding:** the current crosswalk covers only I–VI. The canonical manuscripts VII–X currently have no chapter-local REFERENCES/Bibliography sections and no explicit DOI/arXiv entries. Do not treat the ten-theorem manuscript set as bibliography-complete. See `research/TEN_THEOREM_BIBLIOGRAPHY_GAP_AUDIT_2026-12-10.md`.
+
+The 162-file tracked inventory has been reconfirmed, but no claim is made that all 162 files have received semantic line-by-line review. No independent review, laboratory validation, exhaustive novelty clearance or publication-ready certification is implied by passing CI.
