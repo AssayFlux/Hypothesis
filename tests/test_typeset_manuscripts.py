@@ -30,15 +30,16 @@ class LegacyMathTypesettingTests(unittest.TestCase):
     def test_inline_repository_paths_are_breakable_without_touching_code_or_links(self):
         path = "research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md"
         fence = chr(96) * 3
+        inline = chr(96) + path + chr(96)
         source = (
-            "See " + path + "; inline " + chr(96) + path + chr(96)
-            + "\\n" + fence + "text\\n" + path + "\\n" + fence
-            + "\\n[linked path](" + path + ")"
+            "See " + path + "; inline " + inline
+            + "\n" + fence + "text\n" + path + "\n" + fence
+            + "\n[linked path](" + path + ")"
         )
         rendered = MODULE.wrap_repository_path_bullets(source)
-        self.assertIn("See " + r"\\path{" + path + "}", rendered)
-        self.assertIn(chr(96) + path + chr(96), rendered)
-        self.assertIn(fence + "text\\n" + path + "\\n" + fence, rendered)
+        self.assertIn("See " + r"\path{" + path + "}", rendered)
+        self.assertIn(inline, rendered)
+        self.assertIn(fence + "text\n" + path + "\n" + fence, rendered)
         self.assertIn("[linked path](" + path + ")", rendered)
 
     def test_bare_urls_use_compact_clickable_labels_outside_code(self):
