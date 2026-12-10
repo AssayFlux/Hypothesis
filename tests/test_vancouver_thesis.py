@@ -169,6 +169,22 @@ class VancouverThesisTests(unittest.TestCase):
             "Use \\[ and \\] for display mathematics in source text",
         )
 
+    def test_theorem_iv_correction_family_has_a_constant_zero_target_limit(self):
+        theorem_iv = theorem_source("IV")
+        master = (
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text"
+        ).read_text(encoding="utf-8")
+        proof = (
+            ROOT / "research" / "theorem" /
+            "THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md"
+        ).read_text(encoding="utf-8")
+        for content in (theorem_iv, master, self.source, proof):
+            self.assertIn("uniform small-translation family", content)
+            self.assertIn("L(R_*,0)", content)
+            self.assertIn("no fixed-angle spin retrace remains", content)
+        self.assertNotIn("Fix a sufficiently small", proof)
+
     def test_root_dedication_preserves_the_personal_tribute(self):
         dedication = (ROOT / "DEDICATION.md").read_text(encoding="utf-8")
         for phrase in (
