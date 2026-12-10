@@ -232,7 +232,7 @@ d_{\mathrm{hJ1}}(z,\widetilde z)=
 \left(\|\lambda-\mathrm{id}\|_\infty
 \vee\sup_t d_E(z(\lambda(t)),\widetilde z(t))\right),
 \]
-where the same increasing homeomorphism aligns pose and mode. The use of a discrete metric to retain the ordered sequence of visited modes has direct precedent in hybrid-trajectory metrics; Broucke and Arapostathis explicitly combine a Skorokhod metric with a discrete location-sequence metric and discuss the obstruction caused by a zero-duration intermediate step [15]. The present statement is a finite-mode specialization for the declared synchronized pose/mode product metric, not a priority claim for itinerary rigidity [17,18].
+where the same increasing homeomorphism aligns pose and mode. The use of a discrete metric to retain the ordered sequence of visited modes has direct precedent in hybrid-trajectory metrics; Broucke and Arapostathis explicitly combine a Skorokhod metric with a discrete location-sequence metric and discuss the obstruction caused by a zero-duration intermediate step [15]. The present statement is a finite-mode specialization for the declared synchronized pose/mode product metric, not a priority claim for itinerary rigidity. Related Skorokhod-topology treatments provide the broader convergence background [16,17].
 
 For distinct interior switch times \(0<\tau_1<\cdots<\tau_N<1\), under the terminal no-jump convention above, define
 \[
