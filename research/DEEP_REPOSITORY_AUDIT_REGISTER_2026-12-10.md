@@ -22,7 +22,8 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 5. Added regression checks for the root, thesis, and master dedications; the thesis bare display-math delimiters; and Theorem I's radius-scaled degenerate values. Strengthened bibliography integrity tests to reject duplicate BibTeX fields.
 6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
 7. Scanned all 12 `.text` manuscript sources for balanced display-math and inline-math delimiters; after the thesis repair, the delimiter counts are balanced in every source. This is a static delimiter check, not a rendered-PDF check.
-8. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+8. Repaired the parameterized Theorem IV endpoint-correction family. The fixed-angle rectangle version had a nonconstant zero-width spin retrace, inconsistent with the asserted connector-only zero-target limit. The controlling Gate 5.6 proof and Gate 3b copies now use a fixed finite concatenation of Theorem V's continuous V3 small-translation loops. Each loop is constant at zero target, so the correction family has the required uniform-C0 zero limit and exact displacement. The theorem IV source, I–VI master, I–X thesis, and controlling gate records were synchronized; a regression guard was added.
+9. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
 The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
 
@@ -80,7 +81,15 @@ The reviewed proof records explicitly limit their conclusions to the declared fi
 
 These are internal proof claims. Independent specialist review, exhaustive novelty/priority assessment, and specimen-specific physical calibration remain separate gates. This register does not certify the proof chain as independently verified.
 
-### F-07 — theorem IV genericity argument remains a priority adversarial-review target
+### F-07 — fixed-angle zero-width correction loop (repaired on branch)
+
+**Severity:** High (parametric continuity / exact-boundary gluing).
+
+The earlier Gate 5.6 text used fixed spin angles \\(\\delta\\) and \\(-\\delta\\) while sending only the tilt widths to zero. At zero width, each rectangle still traces a nonconstant spin-and-retrace path. The claimed zero-target limit \\(\\widetilde\\gamma*\\widetilde\\gamma^{-1}\\) therefore did not follow from that fixed-angle family. The related Gate 3b parameterized claim had the same issue.
+
+The correction now uses a fixed finite number of copies of Theorem V Gate V3's uniform small-translation loop \\(L(R_*,v/N)\\). V3 is continuous in the target and \\(L(R_*,0)\\) is the constant path. Compactness of the correction-vector family supplies one subdivision count valid for all parameters; translation equivariance makes the displacements add exactly. The resulting correction has exact displacement and a continuous constant zero-target limit. The fix is synchronized across Gate 3b, Gate 5.6, Theorem IV, the master, and the thesis. This is an internal repair; the corrected proof still requires independent specialist review.
+
+### F-08 — theorem IV genericity argument remains a priority adversarial-review target
 
 **Severity:** High (unresolved mathematical review item; no counterexample established here).
 
