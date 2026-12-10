@@ -169,6 +169,18 @@ class VancouverThesisTests(unittest.TestCase):
             "Use \\[ and \\] for display mathematics in source text",
         )
 
+    def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
+        paths = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            SOURCE,
+        )
+        for path in paths:
+            content = path.read_text(encoding="utf-8")
+            self.assertIn("m_2(q)=-r|c|<0", content, str(path))
+            self.assertIn("m_1(q)=-r|a|<0", content, str(path))
+
     def test_master_manuscript_has_matching_dedication(self):
         master = (
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
