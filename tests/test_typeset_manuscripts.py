@@ -24,9 +24,10 @@ class LegacyMathTypesettingTests(unittest.TestCase):
     def test_long_repository_paths_are_typeset_with_break_opportunities(self):
         path = "research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md"
         bullet = MODULE.wrap_repository_path_bullets("- " + path)
-        inline = MODULE.wrap_repository_path_bullets("See (" + path + ") for the full proof.")
+        inline_path = "theorem/THEOREM_V_HOMOTOPY_TYPE_OF_NO_SLIP_OLOID_PATH_SPACE_PROGRAMME_2026-12-09.md"
+        inline = MODULE.wrap_repository_path_bullets("See (" + inline_path + ") for the full proof.")
         self.assertIn(r"\path{" + path + "}", bullet)
-        self.assertIn(r"\path{" + path + "}", inline)
+        self.assertIn(r"\path{" + inline_path + "}", inline)
         self.assertNotIn("- research/theorem/", bullet)
 
     def test_bare_urls_use_compact_clickable_labels_outside_code(self):
