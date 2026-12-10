@@ -332,7 +332,7 @@ def typeset_legacy_ascii_math(body: str) -> str:
     return "\n".join(output)
 
 
-def markdownize_headings(body: str) -> str:
+def markdownize_headings(body: str, chapter_document: bool = False) -> str:
     """Promote plainly numbered manuscript section titles outside code fences."""
     output = []
     in_fence = False
@@ -349,7 +349,7 @@ def markdownize_headings(body: str) -> str:
             output.append(line)
             continue
         if re.match(r"^(?:PART [IVX]+ —|THEOREM [IVX]+ —|APPENDIX [A-Z] —)", stripped, re.IGNORECASE):
-            output.append("# " + stripped)
+            output.append(("## " if chapter_document else "# ") + stripped)
             continue
         if stripped in {"ABSTRACT", "KEYWORDS", "REFERENCES"}:
             output.append("## " + stripped)
@@ -395,7 +395,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     author = author.replace('"', '\\"')
     date = date.replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(body_lines))
-    body = markdownize_headings(body)
+    body = markdownize_headings(body, chapter_document=include_lists)
     front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
