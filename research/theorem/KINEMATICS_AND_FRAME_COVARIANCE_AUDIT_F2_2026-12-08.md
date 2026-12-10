@@ -162,14 +162,14 @@ These results concern instantaneous ideal kinematics. They do not establish a fo
 ## 7. Direct world-frame covariance regression (2026-12-08)
 
 The theorem branch adds a deterministic seeded 30-case regression in `tests/test_oloid_geometry.py`. Each case applies a general axis-angle world rotation (Q) and a translation tangent to the transformed support plane (so the API's plane-through-origin representation remains unchanged). It checks:
-[
+\[
 \omega_s'=Q\omega_s,\qquad
 v_s'=Qv_s-(Q\omega_s)\times a,
 \]
-[
+\[
 \dot p'=Q\dot p,\qquad
 \dot R'=Q\dot R,
-]
+\]
 and the transformed contact generators (x_i'=Qx_i+a). These are direct tests of the spatial (SE(3)) adjoint term and pose-derivative covariance, not just a test that zero residual remains zero.
 
 - Test file blob: `e092965f2b2c95031eff88e5d2ee40658bab8655`.
