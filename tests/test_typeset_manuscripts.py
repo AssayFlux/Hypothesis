@@ -21,6 +21,12 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("fontsize: 11pt", markdown)
         self.assertIn("papersize: a4", markdown)
 
+    def test_pdf_headings_are_kept_with_following_content(self):
+        markdown = MODULE.make_markdown("Title\nSubtitle\n1. PURPOSE AND SCOPE")
+        self.assertIn(r"\\usepackage{needspace}", markdown)
+        self.assertIn(r"\\pretocmd{\\section}{\\Needspace{6\\baselineskip}}{}{}", markdown)
+        self.assertIn(r"\\pretocmd{\\chapter}{\\Needspace{8\\baselineskip}}{}{}", markdown)
+
     def test_inline_legacy_relations_and_subscripts_are_typeset(self):
         slash = chr(92)
         source = "For q=(a,b,c) in R^3, assume r>0 and rho_1>0."
