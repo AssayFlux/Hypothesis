@@ -164,7 +164,7 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_source_has_no_bare_display_math_bracket_delimiters(self):
         self.assertEqual(
-            re.findall(r"(?m)^\\s*[\\[\\]]\\s*$", self.source),
+            re.findall(r"(?m)^\s*[\[\]]\s*$", self.source),
             [],
             "Use \\[ and \\] for display mathematics in source text",
         )
