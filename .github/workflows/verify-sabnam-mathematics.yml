@@ -7,6 +7,9 @@ on:
     paths:
       - "manuscripts/Mathematical-Verification/**"
       - "manuscripts/Theorem-*/**"
+      - "manuscripts/MASTER-MANUSCRIPT/**"
+      - "manuscripts/Vancouver Style Thesis Paper/**"
+      - "DEDICATION.md"
       - "mathematics/**"
       - "research/theorem/**"
       - "research/CLAIM_AND_PROOF_REGISTER.md"
@@ -19,6 +22,9 @@ on:
     paths:
       - "manuscripts/Mathematical-Verification/**"
       - "manuscripts/Theorem-*/**"
+      - "manuscripts/MASTER-MANUSCRIPT/**"
+      - "manuscripts/Vancouver Style Thesis Paper/**"
+      - "DEDICATION.md"
       - "mathematics/**"
       - "research/theorem/**"
       - "research/CLAIM_AND_PROOF_REGISTER.md"
