@@ -40,7 +40,7 @@ Use consistent labelled environments or clearly marked headings for definitions,
 
 ## 5. PDF production
 
-The six canonical manuscript PDFs are generated from their corresponding .text sources using Pandoc and XeLaTeX. The reader enables raw_tex, tex_math_dollars, and tex_math_single_backslash; the last extension is required because the canonical manuscripts use bracketed and parenthesized TeX math delimiters.
+The ten theorem manuscript PDFs are generated from their corresponding .text sources using Pandoc and XeLaTeX. The build also produces the six-result core master PDF and the integrated ten-result Vancouver thesis PDF. The reader enables raw_tex, tex_math_dollars, and tex_math_single_backslash; the last extension is required because the canonical manuscripts use bracketed and parenthesized TeX math delimiters.
 
 The build pins Latin Modern OpenType files: lmroman10-regular and its bold/italic variants under the TeX Live Latin Modern font directory, and latinmodern-math under the corresponding math-font directory. The page layout is A4, 11 pt body text, and 25 mm margins.
 
