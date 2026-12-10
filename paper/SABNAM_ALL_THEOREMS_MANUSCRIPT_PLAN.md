@@ -43,7 +43,7 @@ Each theorem folder owns its own manuscript and supporting documents. The master
 ## 2. Common publication controls
 
 - Exact author name: **Md Safarujjaman**.
-- Work on `AssayFlux/Hypothesis`, branch `Alpha` only.
+- `Alpha` is the canonical research branch. Authorized audit corrections are developed on `audit/deep-math-sync-2026-12` and reviewed in draft PR #4; do not merge or publish without the author's approval.
 - Rights: **AssayFlux Licencing Terms — All Rights Reserved**.
 - Preserve original theorem numbering, exact hypotheses, model definitions, regularity, endpoint conditions, and topology.
 - Clearly label pairwise, conditional, open, refuted, and supporting claims.
@@ -91,13 +91,13 @@ Every individual manuscript must include its own title, author, abstract, keywor
 
 ## 4. Master manuscript specification
 
-**Master text draft 1 created:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text`. It compiles the five full theorem chapters with a dependency map and consolidated scope controls. The matching PDF is also present; the folder contains only these two permitted files.
+**Current master:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`. It integrates the six core theorem chapters I–VI with a dependency map and consolidated scope controls. The matching PDF is a derived reading copy; the folder contains only these two permitted files.
 
 Output directory: `manuscripts/MASTER-MANUSCRIPT/`
 
 Files only:
-- `Master_Manuscript_All_Five_Theorems.text`
-- `Master_Manuscript_All_Five_Theorems.pdf`
+- `Master_Manuscript_All_Six_Theorems.text`
+- `Master_Manuscript_All_Six_Theorems.pdf`
 
 The master integrates all six theorem manuscripts, retaining original numbering and complete proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
 
@@ -117,22 +117,22 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Internal V0–V6 dossier reconciled; draft 1 created; external review open |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Five individual text manuscripts | Each self-contained, proof and references reconciled | All five draft 1 files created; text audits continue |
-| J | Five individual PDFs | Each built from its matching text; TOC, equations, typography and page breaks visually checked | **Complete:** five PDFs rebuilt in run 48273918125; 29 tests passed; visual inspection complete |
-| K | Master text and PDF | All five integrated without scope drift; formats reconciled | **Complete as a draft deliverable:** master text and PDF rebuilt in run 48273918125; one generated TOC; 90-page PDF visually inspected |
+| I | Six individual text manuscripts (I–VI) | Each self-contained, proof and references reconciled | All six source files exist; full line-by-line audit and citation reconciliation continue |
+| J | Ten individual theorem PDFs (I–X) | Each built from its matching text; TOC, equations, typography and page breaks visually checked | Existing Alpha PDFs are prior builds for some sources; fresh PR build and visual inspection pending |
+| K | Six-theorem master and ten-theorem Vancouver thesis | Preserve distinct scopes; reconcile definitions, references and outputs | Both canonical source texts exist; current PR rebuild and visual inspection pending |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` builds all six theorem PDFs and the master PDF directly from their canonical `.text` files using Pandoc and XeLaTeX, then commits each PDF beside its source on `Alpha`. The corrected validation run was `48273918125`; it built six PDFs (178 pages total) and passed 29 tests. The artifact is `16267883550`; the PDFs were committed in Alpha commit `713550d9510e47acad62fa0c4b67c2dd0c437e75`. The build log contained no missing-glyph or box-overflow warnings. PDFs are derived reading copies; the `.text` files remain canonical.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` targets ten individual theorem PDFs (I–X), the I–VI master PDF, and the I–X Vancouver thesis PDF. On pull requests it checks out the PR head, runs the typesetting tests, builds the PDFs and uploads them as artifacts; it does not push generated binaries to Alpha. Any publication of reviewed PDFs to Alpha must be a separate, explicitly reviewed commit. Historical six/seven-PDF run IDs below refer to earlier source revisions and do not validate the current audit-branch edits. The `.text` files remain canonical.
 
 ## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all six theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The six theorem-specific text manuscripts and the integrated master text are present, and all seven matching PDFs have been built; the final-source visual inspection is pending. Remaining work is mathematical notation/source-ledger reconciliation, bibliography verification, independent specialist review, and target-venue preparation. The manuscript set remains draft 1 and is not submission-ready.
+The six core theorem sources and I–VI master, ten theorem sources and I–X thesis are present. The latest source corrections are under review in draft PR #4. The current 12-PDF build, page-by-page visual inspection, complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
 
