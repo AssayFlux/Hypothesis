@@ -199,6 +199,26 @@ class VancouverThesisTests(unittest.TestCase):
         ):
             self.assertIn(phrase.lower(), dedication.lower())
 
+    def test_theorem_i_general_support_minima_keep_the_radius_factor(self):
+        paths = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            SOURCE,
+        )
+        for path in paths:
+            content = path.read_text(encoding="utf-8")
+            self.assertIn(
+                r"m_1=-r(y/2+A),\qquad m_2=r(y/2-B).",
+                content,
+                str(path),
+            )
+            self.assertNotIn(
+                r"m_1=-y/2-A,\qquad m_2=y/2-B.",
+                content,
+                str(path),
+            )
+
     def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
