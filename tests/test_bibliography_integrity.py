@@ -20,7 +20,7 @@ class BibliographyIntegrityTests(unittest.TestCase):
             field_names = [
                 field.lower()
                 for field in re.findall(
-                    r"(?:^|,)\\s*([A-Za-z][A-Za-z0-9_-]*)\\s*=",
+                    r"(?:^|,)\s*([A-Za-z][A-Za-z0-9_-]*)\s*=",
                     entry,
                     flags=re.M,
                 )
