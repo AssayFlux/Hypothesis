@@ -68,6 +68,12 @@ The two manuscript PDFs have not yet been rebuilt from these source edits. No PD
 
 In the zero-projection proof cases, the source stated `m_2(q)=-|c|` and `m_1(q)=-|a|` even though the body radius is `r>0` and the preceding support-minimum formulas scale linearly with `r`. The correct values are `m_2(q)=-r|c|` when `rho_1=0` and `m_1(q)=-r|a|` when `rho_2=0`. The missing positive factor did not change which circle was active, but it was dimensionally inconsistent. The correction is synchronized across Theorem I, the master, and the thesis, and a regression test now checks all three copies.
 
+### F-11 — missing radius factor in Theorem I's general support minima (fixed on branch)
+
+**Severity:** High (incorrect general-radius formula; theorem statement and proof used the correct scaling later).
+
+The geometric-model section stated `m_1=-y/2-A` and `m_2=y/2-B` for a body of arbitrary radius `r>0`. The correct expressions are `m_1=-r(y/2+A)` and `m_2=r(y/2-B)`. The omission is not harmless for arbitrary `r`; it conflicts with the declared body geometry and the later theorem statement. The corrected expressions are synchronized across the individual Theorem I source, six-theorem master, and ten-theorem thesis. A regression test now checks the exact formulas and rejects the unscaled pair in all three copies.
+
 ### F-05 — thesis had malformed display-math delimiters (fixed on branch)
 
 **Severity:** Medium (typesetting/source correctness).
@@ -143,13 +149,13 @@ The current pass found stale planning/status language in `mathematics/THEOREM_SE
 
 The first PR verification run passed the theorem formula matrix but its core regression job checked out `Alpha` rather than the PR head because the second checkout step retained a hard-coded ref. This was corrected so both jobs now check out the PR revision. The first typesetting test run also exposed two inaccurate dedication-test expectations (one hyphenation mismatch and one master-manuscript wording mismatch); those assertions have been aligned with the actual authored dedication. The PR workflows have been retriggered after these corrections. The initial typesetting run did not reach PDF generation because its source-test step failed. Do not treat the earlier core regression success as validation of the PR source: it tested Alpha.
 
-### F-08 — master PDF contains an orphaned section heading (typesetting correction in progress)
+### F-09 — master PDF contains an orphaned section heading (typesetting correction in progress)
 
 **Severity:** Medium (publication layout).
 
 The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The source review traced the orphan to a redundant `3. MAIN THEOREM` section label immediately followed by the actual `THEOREM I` title. That duplicate label has been removed from the individual Theorem I source, master and thesis, with a regression assertion preventing its return. The typesetting adapter also loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A fresh build is required to confirm the corrected layout; the previous PDF artifact is not the final layout.
 
-### F-09 — repository Markdown link integrity
+### F-10 — repository Markdown link integrity
 
 **Severity:** Low (navigation integrity).
 
