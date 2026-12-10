@@ -81,7 +81,7 @@ is a weak homotopy equivalence.
 
 ## Ten-theorem architecture
 
-The controlling ten-result structure, central research question, model boundaries, dependencies and open proof gates are recorded in [TEN_THEOREM_RESEARCH_ARCHITECTURE.md](TEN_THEOREM_RESEARCH_ARCHITECTURE.md). Theorem V is the central weak-homotopy result. Theorems VII–IX are open physical extensions; Theorem X is the scale/frame covariance proof target. The former quantum/relativistic scale questions are exploratory only.
+The controlling ten-result structure, central research question, model boundaries, dependencies and open proof gates are recorded in [TEN_THEOREM_RESEARCH_ARCHITECTURE.md](TEN_THEOREM_RESEARCH_ARCHITECTURE.md). Theorem V is the central weak-homotopy result. Theorems VII–IX now have analytic, model-specific closures: VII is frictionless rigid-body line impact under a common Newton restitution law; VIII is one-coordinate rolling resistance with a lumped thermal reservoir; IX is frozen-density inertia variation and torque-free detached-flight stability. Their material calibration, friction/compliance, spatial thermal fields, mass-flux dynamics and continuous-contact rolling stability remain outside scope. Theorem X's scale/frame covariance proof is complete internally. The former quantum/relativistic scale questions are exploratory only.
 
 ## Publication and naming safeguards
 
