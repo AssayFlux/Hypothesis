@@ -45,19 +45,19 @@ Stage 4 is **PARTIALLY COMPLETED — internal audit and source-level hardening r
 ## 3. Independent algebra checks performed
 
 The local translation one-form was checked by differentiating
-[
+\[
 Phi(a,c)=\tfrac12\cos a(\sin c,-\cos c).
-]
+\]
 The residual coefficients are
-[
+\[
 A_a-\partial_a\Phi=(\sin c,-\cos c),\qquad
 A_c-\partial_c\Phi=(0,0).
-]
+\]
 The determinant of the two correction vectors simplifies to
-[
+\[
 \det[v(\delta),v(2\delta)]
 =2\sin\delta(1-\cos\delta).
-]
+\]
 These checks confirm the written algebraic identities but do not replace the analytic proof of the homotopy or establish priority.
 
 ## 4. Issues and residual risks
