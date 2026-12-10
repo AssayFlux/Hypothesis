@@ -20,7 +20,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: sabnam-typeset-manuscripts
@@ -66,4 +66,30 @@ jobs:
             manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf
           if-no-files-found: error
           retention-days: 14
+
+      - name: Keep checked-in publication PDFs synchronized with the verified source
+        if: github.event_name == 'push' && github.ref == 'refs/heads/Alpha'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add \
+            manuscripts/Theorem-I/*.pdf \
+            manuscripts/Theorem-II/*.pdf \
+            manuscripts/Theorem-III/*.pdf \
+            manuscripts/Theorem-IV/*.pdf \
+            manuscripts/Theorem-V/*.pdf \
+            manuscripts/Theorem-VI/*.pdf \
+            manuscripts/Theorem-VII/*.pdf \
+            manuscripts/Theorem-VIII/*.pdf \
+            manuscripts/Theorem-IX/*.pdf \
+            manuscripts/Theorem-X/*.pdf \
+            manuscripts/MASTER-MANUSCRIPT/*.pdf \
+            'manuscripts/Vancouver Style Thesis Paper/'*.pdf
+          if git diff --cached --quiet; then
+            echo 'Checked-in PDFs already match the verified build.'
+            exit 0
+          fi
+          git commit -m 'Synchronize publication PDFs with verified manuscript sources'
+          git push origin HEAD:refs/heads/Alpha
 
