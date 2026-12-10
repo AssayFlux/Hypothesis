@@ -312,14 +312,14 @@ This observation reduces the classification to the comparison of m_1 and m_2, pr
 Suppose rho_1=0. Then a=b=0. Since q neq 0, c neq 0, and therefore rho_2=|c|>0. We have
 
 m_1(q)=0,
-m_2(q)=-|c|<0.
+m_2(q)=-r|c|<0.
 
 Thus C_1 is strictly inactive. The unique minimizer on C_2 is the unique minimizer on B_r. The fact that L_q is constant on C_1 does not create an exposed circular face of B_r.
 
 Suppose rho_2=0. Then b=c=0. Since q neq 0, a neq 0, and rho_1=|a|>0. We have
 
 m_2(q)=0,
-m_1(q)=-|a|<0.
+m_1(q)=-r|a|<0.
 
 Thus C_2 is strictly inactive, and the unique minimizer on C_1 is the unique minimizer on B_r.
 
