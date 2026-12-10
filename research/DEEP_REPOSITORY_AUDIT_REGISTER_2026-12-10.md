@@ -7,7 +7,7 @@
 
 ## 1. Audit boundary and inventory
 
-The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (commit `00245cf370196bf73b2b50c57756a33975d8835b`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
+The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (commit `480a7dc4dd4ca8effa2f075bfe6a2e6f82ce3bf4`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
 
 This register is an interim control document. It does **not** certify that all 162 current files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
 
@@ -194,3 +194,14 @@ The PR #4 corrections are merged. The verified source revision for the post-merg
 ### Open gates that cannot be self-certified by repository automation
 
 A source audit and internal derivation can identify defects and strengthen arguments, but cannot substitute for an independent specialist's review, exhaustive scholarly priority search, or physical measurements. Those gates remain open until qualified external review/data exist. No approval, calibration, experiment, peer review, or novelty certification is claimed.
+
+
+## 8. Current-head reconciliation — 10 December 2026
+
+The recursive tree was re-fetched at the current branch head `480a7dc4dd4ca8effa2f075bfe6a2e6f82ce3bf4`. GitHub returned `truncated=false`, with 162 blobs and the same extension counts recorded above. The previous tree SHA in Section 1 is superseded by this current-head SHA.
+
+A targeted current-head retrieval tranche obtained the complete UTF-8 source for the Theorem III, IV, V and VI canonical manuscript files, the Theorem IV relative-genericity dossier, the Theorem V endpoint-Serre-fibration dossier, the Theorem VI synchronized-hybrid-J1 dossier, the master BibTeX file, bibliography crosswalk, and this register. The canonical manuscript source lengths were 476, 797, 1,059 and 244 lines respectively. This is a targeted source retrieval and scope-consistency pass, **not** a certification that every line in those files—or every line in the 162-file repository—has been independently checked.
+
+The targeted pass reconfirms important scope limits stated in the sources: Theorem III is pairwise rather than a full classification; Theorem IV is a finite-schedule, globally (C^1), uniform-(C^0) path-component result; Theorem V claims a Serre fibration, not a Hurewicz fibration; Theorem VI's parity–itinerary label is necessary, not a complete classification. These are publication-critical qualifications and must not be weakened in abstracts or summaries.
+
+**Still open:** independent specialist review of the proof arguments; source-by-source bibliographic verification; exhaustive prior-art/priority assessment; specimen-specific experimental validation; and rendered visual inspection of every PDF page and figure. Automated tests remain regression evidence, not substitutes for these gates.
