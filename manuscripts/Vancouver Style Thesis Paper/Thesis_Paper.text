@@ -3,7 +3,7 @@ A unified mathematical thesis with model-specific impact, thermodynamic, inertia
 
 Author: Md Safarujjaman
 ORCID: https://orcid.org/0009-0003-0132-332X
-Date: 9 December 2026
+Date: 10 December 2026
 
 # Dedication
 
@@ -149,7 +149,7 @@ be globally \(C^1\) pose paths satisfying exact support contact, a finite schedu
 d_0(g,\widetilde g)=\sup_{t\in[0,1]}
 (\|R(t)-\widetilde R(t)\|_F+\|p(t)-\widetilde p(t)\|).
 \]
-No uniform switch-count bound is imposed over the whole space. In strict point mode, support-normal spin is allowed.
+No uniform switch-count bound is imposed over the whole space. In strict point mode, support-normal spin is allowed. The explicit steering constructions may be normalized to radius one; the positive-radius path spaces are transferred by the dilation homeomorphism proved in Section 10.
 
 The constructive result concerns one specified pair of strict point-mode loops with fibre winding numbers \(1\) and \(3\). They have the same complete endpoints and relative orientation parity because \(1\equiv3\pmod2\). This is a pairwise existence result, not a classification.
 
@@ -232,7 +232,7 @@ d_{\mathrm{hJ1}}(z,\widetilde z)=
 \left(\|\lambda-\mathrm{id}\|_\infty
 \vee\sup_t d_E(z(\lambda(t)),\widetilde z(t))\right),
 \]
-where the same increasing homeomorphism aligns pose and mode [15,16].
+where the same increasing homeomorphism aligns pose and mode. The use of a discrete metric to retain the ordered sequence of visited modes has direct precedent in hybrid-trajectory metrics; Broucke and Arapostathis explicitly combine a Skorokhod metric with a discrete location-sequence metric and discuss the obstruction caused by a zero-duration intermediate step [16]. The present statement is a finite-mode specialization for the declared synchronized pose/mode product metric, not a priority claim for itinerary rigidity [17,18].
 
 For distinct switch times \(0<\tau_1<\cdots<\tau_N<1\), define
 \[
@@ -244,14 +244,14 @@ If \(z_n\to z\) in synchronized hybrid \(J_1\), then eventually
 \]
 The switch count and ordered labels are eventually identical, switch times converge under the same time changes, and poses converge uniformly after those changes. Conversely, eventual itinerary agreement, switch-time alignment, and pose convergence characterize convergence.
 
-A nonempty mode pulse cannot disappear under a synchronized time change, even if its duration tends to zero and the pose-only paths converge uniformly. The itinerary is locally constant and invariant under continuous homotopy in this topology. Combined with relative orientation parity, it gives a necessary label
+A nonempty mode pulse cannot disappear under a synchronized time change, even if its duration tends to zero and the pose-only paths converge uniformly. The no-terminal-jump condition is part of the theorem's domain: without it, a càdlàg signal can change label only at \\(t=1\\), a switch that is not represented by the interior itinerary, and the stated itinerary criterion would be incomplete. The itinerary is locally constant and invariant under continuous homotopy in this topology. Combined with relative orientation parity, it gives a necessary label
 \[
 \Phi:\pi_0(\mathcal P^{\mathrm{hJ1}})\longrightarrow
 \mathbb Z_2\times\mathcal W(M),
 \]
 where \(\mathcal W(M)\) is the set of finite reduced mode words. This map is not asserted to be injective or surjective and is not a complete component classification.
 
-Relative compactness follows if switch count is uniformly bounded, all switch intervals and endpoint gaps have a common positive lower bound, and the pose family is relatively compact in the uniform topology. A shrinking-pulse example shows why the dwell-time condition cannot be omitted [15,16].
+Relative compactness follows if switch count is uniformly bounded, all switch intervals and endpoint gaps have a common positive lower bound, and the pose family is relatively compact in the uniform topology. A shrinking-pulse example shows why the dwell-time condition cannot be omitted [16,17].
 
 ![A shrinking discrete mode pulse prevents synchronized hybrid J1 convergence.](../figures/figure_VI_mode_itinerary.svg)
 
@@ -262,7 +262,7 @@ Let \(u^-\in\mathbb R^d\) be pre-impact generalized velocity, \(M=M^T>0\) the ge
 0\leq p\ \perp\ Wp+(1+e)g^-\geq0,\qquad
 u^+=u^-+M^{-1}A^Tp.
 \]
-This is a declared simultaneous-impact model; alternative laws can produce different outcomes [17–19].
+This is a declared simultaneous-impact model; alternative laws can produce different outcomes [18–20].
 
 If \(A\) has full row rank, \(W\) is positive definite. The complementarity system is the KKT system for minimizing
 \[
@@ -300,7 +300,7 @@ The continuum frictionless line-pressure model therefore reduces exactly to two 
 
 ![Independent endpoint contact rows and reduction of line pressure to endpoint impulse moments.](../figures/figure_VII_segment_impact.svg)
 
-The result assumes rigid-body impact, a fixed obstacle, frictionless normal impulses, both endpoints closing, and one common restitution coefficient. It does not determine material restitution, friction, compliance, impact duration, wave propagation, repeated-impact schedules, or post-impact mode selection [17–19].
+The result assumes rigid-body impact, a fixed obstacle, frictionless normal impulses, both endpoints closing, and one common restitution coefficient. It does not determine material restitution, friction, compliance, impact duration, wave propagation, repeated-impact schedules, or post-impact mode selection [18–20].
 
 # 8. Rolling resistance, thermal balance, and long-time entropy
 
@@ -361,7 +361,7 @@ Cumulative entropy therefore diverges linearly in the maintained-speed regime.
 
 ![Rolling-resistance power and lumped thermal entropy in coast-down and maintained-speed regimes.](../figures/figure_VIII_rolling_thermal.svg)
 
-The resistance coefficient, heat capacity, and conductance require calibration for a real body/substrate pair. This one-coordinate lumped model does not describe spatial temperature fields, nonlinear viscoelasticity, microslip, wear, open-system fluxes, or a universal entropy law [20]. Ideal no-slip contact alone does not imply positive dissipation.
+The resistance coefficient, heat capacity, and conductance require calibration for a real body/substrate pair. This one-coordinate lumped model does not describe spatial temperature fields, nonlinear viscoelasticity, microslip, wear, open-system fluxes, or a universal entropy law [21]. Ideal no-slip contact alone does not imply positive dissipation.
 
 # 9. Density-dependent inertia and torque-free rotational stability
 
@@ -391,7 +391,7 @@ For distinct moments \(0<I_1<I_2<I_3\), torque-free Euler equations linearized a
 \ddot\xi=\lambda^2\xi,\qquad
 \lambda=|\Omega|\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}>0.
 \]
-The intermediate-axis perturbation has an exponentially growing mode \(e^{\lambda t}\); spins about the smallest and largest principal axes have oscillatory transverse linearizations [21].
+The intermediate-axis perturbation has an exponentially growing mode \(e^{\lambda t}\); spins about the smallest and largest principal axes have oscillatory transverse linearizations [22].
 
 Let \(K_I=\|\Delta I\|_2\), \(g_{\min}=\min(I_2-I_1,I_3-I_2)\), and suppose \(M_\epsilon\geq M_{\min}>0\). Weyl's inequality and the exact remainder imply that adjacent principal-moment gaps cannot close if
 \[
@@ -417,7 +417,7 @@ Its logarithmic derivative is
 -\frac{I_3'}{I_3}
 \right].
 \]
-This is a frozen-density-profile, fixed-shape rigid-body model during torque-free detached flight. It does not derive transient internal mass flow, angular-momentum flux, or continuous-contact rolling stability [21–23].
+This is a frozen-density-profile, fixed-shape rigid-body model during torque-free detached flight. It does not derive transient internal mass flow, angular-momentum flux, or continuous-contact rolling stability [22–24].
 
 ![Density perturbations, inertia gaps, and torque-free intermediate-axis growth.](../figures/figure_IX_density_stability.svg)
 
@@ -452,7 +452,7 @@ Proper rotations preserve cross products:
 \[
 Q(\omega_s\times Rb)=(Q\omega_s)\times(QRb).
 \]
-The same identity preserves the segment constraint. The inverse transformation is continuous, so corresponding path spaces with transformed endpoints and support plane are homeomorphic. This is a model-specific covariance statement, not a novelty claim for general Euclidean equivariance [4,5,24].
+The same identity preserves the segment constraint. The inverse transformation is continuous, so corresponding path spaces with transformed endpoints and support plane are homeomorphic. This is a model-specific covariance statement, not a novelty claim for general Euclidean equivariance [4,5,25].
 
 ![Positive radius dilation and proper rigid world-frame covariance.](../figures/figure_X_scale_frame_covariance.svg)
 
@@ -507,16 +507,16 @@ The contribution is the explicit separation of these assumptions and the derivat
 12. Boarotto F, Lerario A. Homotopy properties of horizontal path spaces and a theorem of Serre in sub-Riemannian geometry. Commun Anal Geom. 2017;25(2):269-301. doi:10.4310/CAG.2017.v25.n2.a1.
 13. Lawson J, Kizil E. Homotopy path spaces for families of admissible paths. J Dyn Control Syst. 2017;23:635-654. doi:10.1007/s10883-016-9346-3.
 14. Smale S. Regular curves on Riemannian manifolds. Trans Am Math Soc. 1958;87(2):492-512. doi:10.2307/1993113.
-15. Freeman N, Swart JM. Skorohod's topologies on path space. arXiv [Preprint]. 2023. Available from: https://arxiv.org/abs/2301.05637
-16. Kern J. Skorokhod topologies: what they are and why we should care. Math Semesterber. 2024. doi:10.1007/s00591-023-00353-2.
-17. Stronge WJ. Impact Mechanics. Cambridge: Cambridge University Press; 2000. doi:10.1017/CBO9780511626432.
-18. Johansson L. A Newton method for rigid body frictional impact with multiple simultaneous impact points. Comput Methods Appl Mech Eng. 2001;191:239-254. doi:10.1016/S0045-7825(01)00272-9.
-19. Rakshit S, Chatterjee A. Scalar generalization of Newtonian restitution for simultaneous impact. Int J Mech Sci. 2015;103:141-157. doi:10.1016/j.ijmecsci.2015.08.019.
-20. Hyttinen J, Österlöf R, Jerrelind J, Drugge L. A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity. Mech Time-Depend Mater. 2024;28:895-916. doi:10.1007/s11043-023-09650-8.
-21. Leine RI, Capobianco G, Bartelt P, Christen M, Caviezel A. Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation. Multibody Syst Dyn. 2021;52:431-455. doi:10.1007/s11044-021-09792-y.
-22. Huisman SG. The moment of inertia tensor of an oloid. arXiv [Preprint]. 2026. Available from: https://arxiv.org/abs/2603.15145
-23. Borisov AV, Mamaev IS, Bizyaev IA. The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere. Russian Journal of Nonlinear Dynamics. 2013;9(2):141-202. doi:10.20537/nd1302001.
-24. Costa-Villegas M, García-Naranjo LC. Affine generalizations of the nonholonomic problem of a convex body rolling without slipping on the plane. Regul Chaotic Dyn. 2025;30(3):354-381. doi:10.1134/S1560354725510021.
+16. Broucke M, Arapostathis A. Continuous selections of trajectories of hybrid systems. Syst Control Lett. 2002;47(2):149-157. doi:10.1016/S0167-6911(02)00185-8.\n16. Freeman N, Swart JM. Skorohod's topologies on path space. arXiv [Preprint]. 2023. Available from: https://arxiv.org/abs/2301.05637
+17. Kern J. Skorokhod topologies: what they are and why we should care. Math Semesterber. 2024. doi:10.1007/s00591-023-00353-2.
+18. Stronge WJ. Impact Mechanics. Cambridge: Cambridge University Press; 2000. doi:10.1017/CBO9780511626432.
+19. Johansson L. A Newton method for rigid body frictional impact with multiple simultaneous impact points. Comput Methods Appl Mech Eng. 2001;191:239-254. doi:10.1016/S0045-7825(01)00272-9.
+20. Rakshit S, Chatterjee A. Scalar generalization of Newtonian restitution for simultaneous impact. Int J Mech Sci. 2015;103:141-157. doi:10.1016/j.ijmecsci.2015.08.019.
+21. Hyttinen J, Österlöf R, Jerrelind J, Drugge L. A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity. Mech Time-Depend Mater. 2024;28:895-916. doi:10.1007/s11043-023-09650-8.
+22. Leine RI, Capobianco G, Bartelt P, Christen M, Caviezel A. Stability of rigid body motion through an extended intermediate axis theorem: application to rockfall simulation. Multibody Syst Dyn. 2021;52:431-455. doi:10.1007/s11044-021-09792-y.
+23. Huisman SG. The moment of inertia tensor of an oloid. arXiv [Preprint]. 2026. Available from: https://arxiv.org/abs/2603.15145
+24. Borisov AV, Mamaev IS, Bizyaev IA. The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere. Russian Journal of Nonlinear Dynamics. 2013;9(2):141-202. doi:10.20537/nd1302001.
+25. Costa-Villegas M, García-Naranjo LC. Affine generalizations of the nonholonomic problem of a convex body rolling without slipping on the plane. Regul Chaotic Dyn. 2025;30(3):354-381. doi:10.1134/S1560354725510021.
 
 # Appendix A. Notation
 
