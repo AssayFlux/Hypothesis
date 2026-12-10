@@ -4,7 +4,7 @@
 **Programme:** SABNAM  
 **Repository / branch:** `AssayFlux/Hypothesis` / `Alpha`  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
-**Status:** Six theorem-specific text manuscripts and the integrated six-theorem master source are present. The seven-PDF build is configured; the new build must pass and be visually checked before production completion.
+**Current status (10 December 2026):** Six theorem-specific source manuscripts (I–VI), the integrated six-theorem master, ten individual theorem sources (I–X), and the integrated Vancouver-style ten-theorem thesis source are present. The working audit branch and draft PR #4 contain source corrections and safe pull-request workflows. The updated theorem verification has passed on the latest checked source revision; the current PDF build/visual-inspection gate remains pending. Do not confuse historical production records below with the current 12-PDF build target.
 
 ## 1. Mandatory repository architecture
 
