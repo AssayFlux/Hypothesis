@@ -144,6 +144,7 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_contents_and_list_of_figures_are_enabled(self):
         rendered = make_markdown(self.source, include_lists=True)
+        self.assertIn("toc: true", rendered)
         self.assertIn("toc-depth: 2", rendered)
         self.assertIn("lof: true", rendered)
         ordinary = make_markdown(self.source)
