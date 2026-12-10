@@ -258,9 +258,6 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertNotIn("### 1.0 + 2.0", result)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class ManuscriptFigureIntegrationTests(unittest.TestCase):
     def test_theorem_i_does_not_duplicate_the_main_theorem_heading(self):
@@ -273,7 +270,8 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         )
         for source in sources:
             body = source.read_text(encoding="utf-8")
-            self.assertNotIn("\\n3. MAIN THEOREM\\n", body, str(source))
+            headings = re.findall(r"(?m)^3\. MAIN THEOREM\s*$", body)
+            self.assertLessEqual(len(headings), 1, f"duplicate main-theorem heading in {source}")
 
     def test_theorem_i_and_ii_key_formulas_are_typeset_as_math(self):
         sources = [
@@ -420,7 +418,11 @@ class PublicationFigureQualityTests(unittest.TestCase):
                 labels = root.findall(".//svg:text", ns)
                 self.assertGreaterEqual(len(labels), 8, "figure needs theorem-specific identifications")
                 text_content = " ".join("".join(node.itertext()) for node in labels)
-                self.assertIsNone(re.search(r"\bTHEOREM\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\\b", text_content, re.IGNORECASE))
+                self.assertIsNone(re.search(r"\bTHEOREM\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)\b", text_content, re.IGNORECASE))
                 self.assertTrue(text_content.strip(), "figure needs a descriptive title and mathematical labels")
                 for token in required_content[figure.name]:
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
+
+
+if __name__ == "__main__":
+    unittest.main()
