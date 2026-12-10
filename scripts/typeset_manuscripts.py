@@ -374,7 +374,7 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
 def wrap_repository_path_bullets(body: str) -> str:
     """Use breakable TeX path formatting for repository paths in prose and lists."""
     pattern = re.compile(
-        r"(?<!\]\()((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"(?<!\]\()((?:\.github|research|theorem|mathematics|paper|tests|manuscripts|scripts)/"
         r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))"
     )
     output = []
