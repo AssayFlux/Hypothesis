@@ -144,6 +144,11 @@ class VancouverThesisTests(unittest.TestCase):
         ordinary = make_markdown(self.source)
         self.assertNotIn("lof: true", ordinary)
 
+    def test_integrated_source_has_no_literal_newline_escape_artifacts(self):
+        self.assertNotIn(r"\\n\\n", self.source)
+        self.assertNotIn(r"\\mapsto", self.source)
+        self.assertNotIn("h^-=-3/2", self.source)
+
     def test_thesis_preserves_non_claims_and_external_gates(self):
         for phrase in (
             "not a complete component classification",
