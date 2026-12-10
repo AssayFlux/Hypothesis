@@ -97,13 +97,13 @@ class VancouverThesisTests(unittest.TestCase):
             "THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md":
                 "The two endpoint normal rows are independent",
             "THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md":
-                "finite exactly when",
+                "convergence occurs exactly for",
             "THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md":
                 "Theorem VIII-A — unforced coast-down",
             "THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md":
                 "stability-preserving parameter margin",
             "THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md":
-                "exact central inertia formula",
+                "exact central inertia expansion",
             "THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md":
                 "The endpoint fibration used is proved to be a Serre fibration",
         }
