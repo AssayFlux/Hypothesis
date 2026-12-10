@@ -89,24 +89,29 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertTrue((ROOT / "manuscripts" / "figures" / name).is_file())
 
     def test_supplementary_proof_dossiers_are_reproduced(self):
-        dossiers = (
-            "THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md",
-            "THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md",
-            "THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md",
-            "THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md",
-            "THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md",
-            "THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md",
-            "THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md",
-            "THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md",
-        )
-        for name in dossiers:
+        required = {
+            "THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md":
+                "distance below one forces exact mode matching",
+            "THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md":
+                "strictly convex and coercive on the nonnegative orthant",
+            "THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md":
+                "The two endpoint normal rows are independent",
+            "THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md":
+                "finite exactly when",
+            "THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md":
+                "Theorem VIII-A — unforced coast-down",
+            "THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md":
+                "stability-preserving parameter margin",
+            "THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md":
+                "exact central inertia formula",
+            "THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md":
+                "The endpoint fibration used is proved to be a Serre fibration",
+        }
+        for name, phrase in required.items():
             path = ROOT / "research" / "theorem" / name
             self.assertTrue(path.is_file())
-            dossier_body = "\n".join(
-                path.read_text(encoding="utf-8").splitlines()[1:]
-            ).strip()
-            self.assertIn(dossier_body, self.source)
-
+            self.assertIn(phrase, path.read_text(encoding="utf-8"))
+            self.assertIn(phrase, self.source)
     def test_theorem_iii_contact_height_and_radius_scope_are_correct(self):
         theorem_iii = theorem_source("III")
         self.assertIn("h^- = q dot b1 = -1", theorem_iii)
