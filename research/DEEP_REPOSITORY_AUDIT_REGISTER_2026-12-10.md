@@ -299,7 +299,7 @@ Together with the previously recorded Theorem IV path-space specification correc
 
 The 12 tracked extracted-text companions (master six-theorem manuscript, theorem manuscripts I–X, and Vancouver thesis) were fetched from the current source revision. Combined length is approximately 450,000 characters. Automated integrity checks found no Unicode replacement characters, NUL characters, form-feed artifacts, bare square-bracket display delimiters, or adjacent duplicate long lines. These checks do not validate every equation against its PDF rendering and do not replace a page-by-page visual inspection.
 
-The latest `Alpha` head after the documentation corrections is `d3a8e155823c81b0e5e39fa8b17e0ea6ac084a19`. GitHub Actions reports no push-triggered workflow run associated with this exact head. Previously successful workflow runs belong to earlier commits and cannot be represented as validation of this revision. The available repository connection does not expose a workflow-dispatch action, so no fresh run was initiated. Tests and PDF regeneration therefore remain unverified for the final corrected head.
+At the time of the workflow lookup, the `Alpha` head after the documentation corrections was `d3a8e155823c81b0e5e39fa8b17e0ea6ac084a19`; the audit-register updates that follow are documentation-only commits. GitHub Actions reports no push-triggered workflow run associated with this exact head. Previously successful workflow runs belong to earlier commits and cannot be represented as validation of this revision. The available repository connection does not expose a workflow-dispatch action, so no fresh run was initiated. Tests and PDF regeneration therefore remain unverified for the final corrected head.
 
 ## Scope boundary retained
 
