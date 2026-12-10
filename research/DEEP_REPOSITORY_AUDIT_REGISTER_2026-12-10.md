@@ -1,0 +1,113 @@
+# Repository deep-audit register — 10 December 2026
+
+**Repository:** `AssayFlux/Hypothesis`  
+**Base reviewed:** `Alpha` at `ca9018bb39fedc8392b08cce112524265e1d6056`  
+**Working branch:** `audit/deep-math-sync-2026-12`  
+**Purpose:** Track a file-by-file, line-by-line mathematical, software, bibliographic, and publication audit without representing an incomplete review as complete.
+
+## 1. Audit boundary and inventory
+
+The recursive Git tree contains 160 files (not truncated), approximately 4.69 MB: 98 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
+
+This register is an interim control document. It does **not** certify that all 160 files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
+
+The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis intentionally covers Theorems I–X. Their scopes are distinct and must remain distinct while shared definitions, theorem statements, notation, dependencies, references, and proof-status language are synchronized.
+
+## 2. Changes made on the working branch
+
+1. Added a dedicated, explicit dedication section to the six-theorem master manuscript and formatted it as a real heading.
+2. Rewrote the Vancouver thesis dedication in a more personal but restrained register.
+3. Both dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. Both explicitly state that the dedication does not confer authorship, mathematical contribution, review, sponsorship, institutional affiliation, or endorsement. Mathematical responsibility remains with Md Safarujjaman.
+4. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+
+The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
+
+## 3. Confirmed source-level findings
+
+### F-01 — theorem test scripts materially under-test theorem claims
+
+**Severity:** High (claim-to-test mismatch; not itself a proof defect).
+
+- `manuscripts/Mathematical-Verification/test_theorem_iii_pairwise.py` (9 lines) samples two quaternion paths, checks unit norm, and checks endpoint signs. It does not construct or verify the stated endpoint-preserving hybrid homotopy.
+- `test_theorem_iv_parity.py` (8 lines) checks elementary addition in \\(\\mathbb Z_2\\); it does not test the path-space definition, tie compatibility, or the component-classification proof.
+- `test_theorem_v_weak_homotopy.py` (4 lines) checks four hard-coded standard homotopy-group identities; it does not test the local connector, Serre homotopy lifting, or naturality argument.
+- `test_theorem_vi_j1_formula.py` delegates to six small unit tests of reduced itinerary labels, a piecewise-linear time change, and simple dwell-time arithmetic. These are useful regressions, not a proof of the synchronized hybrid (J_1) theorem.
+
+**Required correction:** Keep analytical proof dossiers authoritative. Rename or describe these scripts as narrowly scoped regression/smoke checks; add executable checks for concrete formulas and invariants where feasible; never report their PASS status as proof of a theorem.
+
+### F-02 — verification workflows do not run automatically on the audit branch or pull requests
+
+**Severity:** High (review/CI coverage gap).
+
+- `.github/workflows/verify-sabnam-mathematics.yml`, lines 4–13, triggers on pushes to `Alpha` and manual dispatch only.
+- `.github/workflows/build-manuscript-pdfs.yml`, lines 3–12, likewise triggers only on pushes to `Alpha` and manual dispatch.
+- The typesetting workflow checks out `Alpha` explicitly (lines 25–29) and commits generated PDFs directly to `Alpha` (lines 62–92).
+
+**Required correction:** Design a safe pull-request workflow that checks out the PR merge/head revision, runs verification and typesetting, and uploads PDFs as artifacts without pushing generated files to `Alpha`. Keep any publication commit as a separate, explicitly guarded push-to-Alpha job. Do not merely add a `pull_request` trigger while retaining the current hard-coded checkout and push behaviour.
+
+### F-03 — duplicate BibTeX field
+
+**Severity:** Medium (bibliographic data hygiene).
+
+- `paper/references.bib`, entry `Collins2005HybridTrajectorySpaces`, previously had two `url` fields (former lines 33–34). The record is now reduced to one canonical CWI repository URL on the audit branch.
+- The CWI repository record confirms the author, title, year, report series, and report number. The full entry and all other bibliography records still require field-by-field source verification.
+
+### F-04 — mathematical proof review must remain separate from regression status
+
+**Severity:** Critical publication-control rule.
+
+The reviewed proof records explicitly limit their conclusions to the declared finite-schedule, globally (C^1), exact-endpoint, uniform-(C^0) path class. In particular:
+- V5 claims a Serre fibration, not a Hurewicz fibration.
+- V6 derives the weak-equivalence conclusion from the V5 Serre property and the base homotopy equivalence.
+- Theorem IV depends on the Gate 2 reduction, Gate 3a/3b translation results, Gates 5.1–5.6, and Theorem V's nonemptiness result.
+- Infinite-switch/Zeno schedules, mode-labelled hybrid (J_1) classification, force/friction-selected dynamics, and other stated exclusions remain outside these conclusions.
+
+These are internal proof claims. Independent specialist review, exhaustive novelty/priority assessment, and specimen-specific physical calibration remain separate gates. This register does not certify the proof chain as independently verified.
+
+### F-05 — theorem IV genericity argument remains a priority adversarial-review target
+
+**Severity:** High (unresolved mathematical review item; no counterexample established here).
+
+The Gate 5.2–5.3 dossier invokes relative smoothing, relative transversality, and parametric transversality to obtain a controlled tie-zero set and Morse projection. The subsequent Gates 5.4–5.6 rely on the resulting finite simple/fold event structure and exact boundary collars. The full relative perturbation argument, compactness/finite-critical-point justification, collar compatibility, and regularity needed by the tie-stopping construction require a specialist line-by-line check. This is a review target, not a declaration that the theorem is false.
+
+## 4. Core files reviewed in this pass
+
+The initial deep pass has examined the full source text or substantial line-ranged sections of:
+- `mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md`
+- `mathematics/THEOREM_SERIES.md`
+- `research/CLAIM_AND_PROOF_REGISTER.md`
+- `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
+- `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`
+- `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
+- `research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md`
+- `research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md`
+- `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md`
+- the two GitHub Actions workflows, the typesetting adapter, the four core theorem regression scripts, selected physical-model regression scripts, `paper/references.bib`, and `paper/theorem_bibliography_crosswalk.json`.
+
+This list records reviewed inputs, not completed review of all files in those directories.
+
+## 5. Remaining audit and synchronization work
+
+1. Build a complete 160-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
+2. Inspect all ten theorem source manuscripts and every supporting proof/prior-art file against the equation ledger and claim register.
+3. Re-derive the central geometry, support discriminator, tie segment, segment-stratum vector field, period/holonomy expressions, hybrid path definitions, and the full III–VI proof dependencies independently.
+4. Audit Theorems VII–IX from their constitutive assumptions through equations, inequalities, dimensions, boundary conditions, and physical interpretation. Separate symbolic model verification from specimen-level validation.
+5. Audit Theorem X's scale and frame covariance at the level of transformations, units, and invariants.
+6. Reconcile every theorem statement, hypothesis, notation, proof status, limitation, and reference between individual sources, the I–VI master, the I–X thesis, the proof ledger, claim register, research index, and status board.
+7. Verify every citation and bibliography field against primary publisher, institutional repository, DOI, or arXiv records; reconcile chapter-local Vancouver numbering and the central crosswalk.
+8. Review all SVG source files and inspect every rebuilt PDF page after the final source freeze.
+9. Run the full unit suite and branch-safe CI. Record exact commit SHA, run IDs, artifacts, logs, and failures.
+10. Publish a final audit disposition that distinguishes proven internally, tested numerically, externally reviewed, physically calibrated, novel/priority-assessed, and publication-ready.
+
+## 6. Completion rule
+
+No global “all clear” is permitted until every tracked file has a disposition, every relevant line range has been reviewed, every material finding has been resolved or explicitly accepted as open, the manuscript sources have been reconciled, and fresh PDFs have been rebuilt and visually inspected. Passing tests alone cannot satisfy this rule.
