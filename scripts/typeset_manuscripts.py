@@ -383,6 +383,41 @@ def wrap_repository_path_bullets(body: str) -> str:
     )
 
 
+def shorten_bare_urls(body: str) -> str:
+    """Render bare source URLs as compact clickable labels to prevent line overflow."""
+    output = []
+    in_fence = False
+    url_pattern = re.compile(r"(?<!\\]\\()(https?://[^\\s<>()]+)")
+    for line in body.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("~~~") or stripped.startswith(chr(96) * 3):
+            in_fence = not in_fence
+            output.append(line)
+            continue
+        if in_fence:
+            output.append(line)
+            continue
+
+        def label_url(match: re.Match[str]) -> str:
+            url = match.group(1)
+            suffix = ""
+            while url and url[-1] in ".,;:":
+                suffix = url[-1] + suffix
+                url = url[:-1]
+            if "doi.org/" in url:
+                label = "DOI"
+            elif "arxiv.org/" in url:
+                label = "arXiv"
+            elif url.lower().endswith(".pdf"):
+                label = "PDF"
+            else:
+                label = "source"
+            return f"[{label}]({url}){suffix}"
+
+        output.append(url_pattern.sub(label_url, line))
+    return "\n".join(output)
+
+
 def make_markdown(source: str, include_lists: bool = False) -> str:
     lines = source.splitlines()
     if len(lines) < 2:
@@ -409,6 +444,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     body = typeset_legacy_ascii_math("\n".join(body_lines))
     body = markdownize_headings(body, chapter_document=include_lists)
     body = wrap_repository_path_bullets(body)
+    body = shorten_bare_urls(body)
     front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
