@@ -123,3 +123,10 @@ A contact-sheet review is a visual screening pass, not a full-resolution page-by
 A high-resolution review of the I–VI master found that long Python lines in the reproducibility appendix extended beyond the right text boundary. The I–X thesis also had a long appendix running title crowding the page number. These are presentation defects, not mathematical defects, but they are unacceptable in a publication copy.
 
 The shared PDF builder now uses Pandoc's listings backend with explicit line breaking for code blocks, and a short neutral SABNAM running header with a separate page number. Regression tests check that the listings configuration and concise headers are present. The theorem-by-theorem workflow passed all 12 jobs at commit 342b257edf6ce556771e875d1731f237ef787339, including the updated typesetting-adapter tests. The fresh PDF build for that exact commit is pending/in progress at the time of this entry; the code/header fixes are not declared visually verified until that artifact is inspected.
+
+
+## 10. Final URL and inline proof-path cleanup
+
+The next high-resolution PDF pass found that the Theorem V prior-art appendix still had unbreakable URLs in prose and a relative proof-record path that did not begin with a repository-root directory. The typesetting adapter now converts bare URLs outside fenced code to short clickable DOI/PDF/arXiv/source labels and wraps relative theorem proof paths as well as bullet-list paths. A redundant duplicate DOI URL was removed from the Theorem V source, master and thesis while retaining the DOI identifier in the citation. Regression coverage preserves existing Markdown links and fenced code and checks relative theorem-path wrapping.
+
+The latest theorem verification run, 48564853675, passed all 12 jobs at source commit 242e4eb03884cb8a06975fb81cb6f1568d48a462; the core suite ran 73 tests. The matching 12-PDF build is pending at run 48564853646. The preceding 378-page artifact is not the final source-matched PDF copy because these last URL/path edits followed it.
