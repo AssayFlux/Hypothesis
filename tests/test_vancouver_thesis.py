@@ -173,7 +173,7 @@ class VancouverThesisTests(unittest.TestCase):
         theorem_iv = theorem_source("IV")
         master = (
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text"
+            "Master_Manuscript_All_Ten_Theorems.text"
         ).read_text(encoding="utf-8")
         proof = (
             ROOT / "research" / "theorem" /
@@ -203,7 +203,7 @@ class VancouverThesisTests(unittest.TestCase):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text",
+            "Master_Manuscript_All_Ten_Theorems.text",
             SOURCE,
         )
         for path in paths:
@@ -228,7 +228,7 @@ class VancouverThesisTests(unittest.TestCase):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text",
+            "Master_Manuscript_All_Ten_Theorems.text",
             SOURCE,
         )
         for path in paths:
@@ -239,7 +239,7 @@ class VancouverThesisTests(unittest.TestCase):
     def test_master_manuscript_has_matching_dedication(self):
         master = (
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text"
+            "Master_Manuscript_All_Ten_Theorems.text"
         ).read_text(encoding="utf-8")
         self.assertIn("# DEDICATION", master)
         self.assertIn("To Sabnam Sultana", master)
