@@ -62,7 +62,7 @@ jobs:
             manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf
             manuscripts/Theorem-IX/Manuscript_Theorem_IX.pdf
             manuscripts/Theorem-X/Manuscript_Theorem_X.pdf
-            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf
+            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf
             manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf
           if-no-files-found: error
           retention-days: 14
