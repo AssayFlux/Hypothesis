@@ -16,41 +16,41 @@ This record corrects the earlier proof defect instead of preserving an invalid l
 ## 1. The time-change preimage condition
 
 Let (g) be continuous and (C^1) away from a closed exceptional set (K\subset[0,1]), and let (phi) be an increasing (C^1) homeomorphism. The possible nonsmooth times of (g\circ\phi) occur in
-[
+\[
 K_\phi=\phi^{-1}(K),
-]
+\]
 not in (K) itself. To force zero derivative at every such time, the relevant condition is
-[
+\[
 \phi'(t)=0\quad\text{for }t\in\phi^{-1}(K).
-]
+\]
 It is not enough to prove (\phi'=0) on (K), unless one has separately proved (\phi^{-1}(K)=K).
 
 ### Counterexample to the former integral-distance formula
 
 Take (K=\{a\}) with (a=1/3), and define the previously proposed formula
-[
+\[
 w(t)=(t-a)^2,\quad
 c=\int_0^1w(u)\,du=1/9,\quad
 \phi(t)=c^{-1}\int_0^t w(u)\,du.
-]
+\]
 Then
-[
+\[
 \phi(a)=\frac{1}{9}\ne a.
-]
+\]
 Consequently the unique (t_0=\phi^{-1}(a)) is not (a), and (\phi'(t_0)>0). Let (g(t)=|t-a|), viewed as a scalar coordinate of a pose path in a local chart. It is Lipschitz and (C^1) off (K), but (g\circ\phi=|\phi(t)-a|) has a corner at (t_0), because (\phi'(t_0)>0). Thus the former formula does not generally regularize even a single corner. It cannot support the previous finite- or infinite-set conclusions.
 
 ## 2. Correct finite-corner result
 
 Let (J=\{a_1,\ldots,a_m\}\subset(0,1)) be the finite set of all velocity corners, isolated ties and segment-interval endpoints, listed in increasing order. Put (a_0=0), (a_{m+1}=1). On each interval ([a_i,a_{i+1}]), define
-[
+\[
 F(u)=3u^2-2u^3,\qquad
 \phi(t)=a_i+(a_{i+1}-a_i)
 F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
-]
+\]
 Then (phi(a_i)=a_i) for every partition point, (phi) is strictly increasing, and its one-sided derivatives agree and equal zero at every (a_i). Hence (phi\in C^1([0,1])), fixes both endpoints and every exceptional time, and
-[
+\[
 \phi'(a_i)=0.
-]
+\]
 
 ### Theorem 6.6A — finite-corner flattening
 
@@ -59,10 +59,10 @@ Suppose (g:[0,1]\to SE(3)) is continuous, is (C^1) on each of finitely many clos
 **Proof.** Away from (J), ordinary composition applies. At (a_i\in J), the map (phi) fixes (a_i) and has derivative zero there. On either side, the chain rule gives ((g\circ\phi)'=g'(\phi(t))\phi'(t)), whose norm tends to zero because the one-sided derivatives of (g) are bounded and (phi'(t)\to0). The derivative at (a_i) is zero by the local Lipschitz estimate, so it extends continuously. Since (phi) is increasing and fixes each mode junction, it maps every mode interval to itself. The prescribed no-slip equations are homogeneous in the time derivative and are preserved by multiplication by (phi'). At each tie the new pose velocity is zero, hence segment-compatible. Complete endpoints are fixed. (square)
 
 The homotopy
-[
+\[
 \phi_s=(1-s)\operatorname{id}+s\phi,\qquad
 H(s,t)=g(\phi_s(t))
-]
+\]
 is continuous in uniform (C^0), fixes every partition point and stays in the finite-corner admissible class. For (s<1), (\phi_s'>0); at (s=1), the flattened path is globally (C^1). Thus the finite-corner path can be moved into the original finite-schedule globally (C^1) class. Combining this with Theorem IV proves exactly two components for the explicitly defined finite-corner enlargement, whenever nonempty.
 
 **Corrected disposition:** finite-corner extension **PROVED** by this piecewise-cubic construction. The previous product-integral formula (w(t)=\prod_{a\in J}(t-a)^2) is withdrawn as a proof of this result because it need not map each exceptional time to itself.
@@ -76,14 +76,14 @@ There is also a genuine obstruction to this strategy for some closed nowhere-den
 ### Proposition 6.7 — positive-measure obstruction
 
 Let (K\subset[0,1]) be a closed set of positive Lebesgue measure. There is no increasing (C^1) homeomorphism (phi) satisfying
-[
+\[
 \phi'(t)=0\quad\text{for every }t\in\phi^{-1}(K).
-]
+\]
 
 **Proof.** Put (E=\phi^{-1}(K)). Since (phi(E)=K), the one-dimensional area formula for the monotone absolutely continuous map (phi) gives
-[
+\[
 |K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
-]
+\]
 contradicting (|K|>0). (square)
 
 Closed nowhere-dense sets can have positive measure (fat Cantor sets), so no theorem based only on “closed and nowhere dense” can use this zero-derivative time-change strategy for all such sets.
@@ -97,9 +97,9 @@ This does not prove that every infinite-schedule classification is false. It pro
 ### Proposition 6.8 — strict convexity forces singleton exposed faces
 
 Let (B\subset\mathbb R^3) be compact and strictly convex. For every nonzero (q\in\mathbb R^3), its exposed face
-[
+\[
 F_B(q)=\{x\in B:q\cdot x=\min_{y\in B}q\cdot y\}
-]
+\]
 is a singleton.
 
 **Proof.** Compactness gives a minimizer. If two distinct minimizers existed, their joining segment would lie in the supporting plane and hence in the boundary. Strict convexity requires the open segment between distinct points of (B) to lie in the interior, a contradiction. (square)
