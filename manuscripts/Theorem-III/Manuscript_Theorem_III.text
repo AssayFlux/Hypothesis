@@ -126,7 +126,7 @@ For every t,
 \[
 q_k(t)=R_k(t)^Tn=e_1.
 \]
-At q=e1, Delta=-1, so the path remains in strict point mode 1. The active point is b1=(-1,-1/2,0) for unit radius. The support value is h^-=-3/2, while n dot p_k=3/2, so exact contact holds.
+At q=e1, Delta=-1, so the path remains in strict point mode 1. This explicit pair is the unit-radius case. The active point is b1=(-1,-1/2,0), and the support value is h^- = q dot b1 = -1. Since n=e3 and p_k has constant third coordinate 1, n dot p_k=1. Thus the exact contact equation is n dot p_k+h^-=1-1=0. The former values -3/2 and 3/2 are incorrect and are not used.
 
 The angular velocity is omega_k=2 pi k n. Direct substitution into the point no-slip equation gives
 \[
