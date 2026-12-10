@@ -59,7 +59,7 @@ For \(d>0\), \(P_{R,R'}\) is a nonzero polynomial of degree exactly two. Let \(\
 \]
 If \(d=0\), set \(\Gamma_{R,R'}\) to be the constant orientation path at \(R\).
 
-The path \(\Gamma\) has at most two tie times. At every such time its orientation velocity vanishes, because \(\theta'_P=0\) at every zero of \(P\). It is also paused at \(t=0,1\), because \(\chi'(0)=\chi'(1)=0\). Its finite schedule consists only of strict point intervals separated by at most two isolated tie instants; no positive-duration segment interval is required.
+For \(d>0\), the path \(\Gamma\) has at most two isolated tie times. At every such time its orientation velocity vanishes, because \(\theta'_P=0\) at every zero of \(P\). It is also paused at \(t=0,1\), because \(\chi'(0)=\chi'(1)=0\). Its finite schedule then consists of strict point intervals separated by at most two isolated tie instants. If \(d=0\), \(\Gamma\) is constant: it is a strict point-mode path when \(R\) is off the tie surface and a positive-duration segment-mode path when \(R\) lies on the tie surface. Both cases are admissible, and the constant path is paused at both endpoints.
 
 ## 4. Joint continuity of the orientation and velocity family
 
@@ -76,7 +76,7 @@ At a tie time the angular velocity is zero. Therefore the orientation/velocity f
 
 ## 5. Lift to contact poses and correct the endpoint translation
 
-Given \(g=(R,p)\) and \(g'=(R',p')\) sufficiently close, lift \(\Gamma_{R,R'}\) from \(p\) using the strict point no-slip equation on each strict interval. At each isolated tie the angular velocity is zero, so set \(\dot p=0\) there. The resulting pose path \(\widetilde\Gamma(g,g')\) is globally \(C^1\), has exact contact, and is paused at both endpoints.
+Given \(g=(R,p)\) and \(g'=(R',p')\) sufficiently close, lift \(\Gamma_{R,R'}\) from \(p\). For \(d>0\), use the strict point no-slip equation on each strict interval and set \(\dot p=0\) at each isolated tie, where the angular velocity is already zero. If \(d=0\) and \(R\) lies on the tie surface, the constant orientation is lifted as the constant pose path, which is a positive-duration segment-mode path with zero twist; if \(d=0\) and \(R\) is strict, it is the constant point-mode pose path. In every case the resulting pose path \(\widetilde\Gamma(g,g')\) is globally \(C^1\), has exact contact, and is paused at both endpoints.
 
 The translation lift depends continuously on \((g,g')\): the orientation/velocity family is jointly continuous and tie-compatible, so the canonical Theorem IV Gate 3a result applies. Denote its endpoint by
 \[
