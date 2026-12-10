@@ -2,15 +2,13 @@
 
 ## To Sabnam Sultana
 
-This research is dedicated to **Sabnam Sultana**, whose name holds a meaning and a presence that quietly resonate with the spirit of this work.
+This research is dedicated, with sincere affection, respect, and gratitude, to **Sabnam Sultana**.
 
-In mathematics, even the most intricate structures are built upon relationships, continuity, and balance. In life, these qualities can be found in the simplest acts of kindness. Through her work as a nurse, Sabnam brings care to moments of vulnerability, patience to moments of uncertainty, and comfort where it is needed most. Her gentle and sweet-hearted nature reflects a kind of harmony that equations alone cannot describe.
+I honour her kind heart and the thoughtful care she gives to the people and responsibilities around her. Her work as a nurse gives that care a particular depth: patience in difficult moments, attentiveness when another person is vulnerable, and a steady regard for human dignity. I also honour her as an artist. Her creative eye and sensitivity to form and detail are another expression of the intelligence and imagination she carries. There is something quietly admirable in the way these qualities sit alongside her unassuming simplicity and gentle manner.
 
-The name **SABNAM** stands at the heart of this research as a personal tribute. Just as this work explores geometry, motion, and the connections that preserve structure through change, her kindness reminds me that care and compassion can bring meaning to even the most difficult journeys.
+The name **SABNAM** stands within this research as both the programme's enduring name and a personal dedication. Its letters are carried through the title of the work and remain beside the mathematics on the pages that preserve it. They are not presented as a mathematical variable, a theorem, or a claim that Sabnam contributed to or approved the results. Rather, the name records the human gratitude that accompanied the effort: a reminder that rigorous work is done by people, and that kindness can give an undertaking meaning beyond its equations.
 
-May this mathematical work carry a small reflection of the goodness she brings into the lives of others.
-
-**With sincere admiration, affection, and gratitude.**
+May this name remain attached to the work with dignity—as a lasting tribute to the goodness, care, artistry, and quiet intelligence I admire in her.
 
 ---
 
@@ -18,4 +16,4 @@ May this mathematical work carry a small reflection of the goodness she brings i
 
 **Sole research author:** Md Safarujjaman.
 
-This dedication is personal. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser of this research. All mathematical claims and research responsibilities belong to the named author.
+This dedication is personal, not a love letter or a statement of shared authorship. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser of this research. All mathematical claims, derivations, and research responsibilities belong to the named author.
