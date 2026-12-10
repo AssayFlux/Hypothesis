@@ -7,7 +7,7 @@
 
 ## 1. Audit boundary and inventory
 
-The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (commit `480a7dc4dd4ca8effa2f075bfe6a2e6f82ce3bf4`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
+The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (HEAD `f24f4d6be6866f1122ffe29a37a03b3038e0842a`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
 
 This register is an interim control document. It does **not** certify that all 162 current files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
 
@@ -331,4 +331,53 @@ The latest successful theorem-regression workflow found in Actions is run [48529
 - Exhaustive novelty/priority and complete primary-source citation verification: **OPEN**.
 - Specimen-specific experiments and coefficient calibration for VII–IX: **OPEN / requires external physical work**.
 - Full-resolution inspection of every PDF page and all SVG figures: **OPEN**.
+- No global “all clear” or publication-ready certification is issued.
+
+
+## 14. Deeper theorem-source review and Gate 5.1 correction — 10 December 2026, 13:34 IST
+
+### 14.1 Review tranche completed
+
+The following additional semantic source-review tranche was performed against the live branch:
+
+- Theorem I–III individual manuscript sources and supporting proof-audit/prior-art summaries were reviewed, including the radius-scaled support minima, normalized tie discriminator, Theorem II phase/translation reconciliation, and Theorem III body-versus-spatial angular-velocity convention.
+- Theorem IV's path-space specification and controlling Gate 5.1, Gates 5.2–5.3, Gates 5.4–5.6 and Gate 6 correction records were compared. The theorem's declared finite-schedule/global-C1/complete-endpoint/uniform-C0 scope and the separation from infinite-switch/Zeno claims were checked.
+- Theorem V V1, V3, V4, V5 and V6 proof records were reviewed for the inverse-density tie stop, small-translation steering, tie-inclusive local section, Serre-only endpoint fibration and weak-homotopy comparison.
+- Theorem VI synchronized hybrid-J1 proof dossier and Theorems VII–IX physical-model closure dossiers were reviewed for the exact hypotheses and non-claims. Theorem X's scale/frame proof summary was also checked.
+- Core regression scripts, the manuscript synchronization tests, the typesetting adapter and current workflow outcomes were rechecked. Theorem VII–IX regressions remain model checks, not specimen experiments.
+
+This is a targeted semantic review tranche. It does not certify that every line of all 162 files has been reviewed.
+
+### 14.2 F-12 — Gate 5.1 boundary tie-stopping map did not fix tie times (corrected)
+
+**Severity:** Critical (proof-construction defect in a controlling Theorem IV lemma).
+
+The previous Gate 5.1 construction used
+`w(t)=\prod_{a\in J}(t-a)^2` and the normalized cumulative integral
+`phi(t)=c^{-1}\int_0^t w(u)\,du`.
+Although `phi'(a)=0` at each original tie time `a\in J`, this map generally does not satisfy `phi(a)=a`. For example, with one tie at `a=1/3`, it gives `phi(1/3)=1/9`. The tie of the composed path `g\circ phi` occurs at `phi^{-1}(a)`, where the derivative need not vanish. Thus the old argument did not establish zero pose velocity at the actual tie time of the composed path.
+
+**Correction:** Replaced the product-integral map by the piecewise-cubic smoothstep
+`F(u)=3u^2-2u^3`, applied separately on every interval between consecutive tie times (including endpoints). The resulting `phi` fixes each tie time, is strictly increasing and C1, and has zero derivative at each tie. The homotopy `phi_s=(1-s)id+s phi` fixes each tie and preserves each schedule interval. This gives the required admissible fixed-endpoint boundary homotopy and zero twist at the actual tie times.
+
+**Synchronized files:** controlling Gate 5.1 lemma; Theorem IV manuscript; I–VI master; I–X thesis; Theorem IV proof-audit summary; full hybrid path-space status table; claim/proof register. A new regression in `tests/test_typeset_manuscripts.py` checks all four formula copies, rejects reintroduction of the withdrawn product-integral formula, and numerically checks fixed knots, zero knot derivatives and strict monotonicity.
+
+**Verification:** The theorem-by-theorem workflow passed at source SHA `80bde8c6f0deac544ba3831672ea9473ca6382d7`, run [48557295312](https://github.com/AssayFlux/Hypothesis/actions/runs/48557295312). All 12 jobs succeeded; the core suite reports 67 passing tests. These checks verify encoded regression properties, not the complete theorem proof.
+
+### 14.3 Current source and PDF status
+
+Current branch HEAD is `f24f4d6be6866f1122ffe29a37a03b3038e0842a`, with 162 blobs (100 Markdown, 19 Python, 12 PDFs, 12 extracted-text manuscript sources, 12 SVG, 2 BibTeX, 2 workflow YAML, 1 JSON, 1 gitignore, 1 licence). A compare from source SHA `80bde8c6f0deac544ba3831672ea9473ca6382d7` to this HEAD shows only seven Markdown documentation/status files changed; the manuscript sources, tests, workflows and typesetting adapter are unchanged. Therefore the successful verification run at `80bde8c` covers the current code and manuscript-source inputs, with only subsequent documentation changes.
+
+The previous 12-PDF artifact at `be70b7767d842fee8f4dbccf34ff595cca92781d` is stale for Theorems I–V, the I–VI master and the I–X thesis, whose text sources changed after that build. A new 12-PDF typesetting run, [48557295408](https://github.com/AssayFlux/Hypothesis/actions/runs/48557295408), was queued at source SHA `80bde8c6f0deac544ba3831672ea9473ca6382d7`; it had not completed at the time of this register update. Full-resolution inspection of every page and figure remains open even after rebuild.
+
+### 14.4 Updated disposition
+
+- Gate 5.1's time-change defect: **corrected and regression-tested**.
+- Current code/manuscript-source verification: **passed at 80bde8c**; subsequent changes to HEAD are documentation-only.
+- Fresh 12-PDF build for the corrected manuscript sources: **queued / pending**.
+- Full semantic line-by-line review of all 162 files: **OPEN**.
+- Independent specialist proof verification: **OPEN**.
+- Exhaustive novelty/priority and primary-source bibliography verification: **OPEN**.
+- Specimen-specific experiments and calibration for Theorems VII–IX: **OPEN / requires external physical work**.
+- Full-resolution inspection of every PDF page and SVG figure: **OPEN**.
 - No global “all clear” or publication-ready certification is issued.
