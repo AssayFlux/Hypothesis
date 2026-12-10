@@ -217,3 +217,10 @@ A first external-source verification tranche checked four bibliography records a
 - `Kern2024SkorokhodTopologies`: the Springer record confirms Julian Kern, *Mathematische Semesterberichte* 71, 1–18 (2024), DOI 10.1007/s00591-023-00353-2. The source title is “Skorokhod topologies”; the BibTeX title includes the explanatory subtitle. See https://link.springer.com/article/10.1007/s00591-023-00353-2.
 
 This is a four-record verification tranche only. The remaining bibliography records, every citation-to-claim mapping, and the completeness of prior-art coverage remain open. The Kuleshov comparison is especially important to the novelty/model-scope audit: any claimed distinction must be made by precise definitions and theorem hypotheses, not by implying that established classical oloid rolling literature does not exist.
+
+
+## 10. Rendered-PDF visual sweep — 10 December 2026
+
+The previously identified `sabnam-typeset-pdfs` Actions artifact (artifact ID `16366034968`) was downloaded again and unpacked. All 12 PDFs were rendered page-by-page to thumbnail images and assembled into five contact sheets. The sweep covered all 377 pages (master 107; Vancouver thesis 143; ten theorem PDFs 127 combined). At contact-sheet scale, the page sequence, text blocks, equation regions, figure placement, and gross clipping/overflow were visually surveyed. No obvious page-wide clipping, missing-page sequence, or gross layout failure was apparent in this low-resolution sweep.
+
+**This does not close the full visual gate.** Contact-sheet thumbnails are not adequate to certify individual mathematical glyphs, subscripts, equation alignment, small figure labels, hyperlinks, or fine typography. The previously recorded full-size inspection of master page 16 remains the only specific page-level close inspection noted here. All pages requiring equation-heavy or figure-heavy review still need full-resolution inspection. The artifact is also tied to the earlier verified source revision; a final rebuild and inspection must follow source freeze.
