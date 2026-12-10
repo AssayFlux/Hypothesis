@@ -127,7 +127,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
 - [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-five-theorem master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
+The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active six-theorem core master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
 
 ## Whole-series audit — core Theorems I–VI and extensions VII–X
 
