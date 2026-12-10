@@ -25,7 +25,7 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertNotIn("Author: Md Safarujjaman", rendered)
         self.assertNotIn("ORCID: https://", rendered)
         self.assertNotIn("Date: 9 December", rendered)
-        self.assertIn("Date: 10 December 2026", rendered)
+        self.assertIn('date: "10 December 2026"', rendered)
         self.assertNotIn("# Author and scope declaration", self.source)
         self.assertIn("**Author and provenance.**", self.source)
 
