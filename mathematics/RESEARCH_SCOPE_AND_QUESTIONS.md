@@ -28,35 +28,35 @@ Theorem V does **not** classify arbitrary infinite-switch/Zeno paths, mode-label
 ## 2. Geometric model
 
 For unit radius, define
-[
+\[
 C_1=\{(x,y,0):x^2+(y+\tfrac12)^2=1\},\qquad
 C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
-]
+\]
 and (B=\operatorname{conv}(C_1\cup C_2)\subset\mathbb R^3). For radius (r>0), (B_r=rB).
 
 Fix a unit world support-plane normal (n\in S^2). A pose is (g=(R,p)\in SE(3)), with body-to-world rotation (R\in SO(3)), and support direction (q=R^Tn=(x,y,z)\in S^2). Put
-[
+\[
 A=\sqrt{x^2+y^2},\qquad B_*=\sqrt{y^2+z^2},
-]
-[
+\]
+\[
 m_1=-\frac y2-A,\qquad m_2=\frac y2-B_*,qquad
 \Delta=m_1-m_2=B_*-A-y.
-]
+\]
 Strict signs select one of the two generating-circle support points; on the tie set (Sigma=\{q:\Delta(q)=0\}), the exposed face is the segment joining the active minimizers, including the separately audited degeneracy cases. The unrestricted contact-pose set is not the constrained no-slip trajectory space.
 
 Use the spatial convention
-[
+\[
 \dot R=\widehat{\omega_s}R.
-]
+\]
 At strict point contact (b_i(q)), impose
-[
+\[
 \dot p=-\omega_s\times Rb_i(q).
-]
+\]
 At segment contact with (d=b_2-b_1), impose
-[
+\[
 \omega_s\times R(rd)=0,qquad
 \dot p=-\omega_s\times R(rb_1).
-]
+\]
 The scalar segment control is prescribed kinematics, not a force/friction law.
 
 ## 3. Theorem series — current status
