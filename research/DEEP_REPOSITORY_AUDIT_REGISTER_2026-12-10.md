@@ -205,3 +205,15 @@ A targeted current-head retrieval tranche obtained the complete UTF-8 source for
 The targeted pass reconfirms important scope limits stated in the sources: Theorem III is pairwise rather than a full classification; Theorem IV is a finite-schedule, globally (C^1), uniform-(C^0) path-component result; Theorem V claims a Serre fibration, not a Hurewicz fibration; Theorem VI's parity–itinerary label is necessary, not a complete classification. These are publication-critical qualifications and must not be weakened in abstracts or summaries.
 
 **Still open:** independent specialist review of the proof arguments; source-by-source bibliographic verification; exhaustive prior-art/priority assessment; specimen-specific experimental validation; and rendered visual inspection of every PDF page and figure. Automated tests remain regression evidence, not substitutes for these gates.
+
+
+## 9. Primary-source verification tranche — 10 December 2026
+
+A first external-source verification tranche checked four bibliography records against publisher or institutional records:
+
+- `KuleshovEtAl2011Oloid`: the journal record confirms title, authors, 2011, volume 7(4), pages 825–835, and DOI 10.20537/nd1104006. Its abstract describes the conventional oloid-on-horizontal-plane no-slip constraints as integrable/essentially holonomic. This is a model distinction that must remain explicit: it is not automatically the same configuration space or hybrid prescribed-control model used in this repository. See https://nd.ics.org.ru/nd1104006/ and https://www.mathnet.ru/eng/nd294.
+- `BoarottoLerario2017HorizontalPaths`: the SISSA institutional record confirms authors, title, journal, volume 25, pages 269–301, year 2017 and DOI 10.4310/CAG.2017.v25.n2.a1. Its abstract concerns endpoint maps for affine control systems in a W^{1,p} trajectory topology; it is background precedent, not a direct proof of this repository's finite-schedule hybrid C^1/C^0 claims. See https://math.sissa.it/publication/homotopy-properties-horizontal-path-spaces-and-theorem-serre-subriemannian-geometry/index.html.
+- `LawsonKizil2017AdmissiblePaths`: the LSU institutional record confirms authors, title, Journal of Dynamical and Control Systems 23(3), pages 635–654, 2017 and DOI 10.1007/s10883-016-9346-3. See https://repository.lsu.edu/mathematics_pubs/577/.
+- `Kern2024SkorokhodTopologies`: the Springer record confirms Julian Kern, *Mathematische Semesterberichte* 71, 1–18 (2024), DOI 10.1007/s00591-023-00353-2. The source title is “Skorokhod topologies”; the BibTeX title includes the explanatory subtitle. See https://link.springer.com/article/10.1007/s00591-023-00353-2.
+
+This is a four-record verification tranche only. The remaining bibliography records, every citation-to-claim mapping, and the completeness of prior-art coverage remain open. The Kuleshov comparison is especially important to the novelty/model-scope audit: any claimed distinction must be made by precise definitions and theorem hypotheses, not by implying that established classical oloid rolling literature does not exist.
