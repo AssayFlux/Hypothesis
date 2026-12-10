@@ -371,6 +371,18 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
     return "\n".join(output)
 
 
+def wrap_repository_path_bullets(body: str) -> str:
+    """Format long repository-record paths with TeX line-break opportunities."""
+    pattern = re.compile(
+        r"(?<=- )((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))$"
+    )
+    return "\n".join(
+        pattern.sub(lambda match: r"\path{" + match.group(1) + "}", line)
+        for line in body.splitlines()
+    )
+
+
 def make_markdown(source: str, include_lists: bool = False) -> str:
     lines = source.splitlines()
     if len(lines) < 2:
@@ -396,6 +408,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     date = date.replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(body_lines))
     body = markdownize_headings(body, chapter_document=include_lists)
+    body = wrap_repository_path_bullets(body)
     front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
@@ -411,6 +424,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
         'papersize: a4\n'
         'header-includes:\n'
         "  - '\\usepackage{needspace}'\n"
+        "  - '\\usepackage{xurl}'\n"
         "  - '\\usepackage{etoolbox}'\n"
         "  - '\\pretocmd{\\chapter}{\\Needspace{8\\baselineskip}}{}{}'\n"
         "  - '\\pretocmd{\\section}{\\Needspace{6\\baselineskip}}{}{}'\n"
