@@ -34,11 +34,11 @@ Definition 2.3 defines admissible homotopy by a continuous map on a variable-wid
 ### 2.2 Why the current globally (C^1) family is not itself known to be admissible
 
 The standard concatenation of two globally (C^1) paths with matching positions need not be globally (C^1): the one-sided derivatives at the join may differ. For example, on the real line let
-[
+\[
 \alpha(t)=t,\quad 0\le t\le1,
 \qquad
 \beta(t)=1+t^2,\quad 0\le t\le1.
-]
+\]
 The endpoints match at (1), but the left derivative of the concatenation at the join is (1) and the right derivative is (0). The concatenation is not (C^1). Thus the family of all globally (C^1) curves is not closed under the concatenation operation required by Definition 2.2.
 
 This is a genuine closure obstruction, not an objection to the continuity of the specific SABNAM homotopy.
@@ -58,9 +58,9 @@ No such equivalence theorem is currently in the repository. It must not be assum
 ### 2.4 Theorem 3.5 — global selection
 
 Theorem 3.5 assumes an admissible family (A) and a continuous selection
-[
+\[
 \psi:R_A(x_0)\to A^\nu
-]
+\]
 such that each selected path starts at (x_0), ends at its assigned reachable point, and the selected path depends continuously on that endpoint. Under this additional global-selection hypothesis, the admissible homotopy-class space maps homeomorphically to the reachable set. Consequently, all admissible paths from (x_0) to a common endpoint are admissibly homotopic.
 
 SABNAM has not constructed such a continuous selection over its reachable set. Theorem III instead constructs a homotopy for one specified pair of loops. Theorem 3.5 therefore does not presently imply Theorem III, and Theorem III does not establish the global-selection hypothesis.
@@ -82,9 +82,9 @@ This does **not** prove that no suitable hybrid or stratified generalization exi
 Primary text inspected: F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” *Communications in Analysis and Geometry* 25(2) (2017), 269–301, DOI [10.4310/CAG.2017.v25.n2.a1](https://doi.org/10.4310/CAG.2017.v25.n2.a1).
 
 Their introduction defines horizontal trajectories as absolutely continuous solutions of a smooth affine control system
-[
+\[
 \dot\gamma=X_0(\gamma)+\sum_{i=1}^d u_iX_i(\gamma),
-]
+\]
 with the control vector fields satisfying the stated bracket-generating/Hörmander condition. The trajectory-space topology is (W^{1,p}), with the range of (p) depending on the system (and all finite (p\ge1) in the drift-free subriemannian case described in the paper). Their endpoint-map fibration theorem and homotopy-type theorem concern this smooth affine-control setting.
 
 The SABNAM path model currently differs in material ways:
