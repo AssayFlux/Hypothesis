@@ -310,6 +310,19 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             self.assertNotRegex(prose_text, r"(?<!\\)\bpi/", source.name)
             self.assertNotIn("\\\\(", text, source.name)
 
+    def test_long_hybrid_path_reference_uses_short_clickable_label(self):
+        sources = (
+            "Theorem-III/Manuscript_Theorem_III.text",
+            "Theorem-IV/Manuscript_Theorem_IV.text",
+            "MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text",
+            "Vancouver Style Thesis Paper/Thesis_Paper.text",
+        )
+        for relative in sources:
+            content = (ROOT / "manuscripts" / relative).read_text(encoding="utf-8")
+            if "mathweb.ucsd.edu/~helton/MTNSHISTORY" in content:
+                self.assertIn("[archived PDF](https://mathweb.ucsd.edu/", content, relative)
+                self.assertNotIn("MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf.", content, relative)
+
     def test_all_ten_manuscripts_reference_existing_svg_figures(self):
         root = Path(__file__).resolve().parents[1]
         for source_rel, _output_rel in MODULE.JOBS:
