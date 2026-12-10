@@ -104,7 +104,7 @@ A topology comparison alone would not establish equivalence. Uniform (C^0) conti
 |---|---|---|---|
 | Theorem III, winding-1/winding-3 pair | General admissible/horizontal path-space tools under their own hypotheses | One explicit endpoint-preserving homotopy in the declared finite-schedule globally (C^1) model, continuous in uniform (C^0) | Check the proof's regularity and all slices against a clearly defined admissible-family enlargement; do not infer global endpoint classification |
 | All paths with common endpoints are homotopic | Lawson–Kizil Theorem 3.5 only under a continuous global selection; Theorem 6.15 under a completely nonholonomic smooth differential system | Not claimed | No selection or smooth bracket-generating reduction exists in the current record |
-| Full component classification | General theories can constrain component structure under hypotheses | Theorem IV remains open; equal-parity injectivity is not proved | No theorem or reduction closes Gate D |
+| Full component classification | General theories can constrain component structure under hypotheses | **Historical status at 9 Dec checkpoint:** Theorem IV open. **Superseded:** equal-parity injectivity is now proved at the declared finite-schedule, globally C1, uniform-C0 scope in the controlling Gate 5.4–5.6 proof record. | The applicability comparison remains useful; it is not itself a proof or a novelty verdict. |
 | Topology equivalence | Boarotto–Lerario prove results in their (W^{1,p}) setting | Uniform (C^0)-continuous family of globally (C^1) slices | No (W^{1,p}) continuity or equivalence proof |
 
 ## 5. Required proof obligations before a novelty claim
