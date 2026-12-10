@@ -72,7 +72,7 @@ In the zero-projection proof cases, the source stated `m_2(q)=-|c|` and `m_1(q)=
 
 **Severity:** High (incorrect general-radius formula; theorem statement and proof used the correct scaling later).
 
-The geometric-model section stated `m_1=-y/2-A` and `m_2=y/2-B` for a body of arbitrary radius `r>0`. The correct expressions are `m_1=-r(y/2+A)` and `m_2=r(y/2-B)`. The omission is not harmless for arbitrary `r`; it conflicts with the declared body geometry and the later theorem statement. The corrected expressions are synchronized across the individual Theorem I source, six-theorem master, and ten-theorem thesis. A regression test now checks the exact formulas and rejects the unscaled pair in all three copies.
+The geometric-model section stated `m_1=-y/2-A` and `m_2=y/2-B` for a body of arbitrary radius `r>0`. The correct expressions are `m_1=-r(y/2+A)` and `m_2=r(y/2-B)`. The omission is not harmless for arbitrary `r`; it conflicts with the declared body geometry and the later theorem statement. The same section also equated the unnormalized difference `m_1-m_2` with `B-A-y`; this has been corrected to the explicitly normalized discriminator `Delta=(m_1-m_2)/r=B-A-y`. Both corrections are synchronized across the individual Theorem I source, six-theorem master, and ten-theorem thesis. A regression test now checks the exact formulas and normalized discriminator in all three copies.
 
 ### F-05 — thesis had malformed display-math delimiters (fixed on branch)
 
