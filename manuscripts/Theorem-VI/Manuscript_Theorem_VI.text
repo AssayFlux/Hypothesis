@@ -10,7 +10,7 @@ Rights: AssayFlux Licencing Terms — All Rights Reserved
 
 ABSTRACT
 
-We study the synchronized Skorokhod J1 topology on finite-schedule hybrid paths whose continuous pose component takes values in SE(3) and whose right-continuous mode component takes values in a finite discrete set. The same increasing time change is required to align both components. We prove an exact convergence criterion: a convergent sequence has, eventually, the same reduced ordered mode itinerary as its limit, with corresponding switch times matched by time changes, while the pose components converge uniformly after those same changes. Consequently, the reduced mode itinerary is locally constant and is invariant under every continuous homotopy in the hybrid J1 topology. A fold event that creates or annihilates a nonempty mode interval is therefore not continuous in this topology, even when the pose-only family remains uniformly continuous. We also prove a relative-compactness criterion under a uniform switch-count bound, a positive dwell-time bound, and relative compactness of the pose family. A shrinking-pulse example shows why the dwell-time hypothesis cannot simply be omitted. Combined with Theorem IV's relative orientation parity, the itinerary invariant gives a necessary parity–itinerary label on fixed-endpoint hybrid-J1 path components. This is not a complete classification and does not transfer Theorem IV's equal-parity connectivity theorem to mode-labelled J1.
+We study the synchronized Skorokhod J1 topology on finite-schedule hybrid paths whose continuous pose component takes values in SE(3) and whose right-continuous mode component takes values in a finite discrete set, with no terminal mode jump. The same increasing time change is required to align both components. We prove an exact convergence criterion: a convergent sequence has, eventually, the same reduced ordered mode itinerary as its limit, with corresponding switch times matched by time changes, while the pose components converge uniformly after those same changes. Consequently, the reduced mode itinerary is locally constant and is invariant under every continuous homotopy in the hybrid J1 topology. A fold event that creates or annihilates a nonempty mode interval is therefore not continuous in this topology, even when the pose-only family remains uniformly continuous. We also prove a relative-compactness criterion under a uniform switch-count bound, a positive dwell-time bound, and relative compactness of the pose family. A shrinking-pulse example shows why the dwell-time hypothesis cannot simply be omitted. Combined with Theorem IV's relative orientation parity, the itinerary invariant gives a necessary parity–itinerary label on fixed-endpoint hybrid-J1 path components. This is not a complete classification and does not transfer Theorem IV's equal-parity connectivity theorem to mode-labelled J1.
 
 The theorem does not classify the connected components inside a fixed mode-itinerary stratum, does not settle infinite-switch/Zeno schedules, and does not claim that the synchronized J1 topology is a new general Skorokhod topology.
 
@@ -38,7 +38,7 @@ d_E((g,a),(\tilde g,b))
 \]
 The discrete term is exactly zero for matching modes and exactly one for different modes.
 
-A hybrid path is a pair \(z=(g,m)\), where \(g:[0,1]\to G\) is continuous (and, for the SABNAM admissible subspace, globally C^1) and \(m:[0,1]\to M\) is right-continuous with left limits and has finitely many jumps. The admissible subset additionally obeys the prescribed point/segment no-slip laws, the support-face rule, instantaneous tie compatibility, and the endpoint conditions inherited from the selected theorem. The topology below is first defined on the ambient finite-switch path space and then restricted to any such admissible subset.
+A hybrid path is a pair \(z=(g,m)\), where \(g:[0,1]\to G\) is continuous (and, for the SABNAM admissible subspace, globally C^1) and \(m:[0,1]\to M\) is right-continuous with left limits and has finitely many jumps. We impose the endpoint convention m(1)=m(1-), so a terminal jump is excluded; right-continuity fixes the initial mode at t=0. The admissible subset additionally obeys the prescribed point/segment no-slip laws, the support-face rule, instantaneous tie compatibility, and the endpoint conditions inherited from the selected theorem. The topology below is first defined on the ambient finite-switch path space and then restricted to any such admissible subset.
 
 1.2 Synchronized J1 metric
 
@@ -62,12 +62,12 @@ Adjacent entries are distinct by definition. The switch-time vector is
 \[
 \boldsymbol\tau(m)=(\tau_1,\ldots,\tau_N).
 \]
-A switch at which the mode label does not change is not counted. A tie event with no change in the right-continuous mode label remains encoded by the pose/tie constraint, not by an artificial jump.
+A switch at which the mode label does not change is not counted. The endpoint convention excludes a jump at t=1, which otherwise would not appear in the interior switch-time vector. A tie event with no change in the right-continuous mode label remains encoded by the pose/tie constraint, not by an artificial jump.
 
 2. THEOREM VI — MODE-ITINERARY RIGIDITY
 
 Theorem VI (synchronized hybrid J1 convergence and itinerary rigidity).
-Let z_n=(g_n,m_n) and z=(g,m) be finite-switch hybrid paths on [0,1], with continuous pose components and right-continuous finite-state mode components as above. Then:
+Let z_n=(g_n,m_n) and z=(g,m) be finite-switch hybrid paths on [0,1], with continuous pose components and right-continuous finite-state mode components as above, each satisfying m(1)=m(1-). Then:
 
 (a) If \(z_n\to z\) in d_hJ1, then for all sufficiently large n the reduced itineraries agree:
 \[
