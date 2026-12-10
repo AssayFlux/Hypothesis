@@ -53,6 +53,8 @@ The two manuscript PDFs have not yet been rebuilt from these source edits. No PD
 
 **Required correction:** Design a safe pull-request workflow that checks out the PR merge/head revision, runs verification and typesetting, and uploads PDFs as artifacts without pushing generated files to `Alpha`. Keep any publication commit as a separate, explicitly guarded push-to-Alpha job. Do not merely add a `pull_request` trigger while retaining the current hard-coded checkout and push behaviour.
 
+**Action taken:** Both workflows now trigger on pull requests to Alpha and check out the PR head. The verification workflow includes proof dossiers, bibliography/crosswalk, tests, master manuscript, Vancouver thesis, and root dedication paths. The PDF workflow is read-only and artifact-only; it no longer commits or pushes generated binaries. A subsequent source review caught and corrected the second hard-coded Alpha checkout in the core regression job.
+
 ### F-03 — duplicate BibTeX field
 
 **Severity:** Medium (bibliographic data hygiene).
