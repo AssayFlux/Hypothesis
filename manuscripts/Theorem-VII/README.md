@@ -5,9 +5,9 @@
 The manuscript now states and proves a finite-contact theorem for a rigid body with positive-definite generalized mass matrix, full-row-rank normal contact matrix, closing active contacts, and the explicitly chosen simultaneous Newton complementarity law with common restitution (e\in[0,1]).
 
 For (W=AM^{-1}A^T>0), the complementarity problem has a unique impulse. Under (g^-\le0),
-[
+\[
 T(u^+)-T(u^-)=\frac{1-e}{2}p^Tg^-\le0.
-]
+\]
 This is a conditional result about the declared law, not a universal impact law. Redundant contacts, friction, compliant patches, and real segment-contact validation remain open.
 
 - Full statement and proof: [Manuscript_Theorem_VII.text](Manuscript_Theorem_VII.text)
