@@ -248,3 +248,25 @@ Current-branch retrieval included the audit register, final remaining-gates audi
 - Bibliography key/crosswalk static check: performed; counts above.
 - Current-head CI/PDF build: not yet run for `807a0c7082c133ea5be52df66b6e244e117fe121`.
 - Full file-by-file review, independent specialist sign-off, specimen-specific experiments, exhaustive prior-art search, and full-resolution inspection of all 377 PDF pages: remain open.
+## 11. Source-level audit tranche — verification scripts, workflow and typesetting adapter
+
+Reviewed current-HEAD source text for the two Actions workflows; repository citation/governance/author-contribution documents; the numerical-verification README and scripts for Theorems I–X; core tests for bibliography integrity, hybrid-J1 and typesetting; the Vancouver synchronization tests; and `scripts/typeset_manuscripts.py`. This is a targeted source audit tranche, not completion of the 148 readable source files.
+
+### 11.1 Findings and scope controls
+
+- The verification workflow has an explicit `set -euo pipefail` in theorem-matrix scripts, and the test descriptions repeatedly state that finite regressions are not proofs. The theorem III test checks only the displayed S3 orientation homotopy; theorem IV checks Z2 arithmetic only; theorem V hard-codes standard homotopy-group facts; theorem VI delegates to finite J1 regression tests. These limits are consistent with their source comments and should remain visible in publication language.
+- Theorem VII's LCP regression enumerates active sets only for dimensions 1–3 and checks complementarity/energy identities for generated SPD matrices. The tie-segment script samples 720 configurations and checks rank, affine velocity and exact first-moment reduction. These are model regressions, not evidence that a physical impact law has been measured or validated.
+- Theorem VIII scripts check integral inequalities, an explicitly selected linear thermal ODE, and its chosen coast-down/driven cases. They do not calibrate rolling-resistance or heat-transfer coefficients for a specimen.
+- Theorem IX scripts check finite-dimensional mass/inertia variations, a Lyapunov perturbation margin, and a frozen-density torque-free intermediate-axis model. The tests themselves identify no continuous-contact variable-mass experiment; no physical specimen validation follows.
+- Theorem X script checks algebraic scale and frame-covariance identities over finite random samples; it is not a proof of the theorem.
+- The bibliography unit test validates 40-entry structural metadata, unique keys/fields and crosswalk presence. It does not verify bibliographic metadata against publishers or whether a source supports a particular claim.
+- The typesetting adapter has explicit guards for code fences, existing display math and math environments, and its tests cover many legacy conversion cases. It still relies on heuristic regular expressions for inline/formula detection; the complete output must be checked against rendered pages, not inferred from unit tests.
+- The workflow path filters and artifact list are explicit. The verification workflow calls the scripts separately; the successful historical run evidence remains tied to its recorded source SHA and must not be silently attributed to a newer HEAD.
+
+### 11.2 No unverified code correction made
+
+No defect was sufficiently established in this tranche to justify a speculative source edit. In particular, finite tests' limited scope is intentional and documented; broadening their claims would be the defect. The current-head build has not been run through Actions, and this connector exposes no workflow-dispatch action, so I cannot trigger a new run from this session.
+
+### 11.3 Remaining source-review count
+
+The current tree contains 148 readable text/source/vector files (Markdown, `.text`, Python, BibTeX, YAML, JSON and SVG) plus 14 PDFs/binary objects. The source audit tranche above covers the specifically retrieved files only. All other readable files remain unreviewed until individually fetched and examined; all 14 PDF objects require rendering and visual inspection rather than line review.
