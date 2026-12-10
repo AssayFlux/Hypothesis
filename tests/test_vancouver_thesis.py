@@ -154,7 +154,7 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_dedication_is_personal_and_does_not_confuse_authorship(self):
         for phrase in (
-            "kind heart",
+            "kind-heartedness",
             "quiet intelligence",
             "artist's sensibility",
             "nurse",
