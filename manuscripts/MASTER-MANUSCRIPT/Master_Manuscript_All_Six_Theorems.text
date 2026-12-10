@@ -1069,7 +1069,6 @@ Internal derivation status:
 Remaining checks:
 - External specialist review has not been obtained.
 - Exhaustive novelty/priority search remains open.
-- No production segment-orbit integrator is established by this manuscript.
 
 This draft is an internal mathematical presentation, not a peer-review certificate and not submission-ready.
 
@@ -1399,10 +1398,14 @@ On a strict point-mode interval the support function is differentiable with grad
 \[
 g_s(t)=n\cdot p_s(t)+h^-_{\mathcal B}(q_s(t)),
 \]
-the spatial/body twist convention gives
+the spatial/body twist convention gives, with body angular velocity \(\omega_{b,s}=R_s^T\omega_s\),
+\[
+\dot q_s=-\omega_{b,s}\times q_s=q_s\times\omega_{b,s},
+\]
+and hence
 \[
 \dot g_s=n\cdot\dot p_s+b_i\cdot\dot q_s
-=w_s\cdot(q_s\times b_i)-w_s\cdot(q_s\times b_i)=0.
+=\omega_{b,s}\cdot(q_s\times b_i)-\omega_{b,s}\cdot(q_s\times b_i)=0.
 \]
 Since \(g_s(0)=0\), continuity across the finite tie set gives \(g_s(t)=0\) for all \(t\).
 
