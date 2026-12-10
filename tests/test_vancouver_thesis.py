@@ -71,7 +71,7 @@ class VancouverThesisTests(unittest.TestCase):
                 for value in values:
                     if value not in first_seen:
                         first_seen.append(value)
-        self.assertEqual(first_seen, list(range(1, 25)))
+        self.assertEqual(first_seen, list(range(1, 26)))
 
     def test_vancouver_reference_numbers_are_contiguous(self):
         refs = self.source.split("# References", 1)[1].split("# Appendix A", 1)[0]
@@ -80,7 +80,31 @@ class VancouverThesisTests(unittest.TestCase):
             for line in refs.splitlines()
             if (match := re.match(r"^(\d+)\.\s", line))
         ]
-        self.assertEqual(numbers, list(range(1, 25)))
+        self.assertEqual(numbers, list(range(1, 26)))
+
+
+    def test_hybrid_j1_terminal_mode_convention_matches_theorem_vi(self):
+        theorem_vi = (ROOT / "manuscripts" / "Theorem-VI" /
+                      "Manuscript_Theorem_VI.text").read_text(encoding="utf-8")
+        self.assertIn(r"m(1)=m(1-)", self.source)
+        self.assertIn(r"m(1)=m(1-)", theorem_vi)
+        self.assertIn("no terminal mode jump", self.source)
+        self.assertIn("no terminal mode jump", theorem_vi)
+
+    def test_vancouver_prior_art_for_hybrid_mode_itinerary_is_cited(self):
+        self.assertIn("zero-duration intermediate step [15]", self.source)
+        self.assertRegex(
+            self.source,
+            r"(?m)^15\\. Broucke M, Arapostathis A\\. Continuous selections of trajectories of hybrid systems\\."
+        )
+        self.assertIn("doi:10.1016/S0167-6911(02)00185-8", self.source)
+
+    def test_thesis_front_matter_includes_toc_depth_and_list_of_figures(self):
+        rendered = make_markdown(self.source, include_lists=True)
+        self.assertIn("toc-depth: 2", rendered)
+        self.assertIn("lof: true", rendered)
+        ordinary = make_markdown(self.source)
+        self.assertNotIn("lof: true", ordinary)
 
 if __name__ == "__main__":
     unittest.main()
