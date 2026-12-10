@@ -8,4 +8,6 @@
 - References: 25 numbered Vancouver-style references, ordered by first citation appearance; source metadata and DOI checks remain a separate publication gate
 - Figures: ten repository vector plates with descriptive headings, without Roman theorem labels
 
-The PDF build converts the ten canonical SVG plates to vector PDF and embeds them with captions. The thesis source includes explicit model boundaries, terminal-mode conventions, and the relevant prior-art discussion for hybrid J1 itinerary rigidity.\n\nThis integrated thesis is a synthesis of the ten research results. It preserves the separate proof records, exact model boundaries, and outstanding independent-review and material-calibration gates. It is not a claim of peer-reviewed publication readiness.
+The PDF build converts the ten canonical SVG plates to vector PDF and embeds them with captions. The thesis source includes explicit model boundaries, terminal-mode conventions, and the relevant prior-art discussion for hybrid J1 itinerary rigidity.
+
+This integrated thesis is a synthesis of the ten research results. It preserves the separate proof records, exact model boundaries, and outstanding independent-review and material-calibration gates. It is not a claim of peer-reviewed publication readiness.
