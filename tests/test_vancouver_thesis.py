@@ -152,6 +152,32 @@ class VancouverThesisTests(unittest.TestCase):
         ordinary = make_markdown(self.source)
         self.assertNotIn("lof: true", ordinary)
 
+    def test_dedication_is_personal_and_does_not_confuse_authorship(self):
+        for phrase in (
+            "kind heart",
+            "quiet intelligence",
+            "artist's sensibility",
+            "nurse",
+            "not represented as an author",
+        ):
+            self.assertIn(phrase.lower(), self.source.lower())
+
+    def test_source_has_no_bare_display_math_bracket_delimiters(self):
+        self.assertEqual(
+            re.findall(r"(?m)^\\s*[\\[\\]]\\s*$", self.source),
+            [],
+            "Use \\[ and \\] for display mathematics in source text",
+        )
+
+    def test_master_manuscript_has_matching_dedication(self):
+        master = (
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text"
+        ).read_text(encoding="utf-8")
+        self.assertIn("# DEDICATION", master)
+        self.assertIn("To Sabnam Sultana", master)
+        self.assertIn("not represented as an author", master)
+
     def test_integrated_source_has_no_literal_newline_escape_artifacts(self):
         self.assertNotIn(r"\\n\\n", self.source)
         self.assertNotIn(r"\\mapsto", self.source)
