@@ -270,3 +270,8 @@ No defect was sufficiently established in this tranche to justify a speculative 
 ### 11.3 Remaining source-review count
 
 The current tree contains 148 readable text/source/vector files (Markdown, `.text`, Python, BibTeX, YAML, JSON and SVG) plus 14 PDFs/binary objects. The source audit tranche above covers the specifically retrieved files only. All other readable files remain unreviewed until individually fetched and examined; all 14 PDF objects require rendering and visual inspection rather than line review.
+## 12. Cross-document governance/status defect found and corrected
+
+During direct comparison of current `README.md`, `STATUS_BOARD.md`, `GOVERNANCE.md`, and `CONTRIBUTING.md`, README line 61 still stated that PR #4 was a draft, unmerged, and isolated on a noncanonical branch. This contradicted the recorded merge into Alpha and the status-board supersession note. Corrected the stale README paragraph on Alpha in commit `3012f89ecf41966eeee5a7a00d89f79aab231636`; the paragraph now says PR #4 was merged into Alpha. The governance rule prohibiting pull requests remains in force for future work; the historical PR process is not silently treated as a standing exception.
+
+This is a substantive cross-document consistency defect, not a mathematical defect. The correction was verified by fetching the updated README after commit.
