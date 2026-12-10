@@ -44,7 +44,7 @@ jobs:
       - name: Test mathematical typesetting adapter
         run: python3 -m unittest discover -s tests -v
 
-      - name: Build individual manuscripts, the core master, and the integrated thesis
+      - name: Build ten individual manuscripts, the all-ten-theorem master, and the integrated thesis
         run: python3 scripts/typeset_manuscripts.py
 
       - name: Upload generated PDFs for visual review
