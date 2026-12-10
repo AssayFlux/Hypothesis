@@ -113,7 +113,7 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `mathematics/THEOREM_SERIES.md`
 - `research/CLAIM_AND_PROOF_REGISTER.md`
 - `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
-- `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`
+- `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text`
 - `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
 - `manuscripts/Theorem-II/Manuscript_Theorem_II.text`
 - `manuscripts/Theorem-III/Manuscript_Theorem_III.text`
@@ -159,7 +159,7 @@ The first PR artifact built the 107-page master and 143-page Vancouver thesis su
 
 **Severity:** Low (navigation integrity).
 
-All 99 Markdown files present at the time of the earlier scan were scanned for relative Markdown links. One stale reference to the removed `Master_Manuscript_All_Five_Theorems.text` filename in `RESEARCH_INDEX.md` was found and corrected to `Master_Manuscript_All_Six_Theorems.text`. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
+All 99 Markdown files present at the time of the earlier scan were scanned for relative Markdown links. The master manuscript was subsequently expanded and renamed to `Master_Manuscript_All_Ten_Theorems.text`; references and tests were updated. The former six-theorem source and PDF were retired. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
 
 **Additional action:** Added a regression test that parses all 12 repository SVG files as XML, including the two supplementary research figures outside `manuscripts/figures/`.
 
