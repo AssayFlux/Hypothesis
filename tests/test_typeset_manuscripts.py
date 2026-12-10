@@ -300,6 +300,15 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
 
+    def test_all_repository_svg_sources_are_well_formed(self):
+        root = Path(__file__).resolve().parents[1]
+        figures = sorted(root.rglob("*.svg"))
+        self.assertEqual(len(figures), 12)
+        for svg in figures:
+            with self.subTest(figure=svg.relative_to(root)):
+                parsed = ET.parse(svg).getroot()
+                self.assertTrue(parsed.tag.endswith("svg"))
+
     def test_ten_canonical_vector_figure_sources_exist(self):
         root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"
         self.assertEqual(len(list(root.glob("figure_*.svg"))), 10)
