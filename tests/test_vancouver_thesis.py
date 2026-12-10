@@ -95,7 +95,7 @@ class VancouverThesisTests(unittest.TestCase):
             "THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md":
                 "strictly convex and coercive on the nonnegative orthant",
             "THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md":
-                "The two endpoint normal rows are independent",
+                "Therefore the two rows are linearly independent",
             "THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md":
                 "convergence occurs exactly for",
             "THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md":
