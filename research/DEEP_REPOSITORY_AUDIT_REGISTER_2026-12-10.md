@@ -131,7 +131,11 @@ The initial deep pass has examined the full source text or substantial line-rang
 
 This list records reviewed inputs, not completed review of all files in those directories. The current pass has also examined the Theorem III tie-stopping/translation-correction construction, the Theorem IV Gates 2 and 5 chain, Theorem V's local steering and Serre-fibration argument, Theorem VI's synchronized J1 criterion, and the principal derivations in Theorems VII–X. No counterexample was identified in the inspected VII–X algebraic closures; this is not independent specialist certification.
 
-## 5. Remaining audit and synchronization work
+## 5. CI findings from the first pull-request run
+
+The first PR verification run passed the theorem formula matrix but its core regression job checked out `Alpha` rather than the PR head because the second checkout step retained a hard-coded ref. This was corrected so both jobs now check out the PR revision. The first typesetting test run also exposed two inaccurate dedication-test expectations (one hyphenation mismatch and one master-manuscript wording mismatch); those assertions have been aligned with the actual authored dedication. The PR workflows have been retriggered after these corrections. The initial typesetting run did not reach PDF generation because its source-test step failed. Do not treat the earlier core regression success as validation of the PR source: it tested Alpha.
+
+## 6. Remaining audit and synchronization work
 
 1. Build a complete 160-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
 2. Inspect all ten theorem source manuscripts and every supporting proof/prior-art file against the equation ledger and claim register.
@@ -144,6 +148,6 @@ This list records reviewed inputs, not completed review of all files in those di
 9. Run the full unit suite and branch-safe CI. Record exact commit SHA, run IDs, artifacts, logs, and failures.
 10. Publish a final audit disposition that distinguishes proven internally, tested numerically, externally reviewed, physically calibrated, novel/priority-assessed, and publication-ready.
 
-## 6. Completion rule
+## 7. Completion rule
 
 No global “all clear” is permitted until every tracked file has a disposition, every relevant line range has been reviewed, every material finding has been resolved or explicitly accepted as open, the manuscript sources have been reconciled, and fresh PDFs have been rebuilt and visually inspected. Passing tests alone cannot satisfy this rule.
