@@ -294,3 +294,13 @@ A repository-wide pass fetched and checked all 100 tracked Markdown files for (a
 - `research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md` — 1 display pair.
 
 Together with the previously recorded Theorem IV path-space specification correction, nine Markdown files in this sweep/correction sequence had malformed display delimiters or duplicate prose corrected. The sweep found no unmatched fenced-code blocks or unmatched properly formed display delimiters in the scanned files. This was a format-integrity pass, not a semantic proof review of all 100 files. The edits were committed individually to `Alpha`; the eight latest correction commits end at `f0aa717c843c8f03347ebe1c40cbb111a842df4d`.
+
+## Manuscript text extraction integrity and current-head CI check — 10 December 2026
+
+The 12 tracked extracted-text companions (master six-theorem manuscript, theorem manuscripts I–X, and Vancouver thesis) were fetched from the current source revision. Combined length is approximately 450,000 characters. Automated integrity checks found no Unicode replacement characters, NUL characters, form-feed artifacts, bare square-bracket display delimiters, or adjacent duplicate long lines. These checks do not validate every equation against its PDF rendering and do not replace a page-by-page visual inspection.
+
+The latest `Alpha` head after the documentation corrections is `d3a8e155823c81b0e5e39fa8b17e0ea6ac084a19`. GitHub Actions reports no push-triggered workflow run associated with this exact head. Previously successful workflow runs belong to earlier commits and cannot be represented as validation of this revision. The available repository connection does not expose a workflow-dispatch action, so no fresh run was initiated. Tests and PDF regeneration therefore remain unverified for the final corrected head.
+
+## Scope boundary retained
+
+The 100-file Markdown sweep is a syntax/format integrity check, not a semantic line-by-line proof review of all Markdown. The theorem dossiers and code files reviewed in earlier tranches are not equivalent to an independent external referee. The 12 extracted text files received automated integrity checks, not a complete mathematical re-derivation. The 14 binary/vector/PDF objects still require separate inspection at their native resolution. The full repository line-by-line audit is **not yet complete**; no status label in this register should imply otherwise.
