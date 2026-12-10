@@ -22,7 +22,7 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("papersize: a4", markdown)
 
     def test_pdf_headings_are_kept_with_following_content(self):
-        markdown = MODULE.make_markdown("Title\\nSubtitle\\n1. PURPOSE AND SCOPE")
+        markdown = MODULE.make_markdown("Title\nSubtitle\n1. PURPOSE AND SCOPE")
         self.assertIn(r"\usepackage{needspace}", markdown)
         self.assertIn(r"\pretocmd{\section}{\Needspace{6\baselineskip}}{}{}", markdown)
         self.assertIn(r"\pretocmd{\chapter}{\Needspace{8\baselineskip}}{}{}", markdown)
