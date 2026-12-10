@@ -147,6 +147,8 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("toc: true", rendered)
         self.assertIn("toc-depth: 2", rendered)
         self.assertIn("lof: true", rendered)
+        self.assertIn("## THEOREM I — POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION", rendered)
+        self.assertNotIn("\\n# THEOREM I — POINT-OR-SEGMENT", rendered)
         ordinary = make_markdown(self.source)
         self.assertNotIn("lof: true", ordinary)
 
