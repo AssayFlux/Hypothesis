@@ -58,7 +58,7 @@ The 10 December 2026 [final remaining-gates audit](research/FINAL_REMAINING_GATE
 8. [Claim and proof register](research/CLAIM_AND_PROOF_REGISTER.md)
 9. [Mathematical verification notes](manuscripts/Mathematical-Verification/README.md)
 
-All canonical work is maintained directly on Alpha. No alternate working branch, pull request, release, DOI deposit or external submission is authorized by this README.
+Alpha remains the canonical research branch. The current deep-audit corrections are isolated on `audit/deep-math-sync-2026-12` and tracked in [draft PR #4](https://github.com/AssayFlux/Hypothesis/pull/4); that branch is not canonical and has not been merged. No release, DOI deposit or external submission is authorized by this README.
 
 
 ## Integrated Vancouver-style thesis
