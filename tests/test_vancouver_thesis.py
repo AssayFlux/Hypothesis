@@ -95,7 +95,7 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("zero-duration intermediate step [15]", self.source)
         self.assertRegex(
             self.source,
-            r"(?m)^15\\. Broucke M, Arapostathis A\\. Continuous selections of trajectories of hybrid systems\\."
+            r"(?m)^15\. Broucke M, Arapostathis A\. Continuous selections of trajectories of hybrid systems\."
         )
         self.assertIn("doi:10.1016/S0167-6911(02)00185-8", self.source)
 
