@@ -51,4 +51,24 @@ This is a targeted PDF inspection, not a complete visual inspection of every pag
 6. Specimen-specific physical calibration and validation for Theorems VII–IX. No specimen data or experiment is claimed.
 7. Full visual inspection of all PDF pages and SVG figures after source freeze.
 
-**Disposition:** Source corrections are merged; current CI passes; all 12 current PDFs have been rebuilt; the previously identified orphaned master heading is visually corrected. The repository-wide audit, independent mathematical review, exhaustive novelty review, physical calibration, and complete visual publication review remain open. No global “all clear” is issued.
+**Disposition at the verified revision:** the 12-PDF build and targeted inspection described above apply to source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` only. Subsequent source edits have made that artifact stale for the changed manuscripts. See §6 below. No global “all clear” is issued.
+
+
+## 6. Subsequent source-review corrections and rebuild state — 10 December 2026, 13:32 IST
+
+The line-by-line source review continued after the verified revision in §1 and made further changes to the manuscript sources. A GitHub compare from `be70b7767d842fee8f4dbccf34ff595cca92781d` to `80bde8c6f0deac544ba3831672ea9473ca6382d7` confirms source changes in Theorems I–V, the I–VI master, and the I–X thesis. Therefore the artifact in §2 is no longer the current-source build for those seven PDFs. Theorem VI–X individual manuscript text sources were not changed in that comparison.
+
+The most important mathematical correction in this tranche was the Theorem IV Gate 5.1 boundary tie-stopping map. The former normalized product-integral map did not generally fix the tie times, so its zero derivative could occur at the wrong parameter values after composition. It has been replaced in the controlling lemma, Theorem IV source, master, and thesis by the piecewise-cubic smoothstep map that fixes every tie time and has zero derivative there. A regression test checks the formula across all four text copies and tests fixed knots, zero derivatives and strict monotonicity numerically.
+
+The theorem-by-theorem verification workflow passed at source SHA `80bde8c6f0deac544ba3831672ea9473ca6382d7`, run [48557295312](https://github.com/AssayFlux/Hypothesis/actions/runs/48557295312). All 12 jobs succeeded. The core suite reports 67 tests passed, including the new Gate 5.1 regression. These are encoded regression checks, not independent proof certification.
+
+A fresh 12-PDF build for that source SHA is run [48557295408](https://github.com/AssayFlux/Hypothesis/actions/runs/48557295408). At the time of this addendum it is queued and has not completed. The earlier 12-PDF artifact must not be presented as current for Theorems I–V, the master, or the thesis. Full-resolution inspection of every page and figure remains open even after the new build completes.
+
+## 7. Remaining gates
+
+- Full semantic line-by-line review of all repository files is still incomplete.
+- Independent specialist review of the proof arguments remains open.
+- Source-by-source primary bibliography verification and exhaustive novelty/priority assessment remain open.
+- Specimen-specific experimental validation and coefficient calibration for Theorems VII–IX require external physical work; no experiments are claimed.
+- Full-resolution inspection of all PDF pages and SVG figures remains open.
+- No publication-ready certification or global “all clear” is issued.
