@@ -6,6 +6,8 @@
 **Research version:** `v0.1.0`  
 **Document purpose:** navigation, authority order, status control and publication workflow.
 
+**Document status note (10 December 2026):** This index contains historical production checkpoints. The active audit branch and draft PR #4 carry source corrections; the latest PDF rebuild and visual inspection remain pending. Do not treat older six-/seven-PDF run records below as verification of the current audit-branch source.
+
 ## 1. Start here
 0. [Final remaining-gates and prior-art audit (10 December 2026)](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) — theorem-specific status, targeted literature comparison, and external proof/physical-validation gates.
 
@@ -87,7 +89,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 - [Claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md).
 - [Formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
 - [Adversarial review and manuscript hardening](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md).
-- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the all-five-theorem master manuscript is now the consolidated deliverable.
+- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the six-theorem core master is the consolidated core deliverable; the separate ten-theorem Vancouver thesis integrates I–X.
 - [Theorem III-only manuscript framework](paper/SABNAM_mathematical_manuscript_draft.md) — archival/narrower draft; not the integrated full-classification manuscript.
 - [Historical manuscript plan](paper/MANUSCRIPT_PLAN.md) — planning snapshot, superseded by the integrated draft for current Theorem IV coverage.
 - [References bibliography source](paper/references.bib) — BibTeX source pool; reconcile it with the integrated manuscript's manually numbered references before submission and venue-specific styling.
@@ -103,7 +105,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 ## 7. Current publication blockers
 
 The internal proof record does not equal peer review. Still outstanding:
-- independent human specialist review of Theorems I–V and the critical analytic/topological steps;
+- independent human specialist review of Theorems I–VI and the critical analytic/topological steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
 - final PDF production and visual review are complete (run 48273918125); independent mathematical review, bibliography reconciliation and venue checks remain open;
@@ -125,18 +127,18 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
 - [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-five-theorem master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
+The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active six-theorem core master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
 
-## Whole-series audit — Theorems I–V
+## Whole-series audit — core Theorems I–VI and extensions VII–X
 
 - [Whole-series deep audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — canonical cross-theorem inventory, dependencies, review obligations and publication gates.
-- [Active integrated manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — master roadmap for the requested self-contained plain-text paper.
+- [Active integrated manuscript plan for Theorems I–VI](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — production roadmap for the six-theorem core master; the separate Vancouver thesis covers I–X.
 - Theorem III-focused historical manuscript plan and Theorem V proof-module plan are subordinate source documents, not the master publication roadmap.
 
 ## 9. Manuscript deliverables
 
-- [Manuscripts directory](manuscripts/README.md) — location and rules for the five theorem-specific `.text`/PDF pairs and the integrated all-five-theorem master `.text`/PDF pair; all twelve deliverables are present.
-- [Master manuscript plan for Theorems I–V](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+- [Manuscripts directory](manuscripts/README.md) — ten individual theorem sources, the I–VI master, and the I–X Vancouver thesis; source files are canonical and PDFs are derived outputs.
+- [Master manuscript plan for Theorems I–VI](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - [Whole-series audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 
@@ -145,7 +147,7 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Verification protocol and test directory](manuscripts/Mathematical-Verification/README.md) — scope, reproducibility and limitations.
 - [Python test code](manuscripts/Mathematical-Verification/test_sabnam_formulas.py) — independent numerical regression checks for selected explicit identities.
 - [Recorded results](manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md) — successful expanded run 48293406033 (run 8; seven check groups) and the corrected diagnostic history.
-- [Master manuscript Appendix C](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Five_Theorems.text) — code listing and numerical results.
+- [Master manuscript Appendix C](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text) — code listing and numerical results.
 
 
 ## 4. Theorem VI — synchronized hybrid J1

@@ -5,63 +5,63 @@
 ## 1. Geometric body
 
 For unit radius, define the two generating circles
-[
+\[
 C_1=\{(x,y,0):x^2+(y+\tfrac12)^2=1\},
 \qquad
 C_2=\{(0,y,z):(y-\tfrac12)^2+z^2=1\},
-]
+\]
 and the compact convex body
-[
+\[
 B=\operatorname{conv}(C_1\cup C_2)\subset\mathbb R^3.
-]
+\]
 For radius (r>0), use (B_r=rB).
 
 Let (n\in S^2) be a fixed world support-plane normal and let (R\in SO(3)) be the body-to-world orientation. The body-frame support direction is
-[
+\[
 q=R^Tn=(x,y,z)\in S^2.
-]
+\]
 Write
-[
+\[
 A=\sqrt{x^2+y^2},\qquad B_*=\sqrt{y^2+z^2}.
-]
+\]
 The two circle support minima at unit radius are
-[
+\[
 m_1(q)=-\frac y2-A,\qquad
 m_2(q)=\frac y2-B_*.
-]
+\]
 The support discriminator is
-[
+\[
 \Delta(q)=m_1(q)-m_2(q)=B_*-A-y.
-]
+\]
 The strict regions (\Delta<0) and (\Delta>0) have distinct active point-support branches. The tie set
-[
+\[
 \Sigma=\{q\in S^2:\Delta(q)=0\}
-]
+\]
 has a segment as its exposed face, with the degenerate support directions treated directly rather than by division by zero.
 
 On the tie set, if (b_1,b_2\) are the two active support points and (d=b_2-b_1) is their unit-radius difference, the audited identities are
-[
+\[
 d\cdot q=0,\qquad \|d\|=\sqrt3.
-]
+\]
 For radius (r), the segment vector is (d_r=rd).
 
 ## 2. Pose and spatial-twist convention
 
 A pose is (T=(R,p)\in SE(3)), with (p\in\mathbb R^3). Throughout this branch the spatial convention is
-[
+\[
 \dot R=\widehat{\omega_s}R,\qquad
 \dot p=\omega_s\times p+v_s,
-]
+\]
 where (\widehat{\omega_s}x=\omega_s\times x).
 
 For a body-fixed contact point (b), its world position is (x_c=p+Rb). No slip means
-[
+\[
 v_s+\omega_s\times x_c=0,
-]
+\]
 equivalently
-[
+\[
 \dot p=-\omega_s\times Rb.
-]
+\]
 Spatial and body twists are different coordinates. Any conversion must use the full (SE(3)) adjoint relation, including its translational term; (R^Tv_s) alone is not the body linear velocity.
 
 ## 3. Point and segment contact
@@ -73,49 +73,49 @@ On a strict point-support interval, the active support point \(b_i(q)\) determin
 **Important model boundary:** this is a no-slip condition at one point only. It does **not** impose the additional no-spin/no-twist condition \(\omega_s\cdot n=0\). Thus strict point-mode paths may include spin about the support normal, with translation chosen to keep the active point stationary. The winding loops used in the restricted homotopy construction use this freedom. A classical no-slip-and-no-spin rolling model is a different, narrower path space and must not be silently substituted.
 
 On the tie stratum, no slip at both segment endpoints gives
-[
+\[
 \omega_s\times R(rd)=0,
 \qquad
 \omega_s=\kappa(t)R(rd),
-]
+\]
 for a scalar prescribed kinematic control (\kappa(t)). This is a kinematic constraint, not a force law and not a friction-selection rule.
 
 Since (q=R^Tn) and (n) is fixed,
-[
+\[
 \dot q=-R^T(\omega_s\times n)
        =-\kappa r(d\times q).
-]
+\]
 With normalized orbit parameter
-[
+\[
 \tau(t)=r\int_{t_0}^{t}\kappa(s)\,ds,
-]
+\]
 the segment-stratum direction follows
-[
+\[
 \frac{dq}{d\tau}=X(q),\qquad X(q)=-d(q)\times q.
-]
+\]
 Thus a positive-duration segment-contact interval is constrained to a reparameterized integral curve of (X); it is not an arbitrary curve on the tie set.
 
 ## 4. Exact segment-orbit identities
 
 For the stated unit-radius support model, the tie set has the four-arc parameterization recorded in the independent derivation. Along the orbit,
-[
+\[
 \left(\frac{dy}{d\tau}\right)^2
 =2-7y^2-4y^4
 =(1-4y^2)(2+y^2).
-]
+\]
 The normalized period is
-[
+\[
 P=4\int_{-1/2}^{1/2}
 \frac{dy}{\sqrt{2-7y^2-4y^4}}
 =2\sqrt2\,K(-1/8),
-]
+\]
 where (K(m)=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\,d\theta) uses the elliptic parameter (m).
 
 The independently audited one-cycle orientation return is the identity in (SO(3)), with continuous spinor lift (-I\in SU(2)). Under the stated phase and frame convention, the one-cycle translation is
-[
+\[
 \Delta p_\parallel=
 \left(\frac{40\pi}{27},-\frac{8\pi\sqrt2}{27},0\right).
-]
+\]
 These are model-specific holonomy statements; their conventions and derivations are detailed in the segment derivation. They are not a force-driven motion law.
 
 ## 5. Admissible paths and endpoints

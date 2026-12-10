@@ -21,6 +21,12 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("fontsize: 11pt", markdown)
         self.assertIn("papersize: a4", markdown)
 
+    def test_pdf_headings_are_kept_with_following_content(self):
+        markdown = MODULE.make_markdown("Title\nSubtitle\n1. PURPOSE AND SCOPE")
+        self.assertIn(r"\usepackage{needspace}", markdown)
+        self.assertIn(r"\pretocmd{\section}{\Needspace{6\baselineskip}}{}{}", markdown)
+        self.assertIn(r"\pretocmd{\chapter}{\Needspace{8\baselineskip}}{}{}", markdown)
+
     def test_inline_legacy_relations_and_subscripts_are_typeset(self):
         slash = chr(92)
         source = "For q=(a,b,c) in R^3, assume r>0 and rho_1>0."
@@ -257,6 +263,18 @@ if __name__ == "__main__":
 
 
 class ManuscriptFigureIntegrationTests(unittest.TestCase):
+    def test_theorem_i_does_not_duplicate_the_main_theorem_heading(self):
+        sources = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Thesis_Paper.text",
+        )
+        for source in sources:
+            body = source.read_text(encoding="utf-8")
+            self.assertNotIn("\\n3. MAIN THEOREM\\n", body, str(source))
+
     def test_theorem_i_and_ii_key_formulas_are_typeset_as_math(self):
         sources = [
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
@@ -293,6 +311,15 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             self.assertTrue(refs, f"No figure references in {source_rel}")
             for ref in refs:
                 self.assertTrue((source.parent / ref).is_file(), f"Missing {ref}")
+
+    def test_all_repository_svg_sources_are_well_formed(self):
+        root = Path(__file__).resolve().parents[1]
+        figures = sorted(root.rglob("*.svg"))
+        self.assertEqual(len(figures), 12)
+        for svg in figures:
+            with self.subTest(figure=svg.relative_to(root)):
+                parsed = ET.parse(svg).getroot()
+                self.assertTrue(parsed.tag.endswith("svg"))
 
     def test_ten_canonical_vector_figure_sources_exist(self):
         root = Path(__file__).resolve().parents[1] / "manuscripts" / "figures"

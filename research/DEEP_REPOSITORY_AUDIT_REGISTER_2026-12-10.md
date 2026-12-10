@@ -1,0 +1,181 @@
+# Repository deep-audit register — 10 December 2026
+
+**Repository:** `AssayFlux/Hypothesis`  
+**Base reviewed:** `Alpha` at `ca9018bb39fedc8392b08cce112524265e1d6056`  
+**Working branch:** `audit/deep-math-sync-2026-12`  
+**Purpose:** Track a file-by-file, line-by-line mathematical, software, bibliographic, and publication audit without representing an incomplete review as complete.
+
+## 1. Audit boundary and inventory
+
+The recursive Git tree contains 160 files (not truncated), approximately 4.69 MB: 98 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
+
+This register is an interim control document. It does **not** certify that all 160 files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
+
+The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis intentionally covers Theorems I–X. Their scopes are distinct and must remain distinct while shared definitions, theorem statements, notation, dependencies, references, and proof-status language are synchronized.
+
+## 2. Changes made on the working branch
+
+1. Added a dedicated, explicit dedication section to the six-theorem master manuscript and formatted it as a real heading.
+2. Rewrote the Vancouver thesis dedication and the root `DEDICATION.md` in a more personal but restrained register.
+3. The three dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. They preserve the distinction between personal tribute and authorship/endorsement. The root dedication explicitly says SABNAM is carried alongside the formulae and proofs as a dedication, not as a mathematical variable. Mathematical responsibility remains with Md Safarujjaman.
+4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
+5. Added regression checks for the root, thesis, and master dedications; the thesis bare display-math delimiters; and Theorem I's radius-scaled degenerate values. Strengthened bibliography integrity tests to reject duplicate BibTeX fields.
+6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
+7. Repaired a malformed display-math block in Theorem II that enclosed explanatory prose (`From ... one has`) as if it were an equation; synchronized the prose correction across Theorem II, master, and thesis. The first automated check then caught double-escaped inline delimiters in the prose repair; these have also been corrected to single LaTeX delimiters in all three copies.
+8. Scanned all 12 `.text` manuscript sources for balanced display-math and inline-math delimiters; after the thesis repair, the delimiter counts are balanced in every source. This is a static delimiter check, not a rendered-PDF check.
+8. Repaired the parameterized Theorem IV endpoint-correction family. The fixed-angle rectangle version had a nonconstant zero-width spin retrace, inconsistent with the asserted connector-only zero-target limit. The controlling Gate 5.6 proof and Gate 3b copies now use a fixed finite concatenation of Theorem V's continuous V3 small-translation loops. Each loop is constant at zero target, so the correction family has the required uniform-C0 zero limit and exact displacement. The theorem IV source, I–VI master, I–X thesis, and controlling gate records were synchronized; a regression guard was added.
+9. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+
+The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
+
+## 3. Confirmed source-level findings
+
+### F-01 — theorem test scripts materially under-test theorem claims
+
+**Severity:** High (claim-to-test mismatch; not itself a proof defect).
+
+- `manuscripts/Mathematical-Verification/test_theorem_iii_pairwise.py` (9 lines) samples two quaternion paths, checks unit norm, and checks endpoint signs. It does not construct or verify the stated endpoint-preserving hybrid homotopy.
+- `test_theorem_iv_parity.py` (8 lines) checks elementary addition in \\(\\mathbb Z_2\\); it does not test the path-space definition, tie compatibility, or the component-classification proof.
+- `test_theorem_v_weak_homotopy.py` (4 lines) checks four hard-coded standard homotopy-group identities; it does not test the local connector, Serre homotopy lifting, or naturality argument.
+- `test_theorem_vi_j1_formula.py` delegates to six small unit tests of reduced itinerary labels, a piecewise-linear time change, and simple dwell-time arithmetic. These are useful regressions, not a proof of the synchronized hybrid (J_1) theorem.
+
+**Required correction:** Keep analytical proof dossiers authoritative. Rename or describe these scripts as narrowly scoped regression/smoke checks; add executable checks for concrete formulas and invariants where feasible; never report their PASS status as proof of a theorem.
+
+**Action taken:** The Theorem III regression now samples the explicit based quaternion homotopy on a finite parameter grid and checks unit norm and fixed boundary data. The Theorem IV and V scripts now state in their output that they are only Z2 arithmetic and standard homotopy-group bookkeeping smoke tests. The Theorem VI unit-test module now explicitly labels its checks as finite regressions for reduced itinerary, switch matching and dwell-count formulas, not proof of the hybrid-J1 theorem. The CI matrix label has been changed from “independent theorem formula suites” to “theorem-specific regression suites (not proofs).”
+
+### F-02 — verification workflows do not run automatically on the audit branch or pull requests
+
+**Severity:** High (review/CI coverage gap).
+
+- `.github/workflows/verify-sabnam-mathematics.yml`, lines 4–13, triggers on pushes to `Alpha` and manual dispatch only.
+- `.github/workflows/build-manuscript-pdfs.yml`, lines 3–12, likewise triggers only on pushes to `Alpha` and manual dispatch.
+- The typesetting workflow checks out `Alpha` explicitly (lines 25–29) and commits generated PDFs directly to `Alpha` (lines 62–92).
+
+**Required correction:** Design a safe pull-request workflow that checks out the PR merge/head revision, runs verification and typesetting, and uploads PDFs as artifacts without pushing generated files to `Alpha`. Keep any publication commit as a separate, explicitly guarded push-to-Alpha job. Do not merely add a `pull_request` trigger while retaining the current hard-coded checkout and push behaviour.
+
+**Action taken:** Both workflows now trigger on pull requests to Alpha and check out the PR head. The verification workflow includes proof dossiers, bibliography/crosswalk, tests, master manuscript, Vancouver thesis, and root dedication paths. The PDF workflow is read-only and artifact-only; it no longer commits or pushes generated binaries. A subsequent source review caught and corrected the second hard-coded Alpha checkout in the core regression job.
+
+### F-03 — duplicate BibTeX field
+
+**Severity:** Medium (bibliographic data hygiene).
+
+- `paper/references.bib`, entry `Collins2005HybridTrajectorySpaces`, previously had two `url` fields (former lines 33–34). The record is now reduced to one canonical CWI repository URL on the audit branch.
+- The CWI repository record confirms the author, title, year, report series, and report number. The full entry and all other bibliography records still require field-by-field source verification.
+
+### F-04 — missing radius factor in Theorem I's degenerate support values (fixed on branch)
+
+**Severity:** Medium (dimensional consistency; comparisons were unaffected).
+
+In the zero-projection proof cases, the source stated `m_2(q)=-|c|` and `m_1(q)=-|a|` even though the body radius is `r>0` and the preceding support-minimum formulas scale linearly with `r`. The correct values are `m_2(q)=-r|c|` when `rho_1=0` and `m_1(q)=-r|a|` when `rho_2=0`. The missing positive factor did not change which circle was active, but it was dimensionally inconsistent. The correction is synchronized across Theorem I, the master, and the thesis, and a regression test now checks all three copies.
+
+### F-11 — missing radius factor in Theorem I's general support minima (fixed on branch)
+
+**Severity:** High (incorrect general-radius formula; theorem statement and proof used the correct scaling later).
+
+The geometric-model section stated `m_1=-y/2-A` and `m_2=y/2-B` for a body of arbitrary radius `r>0`. The correct expressions are `m_1=-r(y/2+A)` and `m_2=r(y/2-B)`. The omission is not harmless for arbitrary `r`; it conflicts with the declared body geometry and the later theorem statement. The same section also equated the unnormalized difference `m_1-m_2` with `B-A-y`; this has been corrected to the explicitly normalized discriminator `Delta=(m_1-m_2)/r=B-A-y`. Both corrections are synchronized across the individual Theorem I source, six-theorem master, and ten-theorem thesis. A regression test now checks the exact formulas and normalized discriminator in all three copies.
+
+### F-05 — thesis had malformed display-math delimiters (fixed on branch)
+
+**Severity:** Medium (typesetting/source correctness).
+
+The thesis common-framework section contained two display equations delimited by lines consisting only of bare `[` and `]` (original source lines 65–72). The typesetting adapter recognizes `\\[` and `\\]`, not bare square-bracket lines. Those four delimiters have been repaired in the thesis source. A regression test now rejects bare bracket-only lines. The PDF must still be rebuilt and visually checked to verify the rendered result.
+
+### F-06 — mathematical proof review must remain separate from regression status
+
+**Severity:** Critical publication-control rule.
+
+The reviewed proof records explicitly limit their conclusions to the declared finite-schedule, globally (C^1), exact-endpoint, uniform-(C^0) path class. In particular:
+- V5 claims a Serre fibration, not a Hurewicz fibration.
+- V6 derives the weak-equivalence conclusion from the V5 Serre property and the base homotopy equivalence.
+- Theorem IV depends on the Gate 2 reduction, Gate 3a/3b translation results, Gates 5.1–5.6, and Theorem V's nonemptiness result.
+- Infinite-switch/Zeno schedules, mode-labelled hybrid (J_1) classification, force/friction-selected dynamics, and other stated exclusions remain outside these conclusions.
+
+These are internal proof claims. Independent specialist review, exhaustive novelty/priority assessment, and specimen-specific physical calibration remain separate gates. This register does not certify the proof chain as independently verified.
+
+### F-07 — fixed-angle zero-width correction loop (repaired on branch)
+
+**Severity:** High (parametric continuity / exact-boundary gluing).
+
+The earlier Gate 5.6 text used fixed spin angles \\(\\delta\\) and \\(-\\delta\\) while sending only the tilt widths to zero. At zero width, each rectangle still traces a nonconstant spin-and-retrace path. The claimed zero-target limit \\(\\widetilde\\gamma*\\widetilde\\gamma^{-1}\\) therefore did not follow from that fixed-angle family. The related Gate 3b parameterized claim had the same issue.
+
+The correction now uses a fixed finite number of copies of Theorem V Gate V3's uniform small-translation loop \\(L(R_*,v/N)\\). V3 is continuous in the target and \\(L(R_*,0)\\) is the constant path. Compactness of the correction-vector family supplies one subdivision count valid for all parameters; translation equivariance makes the displacements add exactly. The resulting correction has exact displacement and a continuous constant zero-target limit. The fix is synchronized across Gate 3b, Gate 5.6, Theorem IV, the master, and the thesis. This is an internal repair; the corrected proof still requires independent specialist review.
+
+### F-08 — theorem IV genericity argument remains a priority adversarial-review target
+
+**Severity:** High (unresolved mathematical review item; no counterexample established here).
+
+The Gate 5.2–5.3 dossier invokes relative smoothing, relative transversality, and parametric transversality to obtain a controlled tie-zero set and Morse projection. The subsequent Gates 5.4–5.6 rely on the resulting finite simple/fold event structure and exact boundary collars. The full relative perturbation argument, compactness/finite-critical-point justification, collar compatibility, and regularity needed by the tie-stopping construction require a specialist line-by-line check. This is a review target, not a declaration that the theorem is false.
+
+## 4. Core files reviewed in this pass
+
+The initial deep pass has examined the full source text or substantial line-ranged sections of:
+- `mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md`
+- `mathematics/THEOREM_SERIES.md`
+- `research/CLAIM_AND_PROOF_REGISTER.md`
+- `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
+- `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`
+- `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
+- `manuscripts/Theorem-II/Manuscript_Theorem_II.text`
+- `manuscripts/Theorem-III/Manuscript_Theorem_III.text`
+- `manuscripts/Theorem-VI/Manuscript_Theorem_VI.text`
+- `manuscripts/Theorem-VII/Manuscript_Theorem_VII.text`
+- `manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text`
+- `manuscripts/Theorem-IX/Manuscript_Theorem_IX.text`
+- `manuscripts/Theorem-X/Manuscript_Theorem_X.text`
+- `research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md`
+- `research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V1_CONTINUOUS_TIE_STOPPING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V3_UNIFORM_SMALL_TRANSLATION_STEERING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md`
+- `research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md`
+- `research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md`
+- `research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md`
+- `research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md`
+- `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md`
+- the two GitHub Actions workflows, the typesetting adapter, the theorem regression scripts, selected physical-model regression scripts, `tests/test_vancouver_thesis.py`, `tests/test_bibliography_integrity.py`, `paper/references.bib`, `paper/theorem_bibliography_crosswalk.json`, and root `DEDICATION.md`.
+
+This list records reviewed inputs, not completed review of all files in those directories. The current pass has also examined the Theorem III tie-stopping/translation-correction construction, the Theorem IV Gates 2 and 5 chain, Theorem V's local steering and Serre-fibration argument, Theorem VI's synchronized J1 criterion, and the principal derivations in Theorems VII–X. No counterexample was identified in the inspected VII–X algebraic closures; this is not independent specialist certification.
+
+## 5. Cross-document status reconciliation
+
+The current pass found stale planning/status language in `mathematics/THEOREM_SERIES.md` (VII–IX incorrectly called open extensions and X a proof target), the README (no audit branch/PR acknowledged), and `paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md` (historical five-theorem filenames, PDF counts, and Alpha-only workflow description). These documents have been corrected on the audit branch. Historical five-/seven-PDF records are retained as historical checkpoints and explicitly distinguished from the current 12-PDF target. `STATUS_BOARD.md` now records the audit branch, PR #4, verification status, and pending PDF/visual gates.
+
+## 6. CI findings from the first pull-request run
+
+The first PR verification run passed the theorem formula matrix but its core regression job checked out `Alpha` rather than the PR head because the second checkout step retained a hard-coded ref. This was corrected so both jobs now check out the PR revision. The first typesetting test run also exposed two inaccurate dedication-test expectations (one hyphenation mismatch and one master-manuscript wording mismatch); those assertions have been aligned with the actual authored dedication. The PR workflows have been retriggered after these corrections. The initial typesetting run did not reach PDF generation because its source-test step failed. Do not treat the earlier core regression success as validation of the PR source: it tested Alpha.
+
+### F-09 — master PDF contains an orphaned section heading (typesetting correction in progress)
+
+**Severity:** Medium (publication layout).
+
+The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The source review traced the orphan to a redundant `3. MAIN THEOREM` section label immediately followed by the actual `THEOREM I` title. That duplicate label has been removed from the individual Theorem I source, master and thesis, with a regression assertion preventing its return. The typesetting adapter also loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A fresh build is required to confirm the corrected layout; the previous PDF artifact is not the final layout.
+
+### F-10 — repository Markdown link integrity
+
+**Severity:** Low (navigation integrity).
+
+All 99 Markdown files on the audit branch were scanned for relative Markdown links. One stale reference to the removed `Master_Manuscript_All_Five_Theorems.text` filename in `RESEARCH_INDEX.md` was found and corrected to `Master_Manuscript_All_Six_Theorems.text`. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
+
+**Additional action:** Added a regression test that parses all 12 repository SVG files as XML, including the two supplementary research figures outside `manuscripts/figures/`.
+
+## 7. Remaining audit and synchronization work
+
+1. Build a complete 160-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
+2. Inspect all ten theorem source manuscripts and every supporting proof/prior-art file against the equation ledger and claim register.
+3. Re-derive the central geometry, support discriminator, tie segment, segment-stratum vector field, period/holonomy expressions, hybrid path definitions, and the full III–VI proof dependencies independently.
+4. Audit Theorems VII–IX from their constitutive assumptions through equations, inequalities, dimensions, boundary conditions, and physical interpretation. Separate symbolic model verification from specimen-level validation.
+5. Audit Theorem X's scale and frame covariance at the level of transformations, units, and invariants.
+6. Reconcile every theorem statement, hypothesis, notation, proof status, limitation, and reference between individual sources, the I–VI master, the I–X thesis, the proof ledger, claim register, research index, and status board.
+7. Verify every citation and bibliography field against primary publisher, institutional repository, DOI, or arXiv records; reconcile chapter-local Vancouver numbering and the central crosswalk.
+8. Review all SVG source files and inspect every rebuilt PDF page after the final source freeze.
+9. Run the full unit suite and branch-safe CI. Record exact commit SHA, run IDs, artifacts, logs, and failures.
+10. Publish a final audit disposition that distinguishes proven internally, tested numerically, externally reviewed, physically calibrated, novel/priority-assessed, and publication-ready.
+
+## 8. Completion rule
+
+No global “all clear” is permitted until every tracked file has a disposition, every relevant line range has been reviewed, every material finding has been resolved or explicitly accepted as open, the manuscript sources have been reconciled, and fresh PDFs have been rebuilt and visually inspected. Passing tests alone cannot satisfy this rule.

@@ -88,3 +88,17 @@ No DOI deposit, release, external submission or professor-review package is auth
 - The previous thesis PDF (32 pages; previous build test count 49) predates these source/test edits. The post-audit PDF rebuild is in progress in [workflow run 48374948714](https://github.com/AssayFlux/Hypothesis/actions/runs/48374948714). The theorem-by-theorem verification [run 48376152419](https://github.com/AssayFlux/Hypothesis/actions/runs/48376152419) completed successfully: its core suite ran 52 tests, including thesis-status, DOI, and Vancouver first-citation-order checks; all 12 theorem/core jobs report success. The final PDF rebuild is queued in [run 48376152423](https://github.com/AssayFlux/Hypothesis/actions/runs/48376152423). The existing PDF predates the latest thesis edits and is not the current final artifact.
 - Targeted literature searches found important neighbouring work in oloid geometry/rolling, stratified and hybrid path spaces, admissible/horizontal path spaces, simultaneous impact, rolling-resistance thermodynamics, and inertia/stability. No direct match to the exact declared theorem combination was located, but this is not an exhaustive priority search and does not establish novelty.
 - Independent specialist review, full primary-source bibliography verification, specimen-specific calibration, and physical experiments remain external gates. No experiment, peer review, novelty priority, or cryptographic hardness is claimed.
+
+## 10 December 2026 — Deep audit branch and PR status
+
+The current deep audit is isolated on `audit/deep-math-sync-2026-12` and tracked in [draft PR #4](https://github.com/AssayFlux/Hypothesis/pull/4). The canonical `Alpha` branch remains unchanged.
+
+- Theorem I radius-scaling correction is synchronized across the individual theorem, I–VI master and I–X thesis.
+- Theorem II prose/math delimiter repair is synchronized across its individual source, master and thesis.
+- Theorem IV parameterized zero-target correction now uses a finite concatenation of Theorem V small-translation loops; the prior fixed-angle zero-width retrace is withdrawn.
+- Dedication, bibliography, thesis display-math delimiters, test-scope labels and PR-safe workflows have been updated on the audit branch.
+- Theorem verification workflow passed at commit `2a0fee1f7a79e8948973f206113d502670f5666b`; this is automated regression evidence only.
+- The current PDF/typesetting workflow is pending. Fresh PDF artifacts and page-by-page visual inspection have not yet been confirmed.
+- The complete 161-file line-by-line audit is not complete. The audit register `research/DEEP_REPOSITORY_AUDIT_REGISTER_2026-12-10.md` records inspected sources, findings, corrections and remaining gates.
+
+The PR is deliberately a draft and must not be merged until the remaining audit, PDF build, visual inspection and mathematical review are completed. Internal proof status is not independent specialist certification; novelty/priority and physical calibration remain separate.

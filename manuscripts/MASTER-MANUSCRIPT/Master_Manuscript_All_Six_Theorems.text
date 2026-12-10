@@ -10,6 +10,12 @@ Canonical branch: Alpha
 Version: Consolidated first draft, 9 December 2026
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
+# DEDICATION
+
+## To Sabnam Sultana
+
+This work bears the name SABNAM in grateful dedication to Sabnam Sultana. It honours her kind-heartedness, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. Her work as a nurse gives particular meaning to that care: a daily commitment to the well-being and dignity of others. Because SABNAM is also the research programme's name, it will accompany the formulae and proofs in the lasting record of this work—not as a mathematical variable, but as its enduring dedication. This is an expression of affection, respect, and gratitude—a personal dedication, not a love letter. It does not attribute authorship, mathematical contribution, review, sponsorship, institutional affiliation, or endorsement to her. Md Safarujjaman alone is responsible for the mathematical statements, derivations, and claims in this manuscript.
+
 ABSTRACT
 
 This master manuscript collects six theorem-specific results concerning the support geometry, segment-stratum kinematics, hybrid endpoint homotopy, path-component classification, and weak homotopy type of a prescribed-control support-contact model built from the convex hull of two equal-radius circles in perpendicular planes. Theorems I and II establish the support-face structure and derive the segment-stratum orbit and one-cycle holonomy. Theorem III gives an explicit endpoint-preserving homotopy for one specified winding-1/winding-3 pair. Theorem IV classifies the components of a finite-schedule globally C1 hybrid path space with fixed complete SE(3) endpoints and uniform C0 topology. Theorem V proves that the orientation projection from this hybrid path space to the ordinary fixed-endpoint SO(3) path space is a weak homotopy equivalence, yielding the weak type ΩSO(3). The six chapters preserve their theorem-specific assumptions, proofs, and verification boundaries. Theorem VI additionally treats the synchronized hybrid J1 topology, where mode itinerary is a homotopy invariant under finite-switch hypotheses. The work concerns a hybrid support-contact model, not the classical simultaneous two-contact rolling model. The internal proof dossiers are complete at the scopes stated in the individual chapters; independent specialist review and exhaustive novelty/priority assessment remain open.
@@ -152,10 +158,8 @@ A=\sqrt{x^2+y^2},\qquad B=\sqrt{y^2+z^2}.
 \]
 The support minima are then
 \[
-m_1=-y/2-A,\qquad m_2=y/2-B.
+m_1=-r(y/2+A),\qquad m_2=r(y/2-B).
 \]
-
-3. MAIN THEOREM
 
 THEOREM I — POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION
 
@@ -303,14 +307,14 @@ This observation reduces the classification to the comparison of m_1 and m_2, pr
 Suppose rho_1=0. Then a=b=0. Since q neq 0, c neq 0, and therefore rho_2=|c|>0. We have
 
 m_1(q)=0,
-m_2(q)=-|c|<0.
+m_2(q)=-r|c|<0.
 
 Thus C_1 is strictly inactive. The unique minimizer on C_2 is the unique minimizer on B_r. The fact that L_q is constant on C_1 does not create an exposed circular face of B_r.
 
 Suppose rho_2=0. Then b=c=0. Since q neq 0, a neq 0, and rho_1=|a|>0. We have
 
 m_2(q)=0,
-m_1(q)=-|a|<0.
+m_1(q)=-r|a|<0.
 
 Thus C_2 is strictly inactive, and the unique minimizer on C_1 is the unique minimizer on B_r.
 
@@ -436,7 +440,7 @@ This completes the proof. QED.
 
 For unit q=(x,y,z), define
 
-Delta(q)=m_1(q)-m_2(q)=B-A-y.
+Delta(q)=(m_1(q)-m_2(q))/r=B-A-y.
 
 Then:
 - \(\Delta<0\): \(C_1\) supplies the unique active support point.
@@ -927,9 +931,7 @@ i\sqrt3\,h e^{i\alpha}\,d\tau.
 \]
 
 
-\[
-From (\theta'=2\sqrt{2+y^2}), one has
-\]
+From \(\theta'=2\sqrt{2+y^2}\), one has
 
 
 
@@ -1779,7 +1781,7 @@ Choose a smooth orientation connector \(\gamma\) from \(R_b\) to \(R_*\) whose i
 \]
 This is strictly increasing and \(C^1\), fixes the endpoints, and has \(\lambda'(t_j)=0\) at every tie preimage (and at the endpoints). Thus \(\gamma\circ\lambda\) has zero twist at each tie and at both ends. Its point-mode no-slip lift is an admissible contact path. Follow it by the local rectangle loop realizing \(v\), then follow the exact reverse of the connector. The no-slip translation differential depends on orientation and angular velocity, not on the current value of \(p\); reversing the connector therefore cancels its translation displacement exactly. The rectangle loop returns the orientation to \(R_*\) and contributes exactly \(v\). The concatenated loop is based at \(R_b\), has zero net orientation change, and has net translation \(v\). The endpoint pauses make the concatenation globally \(C^1\), and \(v\in n^\perp\) preserves the contact equation. \(\square\)
 
-For a parameterized family of correction vectors (v(s)) in a compact subset of \((n^\perp)\), fix the same connector \(\gamma\) for every parameter and choose one finite subdivision count large enough for the entire bounded family. The rectangle widths are continuous functions of (v(s)), so the resulting loop family is continuous in the uniform path topology and its zero-vector member is exactly \(\gamma*\gamma^{-1}\). It is not the constant loop at zero. The explicit two-stage collar in Gate 2 first inserts this zero-translation retrace and then glues the normal-push-off correction family to it. Thus Gate 3b is proved pointwise, and its parametric use is justified only with that fixed-connector retrace collar. This lemma does not by itself close Gate 5: the orientation genericization and translation lift still have to be assembled into a homotopy for arbitrary admissible paths.
+For a parameterized family of correction vectors \(v(s)\) in a compact subset of \(n^\perp\), fix the same connector \(\gamma\) from the arbitrary base orientation \(R_b\) to the strict chart orientation \(R_*\). Let \(V_{\max}=\max_s\|v(s)\|\), and choose one integer \(N\ge\max\{1,4V_{\max}/\mu_0^3\}\), where \(\mu_0\) is the uniform V3 steering radius. At \(R_*\), concatenate \(N\) copies of the V3 loop \(L(R_*,v(s)/N)\), each translated to start at the endpoint of the preceding copy. Every copy returns to orientation \(R_*\) and contributes exactly \(v(s)/N\), so the total displacement is exactly \(v(s)\). The fixed \(N\), translation equivariance, and continuity of the V3 family make this a continuous loop family in the uniform path topology. At \(v(s)=0\), each V3 loop is constant, so the chart correction is constant; after conjugation by \(\gamma\) and its exact reverse, the zero-vector member is exactly \(\gamma*\gamma^{-1}\). This gives the required parameterized Gate 3b family and its connector-retrace collar without a residual fixed-angle spin loop.
 
 ### Gate 4 — representation of both orientation parities (proved)
 
@@ -2219,15 +2221,7 @@ D(0)=D(1)=0.
 
 Use the same endpoint-paused, tie-stopped connector \(\gamma\) from Gate 3b for every \(s\), from the initial orientation to the fixed strict chart. Fix a smooth increasing endpoint-paused map \(\sigma\) and write \(\widetilde\gamma=\gamma\circ\sigma\). Use this same reparameterized connector in both the correction loop and the retrace-insertion collar, so their common boundary paths agree literally. The image \(D([0,1])\) is compact. Choose once and for all a finite rectangle subdivision sufficient for every vector in this bounded set. The exact rectangle widths depend continuously on \(D(s)\) and vanish when \(D(s)=0\).
 
-More explicitly, in the strict chart the audited rectangle family has translation displacement \(\alpha v(\delta)\), where
-\[
-v(\delta)=(-\sin\delta,\cos\delta-1).
-\]
-Fix a sufficiently small \(\delta>0\) and use the two rectangles with angles \(\delta\) and \(-\delta\). Their unit-width displacement vectors have determinant
-\[
-\det\bigl(v(\delta),v(-\delta)\bigr)=2\sin\delta(1-\cos\delta)>0.
-\]
-Thus the coefficient vector \((a_+,a_-)\) realizing any prescribed target in \(n^\perp\) is obtained by applying one fixed inverse \(2\times2\) matrix to that target; in particular it depends linearly and continuously on \(D(s)\) and vanishes at zero. Since \(D([0,1])\) is bounded, choose a single integer subdivision count \(N\) so that each width \(a_+/N\) or \(a_-/N\) stays inside the strict chart. Concatenating the \(N\) copies of each rectangle adds their translations exactly, because translation is abelian. This supplies the claimed uniform finite subdivision and continuous zero-vector limit.
+More explicitly, use the uniform small-translation family \(L(R_*,v)\) from Theorem V Gate V3 at the fixed strict orientation \(R_*\) used in Gate 3b. It is defined for \(4\|v\|\le\mu_0^3\), returns to orientation \(R_*\), has exact translation displacement \(v\), is paused at both endpoints, and depends continuously on \(v\), with \(L(R_*,0)\) constant. Put \(D_{\max}=\max_{s\in[0,1]}\|D(s)\|\). Choose one integer \(N\ge\max\{1,4D_{\max}/\mu_0^3\}\). Define \(\operatorname{Rect}(-D(s))\) to be the concatenation of \(N\) copies of \(L(R_*,-D(s)/N)\), each started at the translated endpoint of the preceding copy. Translation equivariance of V3 makes each copy valid at its new starting position. Each contributes exactly \(-D(s)/N\), so the total displacement is exactly \(-D(s)\). The same fixed \(N\) works for every \(s\). Because V3's family is continuous and its zero-target path is constant, \(\operatorname{Rect}(-D(s))\) is continuous in the uniform pose topology and \(\operatorname{Rect}(0)\) is constant. In particular, no fixed-angle spin retrace remains in the zero-target limit.
 
 Let
 \[
@@ -3042,7 +3036,7 @@ The same argument, or ordinary path connectedness of \(SO(3)\), gives nonempty o
 
 The stronger Hurewicz assertion remains unclaimed. This does not weaken the intended weak-homotopy-equivalence conclusion, because the Serre-fibration long exact sequence is sufficient.
 
-Gate V6 is completed in [THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md), using naturality of the long exact homotopy sequences. \(M\to SO(3)\) is a homotopy equivalence, and derive the fibre weak equivalence at every basepoint.
+Gate V6 is completed in [THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md), using naturality of the long exact homotopy sequences. \(M\to SO(3)\) is a homotopy equivalence, so naturality of the long exact sequences gives the fibre weak homotopy equivalence at every basepoint.
 
 
 

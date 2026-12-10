@@ -1,6 +1,8 @@
 # SABNAM — whole-series mathematical audit and publication control
 
 **Author:** Md Safarujjaman  
+**Supersession note (10 December 2026):** This dated audit remains a historical internal control record. The active deep-audit branch is `audit/deep-math-sync-2026-12`, tracked in [draft PR #4](https://github.com/AssayFlux/Hypothesis/pull/4). The current PR adds the Theorem I radius correction, Theorem II delimiter correction, Theorem IV zero-target correction, dedication and bibliography edits, and PR-safe workflows. Its PDF rebuild and visual inspection are pending; historical Alpha PDF-build/visual-inspection statements in this document do not certify the updated branch. Independent specialist review and full prior-art/bibliography checks remain open.
+
 **Canonical repository:** \`AssayFlux/Hypothesis\`  
 **Canonical branch:** \`Alpha\`  
 **Programme:** SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics  
@@ -11,7 +13,7 @@
 
 ## 1. Executive inventory
 
-The canonical numbered series now contains six results. Theorem VI is a separate topology theorem and does not alter the statements or hypotheses of Theorems I–V.
+The core geometric/topological series contains Theorems I–VI; the broader ten-theorem research architecture adds the separately scoped physical closures VII–IX and covariance result X. Theorem VI is a separate topology theorem and does not alter the statements or hypotheses of Theorems I–V.
 
 | Result | Canonical subject | Current internal disposition | Exact boundary / publication issue |
 |---|---|---|---|
@@ -211,7 +213,7 @@ These checks apply to all six theorems:
 
 ## 6. Active manuscript policy — all six theorems
 
-The active publication roadmap is a **single integrated SABNAM manuscript covering Theorems I–VII**, with clearly separated model sections and proof appendices. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
+The current publication architecture has two distinct integrated documents: the six-theorem core master (I–VI) and the ten-theorem Vancouver thesis (I–X). The thesis includes the separately modelled VII–IX physical closures and X covariance result without implying that all ten are one homogeneous theorem chain. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
 
 Proposed manuscript architecture:
 1. Abstract and precise contribution summary.

@@ -17,7 +17,20 @@ class BibliographyIntegrityTests(unittest.TestCase):
             match = re.match(r"@(\w+)\s*\{\s*([^,\s]+)", entry)
             self.assertIsNotNone(match, entry[:80])
             key = match.group(2)
-            fields = {field.lower() for field in re.findall(r"(?:^|,)\s*([A-Za-z][A-Za-z0-9_-]*)\s*=", entry, flags=re.M)}
+            field_names = [
+                field.lower()
+                for field in re.findall(
+                    r"(?:^|,)\s*([A-Za-z][A-Za-z0-9_-]*)\s*=",
+                    entry,
+                    flags=re.M,
+                )
+            ]
+            self.assertEqual(
+                len(field_names),
+                len(set(field_names)),
+                f"{key}: duplicate BibTeX fields",
+            )
+            fields = set(field_names)
             self.assertTrue({"author", "title", "year"} <= fields, f"{key}: missing core metadata")
             self.assertTrue({"doi", "url", "eprint", "isbn"} & fields, f"{key}: no stable locator")
             self.assertTrue({"journal", "booktitle", "publisher", "institution", "howpublished", "archiveprefix", "note"} & fields, f"{key}: no venue/publishing route")

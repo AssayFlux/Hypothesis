@@ -152,6 +152,99 @@ class VancouverThesisTests(unittest.TestCase):
         ordinary = make_markdown(self.source)
         self.assertNotIn("lof: true", ordinary)
 
+    def test_dedication_is_personal_and_does_not_confuse_authorship(self):
+        for phrase in (
+            "kind heart",
+            "quiet intelligence",
+            "artist's sensibility",
+            "nurse",
+            "not represented as an author",
+        ):
+            self.assertIn(phrase.lower(), self.source.lower())
+
+    def test_source_has_no_bare_display_math_bracket_delimiters(self):
+        self.assertEqual(
+            re.findall(r"(?m)^\s*[\[\]]\s*$", self.source),
+            [],
+            "Use \\[ and \\] for display mathematics in source text",
+        )
+
+    def test_theorem_iv_correction_family_has_a_constant_zero_target_limit(self):
+        theorem_iv = theorem_source("IV")
+        master = (
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text"
+        ).read_text(encoding="utf-8")
+        proof = (
+            ROOT / "research" / "theorem" /
+            "THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md"
+        ).read_text(encoding="utf-8")
+        for content in (theorem_iv, master, self.source, proof):
+            self.assertIn("uniform small-translation family", content)
+            self.assertIn("L(R_*,0)", content)
+            self.assertIn("no fixed-angle spin retrace remains", content)
+        self.assertNotIn("Fix a sufficiently small", proof)
+
+    def test_root_dedication_preserves_the_personal_tribute(self):
+        dedication = (ROOT / "DEDICATION.md").read_text(encoding="utf-8")
+        for phrase in (
+            "Sabnam Sultana",
+            "kind heart",
+            "nurse",
+            "artist",
+            "quiet intelligence",
+            "SABNAM",
+            "not a love letter",
+            "not represented as an author",
+        ):
+            self.assertIn(phrase.lower(), dedication.lower())
+
+    def test_theorem_i_general_support_minima_keep_the_radius_factor(self):
+        paths = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            SOURCE,
+        )
+        for path in paths:
+            content = path.read_text(encoding="utf-8")
+            self.assertIn(
+                r"m_1=-r(y/2+A),\qquad m_2=r(y/2-B).",
+                content,
+                str(path),
+            )
+            self.assertNotIn(
+                r"m_1=-y/2-A,\qquad m_2=y/2-B.",
+                content,
+                str(path),
+            )
+            self.assertIn(
+                "Delta(q)=(m_1(q)-m_2(q))/r=B-A-y.",
+                content,
+                str(path),
+            )
+
+    def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
+        paths = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            SOURCE,
+        )
+        for path in paths:
+            content = path.read_text(encoding="utf-8")
+            self.assertIn("m_2(q)=-r|c|<0", content, str(path))
+            self.assertIn("m_1(q)=-r|a|<0", content, str(path))
+
+    def test_master_manuscript_has_matching_dedication(self):
+        master = (
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text"
+        ).read_text(encoding="utf-8")
+        self.assertIn("# DEDICATION", master)
+        self.assertIn("To Sabnam Sultana", master)
+        self.assertIn("does not attribute authorship", master)
+
     def test_integrated_source_has_no_literal_newline_escape_artifacts(self):
         self.assertNotIn(r"\\n\\n", self.source)
         self.assertNotIn(r"\\mapsto", self.source)
