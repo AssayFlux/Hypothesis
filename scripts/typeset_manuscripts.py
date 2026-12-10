@@ -372,16 +372,40 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
 
 
 def wrap_repository_path_bullets(body: str) -> str:
-    """Use breakable TeX path formatting for long repository-record bullets."""
+    """Add TeX line-break opportunities to repository paths in prose."""
     pattern = re.compile(
-        r"(?<=- )((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
-        r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))$"
+        r"(?<![A-Za-z0-9_./-])((?:\\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"[A-Za-z0-9_./-]+\\.(?:md|text|py|svg|pdf|yml|bib|json))"
+        r"(?![A-Za-z0-9_./-])"
     )
-    return "\n".join(
-        pattern.sub(lambda match: r"\path{" + match.group(1) + "}", line)
-        for line in body.splitlines()
-    )
-
+    protected = re.compile(r"`[^`]*`|!?\\[[^\\]]*\\]\\([^)]+\\)")
+    output = []
+    in_fence = False
+    for line in body.splitlines():
+        stripped = line.strip()
+        if stripped.startswith(("~~~", "```")):
+            in_fence = not in_fence
+            output.append(line)
+            continue
+        if in_fence:
+            output.append(line)
+            continue
+        parts = protected.split(line)
+        rendered = []
+        cursor = 0
+        for match in protected.finditer(line):
+            rendered.append(pattern.sub(
+                lambda item: r"\\path{" + item.group(1) + "}",
+                line[cursor:match.start()],
+            ))
+            rendered.append(match.group(0))
+            cursor = match.end()
+        rendered.append(pattern.sub(
+            lambda item: r"\\path{" + item.group(1) + "}",
+            line[cursor:],
+        ))
+        output.append("".join(rendered))
+    return "\\n".join(output)
 def shorten_bare_urls(body: str) -> str:
     """Render bare source URLs as compact clickable labels to prevent line overflow."""
     output = []
