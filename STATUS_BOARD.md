@@ -89,16 +89,15 @@ No DOI deposit, release, external submission or professor-review package is auth
 - Targeted literature searches found important neighbouring work in oloid geometry/rolling, stratified and hybrid path spaces, admissible/horizontal path spaces, simultaneous impact, rolling-resistance thermodynamics, and inertia/stability. No direct match to the exact declared theorem combination was located, but this is not an exhaustive priority search and does not establish novelty.
 - Independent specialist review, full primary-source bibliography verification, specimen-specific calibration, and physical experiments remain external gates. No experiment, peer review, novelty priority, or cryptographic hardness is claimed.
 
-## 10 December 2026 — Deep audit branch and PR status
+## 10 December 2026 — Post-merge audit and publication status
 
-The current deep audit is isolated on `audit/deep-math-sync-2026-12` and tracked in [draft PR #4](https://github.com/AssayFlux/Hypothesis/pull/4). The canonical `Alpha` branch remains unchanged.
+PR #4 has been merged into `Alpha`. The verified merge revision is `be70b7767d842fee8f4dbccf34ff595cca92781d`; the earlier statement that Alpha was unchanged and PR #4 remained a draft is superseded.
 
-- Theorem I radius-scaling correction is synchronized across the individual theorem, I–VI master and I–X thesis.
-- Theorem II prose/math delimiter repair is synchronized across its individual source, master and thesis.
-- Theorem IV parameterized zero-target correction now uses a finite concatenation of Theorem V small-translation loops; the prior fixed-angle zero-width retrace is withdrawn.
-- Dedication, bibliography, thesis display-math delimiters, test-scope labels and PR-safe workflows have been updated on the audit branch.
-- Theorem verification workflow passed at commit `2a0fee1f7a79e8948973f206113d502670f5666b`; this is automated regression evidence only.
-- The current PDF/typesetting workflow is pending. Fresh PDF artifacts and page-by-page visual inspection have not yet been confirmed.
-- The complete 161-file line-by-line audit is not complete. The audit register `research/DEEP_REPOSITORY_AUDIT_REGISTER_2026-12-10.md` records inspected sources, findings, corrections and remaining gates.
+- Theorem I radius corrections, Theorem II delimiter/prose repairs, Theorem IV zero-target correction, dedication synchronization, bibliography cleanup, and PR-safe workflow changes are merged.
+- The post-merge verification run [48474138961](https://github.com/AssayFlux/Hypothesis/actions/runs/48474138961) passed: core regressions and all 11 theorem-specific regression jobs succeeded. These are regression checks, not proofs.
+- The post-merge PDF build [48474139017](https://github.com/AssayFlux/Hypothesis/actions/runs/48474139017) passed and generated 12 PDFs (ten individual theorem manuscripts, I–VI master, I–X thesis), totaling 377 A4 pages.
+- The PDF artifact was downloaded and checked. Page-by-page text extraction found no empty or header-only pages. The formerly orphaned master page-16 heading was rendered and visually checked; its theorem statement and proof opening now appear on the same page.
+- Full visual inspection of all 377 pages and all figures remains open. The repository-wide per-file/per-line audit, independent specialist proof review, exhaustive prior-art/priority assessment, primary-source bibliography verification, and specimen-specific calibration for VII–IX also remain open.
+- The detailed post-merge record is [POST_MERGE_PUBLICATION_VERIFICATION_2026-12-10.md](research/POST_MERGE_PUBLICATION_VERIFICATION_2026-12-10.md).
 
-The PR is deliberately a draft and must not be merged until the remaining audit, PDF build, visual inspection and mathematical review are completed. Internal proof status is not independent specialist certification; novelty/priority and physical calibration remain separate.
+No global “all clear” is issued. No independent peer review, exhaustive novelty finding, or physical experiment is claimed.
