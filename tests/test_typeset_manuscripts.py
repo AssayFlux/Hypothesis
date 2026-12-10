@@ -31,14 +31,17 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         path = "research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md"
         fence = chr(96) * 3
         inline = chr(96) + path + chr(96)
+        ordinary_inline = chr(96) + "keep this code" + chr(96)
         source = (
-            "See " + path + "; inline " + inline
+            "See " + path + "; inline " + inline + "; " + ordinary_inline
             + "\n" + fence + "text\n" + path + "\n" + fence
             + "\n[linked path](" + path + ")"
         )
         rendered = MODULE.wrap_repository_path_bullets(source)
         self.assertIn("See " + r"\path{" + path + "}", rendered)
-        self.assertIn(inline, rendered)
+        self.assertIn(r"\path{" + path + "}", rendered)
+        self.assertNotIn(inline, rendered)
+        self.assertIn(ordinary_inline, rendered)
         self.assertIn(fence + "text\n" + path + "\n" + fence, rendered)
         self.assertIn("[linked path](" + path + ")", rendered)
 
