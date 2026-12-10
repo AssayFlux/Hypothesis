@@ -90,7 +90,8 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn(r"m(1)=m(1-)", theorem_vi)
         self.assertIn("no terminal mode jump", self.source)
         self.assertIn("no terminal mode jump", theorem_vi)
-        proof_dossier = (ROOT / "research" / "theorem" /\n                         "THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md").read_text(encoding="utf-8")
+        proof_dossier = (ROOT / "research" / "theorem" /
+                         "THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md").read_text(encoding="utf-8")
         self.assertIn(r"m(1)=m(1-)", proof_dossier)
 
     def test_vancouver_prior_art_for_hybrid_mode_itinerary_is_cited(self):
