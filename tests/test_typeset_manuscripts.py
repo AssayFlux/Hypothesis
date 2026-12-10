@@ -399,6 +399,30 @@ class GateFiveOneTests(unittest.TestCase):
         self.assertTrue(all(a < b for a, b in zip(samples, samples[1:])))
 
 
+    def test_integrated_front_matter_has_no_orphan_metadata_page(self):
+        paths = (
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Thesis_Paper.text",
+        )
+        redundant_fields = (
+            "Research programme:",
+            "Repository:",
+            "Canonical repository:",
+            "Canonical branch:",
+            "Document type:",
+            "Reference style:",
+            "Version:",
+            "Rights:",
+        )
+        for path in paths:
+            lines = path.read_text(encoding="utf-8").splitlines()[:20]
+            for field in redundant_fields:
+                self.assertNotIn(field, lines, f"{path} would emit a redundant front-matter metadata block")
+
+
+
 class DisplayMathIntegrityTests(unittest.TestCase):
     def test_display_math_contains_no_nested_inline_math_delimiters(self):
         root = Path(__file__).resolve().parents[1]
