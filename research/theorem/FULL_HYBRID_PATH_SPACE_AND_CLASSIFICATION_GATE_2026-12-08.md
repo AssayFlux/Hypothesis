@@ -309,7 +309,7 @@ Compare the result in the chosen \(C^0\) topology with \(C^1\), \(W^{1,p}\), and
 | Gate 3a — translation-lift continuity for jointly continuous tie-compatible velocity families | Proved conditionally |
 | Gate 3b — arbitrary-base exact translation correction | Proved pointwise; parameterized use is relative to the fixed connector retrace |
 | Gate 4 — representation of both relative orientation parities when the space is nonempty | Proved |
-| Gate 5.1 — boundary tie-stopping by monotone integral reparameterization | Proved; arbitrary finite-order isolated ties and segment-interval junctions covered |\n| Gate 5 — equal-parity injectivity for arbitrary admissible paths | Open; relative orientation family, interior tie genericity, parameterized stopping, joint velocity lift and endpoint gluing remain |
+| Gate 5.1 — boundary tie-stopping by a tie-fixing piecewise-cubic smoothstep | Proved; arbitrary finite-order isolated ties and segment-interval junctions covered |\n| Gate 5 — equal-parity injectivity for arbitrary admissible paths | Open; relative orientation family, interior tie genericity, parameterized stopping, joint velocity lift and endpoint gluing remain |
 | Gate 6 — topology and regularity extension audit | Completed at bounded scope; see the 9 December 2026 Gate 6 proof record |
 | Exact number of path components | At least two when nonempty; upper bound open |
 
