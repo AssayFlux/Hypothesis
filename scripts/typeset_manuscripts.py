@@ -396,7 +396,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     date = date.replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(body_lines))
     body = markdownize_headings(body)
-    front_matter_lists = "toc-depth: 2\nlof: true\n" if include_lists else ""
+    front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
         f'title: "{title}"\n'
