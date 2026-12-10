@@ -6,7 +6,7 @@
 
 ## Manuscript deliverables
 - [`Manuscript_Theorem_III.text`](Manuscript_Theorem_III.text) — canonical text manuscript, draft 1.
-- `Manuscript_Theorem_III.pdf` — rebuilt and committed to Alpha in run 48273918125; visual inspection completed.
+- `Manuscript_Theorem_III.pdf` is included in the successful 12-PDF artifact from run 48474139017 (source revision `be70b7767d842fee8f4dbccf34ff595cca92781d`). The manuscript source is unchanged since that build. Full-resolution inspection of every page remains open.
 
 ## Supporting material
 - [Proof audit summary](Supporting/Proof_Audit_Summary.md)
