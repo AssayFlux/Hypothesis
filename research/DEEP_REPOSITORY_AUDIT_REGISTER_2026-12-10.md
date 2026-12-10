@@ -389,7 +389,7 @@ The previous 12-PDF artifact at `be70b7767d842fee8f4dbccf34ff595cca92781d` is st
 
 A full contact-sheet review of the 378-page artifact built at 5ff31662 exposed an overflow not caught by the previous bullet-path regression. The long V6 proof reference was inside inline code, so the initial wrapper deliberately preserved it. High-resolution inspection confirmed that the text block extended beyond the A4 page boundary in Theorem V page 29 and the integrated thesis page 92.
 
-The typesetting adapter now converts recognised long repository paths in ordinary prose and inline code to breakable \\path{...} text. It continues to preserve ordinary inline code, fenced code blocks, and Markdown links. The regression test covers each case. The current build was checked at 2.5× page render for both formerly affected pages.
+The typesetting adapter now converts recognised long repository paths in ordinary prose and inline code to breakable \path{...} text. It continues to preserve ordinary inline code, fenced code blocks, and Markdown links. The regression test covers each case. The current build was checked at 2.5× page render for both formerly affected pages.
 
 **Verification on artifact 16417391496, built from source d7ad981316df57bd51216314376650d5c3e260d2:**
 - 12 PDFs, 378 A4 pages, 776,545 extracted text characters.
@@ -420,7 +420,7 @@ These targeted checks improve the prior-art comparison but are not exhaustive Ma
 
 ### 15.4 Updated disposition
 
-- Current Alpha HEAD: d12ba7a25eab1c39e8b4ef9795550b143397bb7f.
+- PDF synchronization commit: d12ba7a25eab1c39e8b4ef9795550b143397bb7f; later commits update audit/status documentation only.
 - Theorem regression suite: 12/12 jobs passed at d7ad981; 74 core tests.
 - Typesetting build and checked-in PDF synchronization: passed at d7ad981; all 12 committed PDFs match the artifact byte-for-byte.
 - F-13 inline-code path clipping: corrected; no page-boundary overflow detected in the 378-page rebuild.
