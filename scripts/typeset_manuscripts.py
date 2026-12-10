@@ -374,38 +374,42 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
 def wrap_repository_path_bullets(body: str) -> str:
     """Add TeX line-break opportunities to repository paths in prose."""
     pattern = re.compile(
-        r"(?<![A-Za-z0-9_./-])((?:\\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
-        r"[A-Za-z0-9_./-]+\\.(?:md|text|py|svg|pdf|yml|bib|json))"
+        r"(?<![A-Za-z0-9_./-])((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))"
         r"(?![A-Za-z0-9_./-])"
     )
-    protected = re.compile(r"`[^`]*`|!?\\[[^\\]]*\\]\\([^)]+\\)")
+    protected = re.compile(
+        chr(96) + r"[^" + chr(96) + r"]*" + chr(96)
+        + r"|!?\[[^\]]*\]\([^)]+\)"
+    )
     output = []
     in_fence = False
     for line in body.splitlines():
         stripped = line.strip()
-        if stripped.startswith(("~~~", "```")):
+        if stripped.startswith(("~~~", chr(96) * 3)):
             in_fence = not in_fence
             output.append(line)
             continue
         if in_fence:
             output.append(line)
             continue
-        parts = protected.split(line)
         rendered = []
         cursor = 0
         for match in protected.finditer(line):
             rendered.append(pattern.sub(
-                lambda item: r"\\path{" + item.group(1) + "}",
+                lambda item: r"\path{" + item.group(1) + "}",
                 line[cursor:match.start()],
             ))
             rendered.append(match.group(0))
             cursor = match.end()
         rendered.append(pattern.sub(
-            lambda item: r"\\path{" + item.group(1) + "}",
+            lambda item: r"\path{" + item.group(1) + "}",
             line[cursor:],
         ))
         output.append("".join(rendered))
-    return "\\n".join(output)
+    return "\n".join(output)
+
+
 def shorten_bare_urls(body: str) -> str:
     """Render bare source URLs as compact clickable labels to prevent line overflow."""
     output = []
