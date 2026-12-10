@@ -147,7 +147,7 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Verification protocol and test directory](manuscripts/Mathematical-Verification/README.md) — scope, reproducibility and limitations.
 - [Python test code](manuscripts/Mathematical-Verification/test_sabnam_formulas.py) — independent numerical regression checks for selected explicit identities.
 - [Recorded results](manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md) — successful expanded run 48293406033 (run 8; seven check groups) and the corrected diagnostic history.
-- [Master manuscript Appendix C](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text) — code listing and numerical results.
+- [All-ten-theorem master manuscript](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text) — code listing and numerical results.
 
 
 ## 4. Theorem VI — synchronized hybrid J1
