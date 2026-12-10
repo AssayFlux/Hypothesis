@@ -20,7 +20,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: sabnam-typeset-manuscripts
@@ -67,10 +67,32 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Keep checked-in publication PDFs synchronized with the verified source
-        if: github.event_name == 'push' && github.ref == 'refs/heads/Alpha'
+  sync-publication-pdfs:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/Alpha'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the exact source revision
+        uses: actions/checkout@v4
+        with:
+          ref: Alpha
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download the verified manuscript PDFs
+        uses: actions/download-artifact@v4
+        with:
+          name: sabnam-typeset-pdfs
+          path: manuscripts
+
+      - name: Publish PDFs only if the branch still matches the built source
         run: |
           set -euo pipefail
+          if [ "$(git rev-parse HEAD)" != "${GITHUB_SHA}" ]; then
+            echo "Alpha advanced after the build; refusing to publish stale PDFs."
+            exit 1
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add \
@@ -92,4 +114,3 @@ jobs:
           fi
           git commit -m 'Synchronize publication PDFs with verified manuscript sources'
           git push origin HEAD:refs/heads/Alpha
-
