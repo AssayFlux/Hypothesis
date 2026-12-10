@@ -154,7 +154,7 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_dedication_is_personal_and_does_not_confuse_authorship(self):
         for phrase in (
-            "kind-heartedness",
+            "kind heart",
             "quiet intelligence",
             "artist's sensibility",
             "nurse",
@@ -218,7 +218,7 @@ class VancouverThesisTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("# DEDICATION", master)
         self.assertIn("To Sabnam Sultana", master)
-        self.assertIn("not represented as an author", master)
+        self.assertIn("does not attribute authorship", master)
 
     def test_integrated_source_has_no_literal_newline_escape_artifacts(self):
         self.assertNotIn(r"\\n\\n", self.source)
