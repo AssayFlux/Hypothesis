@@ -21,6 +21,16 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("fontsize: 11pt", markdown)
         self.assertIn("papersize: a4", markdown)
 
+    def test_long_repository_paths_are_typeset_with_break_opportunities(self):
+        source = "- research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md"
+        result = MODULE.wrap_repository_path_bullets(source)
+        self.assertIn(r"\path{research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md}", result)
+        self.assertNotIn("- research/theorem/", result)
+
+    def test_pdf_metadata_enables_breakable_long_urls(self):
+        markdown = MODULE.make_markdown("Title\nSubtitle\nREFERENCES")
+        self.assertIn(r"\usepackage{xurl}", markdown)
+
     def test_pdf_headings_are_kept_with_following_content(self):
         markdown = MODULE.make_markdown("Title\nSubtitle\n1. PURPOSE AND SCOPE")
         self.assertIn(r"\usepackage{needspace}", markdown)
