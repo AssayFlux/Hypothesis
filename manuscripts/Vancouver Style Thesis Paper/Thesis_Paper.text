@@ -64,14 +64,14 @@ The principal dependency chain is geometric: Theorem I supplies the support face
 Unless a theorem states otherwise, vectors are column vectors, (Rin SO(3)) maps body coordinates to world coordinates, (pinmathbb R^3) is the world position of the body origin, and (g=(R,p)in SE(3)). The fixed support-plane normal is (nin S^2), and the body-frame support direction is (q=R^Tn). The radius is (r>0). The convex body is the convex hull of the two generating circles specified in Theorem I.
 
 The support convention is the lower support convention:
-[
+\\[
 h^-_r(q)=min_{bin B_r}qcdot b,qquad
 F^-_r(q)={bin B_r:qcdot b=h^-_r(q)}.
-]
+\\]
 The contact-height equation is
-[
+\\[
 ncdot p+h^-_r(R^Tn)=0.
-]
+\\]
 The support tie set is denoted by (Sigma). The active support points are (b_{1,r}) and (b_{2,r}), and their tie-segment vector is (d_r=b_{2,r}-b_{1,r}).
 
 The core hybrid path space uses finite mode schedules, globally (C^1) pose curves, point- and segment-contact no-slip equations, instantaneous segment compatibility at every tie, exact complete (SE(3)) endpoints and the uniform (C^0) topology. Theorem VI uses a different topology: the same time change must align both the continuous pose and the right-continuous discrete mode signal, with the terminal no-jump convention stated there.
