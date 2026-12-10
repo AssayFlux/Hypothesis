@@ -130,3 +130,53 @@ The shared PDF builder now uses Pandoc's listings backend with explicit line bre
 The next high-resolution PDF pass found that the Theorem V prior-art appendix still had unbreakable URLs in prose and a relative proof-record path that did not begin with a repository-root directory. The typesetting adapter now converts bare URLs outside fenced code to short clickable DOI/PDF/arXiv/source labels and wraps relative theorem proof paths as well as bullet-list paths. A redundant duplicate DOI URL was removed from the Theorem V source, master and thesis while retaining the DOI identifier in the citation. Regression coverage preserves existing Markdown links and fenced code and checks relative theorem-path wrapping.
 
 The latest theorem verification run, 48564853675, passed all 12 jobs at source commit 242e4eb03884cb8a06975fb81cb6f1568d48a462; the core suite ran 73 tests. The matching 12-PDF build is pending at run 48564853646. The preceding 378-page artifact is not the final source-matched PDF copy because these last URL/path edits followed it.
+
+
+## 15. Source-matched PDF rebuild, clipping correction, and targeted prior-art reconciliation — 10 December 2026, 14:45 UTC
+
+### 15.1 F-13 — long inline-code proof paths clipped in two PDFs (corrected and verified)
+
+A full contact-sheet review of the 378-page artifact built at 5ff31662 exposed an overflow not caught by the previous bullet-path regression. The long V6 proof reference was inside inline code, so the initial wrapper deliberately preserved it. High-resolution inspection confirmed that the text block extended beyond the A4 page boundary in Theorem V page 29 and the integrated thesis page 92.
+
+The typesetting adapter now converts recognised long repository paths in ordinary prose and inline code to breakable \\path{...} text. It continues to preserve ordinary inline code, fenced code blocks, and Markdown links. The regression test covers each case. The current build was checked at 2.5× page render for both formerly affected pages.
+
+**Verification on artifact 16417391496, built from source d7ad981316df57bd51216314376650d5c3e260d2:**
+- 12 PDFs, 378 A4 pages, 776,545 extracted text characters.
+- All 378 pages have extractable text; no empty pages and no Unicode replacement characters.
+- PyMuPDF text-block bounds scan: zero blocks outside page boundaries.
+- Theorem V page 29 and thesis page 92 visually rechecked at high resolution; the long paths now wrap inside the text area.
+- All ten theorem-specific figure pages were reviewed at high resolution; the complete 378-page set was reviewed in contact-sheet view.
+- SVG XML/figure-integration regression tests pass. Raw SVG source-by-source high-resolution inspection remains open.
+
+### 15.2 F-14 — checked-in PDFs were stale relative to manuscript sources (corrected)
+
+The repository's committed PDFs had last been regenerated before the latest manuscript-source changes. A new build-only artifact was not sufficient to keep the branch publication copies current. The build workflow now has a separate sync-publication-pdfs job with contents: write permission scoped only to that job. It downloads the artifact, checks that Alpha still points to the exact source SHA used for the build, and refuses to publish if the branch has advanced.
+
+The final source-matched workflow run 48570452244 completed successfully, including the PDF build and publication-sync jobs. It generated artifact 16417391496 with SHA-256 b225e02b99f9f9e0323eb36425451e7100ab37ca32b2effd27dc4e976021d02f. The sync job committed the 12 generated PDFs to Alpha at d12ba7a25eab1c39e8b4ef9795550b143397bb7f. Git blob SHA-1 was recomputed from every downloaded artifact PDF and matched the corresponding repository tree blob for all 12/12 files. Thus the committed PDFs are byte-for-byte identical to the verified artifact.
+
+The theorem-by-theorem run 48570452372 passed all 12 jobs at source d7ad981316df57bd51216314376650d5c3e260d2; its core suite ran 74 tests. The subsequent d12ba7a commit changes only the 12 generated PDF binaries; it does not change code, theorem sources, tests, or workflows.
+
+### 15.3 Targeted prior-art reconciliation
+
+Additional searches re-confirmed that several general mechanisms in the manuscripts are established prior art and must not be advertised as new general theories:
+
+- Kuleshov, Hubbard, Peterson and Gede, “Motion of the oloid on the horizontal plane” (2011), DOI 10.20537/nd1104006, treats classical oloid rolling with two simultaneous contact points. The manuscript's support-contact path space is explicitly distinguished from that model.
+- Broucke and Arapostathis, “Continuous selections of trajectories of hybrid systems” (2002), DOI 10.1016/S0167-6911(02)00185-8, use a Skorokhod-based hybrid trajectory metric with a discrete metric on the visited-location sequence. Collins, “Hybrid Trajectory Spaces” (CWI Report MAS-R0501, 2005), and Davoren, “Epsilon-Tubes and Generalized Skorokhod Metrics for Hybrid Paths Spaces” (HSCC 2009), DOI 10.1007/978-3-642-00602-9_10, establish broader hybrid path-space frameworks. Theorem VI already acknowledges these results and limits its claim to the stated finite-mode application.
+- Boarotto and Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry” (2017), DOI 10.4310/CAG.2017.v25.n2.a1, establish Hurewicz-fibration and homotopy results for horizontal path spaces in W1,p topologies. This is important adjacent prior art; the manuscript's declared finite-schedule, globally-C1, uniform-C0 model and its Serre-only claim must remain sharply distinguished.
+- Simultaneous multi-contact impact complementarity and energy-dissipation models are established. Rakshit and Chatterjee (2015), DOI 10.1016/j.ijmecsci.2015.08.019, propose a different weighted scalar restitution/energy-minimisation model. Theorem VII remains a conditional theorem about its explicitly declared common-e Newton complementarity law, not a universal physical impact law.
+
+These targeted checks improve the prior-art comparison but are not exhaustive MathSciNet/zbMATH, citation-chain, thesis, patent, or non-English searches and do not establish priority or novelty.
+
+### 15.4 Updated disposition
+
+- Current Alpha HEAD: d12ba7a25eab1c39e8b4ef9795550b143397bb7f.
+- Theorem regression suite: 12/12 jobs passed at d7ad981; 74 core tests.
+- Typesetting build and checked-in PDF synchronization: passed at d7ad981; all 12 committed PDFs match the artifact byte-for-byte.
+- F-13 inline-code path clipping: corrected; no page-boundary overflow detected in the 378-page rebuild.
+- F-14 stale checked-in PDFs: corrected; publication copies now match the source-matched artifact.
+- All-page contact-sheet review and targeted high-resolution inspection: completed as described above. Full-resolution inspection of every page, equation and raw SVG remains open.
+- Complete semantic line-by-line review of all 162 repository blobs: OPEN.
+- Independent external specialist proof verification: OPEN.
+- Exhaustive novelty/priority and full primary-source bibliography verification: OPEN.
+- Specimen-specific calibration and physical experiments for Theorems VII–IX: OPEN / external physical work required.
+- No global “all clear”, independent peer-review sign-off, exhaustive novelty finding, or physical-validation claim is issued.
