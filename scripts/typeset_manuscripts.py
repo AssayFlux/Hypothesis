@@ -372,16 +372,15 @@ def markdownize_headings(body: str, chapter_document: bool = False) -> str:
 
 
 def wrap_repository_path_bullets(body: str) -> str:
-    """Add TeX line-break opportunities to repository paths in prose."""
+    """Add TeX line-break opportunities to repository paths in prose and inline code."""
     pattern = re.compile(
-        r"(?<![A-Za-z0-9_./-])((?:\.github|research|mathematics|paper|tests|manuscripts|scripts)/"
+        r"(?<![A-Za-z0-9_./-])((?:\.github|theorem|research|mathematics|paper|tests|manuscripts|scripts)/"
         r"[A-Za-z0-9_./-]+\.(?:md|text|py|svg|pdf|yml|bib|json))"
         r"(?![A-Za-z0-9_./-])"
     )
-    protected = re.compile(
-        chr(96) + r"[^" + chr(96) + r"]*" + chr(96)
-        + r"|!?\[[^\]]*\]\([^)]+\)"
-    )
+    inline_code = re.compile(chr(96) + r"[^" + chr(96) + r"]*" + chr(96))
+    links = re.compile(r"!?\[[^\]]*\]\([^)]+\)")
+    protected = re.compile(inline_code.pattern + "|" + links.pattern)
     output = []
     in_fence = False
     for line in body.splitlines():
@@ -400,7 +399,15 @@ def wrap_repository_path_bullets(body: str) -> str:
                 lambda item: r"\path{" + item.group(1) + "}",
                 line[cursor:match.start()],
             ))
-            rendered.append(match.group(0))
+            token = match.group(0)
+            if inline_code.fullmatch(token):
+                inner = token[1:-1]
+                path_match = pattern.fullmatch(inner)
+                rendered.append(
+                    r"\path{" + path_match.group(1) + "}" if path_match else token
+                )
+            else:
+                rendered.append(token)
             cursor = match.end()
         rendered.append(pattern.sub(
             lambda item: r"\path{" + item.group(1) + "}",
