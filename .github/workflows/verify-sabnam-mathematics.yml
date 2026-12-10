@@ -2,12 +2,28 @@ name: SABNAM theorem-by-theorem verification
 # Physical closure suites for VII-IX are intentionally separate jobs in the script matrix.
 # The IX physical suite also checks density-mode growth-rate sensitivity and exact crossing thresholds.
 on:
+  pull_request:
+    branches: [Alpha]
+    paths:
+      - "manuscripts/Mathematical-Verification/**"
+      - "manuscripts/Theorem-*/**"
+      - "mathematics/**"
+      - "research/theorem/**"
+      - "research/CLAIM_AND_PROOF_REGISTER.md"
+      - "paper/references.bib"
+      - "paper/theorem_bibliography_crosswalk.json"
+      - "tests/**"
+      - ".github/workflows/verify-sabnam-mathematics.yml"
   push:
     branches: [Alpha]
     paths:
       - "manuscripts/Mathematical-Verification/**"
       - "manuscripts/Theorem-*/**"
       - "mathematics/**"
+      - "research/theorem/**"
+      - "research/CLAIM_AND_PROOF_REGISTER.md"
+      - "paper/references.bib"
+      - "paper/theorem_bibliography_crosswalk.json"
       - "tests/**"
       - ".github/workflows/verify-sabnam-mathematics.yml"
   workflow_dispatch:
@@ -27,7 +43,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: Alpha
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Run theorem-specific suite
         run: |
           set -euo pipefail
@@ -42,7 +58,7 @@ jobs:
           if-no-files-found: error
           retention-days: 90
   core-regressions:
-    name: Core theorem I-II and connection regression
+    name: Core theorem I-II, thesis and bibliography regressions
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
