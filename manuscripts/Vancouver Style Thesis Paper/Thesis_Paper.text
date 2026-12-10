@@ -4176,6 +4176,7 @@ Positive radius dilation and proper rigid world-frame changes induce homeomorphi
 The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.
 
 
+
 # Appendix A — Theorem VI: supplementary synchronized hybrid J1 proof dossier
 
 **Author:** Md Safarujjaman  
@@ -4189,11 +4190,11 @@ This dossier proves the exact convergence criterion, mode-itinerary rigidity, po
 
 Let \(G=SE(3)\), let \(M=\{P_1,P_2,S\}\) carry the discrete metric, and let \(E=G\times M\) carry
 \[
-d_E((g,a),\(\tilde g,b\))=\max\{\min(1,d_0\(g,\tilde g\)),\mathbf1_{a\ne b}\},
+d_E((g,a),(\tilde g,b))=\max\{\min(1,d_0(g,\tilde g)),\mathbf1_{a\ne b}\},
 \]
-where \(d_0((R,p),\(\tilde R,\tilde p\))=\|R-\tilde R\|_F+\|p-\tilde p\|\). The state metric is bounded and separates states. A hybrid path is \(z=(g,m)\) with continuous \(g\) and finite-jump càdlàg \(m\). For the theorem's itinerary statement, impose the terminal convention \(m(1)=m(1-)\), excluding a jump at \(t=1\); right-continuity fixes the initial mode at \(t=0\). The synchronized J1 distance uses one \(\lambda\in\Lambda\) for the full state:
+where \(d_0((R,p),(\tilde R,\tilde p))=\|R-\tilde R\|_F+\|p-\tilde p\|\). The state metric is bounded and separates states. A hybrid path is \(z=(g,m)\) with continuous \(g\) and finite-jump càdlàg \(m\). For the theorem's itinerary statement, impose the terminal convention \(m(1)=m(1-)\), excluding a jump at \(t=1\); right-continuity fixes the initial mode at \(t=0\). The synchronized J1 distance uses one \(\lambda\in\Lambda\) for the full state:
 \[
-d_{\mathrm{hJ1}}\(z,\tilde z\)=
+d_{\mathrm{hJ1}}(z,\tilde z)=
 \inf_{\lambda\in\Lambda}\left(
 \|\lambda-\mathrm{id}\|_\infty\vee
 \sup_t d_E(z(\lambda(t)),\tilde z(t))
@@ -4204,7 +4205,7 @@ The mode itinerary is the finite word of successive distinct values of \(m\), in
 
 ## 2. Lemma: distance below one forces exact mode matching
 
-If \(d_{\mathrm{hJ1}}\(z,\tilde z\)<1\), choose \(\lambda\) with the maximum in the definition strictly below one. The discrete part of \(d_E\) is either zero or one. It must therefore be zero at every time:
+If \(d_{\mathrm{hJ1}}(z,\tilde z)<1\), choose \(\lambda\) with the maximum in the definition strictly below one. The discrete part of \(d_E\) is either zero or one. It must therefore be zero at every time:
 \[
 m(\lambda(t))=\tilde m(t)\quad\forall t.
 \]
@@ -4214,11 +4215,11 @@ This proves a useful stronger local statement: every open hJ1 ball of radius one
 
 ## 3. Theorem: exact convergence criterion
 
-Suppose \(z_n\to z\) in hJ1. For all sufficiently large n, \(d_{\mathrm{hJ1}}(z_n,z)<1\), so the lemma gives exact mode matching after a time change. The ordered jump sets are in bijection; their cardinalities and label words agree. If the j-th jump time of z is \(\tau_j\) and that of z_n is \(\tau_{n,j}\), a witnessing time change satisfies \(\lambda_n\(\tau_j\)=\tau_{n,j}\). Its uniform distance to identity tends to zero, so \(\tau_{n,j}\to\tau_j\). The pose discrepancy after the same time changes tends to zero by definition.
+Suppose \(z_n\to z\) in hJ1. For all sufficiently large n, \(d_{\mathrm{hJ1}}(z_n,z)<1\), so the lemma gives exact mode matching after a time change. The ordered jump sets are in bijection; their cardinalities and label words agree. If the j-th jump time of z is \(\tau_j\) and that of z_n is \(\tau_{n,j}\), a witnessing time change satisfies \(\lambda_n(\tau_j)=\tau_{n,j}\). Its uniform distance to identity tends to zero, so \(\tau_{n,j}\to\tau_j\). The pose discrepancy after the same time changes tends to zero by definition.
 
 Conversely, suppose the words agree eventually, the switch times converge, and the pose discrepancy tends to zero under the switch-matching time changes. The piecewise-linear map through
 \[
-(0,0),\ \(\tau_1,\tau_{n,1}\),\ldots,\(\tau_N,\tau_{n,N}\),\ (1,1)
+(0,0),\ (\tau_1,\tau_{n,1}),\ldots,(\tau_N,\tau_{n,N}),\ (1,1)
 \]
 is strictly increasing for sufficiently large n. It aligns each constant mode interval exactly. Its sup distance from identity is bounded by the largest switch-time error. Thus the hJ1 distance tends to zero. This establishes both directions without assuming differentiability of the time change.
 
@@ -4280,7 +4281,7 @@ is a well-defined map from hybrid-J1 path components to \(\mathbb Z_2\times\math
 
 ## Hypotheses
 
-Let (M=M^T>0), let \(A\in\mathbb R^{k\times d}\) have full row rank, and set (W=AM^{-1}A^T). Let \(g^-=Au^-\le0\) be the pre-impact normal velocity vector of the active closing contacts. Fix a common Newton restitution coefficient \(e\in[0,1]\). Define \(p\ge0\) by
+Let (M=M^T>0), let (A\in\mathbb R^{k\times d}) have full row rank, and set (W=AM^{-1}A^T). Let (g^-=Au^-\le0) be the pre-impact normal velocity vector of the active closing contacts. Fix a common Newton restitution coefficient (e\in[0,1]). Define (p\ge0) by
 \[
 0\le p\perp Wp+(1+e)g^-\ge0.
 \]
@@ -4305,7 +4306,7 @@ Complementarity yields (p^T[Wp+(1+e)g^-]=0), hence (p^TWp=-(1+e)p^Tg^-). Therefo
 \[
 \boxed{\Delta T=\tfrac12(1-e)p^Tg^-\le0,}
 \]
-because \(p\ge0\), \(g^-\le0\), and \(e\le1\).
+because (p\ge0), (g^-\le0), and (e\le1).
 
 ## Scope and failure modes
 
@@ -4331,22 +4332,22 @@ Let the body be the convex hull in Theorem I. At a tie direction \(q=R^Tn\), the
 d_w=r_1-r_0=R(b_1-b_0),\qquad d_w\cdot n=0,\qquad |d_w|=\sqrt3\,r>0.
 \]
 
-Use the generalized centre-of-mass velocity \(u=\(v_C,\omega\)\in\mathbb R^6\) and
+Use the generalized centre-of-mass velocity \(u=(v_C,\omega)\in\mathbb R^6\) and
 \[
 M_6=\begin{pmatrix}m\mathrm{Id}_3&0\\0&I_C\end{pmatrix}>0.
 \]
 The normal velocity at a point with centre-relative vector \(r\) is
 \[
-v_n(r)=n\cdot\(v_C+\omega\times r\)
-=\begin{bmatrix}n^T&\(r\times n\)^T\end{bmatrix}u.
+v_n(r)=n\cdot(v_C+\omega\times r)
+=\begin{bmatrix}n^T&(r\times n)^T\end{bmatrix}u.
 \]
-Thus the endpoint contact rows are \(a_i^T=[n^T,\(r_i\times n\)^T]\), and \(A\) is the two-row matrix with rows \(a_0^T,a_1^T\).
+Thus the endpoint contact rows are \(a_i^T=[n^T,(r_i\times n)^T]\), and \(A\) is the two-row matrix with rows \(a_0^T,a_1^T\).
 
 ## 2. Geometric rank lemma
 
 Since
 \[
-a_1^T-a_0^T=[0,\(d_w\times n\)^T],
+a_1^T-a_0^T=[0,(d_w\times n)^T],
 \]
 and \(d_w\ne0\), \(d_w\perp n\), we have \(d_w\times n\ne0\). Each row has the same nonzero translational block \(n^T\), while their difference has zero translational block and nonzero rotational block. Therefore the two rows are linearly independent:
 \[
@@ -4431,7 +4432,7 @@ The separate physical regression script checks endpoint-row rank over the tie or
 
 **Status:** The integral theorem is proved. Deriving the dissipation law and thermal bounds for an actual rolling oloid remains open.
 
-Assume \(D:[0,\infty\)\to[0,\infty)) is measurable and (T) is measurable with (0<T_{\min}\le T(t)\le T_{\max}<\infty). Define internal entropy production
+Assume (D:[0,\infty)\to[0,\infty)) is measurable and (T) is measurable with (0<T_{\min}\le T(t)\le T_{\max}<\infty). Define internal entropy production
 \[
 S_{gen}(t)=\int_0^t\frac{D(s)}{T(s)}ds.
 \]
@@ -4441,10 +4442,10 @@ Pointwise comparison gives
 \]
 Integrating and applying monotone convergence proves
 \[
-S_{gen}\(\infty\)<\infty\quad\Longleftrightarrow\quad
+S_{gen}(\infty)<\infty\quad\Longleftrightarrow\quad
 \int_0^\infty D(s)ds<\infty.
 \]
-For (D(t)=D_0\(1+t/\tau\)^{-p}), with (D_0>0), convergence occurs exactly for (p>1). In that case the total dissipated energy is (D_0\tau/(p-1)), and the entropy lies between this quantity divided by (T_{max}) and by (T_{min}).
+For (D(t)=D_0(1+t/\tau)^{-p}), with (D_0>0), convergence occurs exactly for (p>1). In that case the total dissipated energy is (D_0\tau/(p-1)), and the entropy lies between this quantity divided by (T_{max}) and by (T_{min}).
 
 The theorem concerns internal entropy generation from a specified mechanical-to-thermal dissipation channel. Reservoir heat transfer contributes separate terms to the system entropy balance; open systems also require matter/entropy flux. Infinite duration alone gives no convergence conclusion. Ideal static-friction rolling can have (D=0).
 
@@ -4459,11 +4460,11 @@ The physical research gates are: derive (D) from a constitutive law; specify the
 
 ## 1. Mechanical constitutive model
 
-Fix one regular rolling stratum and one admissible one-dimensional rolling coordinate \(\theta\). The pose curve is \(g=g\(\theta\)\), and its generalized twist is \(G\(\theta\)\dot\theta\). For a rigid body with generalized mass matrix \(\mathsf M\), define the effective inertia
+Fix one regular rolling stratum and one admissible one-dimensional rolling coordinate \(\theta\). The pose curve is \(g=g(\theta)\), and its generalized twist is \(G(\theta)\dot\theta\). For a rigid body with generalized mass matrix \(\mathsf M\), define the effective inertia
 \[
-J\(\theta\)=G\(\theta\)^T\mathsf M G\(\theta\).
+J(\theta)=G(\theta)^T\mathsf M G(\theta).
 \]
-Assume \(J\) is \(C^1\) and \(0<J_{\min}\le J\(\theta\)\le J_{\max}<\infty\) on the considered rolling arc. The kinetic energy is \(K=\tfrac12J\(\theta\)\dot\theta^2\). Include a conservative potential \(V\(\theta\)\) (in particular, gravitational potential); assume it is bounded below by \(V_{\min}\) on the considered rolling domain. Set \(E=K+V\).
+Assume \(J\) is \(C^1\) and \(0<J_{\min}\le J(\theta)\le J_{\max}<\infty\) on the considered rolling arc. The kinetic energy is \(K=\tfrac12J(\theta)\dot\theta^2\). Include a conservative potential \(V(\theta)\) (in particular, gravitational potential); assume it is bounded below by \(V_{\min}\) on the considered rolling domain. Set \(E=K+V\).
 
 Choose a linear rolling-resistance couple law
 \[
@@ -4471,7 +4472,7 @@ Q_r=-c_r\dot\theta,\qquad c_r>0.
 \]
 This is a declared phenomenological viscous rolling-resistance model; it is not implied by the ideal no-slip kinematics. With external generalized drive \(\tau(t)\), Lagrange's equation is
 \[
-\frac{d}{dt}\(J\dot\theta\)-\frac12J'\(\theta\)\dot\theta^2+V'\(\theta\)
+\frac{d}{dt}(J\dot\theta)-\frac12J'(\theta)\dot\theta^2+V'(\theta)
 =\tau-c_r\dot\theta.
 \]
 Multiplication by \(\dot\theta\) yields the exact power balance
@@ -4497,7 +4498,7 @@ This includes both irreversible rolling-resistance conversion and finite-tempera
 
 Set \(\tau=0\). Then \(\dot E=-D\), so
 \[
-\int_0^\infty D(t)\,dt=E(0)-E\(\infty\)\le E(0)-V_{\min}<\infty.
+\int_0^\infty D(t)\,dt=E(0)-E(\infty)\le E(0)-V_{\min}<\infty.
 \]
 Since \(J\ge J_{\min}\), \(\dot\theta^2\le2(E(0)-V_{\min})/J_{\min}\), and hence \(D\in L^\infty\). Thus \(D\in L^1\cap L^\infty\subset L^2\).
 
@@ -4557,7 +4558,7 @@ The separate physical regression script integrates the coast-down/thermal equati
 
 **Status:** The first-variation identities and conditional linear stability-persistence theorem are proved. The oloid-specific dynamics and density-transport law remain open.
 
-Let \(B\subset\mathbb R^3\) be bounded, ρ_0 integrable, and (M_0>0). For ρ_ε=ρ_0+εη, assume nonnegativity for small ε. With (c_0) the reference centre of mass,
+Let (B\subset\mathbb R^3) be bounded, ρ_0 integrable, and (M_0>0). For ρ_ε=ρ_0+εη, assume nonnegativity for small ε. With (c_0) the reference centre of mass,
 \[
 \delta M=\int_B\eta dV,\qquad
 \delta c=M_0^{-1}\int_B\eta(x-c_0)dV,
@@ -4565,9 +4566,9 @@ Let \(B\subset\mathbb R^3\) be bounded, ρ_0 integrable, and (M_0>0). For ρ_ε=
 \[
 \delta I_C=\int_B\eta\bigl(|x-c_0|^2I_3-(x-c_0)(x-c_0)^T\bigr)dV.
 \]
-The first-order centre-shift term in δI vanishes by ∫ρ_0(x-c_0)dV=0. If angular momentum (L) is fixed and (I_0>0), differentiating \(I\omega=L\) gives
+The first-order centre-shift term in δI vanishes by ∫ρ_0(x-c_0)dV=0. If angular momentum (L) is fixed and (I_0>0), differentiating (I\omega=L) gives
 \[
-\delta\omega=-I_0^{-1}\(\delta I_C\)I_0^{-1}L.
+\delta\omega=-I_0^{-1}(\delta I_C)I_0^{-1}L.
 \]
 
 For the stability part, let (A_0) be Hurwitz and choose (Q>0) with (A_0^TP+PA_0=-Q), (P>0). If (A=A_0+E), then for (V=x^TPx),
@@ -4599,9 +4600,9 @@ Define
 \]
 The perturbed mass is \(M_\epsilon=M_0+\epsilon\delta M\), and its centre is \(c_\epsilon=\epsilon m_\eta/M_\epsilon\). The parallel-axis identity gives the exact central inertia expansion
 \[
-I_C\(\epsilon\)=I_0+\epsilon\Delta I
+I_C(\epsilon)=I_0+\epsilon\Delta I
 -\frac{\epsilon^2}{M_\epsilon}
-\left\(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\right\).
+\left(|m_\eta|^2\mathrm{Id}_3-m_\eta m_\eta^T\right).
 \]
 In particular, \(\dot I_C(0)=\Delta I\). The remainder norm is bounded by
 \[
@@ -4612,9 +4613,9 @@ This formula separates total mass change from spatial redistribution; \(\delta M
 
 ## 2. Density-induced speed change
 
-For a torque-free rigid body in a detached flight interval, angular momentum \(L\) about the instantaneous centre of mass is constant. Along a principal axis \(e_i\(\epsilon\)\),
+For a torque-free rigid body in a detached flight interval, angular momentum \(L\) about the instantaneous centre of mass is constant. Along a principal axis \(e_i(\epsilon)\),
 \[
-\omega_i\(\epsilon\)=\frac{L_i}{I_i\(\epsilon\)}.
+\omega_i(\epsilon)=\frac{L_i}{I_i(\epsilon)}.
 \]
 For a simple principal moment with normalized eigenvector \(e_i\),
 \[
@@ -4643,19 +4644,19 @@ Hence this spin is linearly unstable, with growing perturbation proportional to 
 Let \(K_I=\|\Delta I\|_2\), \(m_\eta^\ast=|m_\eta|\), and suppose \(M_\epsilon\ge M_{\min}>0\) over the perturbation interval. Weyl's eigenvalue inequality and the exact remainder above imply that both principal-moment gaps remain positive whenever
 \[
 2\left(|\epsilon|K_I+
-\frac{\epsilon^2\(m_\eta^\ast\)^2}{M_{\min}}\right)
+\frac{\epsilon^2(m_\eta^\ast)^2}{M_{\min}}\right)
 <g_{\min}:=\min(g_-,g_+).
 \]
 Therefore the intermediate-axis instability classification cannot change inside this explicit density-perturbation margin. At the first eigenvalue crossing, the principal-axis ordering changes; at a repeated eigenvalue the distinct-axis linearization is degenerate and must be reanalysed. For fixed \(L\) along the continued intermediate axis, the growth rate is
 \[
-\lambda\(\epsilon\)=\frac{|L|}{I_2\(\epsilon\)}
-\sqrt{\frac{(I_3\(\epsilon\)-I_2\(\epsilon\))
-(I_2\(\epsilon\)-I_1\(\epsilon\))}
-{I_1\(\epsilon\)I_3\(\epsilon\)}}.
+\lambda(\epsilon)=\frac{|L|}{I_2(\epsilon)}
+\sqrt{\frac{(I_3(\epsilon)-I_2(\epsilon))
+(I_2(\epsilon)-I_1(\epsilon))}
+{I_1(\epsilon)I_3(\epsilon)}}.
 \]
 This gives the density-dependent speed and instability growth rate, not merely a qualitative statement.
 
-At fixed angular momentum magnitude \(L\), differentiating the displayed \(\lambda\(\epsilon\)\) gives the explicit first-order growth-rate sensitivity
+At fixed angular momentum magnitude \(L\), differentiating the displayed \(\lambda(\epsilon)\) gives the explicit first-order growth-rate sensitivity
 \[
 \frac{\lambda'(0)}{\lambda(0)}
 =-\frac{I_2'}{I_2}
@@ -4669,7 +4670,7 @@ At fixed angular momentum magnitude \(L\), differentiating the displayed \(\lamb
 \]
 Thus a specified density mode determines both the spin-rate change and the leading fractional change in the instability exponent.
 
-If the density mode is symmetric about the reference centre and \(\Delta I\) is diagonal in the reference principal frame, then \(m_\eta=0\) and the perturbed principal moments are exactly \(I_i\(\epsilon\)=I_i+\epsilon I_i'\). The exact axis-order crossing candidates are
+If the density mode is symmetric about the reference centre and \(\Delta I\) is diagonal in the reference principal frame, then \(m_\eta=0\) and the perturbed principal moments are exactly \(I_i(\epsilon)=I_i+\epsilon I_i'\). The exact axis-order crossing candidates are
 \[
 \epsilon_-=-\frac{I_2-I_1}{I_2'-I_1'},\qquad
 \epsilon_+=-\frac{I_3-I_2}{I_3'-I_2'},
@@ -4678,7 +4679,7 @@ whenever the respective denominators are nonzero and the candidate lies in the i
 
 ## 4. Mass-change interpretation
 
-A scalar percentage change in total mass is not a universal destabilization measure. If \(\eta=\kappa\rho_0\) (uniform density scaling on fixed geometry), then \(I_C\(\epsilon\)=\(1+\epsilon\kappa\)I_0\): all principal moments scale together, their ordering and the intermediate-axis classification are unchanged, while fixed-\(L\) angular speed scales inversely with mass factor. By contrast, redistribution with \(\delta M=0\) can change the inertia gaps because \(\Delta I\) weights mass by squared distance from each axis. The formula above gives the correct measurable quantity: the perturbation of the principal-moment gaps relative to their initial margins.
+A scalar percentage change in total mass is not a universal destabilization measure. If \(\eta=\kappa\rho_0\) (uniform density scaling on fixed geometry), then \(I_C(\epsilon)=(1+\epsilon\kappa)I_0\): all principal moments scale together, their ordering and the intermediate-axis classification are unchanged, while fixed-\(L\) angular speed scales inversely with mass factor. By contrast, redistribution with \(\delta M=0\) can change the inertia gaps because \(\Delta I\) weights mass by squared distance from each axis. The formula above gives the correct measurable quantity: the perturbation of the principal-moment gaps relative to their initial margins.
 
 For a specified density mode \(\eta\), the exact critical perturbation is the first \(\epsilon\) at which either adjacent eigenvalue gap vanishes. The displayed inequality is a rigorous sufficient no-crossing bound; it is not asserted to be the exact critical value.
 
@@ -4824,7 +4825,6 @@ The endpoint fibration used is proved to be a Serre fibration, not asserted to b
 ## 6. Gate V6 disposition
 
 **V6 is PROVED** from V0–V5. The candidate main theorem is therefore proved at the exact stated scope, subject to the proof records remaining mutually consistent and to independent specialist verification. This is an internal mathematical proof status, not a claim of peer review, exhaustive novelty, or publication acceptance.
-
 
 # Appendix I — Consolidated theorem-status and external-validation register
 
