@@ -34,7 +34,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   theorem-formulas:
-    name: Independent theorem formula suites
+    name: Theorem-specific regression suites (not proofs)
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
