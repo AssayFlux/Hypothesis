@@ -1,3 +1,8 @@
+"""Finite regression checks for reduced itinerary and switch-matching formulas.
+
+These tests do not prove the hybrid-J1 convergence criterion, homotopy invariance,
+compactness theorem, or completeness of the parity-itinerary label.
+"""
 import unittest
 
 
