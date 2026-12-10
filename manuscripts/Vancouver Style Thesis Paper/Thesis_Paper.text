@@ -161,7 +161,7 @@ A=\sqrt{x^2+y^2},\qquad B=\sqrt{y^2+z^2}.
 \]
 The support minima are then
 \[
-m_1=-y/2-A,\qquad m_2=y/2-B.
+m_1=-r(y/2+A),\qquad m_2=r(y/2-B).
 \]
 
 THEOREM I — POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION
