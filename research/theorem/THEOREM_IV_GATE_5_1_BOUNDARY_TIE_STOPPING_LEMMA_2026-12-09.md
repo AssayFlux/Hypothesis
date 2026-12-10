@@ -41,31 +41,33 @@ Moreover, \(g\) and \(g\circ\phi\) are connected by an explicit fixed-complete-e
 
 ## 3. Construction
 
-If \(J=\varnothing\), take \(\phi(t)=t\). Otherwise define
+If \(J=\varnothing\), take \(\phi(t)=t\). Otherwise list the distinct interior points of \(J\) in increasing order as
 \[
-w(t)=\prod_{a\in J}(t-a)^2,\qquad
-c=\int_0^1w(u)\,du>0,
+0<a_1<\cdots<a_m<1,
 \]
-and
+and set \(a_0=0\), \(a_{m+1}=1\). Define the smoothstep polynomial
 \[
-\phi(t)=\frac1c\int_0^t w(u)\,du.
+F(u)=3u^2-2u^3,\qquad 0\leq u\leq1,
 \]
-Then \(\phi\in C^1\), \(\phi(0)=0\), \(\phi(1)=1\), and
+and, on each interval \([a_i,a_{i+1}]\), define
 \[
-\phi'(t)=\frac{w(t)}c\geq0.
+\phi(t)=a_i+(a_{i+1}-a_i)
+F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
 \]
-The derivative vanishes exactly on \(J\). Since \(w\) is positive except at finitely many points, its integral over every nonempty interval is positive. Hence \(\phi\) is strictly increasing and is a homeomorphism of \([0,1]\) onto itself.
+Since \(F(0)=0\), \(F(1)=1\), and \(F'(u)=6u(1-u)>0\) for \(0<u<1\), each interval is mapped increasingly onto itself. Also \(F'(0)=F'(1)=0\). The pieces therefore agree at every \(a_i\), with matching zero one-sided derivatives. Thus \(\phi\in C^1([0,1])\), is strictly increasing, fixes every point of \(J\) and both endpoints, and satisfies \(\phi'(a)=0\) for every \(a\in J\), including a tied endpoint.
 
 For \(s\in[0,1]\), put
 \[
 \phi_s(t)=(1-s)t+s\phi(t),\qquad
 g_s(t)=g(\phi_s(t)).
 \]
-For \(s<1\),
+Every \(\phi_s\) fixes each \(a_i\) and both endpoints. For \(s<1\),
 \[
 \phi_s'(t)=(1-s)+s\phi'(t)>0.
 \]
-For \(s=1\), strict increase follows from the same positive-integral argument used for \(\phi\). Thus every \(\phi_s\) is an increasing endpoint-fixing homeomorphism. The map \((s,t)\mapsto g_s(t)\) is continuous, and \(g_0=g\), \(g_1=g\circ\phi\).
+For \(s=1\), \(\phi\) is strictly increasing by its intervalwise construction. Thus every \(\phi_s\) is an increasing endpoint-fixing homeomorphism that preserves each interval between consecutive tie times. The map \((s,t)\mapsto g_s(t)\) is continuous, and \(g_0=g\), \(g_1=g\circ\phi\).
+
+**Correction to the withdrawn formula.** The normalized cumulative integral of \(\prod_{a\in J}(t-a)^2\) generally does not fix the points \(a\). Its zero derivative is therefore at the wrong times after composition. That formula is not used here.
 
 ## 4. Admissibility verification
 
