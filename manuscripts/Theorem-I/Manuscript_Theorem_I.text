@@ -143,7 +143,7 @@ Consequently the minimum on C_1 is
 
 
 \[
-m_1(q)=-\frac{rb}{2}-\rho_1,
+m_1(q)=-\frac{rb}{2}-r\rho_1,
 \]
 
 
@@ -187,7 +187,7 @@ Thus
 
 
 \[
-m_2(q)=\frac{rb}{2}-\rho_2,
+m_2(q)=\frac{rb}{2}-r\rho_2,
 \]
 
 
