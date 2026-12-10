@@ -3182,7 +3182,7 @@ Primary record:
 
 Francesco Boarotto and Antonio Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” *Communications in Analysis and Geometry* 25 (2017), no. 2, 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
-They prove Hurewicz-fibration results for endpoint maps of horizontal path spaces in specified (W^{1,p}) topologies and homotopy-equivalence results for fibres/inclusions into ordinary path spaces. Their proof constructs continuous local endpoint cross-sections using bracket-generating control fields. This is the closest general precedent to the fibration architecture in Claude's draft.
+They prove Hurewicz-fibration results for endpoint maps of horizontal path spaces in specified (W^{1,p}) topologies and homotopy-equivalence results for fibres/inclusions into ordinary path spaces. Their proof constructs continuous local endpoint cross-sections using bracket-generating control fields. This is the closest general precedent to the fibration architecture considered in Theorem V.
 
 Key distinction: Theorem V proposes a custom uniform-(C^0), globally (C^1), finite-schedule hybrid path class with switching strata and exact tie compatibility. The Boarotto–Lerario hypotheses and topology do not automatically apply. Theorem V must prove its own local steering and fibration statements or establish a precise theorem transferring their results.
 
