@@ -359,6 +359,46 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf", artifact_paths)
 
 
+class GateFiveOneTests(unittest.TestCase):
+    def test_boundary_tie_time_change_fixes_actual_preimages(self):
+        paths = (
+            ROOT / "research" / "theorem" /
+            "THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md",
+            ROOT / "manuscripts" / "Theorem-IV" / "Manuscript_Theorem_IV.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Thesis_Paper.text",
+        )
+        for path in paths:
+            content = path.read_text(encoding="utf-8")
+            self.assertIn("F(u)=3u^2-2u^3", content, str(path))
+            self.assertIn(r"\phi(t)=a_i+(a_{i+1}-a_i)", content, str(path))
+            self.assertNotIn(r"w(t)=\prod_{a\in J}(t-a)^2", content, str(path))
+
+        knots = (0.0, 0.2, 0.65, 1.0)
+
+        def phi(t):
+            for left, right in zip(knots, knots[1:]):
+                if left <= t <= right:
+                    u = (t - left) / (right - left)
+                    return left + (right - left) * (3*u*u - 2*u*u*u)
+            raise AssertionError("time lies outside the partition")
+
+        def derivative(t):
+            for left, right in zip(knots, knots[1:]):
+                if left <= t <= right:
+                    u = (t - left) / (right - left)
+                    return 6*u*(1-u)
+            raise AssertionError("time lies outside the partition")
+
+        for knot in knots:
+            self.assertAlmostEqual(phi(knot), knot, places=14)
+            self.assertAlmostEqual(derivative(knot), 0.0, places=14)
+        samples = [phi(i / 1000) for i in range(1001)]
+        self.assertTrue(all(a < b for a, b in zip(samples, samples[1:])))
+
+
 class DisplayMathIntegrityTests(unittest.TestCase):
     def test_display_math_contains_no_nested_inline_math_delimiters(self):
         root = Path(__file__).resolve().parents[1]
