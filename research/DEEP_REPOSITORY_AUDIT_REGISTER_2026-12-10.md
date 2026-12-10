@@ -21,7 +21,8 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
 5. Added regression checks for the root, thesis, and master dedications; the thesis bare display-math delimiters; and Theorem I's radius-scaled degenerate values. Strengthened bibliography integrity tests to reject duplicate BibTeX fields.
 6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
-7. Scanned all 12 `.text` manuscript sources for balanced display-math and inline-math delimiters; after the thesis repair, the delimiter counts are balanced in every source. This is a static delimiter check, not a rendered-PDF check.
+7. Repaired a malformed display-math block in Theorem II that enclosed explanatory prose (`From ... one has`) as if it were an equation; synchronized the prose correction across Theorem II, master, and thesis.
+8. Scanned all 12 `.text` manuscript sources for balanced display-math and inline-math delimiters; after the thesis repair, the delimiter counts are balanced in every source. This is a static delimiter check, not a rendered-PDF check.
 8. Repaired the parameterized Theorem IV endpoint-correction family. The fixed-angle rectangle version had a nonconstant zero-width spin retrace, inconsistent with the asserted connector-only zero-target limit. The controlling Gate 5.6 proof and Gate 3b copies now use a fixed finite concatenation of Theorem V's continuous V3 small-translation loops. Each loop is constant at zero target, so the correction family has the required uniform-C0 zero limit and exact displacement. The theorem IV source, I–VI master, I–X thesis, and controlling gate records were synchronized; a regression guard was added.
 9. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
@@ -104,6 +105,7 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
 - `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`
 - `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
+- `manuscripts/Theorem-II/Manuscript_Theorem_II.text`
 - `manuscripts/Theorem-III/Manuscript_Theorem_III.text`
 - `manuscripts/Theorem-VI/Manuscript_Theorem_VI.text`
 - `manuscripts/Theorem-VII/Manuscript_Theorem_VII.text`
