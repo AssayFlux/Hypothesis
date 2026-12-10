@@ -1,5 +1,5 @@
 {
-  "description": "Maps the numbered REFERENCES entries in all six canonical theorem manuscripts to the corresponding key in paper/references.bib. Number order follows each manuscript bibliography.",
+  "description": "Maps the numbered REFERENCES entries in all six canonical theorem manuscripts to the corresponding key in paper/references.bib. Number order follows each manuscript bibliography. This mapping currently covers only theorem-specific numbered reference lists I–VI; canonical theorem manuscripts VII–X have no chapter-local REFERENCES/Bibliography sections as of 10 December 2026 and are intentionally unmapped pending primary-source citation work.",
   "theorems": {
     "Theorem-I": [
       "DirnboeckStachel1997",
@@ -57,5 +57,23 @@
       "Kern2024SkorokhodTopologies",
       "FreemanSwart2026SkorokhodPathSpace"
     ]
+  },
+  "coverage": {
+    "mapped_theorems": [
+      "Theorem-I",
+      "Theorem-II",
+      "Theorem-III",
+      "Theorem-IV",
+      "Theorem-V",
+      "Theorem-VI"
+    ],
+    "unmapped_theorems": [
+      "Theorem-VII",
+      "Theorem-VIII",
+      "Theorem-IX",
+      "Theorem-X"
+    ],
+    "unmapped_reason": "The canonical VII–X manuscript text files currently contain no REFERENCES/Bibliography heading and no explicit DOI/arXiv citation entries. Do not infer references from incidental mentions in proof dossiers; add and verify chapter-level citations first.",
+    "audit_date": "2026-12-10"
   }
 }
