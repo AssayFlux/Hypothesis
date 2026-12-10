@@ -118,10 +118,10 @@ The Gate 5.3–5.4 construction allows precisely such fold events in the scalar 
 The former product-integral construction (w(t)=\prod_{a\in K}(t-a)^2), followed by its normalized cumulative integral, is withdrawn as a proof of corner flattening. It zeros the derivative at source times (a\in K), but a corner of (g\circ\phi) occurs at (\phi^{-1}(a)); in general (\phi^{-1}(K)\ne K).
 
 The finite-corner result itself is valid with a different construction. Let (J=\{a_1,\ldots,a_m\}\subset(0,1)) be the finite set of corners, isolated ties and segment-interval endpoints, and set (a_0=0,a_{m+1}=1). On each ([a_i,a_{i+1}]), put
-[
+\[
 F(u)=3u^2-2u^3,qquad
 \phi(t)=a_i+(a_{i+1}-a_i)F\!\left(\frac{t-a_i}{a_{i+1}-a_i}\right).
-]
+\]
 This defines a strictly increasing (C^1) endpoint-fixing homeomorphism which fixes every (a_i) and has (\phi'(a_i)=0). For a finite-piecewise-(C^1) admissible pose path with bounded one-sided velocities, (g\circ\phi) is globally (C^1): at each (a_i), the one-sided derivatives tend to zero, and the derivative at (a_i) is zero by the local Lipschitz estimate. Because the map fixes every schedule junction and is increasing, each mode interval maps to itself; the homogeneous no-slip equations are preserved by the scalar time change, and zero twist at a tie is segment-compatible.
 
 The homotopy (\phi_s=(1-s)\mathrm{id}+s\phi) fixes all partition points and remains within the finite-corner class. Thus every finite-corner path is homotopic, with complete endpoints fixed, to a path in the original globally (C^1) finite-schedule class. Theorem IV then gives exactly two components in this finite-corner enlargement whenever it is nonempty.
@@ -135,9 +135,9 @@ The former Lemma 6.7 proposed (w(t)=\operatorname{dist}(t,K)^2) and concluded th
 For an explicit one-corner failure, take (K=\{1/3\}), (w(t)=(t-1/3)^2), and normalize its cumulative integral. The resulting map has (\phi(1/3)=1/9\ne1/3). Hence (t_0=\phi^{-1}(1/3)\ne1/3) and (\phi'(t_0)>0). The Lipschitz path (g(t)=|t-1/3|) therefore retains a corner after composition, at (t_0).
 
 There is also a general obstruction for positive-measure exceptional sets. If (K\subset[0,1]) has positive Lebesgue measure and an increasing (C^1) homeomorphism satisfied (\phi'=0) on (E=\phi^{-1}(K)), the one-dimensional area formula would give
-[
+\[
 |K|=|\phi(E)|=\int_E\phi'(t)\,dt=0,
-]
+\]
 a contradiction. Closed nowhere-dense sets can have positive measure, so the former hypothesis “closed nowhere dense” is not enough for that strategy.
 
 **Corrected disposition:** **OPEN.** The earlier Lemma 6.7 is withdrawn. Infinite-switch/Zeno regularization and equal-parity component classification are not established. This does not prove that classification is false; it proves that the recorded flattening argument does not establish it. See [the corrected Gate 6.5–6.6 audit](THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md).
