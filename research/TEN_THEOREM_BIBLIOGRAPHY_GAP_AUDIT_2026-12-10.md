@@ -12,7 +12,7 @@ The ten canonical source manuscripts on branch `Alpha` were fetched directly and
 | II | Numbered REFERENCES list | Mapped |
 | III | Numbered REFERENCES list | Mapped |
 | IV | Numbered REFERENCES list | Mapped |
-| V | Bibliography/prior-art apparatus is referenced in the manuscript; chapter-level list/crosswalk requires normalization | Not represented in the current six-entry crosswalk? |
+| V | Bibliography/prior-art apparatus is present; normalize heading and verify numbered mapping against the source | Mapped, but requires normalization review |
 | VI | Numbered REFERENCES list | Mapped |
 | VII | No REFERENCES/Bibliography heading or DOI/arXiv entry found | Unmapped |
 | VIII | No REFERENCES/Bibliography heading or DOI/arXiv entry found | Unmapped |
