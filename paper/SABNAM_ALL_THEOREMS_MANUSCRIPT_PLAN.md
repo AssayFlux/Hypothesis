@@ -57,7 +57,7 @@ Directory: `manuscripts/Theorem-I/`
 
 **Draft 1 created:** `Manuscript_Theorem_I.text`. It defines the exact convex hull, derives the support minima, proves the point/segment exposed-face classification, treats zero-projection cases, proves tie-segment orthogonality and length, and states the prior-art boundary. Supporting proof-audit and bibliography files are in `Supporting/`.
 
-The internal recheck found no algebraic or logical defect in the declared model. A quantitative 3r-Lipschitz near-tie branch-stability bound is now proved in §6.3 and tested; it certifies the active circle, not active-point coordinates near zero projection. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: complete the full symbol/notation check, expand the literature search, reconcile references, and obtain independent review; the near-tie branch-margin bound is now analytically proved and regression-tested. The PDF has been rebuilt and visually inspected.
+The internal recheck found no algebraic or logical defect in the declared model. A quantitative 3r-Lipschitz near-tie branch-stability bound is now proved in §6.3 and tested; it certifies the active circle, not active-point coordinates near zero projection. This is not external specialist review. The constant sqrt(3)r generator length is known oloid geometry, not claimed as novel. Remaining publication work: complete the full symbol/notation check, expand the literature search, reconcile references, and obtain independent review; the near-tie branch-margin bound is now analytically proved and regression-tested. The 12-PDF artifact was successfully rebuilt at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` (run 48474139017). Text extraction and contact-sheet review cover all 377 pages, but full-resolution inspection of every page remains open.
 
 ### Theorem II — Segment-stratum flow and one-cycle holonomy
 Directory: `manuscripts/Theorem-II/`
@@ -132,7 +132,7 @@ The workflow `.github/workflows/build-manuscript-pdfs.yml` targets ten individua
 
 **Cross-document consistency pass:** an internal structural pass over all six theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The six core theorem sources and I–VI master, ten theorem sources and I–X thesis are present. The latest source corrections are under review in draft PR #4. The current 12-PDF build, page-by-page visual inspection, complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
+The six core theorem sources and I–VI master, ten theorem sources and I–X thesis are present. PR #4 was merged into the canonical `Alpha` branch. The successful 12-PDF build (run 48474139017) is tied to source revision `be70b7767d842fee8f4dbccf34ff595cca92781d`; later source edits require a fresh rebuild. All 377 pages have text-extraction checks and a contact-sheet survey, with master page 16 also inspected at page level, but full-resolution inspection of every page and figure remains open. The complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
 
@@ -140,7 +140,7 @@ No external submission, Zenodo upload, DOI reservation, GitHub release, or tag i
 
 Theorem VI is added as a separate theorem-specific source in the manuscripts/Theorem-VI directory. It formalizes synchronized mode-labelled J1 convergence, exact itinerary matching, homotopy invariance of the reduced mode word, and a dwell-time compactness criterion. It is not a full component classification inside an itinerary stratum, and it does not resolve Zeno schedules. The master manuscript is extended to Theorems I–VI and renamed Master_Manuscript_All_Six_Theorems.text.
 
-The typesetting pipeline now builds seven PDFs: six theorem-specific manuscripts plus the integrated master. The earlier six-PDF production records remain historical and are superseded for the current seven-document set. All PDFs must be rebuilt and the new Theorem VI/master PDFs inspected before the production stage can be called complete.
+The typesetting pipeline was subsequently expanded to 12 PDFs: ten theorem-specific manuscripts, the I–VI master, and the I–X Vancouver thesis. The successful 12-PDF artifact is recorded in the 10 December post-merge publication verification. This 9 December seven-PDF note is historical; the current full-resolution visual gate remains open.
 
 
 ## Prior-art correction for Theorem VI — 9 December 2026
