@@ -17,22 +17,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def circle_support_minima(q):
+def circle_support_minima(q, radius=1.0):
     x, y, z = q
     a = math.hypot(x, y)
     b = math.hypot(y, z)
-    return -0.5 * y - a, 0.5 * y - b
+    return -radius * (0.5 * y + a), radius * (0.5 * y - b)
 
 
-def sampled_circle_minimum(q, circle, samples=4096):
+def sampled_circle_minimum(q, circle, radius=1.0, samples=4096):
     x, y, z = q
     best = float("inf")
     for j in range(samples):
         t = 2.0 * math.pi * j / samples
         if circle == 1:
-            point = (math.cos(t), -0.5 + math.sin(t), 0.0)
+            point = (radius * math.cos(t), radius * (-0.5 + math.sin(t)), 0.0)
         else:
-            point = (0.0, 0.5 + math.cos(t), math.sin(t))
+            point = (0.0, radius * (0.5 + math.cos(t)), radius * math.sin(t))
         value = x * point[0] + y * point[1] + z * point[2]
         best = min(best, value)
     return best
@@ -101,14 +101,17 @@ def tie_direction_and_segment(y, sx, sz):
 def run_checks():
     rng = random.Random(20261209)
     support_error = 0.0
-    for _ in range(120):
-        v = [rng.uniform(-1.0, 1.0) for _ in range(3)]
-        norm = math.sqrt(sum(t * t for t in v))
-        q = tuple(t / norm for t in v)
-        exact = circle_support_minima(q)
-        for index, circle in enumerate((1, 2)):
-            sampled = sampled_circle_minimum(q, circle)
-            support_error = max(support_error, abs(exact[index] - sampled))
+    support_cases = 0
+    for radius in (0.25, 1.0, 3.0):
+        for _ in range(120):
+            v = [rng.uniform(-1.0, 1.0) for _ in range(3)]
+            norm = math.sqrt(sum(t * t for t in v))
+            q = tuple(t / norm for t in v)
+            exact = circle_support_minima(q, radius)
+            for index, circle in enumerate((1, 2)):
+                sampled = sampled_circle_minimum(q, circle, radius)
+                support_error = max(support_error, abs(exact[index] - sampled))
+                support_cases += 1
     assert support_error < 2.0e-5, f"support-minimum sampling error {support_error}"
 
     tie_samples = 0
@@ -202,7 +205,7 @@ def run_checks():
         "checks": {
             "tie_segment_orthogonality_and_length": {"samples": tie_samples, "max_abs_error": tie_error, "tolerance": 2.0e-12},
             "segment_orbit_quartic_and_elliptic_period": {"quartic_samples": 101, "period_error": period_error, "tolerance": 2.0e-12},
-            "support_minima_vs_dense_circle_sampling": {"cases": 240, "max_abs_error": support_error, "tolerance": 2.0e-5},
+            "support_minima_vs_dense_circle_sampling": {"cases": support_cases, "radii": [0.25, 1.0, 3.0], "max_abs_error": support_error, "tolerance": 2.0e-5},
             "strict_chart_support_branch": {"grid_points": 289, "status": "PASS"},
             "local_curvature_F_ac": {"points": 3, "max_abs_error": curvature_error, "tolerance": 2.0e-8},
             "exact_rectangle_holonomy": {"rectangles": 3, "max_abs_error": rectangle_error, "tolerance": 2.0e-10},
