@@ -10,6 +10,12 @@ Canonical branch: Alpha
 Version: Consolidated first draft, 9 December 2026
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
+DEDICATION
+
+To Sabnam Sultana
+
+This work bears the name SABNAM in grateful dedication to Sabnam Sultana. It honours her kind-heartedness, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. Her work as a nurse gives particular meaning to that care: a daily commitment to the well-being and dignity of others. May her name remain beside this mathematical work as a lasting expression of affection, respect, and gratitude. This dedication is personal; it does not attribute authorship, mathematical contribution, review, sponsorship, institutional affiliation, or endorsement to her. Md Safarujjaman alone is responsible for the mathematical statements, derivations, and claims in this manuscript.
+
 ABSTRACT
 
 This master manuscript collects six theorem-specific results concerning the support geometry, segment-stratum kinematics, hybrid endpoint homotopy, path-component classification, and weak homotopy type of a prescribed-control support-contact model built from the convex hull of two equal-radius circles in perpendicular planes. Theorems I and II establish the support-face structure and derive the segment-stratum orbit and one-cycle holonomy. Theorem III gives an explicit endpoint-preserving homotopy for one specified winding-1/winding-3 pair. Theorem IV classifies the components of a finite-schedule globally C1 hybrid path space with fixed complete SE(3) endpoints and uniform C0 topology. Theorem V proves that the orientation projection from this hybrid path space to the ordinary fixed-endpoint SO(3) path space is a weak homotopy equivalence, yielding the weak type ΩSO(3). The six chapters preserve their theorem-specific assumptions, proofs, and verification boundaries. Theorem VI additionally treats the synchronized hybrid J1 topology, where mode itinerary is a homotopy invariant under finite-switch hypotheses. The work concerns a hybrid support-contact model, not the classical simultaneous two-contact rolling model. The internal proof dossiers are complete at the scopes stated in the individual chapters; independent specialist review and exhaustive novelty/priority assessment remain open.
