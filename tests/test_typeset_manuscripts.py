@@ -315,7 +315,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         sources = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text",
+            "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Thesis_Paper.text",
         )
@@ -328,7 +328,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         sources = [
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
             ROOT / "manuscripts" / "Theorem-II" / "Manuscript_Theorem_II.text",
-            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Six_Theorems.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Ten_Theorems.text",
         ]
         for source in sources:
             text = source.read_text(encoding="utf-8")
@@ -355,7 +355,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
         sources = (
             "Theorem-III/Manuscript_Theorem_III.text",
             "Theorem-IV/Manuscript_Theorem_IV.text",
-            "MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text",
+            "MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text",
             "Vancouver Style Thesis Paper/Thesis_Paper.text",
         )
         for relative in sources:
@@ -416,7 +416,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
         self.assertIn('"manuscripts/figures/*.svg"', workflow)
         self.assertIn("manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
-        self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.pdf", workflow)
+        self.assertIn("manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf", workflow)
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
         self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 12)
@@ -430,7 +430,7 @@ class GateFiveOneTests(unittest.TestCase):
             "THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md",
             ROOT / "manuscripts" / "Theorem-IV" / "Manuscript_Theorem_IV.text",
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text",
+            "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Thesis_Paper.text",
         )
@@ -466,7 +466,7 @@ class GateFiveOneTests(unittest.TestCase):
     def test_integrated_front_matter_has_no_orphan_metadata_page(self):
         paths = (
             ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
-            "Master_Manuscript_All_Six_Theorems.text",
+            "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Thesis_Paper.text",
         )
@@ -551,6 +551,30 @@ class PublicationFigureQualityTests(unittest.TestCase):
                 for token in required_content[figure.name]:
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
 
+
+    def test_master_manuscript_contains_all_ten_complete_theorem_chapters(self):
+        master_path = ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Ten_Theorems.text"
+        master = master_path.read_text(encoding="utf-8")
+        self.assertIn("MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)", master)
+        self.assertIn("END OF MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)", master)
+        for numeral, title in [
+            ("I", "POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION"),
+            ("II", "SEGMENT-STRATUM FLOW"),
+            ("III", "ENDPOINT-PRESERVING HOMOTOPY"),
+            ("IV", "FIXED-ENDPOINT PATH-COMPONENT CLASSIFICATION"),
+            ("V", "WEAK HOMOTOPY TYPE"),
+            ("VI", "MODE-ITINERARY RIGIDITY"),
+            ("VII", "SIMULTANEOUS MULTI-CONTACT IMPACT"),
+            ("VIII", "LONG-TIME ENTROPY CRITERION"),
+            ("IX", "DENSITY-DEPENDENT INERTIA"),
+            ("X", "Scale and Frame Covariance"),
+        ]:
+            self.assertIn(title, master, f"missing theorem {numeral} chapter")
+        master_jobs = [job for job in MODULE.JOBS if "MASTER-MANUSCRIPT" in job[0]]
+        self.assertEqual(master_jobs, [
+            ("MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text",
+             "MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf")
+        ])
 
 if __name__ == "__main__":
     unittest.main()
