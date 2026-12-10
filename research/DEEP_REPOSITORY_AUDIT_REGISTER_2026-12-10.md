@@ -143,6 +143,20 @@ The current pass found stale planning/status language in `mathematics/THEOREM_SE
 
 The first PR verification run passed the theorem formula matrix but its core regression job checked out `Alpha` rather than the PR head because the second checkout step retained a hard-coded ref. This was corrected so both jobs now check out the PR revision. The first typesetting test run also exposed two inaccurate dedication-test expectations (one hyphenation mismatch and one master-manuscript wording mismatch); those assertions have been aligned with the actual authored dedication. The PR workflows have been retriggered after these corrections. The initial typesetting run did not reach PDF generation because its source-test step failed. Do not treat the earlier core regression success as validation of the PR source: it tested Alpha.
 
+### F-08 — master PDF contains an orphaned section heading (typesetting correction in progress)
+
+**Severity:** Medium (publication layout).
+
+The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The typesetting adapter now loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A regression test asserts the keep-with-following-content preamble. A fresh build is required to confirm that the orphan is gone; the previous PDF artifact is not the final layout.
+
+### F-09 — repository Markdown link integrity
+
+**Severity:** Low (navigation integrity).
+
+All 99 Markdown files on the audit branch were scanned for relative Markdown links. One stale reference to the removed `Master_Manuscript_All_Five_Theorems.text` filename in `RESEARCH_INDEX.md` was found and corrected to `Master_Manuscript_All_Six_Theorems.text`. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
+
+**Additional action:** Added a regression test that parses all 12 repository SVG files as XML, including the two supplementary research figures outside `manuscripts/figures/`.
+
 ## 7. Remaining audit and synchronization work
 
 1. Build a complete 160-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
