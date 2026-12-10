@@ -101,3 +101,12 @@ PR #4 has been merged into `Alpha`. The verified merge revision is `be70b7767d84
 - The detailed post-merge record is [POST_MERGE_PUBLICATION_VERIFICATION_2026-12-10.md](research/POST_MERGE_PUBLICATION_VERIFICATION_2026-12-10.md).
 
 No global “all clear” is issued. No independent peer review, exhaustive novelty finding, or physical experiment is claimed.
+
+
+## Audit continuation — 10 December 2026, 14:00 IST
+
+- Theorem IV Gate 5.1's boundary tie-stopping map is corrected to a piecewise smoothstep that fixes each actual tie time and has zero derivative there. The correction is synchronized across the controlling proof, Theorem IV manuscript, master, thesis, proof audit and claim register.
+- Theorem-by-theorem workflow [48562103301](https://github.com/AssayFlux/Hypothesis/actions/runs/48562103301) passed all 12 jobs at source commit 342b257edf6ce556771e875d1731f237ef787339. The core regression suite ran 72 tests. These are implementation/regression checks, not proof certification.
+- Visual review found and repaired long repository-path clipping, a long hybrid-path bibliography URL, code-line clipping in the integrated master, and a crowded thesis running header. The shared PDF builder now wraps path bullets and code blocks and uses concise running headers. The corrected 12-PDF build is tracked by [run 48562103332](https://github.com/AssayFlux/Hypothesis/actions/runs/48562103332); do not treat an earlier artifact as the final publication copy until this run succeeds and its PDFs are inspected.
+- Targeted primary-source checks were added to the final remaining-gates audit, including recent 2026 oloid dynamics literature. They do not constitute exhaustive novelty/priority or complete bibliography verification.
+- Still open: full semantic line-by-line review of every repository file; independent external specialist review; exhaustive citation-chain/database/priority searches; specimen-specific calibration and experiments for VII–IX; and full-resolution inspection of every page and figure in the final rebuilt PDFs. These require external expertise, physical specimens/data, or additional manual review. No peer-review, novelty, experiment, or publication-ready claim is made.
