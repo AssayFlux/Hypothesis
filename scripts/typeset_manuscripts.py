@@ -425,6 +425,15 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
         'header-includes:\n'
         "  - '\\usepackage{needspace}'\n"
         "  - '\\usepackage{xurl}'\n"
+        "  - '\\usepackage{listings}'\n"
+        "  - '\\lstset{breaklines=true,breakatwhitespace=false,columns=fullflexible,basicstyle=\\ttfamily\\small}'\n"
+        "  - '\\usepackage{fancyhdr}'\n"
+        "  - '\\pagestyle{fancy}'\n"
+        "  - '\\fancyhf{}'\n"
+        "  - '\\fancyhead[L]{\\footnotesize SABNAM}'\n"
+        "  - '\\fancyhead[R]{\\footnotesize\\thepage}'\n"
+        "  - '\\renewcommand{\\headrulewidth}{0pt}'\n"
+        "  - '\\fancypagestyle{plain}{\\fancyhf{}\\fancyhead[L]{\\footnotesize SABNAM}\\fancyhead[R]{\\footnotesize\\thepage}}'\n"
         "  - '\\usepackage{etoolbox}'\n"
         "  - '\\pretocmd{\\chapter}{\\Needspace{8\\baselineskip}}{}{}'\n"
         "  - '\\pretocmd{\\section}{\\Needspace{6\\baselineskip}}{}{}'\n"
@@ -483,7 +492,7 @@ def main() -> None:
             command = [
                 "pandoc", str(temp_path),
                 f"--from={PANDOC_FROM}",
-                "--pdf-engine=xelatex", "--toc",
+                "--pdf-engine=xelatex", "--listings", "--toc",
                 "--standalone", "--output", str(output),
             ]
             subprocess.run(command, check=True, cwd=source.parent)
