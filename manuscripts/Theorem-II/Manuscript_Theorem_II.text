@@ -106,7 +106,7 @@ where kappa is a scalar kinematic control. This is not a friction law or a dynam
 
 THEOREM II
 
-For the unit-radius oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
+For the radius-r oloid support model, let q(t) remain on Sigma during a positive-duration segment-contact interval and impose the ideal segment no-slip constraint with prescribed scalar control kappa(t). Define normalized orbit time
 
 
 \[
@@ -502,7 +502,6 @@ The result is therefore presented as a model-specific derivation/reparameterizat
 This theorem does not establish:
 
 - a force-driven or friction-selected rolling law;
-- existence of a production segment-orbit integrator;
 - a production segment-orbit integrator or end-to-end deployment; the standalone quaternion-lift regression is supplementary numerical evidence only;
 - a classification of the full hybrid path space (that is the subject of Theorems III–V);
 - a theorem for other convex bodies;
@@ -519,10 +518,10 @@ Internal derivation status:
 - Quartic first integral and elliptic period: re-derived.
 - Ruling-angle differential equation: independently checked in two derivations.
 - \(\mathrm{SO}(3)\) return and \(\mathrm{SU}(2)\) sign: derived from standard spherical holonomy and equal-area argument.
-- Standalone 4,096-step RK4 lift regression: support direction returns and the quaternion lift ends at the negative initial lift within \(10^{-9}\); this checks the body-angular-velocity/quaternion convention, not the analytic proof.
+- Standalone 4,096-step RK4 body-angular-velocity/quaternion-lift regression: support direction returns and the quaternion lift ends at the negative initial lift within \(10^{-9}\); this checks the body-angular-velocity/quaternion convention, not the analytic proof.
 - One-cycle translation: derived by an angular integral and cross-checked by a separate four-lobe phase assembly.
 - Reference-pose translation: exact phase correction reconciled.
-- Standalone body-angular-velocity to quaternion-lift RK4 regression: added; the numerical endpoint is the negative initial lift, consistent with the analytic \(2\pi\) lift argument.
+\(2\pi\) lift argument.
 
 Remaining checks:
 
