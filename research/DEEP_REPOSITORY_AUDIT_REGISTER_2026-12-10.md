@@ -431,3 +431,37 @@ These targeted checks improve the prior-art comparison but are not exhaustive Ma
 - Exhaustive novelty/priority and full primary-source bibliography verification: OPEN.
 - Specimen-specific calibration and physical experiments for Theorems VII–IX: OPEN / external physical work required.
 - No global “all clear”, independent peer-review sign-off, exhaustive novelty finding, or physical-validation claim is issued.
+
+
+## 16. Live Alpha audit reconciliation — 10 December 2026, 15:48 UTC
+
+This entry supersedes earlier statements in this register that the canonical master contains only Theorems I–VI or that the source-matched ten-theorem PDF build is pending. The live Alpha head at the start of this pass was `e078078f28e00073c451389717b9bc2a5ce10f66`. It contains the all-ten-theorem master source and PDF. The latest recorded build-and-publication run is [48577835580](https://github.com/AssayFlux/Hypothesis/actions/runs/48577835580), with both build and PDF-sync jobs successful. The latest recorded theorem regression run is [48577767021](https://github.com/AssayFlux/Hypothesis/actions/runs/48577767021), with all 12 jobs successful and 75 core tests reported.
+
+### 16.1 Current manuscript and bibliography crosswalk findings
+
+The ten canonical theorem source files were fetched from Alpha and inspected for bibliography sections. Theorem I–VI contain numbered REFERENCES sections; the existing `paper/theorem_bibliography_crosswalk.json` maps only those six theorem bibliographies. Theorem VII, VIII, IX and X currently contain no REFERENCES or Bibliography section and no DOI/arXiv citation entries. Their proof/closure dossiers and scope statements do cite or discuss prior work elsewhere in the repository, but that is not a substitute for chapter-local references and an explicit source-to-claim map.
+
+Accordingly, the six-theorem crosswalk is not a complete ten-theorem bibliography crosswalk. Do not populate VII–X with guessed references. Add chapter-level citations from primary sources, then map each numbered reference to verified BibTeX keys and check that each citation supports the claim attached to it. A detailed finding is recorded in `research/TEN_THEOREM_BIBLIOGRAPHY_GAP_AUDIT_2026-12-10.md`.
+
+### 16.2 Status of this pass
+
+- Confirmed the current Alpha branch and tracked-file count (162 blobs) from the repository tree.
+- Re-fetched all ten canonical theorem manuscript text files and checked for bibliography headings and explicit DOI/arXiv citations.
+- Re-fetched the audit register, remaining-gates audit, status board, bibliography file and existing crosswalk.
+- Confirmed that the status board's older workflow run identifiers and its description of the six-result core master are historical and must not be read as the latest ten-theorem production status.
+- This pass did not semantically inspect every line of all 162 tracked blobs. The full line-by-line audit remains open; the inventory count is not a completion certificate.
+- No independent external specialist review, physical experiment, exhaustive novelty search, or full primary-source citation audit was performed in this pass.
+
+### 16.3 Updated disposition
+
+- Ten-theorem master source/PDF and source-matched publication workflow: **built and published; latest recorded run green**.
+- Theorem/core regression workflow: **latest recorded run green (12/12 jobs; 75 core tests)**.
+- Ten-theorem bibliography completeness: **OPEN; VII–X currently have no chapter-local reference lists**.
+- Semantic line-by-line review of all 162 tracked blobs: **OPEN**.
+- Independent proof verification: **OPEN; external specialist participation required**.
+- Exhaustive novelty/priority review: **OPEN**.
+- Primary-source bibliographic verification and claim-support review: **OPEN**.
+- Specimen-specific physical experiments/calibration for VII–IX: **OPEN; laboratory work required**.
+- Full-resolution inspection of every current PDF page/equation and every raw SVG: **OPEN**. Earlier contact-sheet and selected-page checks do not close this gate.
+
+No global all-clear, independent proof sign-off, novelty clearance, experimental validation, or publication-readiness certification is issued.
