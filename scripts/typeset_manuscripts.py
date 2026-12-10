@@ -409,6 +409,13 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
         'geometry: margin=25mm\n'
         'fontsize: 11pt\n'
         'papersize: a4\n'
+        'header-includes:\n'
+        "  - '\\usepackage{needspace}'\n"
+        "  - '\\usepackage{etoolbox}'\n"
+        "  - '\\pretocmd{\\chapter}{\\Needspace{8\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\\section}{\\Needspace{6\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\\subsection}{\\Needspace{4\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\\subsubsection}{\\Needspace{3\\baselineskip}}{}{}'\n"
         f'{front_matter_lists}'
         'mainfont: "lmroman10-regular"\n'
         'mainfontoptions:\n'
