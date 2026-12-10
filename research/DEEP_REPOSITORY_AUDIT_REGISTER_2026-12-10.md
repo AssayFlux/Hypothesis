@@ -465,3 +465,10 @@ Accordingly, the six-theorem crosswalk is not a complete ten-theorem bibliograph
 - Full-resolution inspection of every current PDF page/equation and every raw SVG: **OPEN**. Earlier contact-sheet and selected-page checks do not close this gate.
 
 No global all-clear, independent proof sign-off, novelty clearance, experimental validation, or publication-readiness certification is issued.
+
+
+### 16.4 Current artifact structural and contact-sheet inspection
+
+The successful 12-PDF artifact from run 48577835580 was unpacked and the current all-ten master PDF was checked with PyMuPDF. The master contains 128 pages and 263,070 extracted characters. Every page has extractable text; no blank/near-empty pages were detected by the text threshold, no Unicode replacement characters were found, and no extracted text block extends outside the page rectangle. A four-sheet contact-sheet pass visually covered all 128 master pages, including the contents, dedication, theorem I–X chapters, embedded figures and appendices. The overall page sequence, typography, figure placement and section transitions appear coherent at contact-sheet scale.
+
+This is **not** a claim of high-resolution inspection of every equation, glyph, figure label or raw SVG. Selected-page high-resolution inspection and source-SVG inspection remain open. The PDF structural check is specific to the artifact from run 48577835580; it does not certify every PDF in every repository revision.
