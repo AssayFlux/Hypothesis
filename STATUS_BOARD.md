@@ -117,3 +117,16 @@ No global “all clear” is issued. No independent peer review, exhaustive nove
 - Latest theorem-verification run [48564853675](https://github.com/AssayFlux/Hypothesis/actions/runs/48564853675) passed all 12 jobs at source commit 242e4eb03884cb8a06975fb81cb6f1568d48a462; the core suite ran 73 tests.
 - The final URL/relative-proof-path cleanup is included in that source revision. The matching PDF build [48564853646](https://github.com/AssayFlux/Hypothesis/actions/runs/48564853646) is running. Earlier PDFs are not the final source-matched artifact.
 - The final rebuild must still be checked for empty pages, text overflow, clipped code/URLs/paths, and page/header collisions. Full-resolution inspection of every equation and figure remains a separate manual gate.
+
+
+## Final source-matched publication checkpoint — 10 December 2026, 14:45 UTC
+
+- Alpha HEAD: d12ba7a25eab1c39e8b4ef9795550b143397bb7f.
+- Theorem verification 48570452372: all 12 jobs passed; 74 core tests.
+- PDF build and synchronization 48570452244: success. Twelve PDFs (378 pages) were generated from source d7ad981316df57bd51216314376650d5c3e260d2 and committed at d12ba7a. All 12 committed PDF blobs match the artifact byte-for-byte.
+- A long inline-code proof-path overflow found in Theorem V p.29 and thesis p.92 was fixed. The new artifact has zero out-of-page text blocks, zero empty pages, and zero replacement characters; both formerly affected pages were rechecked at high resolution.
+- All 378 pages received contact-sheet review and all ten theorem figure pages received high-resolution review. Full-resolution inspection of every page and every raw SVG remains open.
+- The repository-wide semantic line-by-line review, independent specialist proof review, exhaustive novelty/priority and primary-source bibliography checks, and specimen-specific physical calibration/experiments for VII–IX remain open. Passing CI and PDF checks do not certify the proofs or physical models.
+- The targeted prior-art check re-confirms existing work on classical oloid rolling, hybrid Skorokhod trajectory spaces, horizontal path-space fibrations, and simultaneous-impact complementarity. The manuscripts distinguish their declared model-specific results; exhaustive priority is not established.
+
+No global “all clear” or publication-ready certification is issued.
