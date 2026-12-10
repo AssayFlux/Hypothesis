@@ -147,7 +147,7 @@ The first PR verification run passed the theorem formula matrix but its core reg
 
 **Severity:** Medium (publication layout).
 
-The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The typesetting adapter now loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A regression test asserts the keep-with-following-content preamble. A fresh build is required to confirm that the orphan is gone; the previous PDF artifact is not the final layout.
+The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The source review traced the orphan to a redundant `3. MAIN THEOREM` section label immediately followed by the actual `THEOREM I` title. That duplicate label has been removed from the individual Theorem I source, master and thesis, with a regression assertion preventing its return. The typesetting adapter also loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A fresh build is required to confirm the corrected layout; the previous PDF artifact is not the final layout.
 
 ### F-09 — repository Markdown link integrity
 
