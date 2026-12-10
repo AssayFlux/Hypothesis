@@ -93,3 +93,26 @@ No cryptographic hardness, one-wayness, collision resistance, post-quantum secur
 ## 6. Reproducibility
 
 Run the repository unit suite and the Alpha XeLaTeX manuscript workflow. Passing tests establish only the tested implementation and document constraints. They do not establish mathematical truth, novelty, physical validity, or independent reproducibility.
+
+
+## 7. Targeted source checks added on 10 December 2026
+
+The following primary or institutional records were opened during the continued audit:
+
+- Dirnböck and Stachel, The Development of the Oloid (1997), publisher-hosted Journal for Geometry and Graphics PDF: https://www.heldermann-verlag.de/jgg/jgg01_05/jgg0113.pdf. The paper treats the oloid's geometry, developable surface and explicit classical rolling motion.
+- Kuleshov, Hubbard, Peterson and Gede, Motion of the oloid on the horizontal plane (2011), journal record and full-text links: https://nd.ics.org.ru/nd1104006/ and https://www.mathnet.ru/php/archive.phtml?jrnid=nd&option_lang=eng&paperid=294&wshow=paper. The authors describe the classical two-contact no-slip motion as integrable/essentially holonomic; this must not be conflated with the repository's declared hybrid point/segment path space.
+- Boarotto and Lerario, Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry (2017), journal PDF: https://intlpress.com/site/pub/files/_fulltext/journals/cag/2017/0025/0002/CAG-2017-0025-0002-a001.pdf. Their endpoint maps are Hurewicz fibrations under their stated horizontal/affine-control hypotheses and W1,p topology; the theorem is a close conceptual neighbour, not an automatic transfer to the present model.
+- Lawson and Kizil, Homotopy Path Spaces for Families of Admissible Paths (2017), institutional record: https://repository.lsu.edu/mathematics_pubs/577/.
+- Davoren and Epstein, Topologies and convergence in general hybrid path spaces (MTNS 2008), original conference paper: https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf.
+- Rakshit and Chatterjee, Scalar generalization of Newtonian restitution for simultaneous impact (2015), publisher record: https://www.sciencedirect.com/science/article/abs/pii/S0020740315003082. It explicitly notes that fundamental impact restrictions do not uniquely determine an outcome without additional modeling assumptions; this supports the manuscript's strict model-specific restitution boundary.
+- Hyttinen et al., A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity (2024), publisher record: https://link.springer.com/article/10.1007/s11043-023-09650-8. This is richer tyre/contact thermodynamics, not a validation of the repository's one-coordinate lumped model.
+- Huisman, The moment of inertia tensor of an oloid (2026), arXiv: https://arxiv.org/abs/2603.15145. It derives the uniform-density inertia tensor; the repository's density-profile perturbation result must be framed as an extension of that baseline, not as the first oloid inertia calculation.
+- Flapper et al., Settling dynamics of an oloid (online 30 November 2026), Cambridge Journal of Fluid Mechanics: https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/settling-dynamics-of-an-oloid/A6DC0A43481AFF908559FCA8CB7FD269. This recent experimental/numerical dynamics study is relevant physical prior art but addresses fluid-coupled settling, not the finite-schedule hybrid path-space classification.
+
+These checks improve source traceability and sharpen the prior-art boundaries. They do NOT complete field-by-field verification of every bibliography item, citation support, citation chaining, MathSciNet/zbMATH review, dissertation/non-English search, or an exhaustive priority search. No novelty or priority conclusion is made.
+
+## 8. Typesetting inspection finding
+
+The fresh artifact for source revision 9d20562171399905e9b763c7fc7705487babd815 contained all 12 PDFs and 378 pages. Contact sheets were rendered for all 12 files and reviewed. The review exposed clipped unbreakable bibliography URLs and long repository-proof filenames in Theorems III–V and the integrated documents. The shared typesetting adapter was changed to format repository-record bullets with breakable TeX path tokens and to load xurl for long URLs. Regression tests were added for both behaviors. The updated test workflow passed at commit 44ce1180cbd9bf55d8a1d511040215c98cec0fd1; the corresponding fresh PDF rebuild is tracked separately and must pass before the corrected PDFs can be called final. The 9d205621 artifact is superseded for publication use because its clipping defect is known.
+
+A contact-sheet review is a visual screening pass, not a full-resolution page-by-page examination. After the corrected rebuild, the output still needs automated page-boundary checks and high-resolution review of the pages containing references, repository records, equations, and figures. The master and thesis are long documents, so their full-resolution review is not claimed complete.
