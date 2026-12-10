@@ -21,7 +21,8 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
 5. Added regression checks for the root, thesis, and master dedications; the thesis bare display-math delimiters; and Theorem I's radius-scaled degenerate values. Strengthened bibliography integrity tests to reject duplicate BibTeX fields.
 6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
-7. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+7. Scanned all 12 `.text` manuscript sources for balanced display-math and inline-math delimiters; after the thesis repair, the delimiter counts are balanced in every source. This is a static delimiter check, not a rendered-PDF check.
+8. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
 The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
 
@@ -117,7 +118,7 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md`
 - the two GitHub Actions workflows, the typesetting adapter, the theorem regression scripts, selected physical-model regression scripts, `tests/test_vancouver_thesis.py`, `tests/test_bibliography_integrity.py`, `paper/references.bib`, `paper/theorem_bibliography_crosswalk.json`, and root `DEDICATION.md`.
 
-This list records reviewed inputs, not completed review of all files in those directories.
+This list records reviewed inputs, not completed review of all files in those directories. The current pass has also examined the Theorem III tie-stopping/translation-correction construction, the Theorem IV Gates 2 and 5 chain, Theorem V's local steering and Serre-fibration argument, Theorem VI's synchronized J1 criterion, and the principal derivations in Theorems VII–X. No counterexample was identified in the inspected VII–X algebraic closures; this is not independent specialist certification.
 
 ## 5. Remaining audit and synchronization work
 
