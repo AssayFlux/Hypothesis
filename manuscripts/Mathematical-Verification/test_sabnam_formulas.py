@@ -146,7 +146,7 @@ def run_checks():
             m1, m2 = circle_support_minima(q)
             assert m2 < m1, f"claimed strict chart lost dominance at {(a, b)}"
 
-    # Curvature F_ac = d_c A_a - d_a A_c in the documented coordinate order.
+    # Curvature F_ac = d_a A_c - d_c A_a in the documented coordinate order.
     h = 1.0e-6
     curvature_error = 0.0
     for a, b, c in ((0.02, 0.03, 0.04), (-0.05, 0.02, 0.07), (0.08, -0.04, -0.06)):
