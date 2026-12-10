@@ -279,3 +279,18 @@ This is a substantive cross-document consistency defect, not a mathematical defe
 ## Additional source-level correction — Theorem IV path-space specification (10 December 2026)
 
 A focused source inspection of `research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md` found two documentation defects: (1) the sentence describing Theorem I's support-face classification was duplicated verbatim; and (2) 21 display equations used bare square-bracket lines rather than Markdown/LaTeX display delimiters. Both were corrected in commit `5d38e25edab8afe900e90bb8317eadea3f211822`. The mathematical expressions were not changed. The corrected file was re-fetched for integrity. This is a concrete source correction, not evidence that the remaining repository files have all been audited.
+
+## Markdown source-format sweep — 10 December 2026
+
+A repository-wide pass fetched and checked all 100 tracked Markdown files for (a) bare square-bracket display-math delimiter lines, (b) unmatched fenced-code delimiters, and (c) unmatched proper `\\[` / `\\]` display delimiters. The sweep found malformed bare display delimiters in eight additional files; all were converted to proper display delimiters without changing equation contents:
+
+- `research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md` — 3 display pairs;
+- `research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md` — 2 display pairs;
+- `research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md` — 10 display pairs;
+- `research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md` — 2 display pairs;
+- `research/theorem/THEOREM_IX_DENSITY_INERTIA_LYAPUNOV_MARGIN_2026-12-09.md` — 4 display pairs;
+- `research/theorem/THEOREM_VIII_LONG_TIME_ENTROPY_CRITERION_2026-12-09.md` — 3 display pairs;
+- `research/theorem/THEOREM_VII_MULTI_CONTACT_IMPACT_PROOF_2026-12-09.md` — 4 display pairs;
+- `research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md` — 1 display pair.
+
+Together with the previously recorded Theorem IV path-space specification correction, nine Markdown files in this sweep/correction sequence had malformed display delimiters or duplicate prose corrected. The sweep found no unmatched fenced-code blocks or unmatched properly formed display delimiters in the scanned files. This was a format-integrity pass, not a semantic proof review of all 100 files. The edits were committed individually to `Alpha`; the eight latest correction commits end at `f0aa717c843c8f03347ebe1c40cbb111a842df4d`.
