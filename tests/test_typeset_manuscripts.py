@@ -263,6 +263,18 @@ if __name__ == "__main__":
 
 
 class ManuscriptFigureIntegrationTests(unittest.TestCase):
+    def test_theorem_i_does_not_duplicate_the_main_theorem_heading(self):
+        sources = (
+            ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
+            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            "Master_Manuscript_All_Six_Theorems.text",
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Thesis_Paper.text",
+        )
+        for source in sources:
+            body = source.read_text(encoding="utf-8")
+            self.assertNotIn("\\n3. MAIN THEOREM\\n", body, str(source))
+
     def test_theorem_i_and_ii_key_formulas_are_typeset_as_math(self):
         sources = [
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
