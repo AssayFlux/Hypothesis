@@ -121,7 +121,7 @@ No global “all clear” is issued. No independent peer review, exhaustive nove
 
 ## Final source-matched publication checkpoint — 10 December 2026, 14:45 UTC
 
-- Alpha HEAD: d12ba7a25eab1c39e8b4ef9795550b143397bb7f.
+- PDF synchronization commit: d12ba7a25eab1c39e8b4ef9795550b143397bb7f; later commits update audit/status documentation only.
 - Theorem verification 48570452372: all 12 jobs passed; 74 core tests.
 - PDF build and synchronization 48570452244: success. Twelve PDFs (378 pages) were generated from source d7ad981316df57bd51216314376650d5c3e260d2 and committed at d12ba7a. All 12 committed PDF blobs match the artifact byte-for-byte.
 - A long inline-code proof-path overflow found in Theorem V p.29 and thesis p.92 was fixed. The new artifact has zero out-of-page text blocks, zero empty pages, and zero replacement characters; both formerly affected pages were rechecked at high resolution.
