@@ -275,3 +275,7 @@ The current tree contains 148 readable text/source/vector files (Markdown, `.tex
 During direct comparison of current `README.md`, `STATUS_BOARD.md`, `GOVERNANCE.md`, and `CONTRIBUTING.md`, README line 61 still stated that PR #4 was a draft, unmerged, and isolated on a noncanonical branch. This contradicted the recorded merge into Alpha and the status-board supersession note. Corrected the stale README paragraph on Alpha in commit `3012f89ecf41966eeee5a7a00d89f79aab231636`; the paragraph now says PR #4 was merged into Alpha. The governance rule prohibiting pull requests remains in force for future work; the historical PR process is not silently treated as a standing exception.
 
 This is a substantive cross-document consistency defect, not a mathematical defect. The correction was verified by fetching the updated README after commit.
+
+## Additional source-level correction — Theorem IV path-space specification (10 December 2026)
+
+A focused source inspection of `research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md` found two documentation defects: (1) the sentence describing Theorem I's support-face classification was duplicated verbatim; and (2) 21 display equations used bare square-bracket lines rather than Markdown/LaTeX display delimiters. Both were corrected in commit `5d38e25edab8afe900e90bb8317eadea3f211822`. The mathematical expressions were not changed. The corrected file was re-fetched for integrity. This is a concrete source correction, not evidence that the remaining repository files have all been audited.
