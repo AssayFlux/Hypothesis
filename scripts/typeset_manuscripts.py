@@ -387,7 +387,7 @@ def shorten_bare_urls(body: str) -> str:
     """Render bare source URLs as compact clickable labels to prevent line overflow."""
     output = []
     in_fence = False
-    url_pattern = re.compile(r"(?<!\\]\\()(https?://[^\\s<>()]+)")
+    url_pattern = re.compile(r"(?<!\]\()(https?://[^\s<>()]+)")
     for line in body.splitlines():
         stripped = line.strip()
         if stripped.startswith("~~~") or stripped.startswith(chr(96) * 3):
