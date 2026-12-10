@@ -22,10 +22,12 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn("papersize: a4", markdown)
 
     def test_long_repository_paths_are_typeset_with_break_opportunities(self):
-        source = "- research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md"
-        result = MODULE.wrap_repository_path_bullets(source)
-        self.assertIn(r"\path{research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md}", result)
-        self.assertNotIn("- research/theorem/", result)
+        path = "research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md"
+        bullet = MODULE.wrap_repository_path_bullets("- " + path)
+        inline = MODULE.wrap_repository_path_bullets("See (" + path + ") for the full proof.")
+        self.assertIn(r"\path{" + path + "}", bullet)
+        self.assertIn(r"\path{" + path + "}", inline)
+        self.assertNotIn("- research/theorem/", bullet)
 
     def test_bare_urls_use_compact_clickable_labels_outside_code(self):
         fence = chr(96) * 3
