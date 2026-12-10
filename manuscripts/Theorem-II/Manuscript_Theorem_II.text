@@ -521,7 +521,6 @@ Internal derivation status:
 - Standalone 4,096-step RK4 body-angular-velocity/quaternion-lift regression: support direction returns and the quaternion lift ends at the negative initial lift within \(10^{-9}\); this checks the body-angular-velocity/quaternion convention, not the analytic proof.
 - One-cycle translation: derived by an angular integral and cross-checked by a separate four-lobe phase assembly.
 - Reference-pose translation: exact phase correction reconciled.
-\(2\pi\) lift argument.
 
 Remaining checks:
 
