@@ -41,7 +41,7 @@ The two manuscript PDFs have not yet been rebuilt from these source edits. No PD
 
 **Required correction:** Keep analytical proof dossiers authoritative. Rename or describe these scripts as narrowly scoped regression/smoke checks; add executable checks for concrete formulas and invariants where feasible; never report their PASS status as proof of a theorem.
 
-**Action taken:** The Theorem III regression now samples the explicit based quaternion homotopy on a finite parameter grid and checks unit norm and fixed boundary data. The Theorem IV and V scripts now state in their output that they are only Z2 arithmetic and standard homotopy-group bookkeeping smoke tests. The CI matrix label has been changed from “independent theorem formula suites” to “theorem-specific regression suites (not proofs).”
+**Action taken:** The Theorem III regression now samples the explicit based quaternion homotopy on a finite parameter grid and checks unit norm and fixed boundary data. The Theorem IV and V scripts now state in their output that they are only Z2 arithmetic and standard homotopy-group bookkeeping smoke tests. The Theorem VI unit-test module now explicitly labels its checks as finite regressions for reduced itinerary, switch matching and dwell-count formulas, not proof of the hybrid-J1 theorem. The CI matrix label has been changed from “independent theorem formula suites” to “theorem-specific regression suites (not proofs).”
 
 ### F-02 — verification workflows do not run automatically on the audit branch or pull requests
 
