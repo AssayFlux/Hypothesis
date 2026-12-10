@@ -33,13 +33,6 @@ Three model-specific physical extensions remain logically separate from the kine
 
 **Keywords:** oloid; convex support geometry; exposed face; hybrid no-slip kinematics; geometric phase; holonomy; path-space topology; weak homotopy equivalence; synchronized Skorokhod topology; impact complementarity; entropy production; inertia perturbation; rigid-body stability.
 
-# Author and scope declaration
-
-**Sole research author:** Md Safarujjaman.  
-**ORCID:** [0009-0003-0132-332X](https://orcid.org/0009-0003-0132-332X).
-
-No university, laboratory, funding body, or external reviewer is claimed as an institutional sponsor or verifier. “Internally proved” refers to arguments recorded for the stated mathematical models; it does not mean peer-reviewed, externally certified, accepted, or independently reproduced.
-
 # 1. Support-face geometry of the perpendicular-circle convex hull
 
 For \(r>0\), define
@@ -540,6 +533,8 @@ The contribution is the explicit separation of these assumptions and the derivat
 \(T\): absolute temperature.
 
 # Appendix B. Reproducibility and audit record
+
+**Author and provenance.** Md Safarujjaman (ORCID: [0009-0003-0132-332X](https://orcid.org/0009-0003-0132-332X)) is the sole research author. No university, laboratory, funding body, or external reviewer is claimed as an institutional sponsor or verifier. “Internally proved” refers to arguments recorded for the stated mathematical models; it does not mean peer-reviewed, externally certified, accepted, or independently reproduced.
 
 Source documents, proof dossiers, and numerical regression workflows are maintained in AssayFlux/Hypothesis on branch Alpha. Canonical individual manuscripts and verification scripts remain separate source records; this integrated thesis is a synthesis and does not replace those detailed dossiers. The thesis figures are the repository's ten vector plates. The typesetting workflow uses Pandoc and XeLaTeX with Latin Modern text and mathematics fonts, A4 paper, 11-point body text, and 25 mm margins.
 
