@@ -35,10 +35,11 @@
 
 ## Verification and manuscript production
 
-- The latest full verification passed in [run 48338172454](https://github.com/AssayFlux/Hypothesis/actions/runs/48338172454): all 12 jobs succeeded, including 43 repository unit tests, the ten-manuscript/ten-figure integration checks, including Theorem X's scale/frame covariance diagram and PDF build entry, and the conservative-potential/variable-inertia rolling-energy regression. New physical suites: VII tested 720 tie configurations, contact-row rank, affine normal velocity and exact line-measure reduction; VIII verified coast-down energy/thermal bounds and finite entropy plus the driven steady state and positive entropy rate; IX checked the exact density-to-inertia expansion, principal-gap margin, intermediate-axis growth and the new growth-rate sensitivity/crossing formula. Existing theorem I–VI, X and core I–II regressions also passed.
-- The ten-manuscript XeLaTeX build [run 48337620150](https://github.com/AssayFlux/Hypothesis/actions/runs/48337620150) completed successfully. It generated and committed ten individual theorem PDFs (I–X) plus the six-result core master (11 PDFs total) to Alpha at commit `4b56b77cca9728fbd3ae275c530722bb1710e5c5`. The build artifact `sabnam-typeset-pdfs` is available until 23 December 2026. The ref-race retry succeeded.
-- These workflows establish execution and typesetting only. They do not prove the mathematical statements.
-- VII–IX now have separate physical-model theorem statements, proof dossiers, and independent physical regression scripts. VII's tie-segment geometry/rank closure, VIII's named rolling-resistance/thermal model, and IX's density-dependent torque-free flight model are analytically established at their declared scopes; their independent physical regression suites passed in run 48336588203. Material calibration, friction/compliance, and continuous-contact variable-mass dynamics remain open. X is internally proved as a scale/frame covariance theorem. At this audit checkpoint the ten individual manuscripts and six-result core master were typeset. An integrated Vancouver-style thesis source has since been authored; its PDF build and visual review remain pending.
+- The latest theorem-by-theorem verification passed in [run 48465693038](https://github.com/AssayFlux/Hypothesis/actions/runs/48465693038): all 12 theorem/core jobs succeeded. The core publication suite ran 56 tests, including full ten-chapter thesis-body integration, proof-dossier markers, theorem III contact/radius correction, theorem VI terminal-mode convention, title metadata, figure inclusion, Vancouver chapter references and typesetting integrity.
+- The integrated thesis PDF build passed in [run 48466017388](https://github.com/AssayFlux/Hypothesis/actions/runs/48466017388). The workflow generated ten individual theorem PDFs, the six-result core master, and the integrated thesis PDF; it uploaded the 12-file artifact and committed the generated PDFs to Alpha at commit `7d37267d648c3883d8ef13420b45d7fa23ed1bc3`.
+- The integrated SABNAM thesis PDF is 972,161 bytes. Its source is approximately 296,000 characters and contains the complete bodies of Theorems I–X, ten theorem-specific vector figures, and eight supplementary proof dossiers. The title states the full form SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics.
+- These workflows establish source integration, encoded regression checks and successful PDF generation. They do not prove the mathematical statements or substitute for independent specialist review.
+- VII–IX remain bounded to their declared physical models. Material calibration, friction/compliance, spatial viscoelasticity, time-dependent mass flux and continuous-contact rolling stability remain open. Independent proof review, exhaustive novelty/priority review and specimen-specific physical validation remain external gates.
 
 ## Figure and typesetting update — 9 December 2026
 
@@ -67,24 +68,16 @@
 No DOI deposit, release, external submission or professor-review package is authorized without explicit approval.
 
 
-## Integrated Vancouver-style thesis — 9 December 2026
+## Integrated SABNAM thesis — 10 December 2026
 
-- Added the source manuscript at manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text and configured the Alpha PDF workflow to generate and commit its PDF counterpart.
-- The integrated work presents all ten research results in one continuous thesis with descriptive chapter titles; Roman-number labels have been removed from the ten figure plates.
-- Author: Md Safarujjaman; ORCID: 0009-0003-0132-332X; dedication preserved from DEDICATION.md.
-- References are consolidated into one numbered Vancouver-style bibliography. Bibliographic structural completeness does not replace field-by-field primary-source verification.
-- The thesis retains separate model boundaries for hybrid kinematics, frictionless common-restitution impact, calibrated one-coordinate rolling resistance and lumped thermal dynamics, frozen-density torque-free flight, and scale/frame covariance.
-- It is an internally assembled thesis edition. Independent specialist proof review, claim-specific novelty/priority review, and physical calibration remain open. Tests and PDF production verify software/document behaviour, not mathematical truth.
-
-
-### Previous thesis build verification — 9 December 2026 (superseded by 10 December source edits)
-
-- Alpha build workflow run 48370758517 completed successfully and committed the final PDF.
-- Previous output at that build: manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf (32 A4 pages; 521,469 bytes).
-- Visual checks recorded for that previous output: title page includes Md Safarujjaman and ORCID; dedication begins cleanly after the contents; figure captions have one numbering layer; all ten vector figures are embedded; the PDF text contains no Roman-number theorem labels.
-- Previous regression suite: 49 tests passed, including thesis metadata, numbered Vancouver references, and all ten figure links. The current post-audit suite has since passed 52 tests.
-- The PDF build and visual checks establish document integrity, not external proof verification, novelty, or physical-model validation. Those research gates remain as stated in the thesis.
-
+- The title is **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. Author: Md Safarujjaman; ORCID: 0009-0003-0132-332X; dedication: Sabnam Sultana, explicitly separate from authorship.
+- The source at manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text now contains all ten complete theorem manuscript bodies, including detailed definitions, equations, theorem statements, derivations, proofs, limitations, prior-art discussions and chapter references. It is a full integrated thesis, not an executive summary.
+- Eight supplementary proof dossiers are included for Theorems V–IX: the V6 weak-homotopy proof; VI synchronized hybrid J1 proof; VII multi-contact and tie-segment impact proofs; VIII entropy and thermal closure proofs; and IX density/inertia/Lyapunov closure proofs.
+- The thesis includes ten theorem-specific vector figures, common conventions, dependency map, generated table of contents, list of figures, chapter-local Vancouver numeric reference lists, proof-status register and explicit external-validation gates.
+- Theorem III's contact check was corrected: at q=e1, b1=(-1,-1/2,0), h^-=-1 and n·p=1, so the contact equation is 1-1=0. Its explicit loops are declared unit-radius, with arbitrary positive radius transferred by Theorem X. Theorem VI's terminal no-jump convention is stated consistently in the thesis, manuscript and proof dossier.
+- The latest 56-test suite passed; the PDF build generated and committed Thesis_Paper.pdf (972,161 bytes) at Alpha commit 7d37267d648c3883d8ef13420b45d7fa23ed1bc3. The current PDF is generated; full visual inspection of all pages and figures remains a separate publication gate.
+- The Vancouver numeric references are chapter-local, preserving the source theorem manuscripts' numbering and traceability. Primary-source metadata and DOI verification remain open.
+- Independent specialist proof review, exhaustive novelty/priority review and physical calibration remain external gates. Passing tests and PDF generation are not mathematical peer review or experimental validation.
 
 ## Final remaining-gates audit — 10 December 2026
 
