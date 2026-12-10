@@ -63,7 +63,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: Alpha
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - run: |
           set -euo pipefail
           python3 manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee base-formulas.json
