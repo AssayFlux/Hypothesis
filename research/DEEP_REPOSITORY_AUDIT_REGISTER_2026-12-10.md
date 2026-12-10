@@ -20,7 +20,8 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 3. The three dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. They preserve the distinction between personal tribute and authorship/endorsement. The root dedication explicitly says SABNAM is carried alongside the formulae and proofs as a dedication, not as a mathematical variable. Mathematical responsibility remains with Md Safarujjaman.
 4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
 5. Added regression checks for the thesis dedication, master dedication, and bare display-math delimiters; strengthened bibliography integrity tests to reject duplicate BibTeX fields.
-6. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
+7. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
 The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
 
@@ -54,13 +55,19 @@ The two manuscript PDFs have not yet been rebuilt from these source edits. No PD
 - `paper/references.bib`, entry `Collins2005HybridTrajectorySpaces`, previously had two `url` fields (former lines 33–34). The record is now reduced to one canonical CWI repository URL on the audit branch.
 - The CWI repository record confirms the author, title, year, report series, and report number. The full entry and all other bibliography records still require field-by-field source verification.
 
-### F-04 — thesis had malformed display-math delimiters (fixed on branch)
+### F-04 — missing radius factor in Theorem I's degenerate support values (fixed on branch)
+
+**Severity:** Medium (dimensional consistency; comparisons were unaffected).
+
+In the zero-projection proof cases, the source stated `m_2(q)=-|c|` and `m_1(q)=-|a|` even though the body radius is `r>0` and the preceding support-minimum formulas scale linearly with `r`. The correct values are `m_2(q)=-r|c|` when `rho_1=0` and `m_1(q)=-r|a|` when `rho_2=0`. The missing positive factor did not change which circle was active, but it was dimensionally inconsistent. The correction is synchronized across Theorem I, the master, and the thesis, and a regression test now checks all three copies.
+
+### F-05 — thesis had malformed display-math delimiters (fixed on branch)
 
 **Severity:** Medium (typesetting/source correctness).
 
 The thesis common-framework section contained two display equations delimited by lines consisting only of bare `[` and `]` (original source lines 65–72). The typesetting adapter recognizes `\\[` and `\\]`, not bare square-bracket lines. Those four delimiters have been repaired in the thesis source. A regression test now rejects bare bracket-only lines. The PDF must still be rebuilt and visually checked to verify the rendered result.
 
-### F-05 — mathematical proof review must remain separate from regression status
+### F-06 — mathematical proof review must remain separate from regression status
 
 **Severity:** Critical publication-control rule.
 
@@ -72,7 +79,7 @@ The reviewed proof records explicitly limit their conclusions to the declared fi
 
 These are internal proof claims. Independent specialist review, exhaustive novelty/priority assessment, and specimen-specific physical calibration remain separate gates. This register does not certify the proof chain as independently verified.
 
-### F-06 — theorem IV genericity argument remains a priority adversarial-review target
+### F-07 — theorem IV genericity argument remains a priority adversarial-review target
 
 **Severity:** High (unresolved mathematical review item; no counterexample established here).
 
