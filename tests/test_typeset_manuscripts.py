@@ -27,6 +27,14 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\path{research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md}", result)
         self.assertNotIn("- research/theorem/", result)
 
+    def test_pdf_builder_wraps_code_and_uses_short_running_headers(self):
+        markdown = MODULE.make_markdown("Title\nSubtitle\nREFERENCES")
+        self.assertIn(r"\usepackage{listings}", markdown)
+        self.assertIn(r"\lstset{breaklines=true", markdown)
+        self.assertIn(r"\fancyhead[L]{\footnotesize SABNAM}", markdown)
+        self.assertIn(r"\fancyhead[R]{\footnotesize\thepage}", markdown)
+        self.assertIn('"--listings"', SCRIPT.read_text(encoding="utf-8"))
+
     def test_pdf_metadata_enables_breakable_long_urls(self):
         markdown = MODULE.make_markdown("Title\nSubtitle\nREFERENCES")
         self.assertIn(r"\usepackage{xurl}", markdown)
