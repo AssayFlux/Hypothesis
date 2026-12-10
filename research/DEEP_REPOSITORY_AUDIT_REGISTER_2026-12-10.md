@@ -1,15 +1,15 @@
 # Repository deep-audit register — 10 December 2026
 
 **Repository:** `AssayFlux/Hypothesis`  
-**Base reviewed:** `Alpha` at `ca9018bb39fedc8392b08cce112524265e1d6056`  
-**Working branch:** `audit/deep-math-sync-2026-12`  
+**Initial audit base:** `Alpha` at `ca9018bb39fedc8392b08cce112524265e1d6056`  
+**Current audited branch:** `Alpha` (post-merge; see post-merge verification addendum)  
 **Purpose:** Track a file-by-file, line-by-line mathematical, software, bibliographic, and publication audit without representing an incomplete review as complete.
 
 ## 1. Audit boundary and inventory
 
-The recursive Git tree contains 160 files (not truncated), approximately 4.69 MB: 98 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
+The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (commit `00245cf370196bf73b2b50c57756a33975d8835b`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
 
-This register is an interim control document. It does **not** certify that all 160 files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
+This register is an interim control document. It does **not** certify that all 162 current files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
 
 The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis intentionally covers Theorems I–X. Their scopes are distinct and must remain distinct while shared definitions, theorem statements, notation, dependencies, references, and proof-status language are synchronized.
 
@@ -149,23 +149,23 @@ The current pass found stale planning/status language in `mathematics/THEOREM_SE
 
 The first PR verification run passed the theorem formula matrix but its core regression job checked out `Alpha` rather than the PR head because the second checkout step retained a hard-coded ref. This was corrected so both jobs now check out the PR revision. The first typesetting test run also exposed two inaccurate dedication-test expectations (one hyphenation mismatch and one master-manuscript wording mismatch); those assertions have been aligned with the actual authored dedication. The PR workflows have been retriggered after these corrections. The initial typesetting run did not reach PDF generation because its source-test step failed. Do not treat the earlier core regression success as validation of the PR source: it tested Alpha.
 
-### F-09 — master PDF contains an orphaned section heading (typesetting correction in progress)
+### F-09 — master PDF contained an orphaned section heading (fixed in verified post-merge artifact)
 
 **Severity:** Medium (publication layout).
 
-The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The source review traced the orphan to a redundant `3. MAIN THEOREM` section label immediately followed by the actual `THEOREM I` title. That duplicate label has been removed from the individual Theorem I source, master and thesis, with a regression assertion preventing its return. The typesetting adapter also loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A fresh build is required to confirm the corrected layout; the previous PDF artifact is not the final layout.
+The first PR artifact built the 107-page master and 143-page Vancouver thesis successfully. Contact-sheet and page-text inspection found that master PDF page 16 contained only the running header/page number and `3. MAIN THEOREM`; the heading was separated from its following theorem statement. The source is not mathematically wrong, but this is unacceptable layout. The source review traced the orphan to a redundant `3. MAIN THEOREM` section label immediately followed by the actual `THEOREM I` title. That duplicate label has been removed from the individual Theorem I source, master and thesis, with a regression assertion preventing its return. The typesetting adapter also loads `needspace` and inserts minimum-space guards before chapter/section/subsection headings. A fresh post-merge build was completed in run [48474139017](https://github.com/AssayFlux/Hypothesis/actions/runs/48474139017). The 107-page master was rebuilt; page 16 was rendered and visually checked. The theorem statement and proof opening now follow the heading on that page. This specific defect is closed for the verified artifact. Full visual inspection of all 377 pages remains open.
 
 ### F-10 — repository Markdown link integrity
 
 **Severity:** Low (navigation integrity).
 
-All 99 Markdown files on the audit branch were scanned for relative Markdown links. One stale reference to the removed `Master_Manuscript_All_Five_Theorems.text` filename in `RESEARCH_INDEX.md` was found and corrected to `Master_Manuscript_All_Six_Theorems.text`. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
+All 99 Markdown files present at the time of the earlier scan were scanned for relative Markdown links. One stale reference to the removed `Master_Manuscript_All_Five_Theorems.text` filename in `RESEARCH_INDEX.md` was found and corrected to `Master_Manuscript_All_Six_Theorems.text`. A repeat scan found no broken relative file or directory links. This check does not validate external URLs or anchor fragments.
 
 **Additional action:** Added a regression test that parses all 12 repository SVG files as XML, including the two supplementary research figures outside `manuscripts/figures/`.
 
 ## 7. Remaining audit and synchronization work
 
-1. Build a complete 160-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
+1. Build a complete 162-file ledger with per-file status, line ranges reviewed, findings, severity, and disposition.
 2. Inspect all ten theorem source manuscripts and every supporting proof/prior-art file against the equation ledger and claim register.
 3. Re-derive the central geometry, support discriminator, tie segment, segment-stratum vector field, period/holonomy expressions, hybrid path definitions, and the full III–VI proof dependencies independently.
 4. Audit Theorems VII–IX from their constitutive assumptions through equations, inequalities, dimensions, boundary conditions, and physical interpretation. Separate symbolic model verification from specimen-level validation.
@@ -179,3 +179,18 @@ All 99 Markdown files on the audit branch were scanned for relative Markdown lin
 ## 8. Completion rule
 
 No global “all clear” is permitted until every tracked file has a disposition, every relevant line range has been reviewed, every material finding has been resolved or explicitly accepted as open, the manuscript sources have been reconciled, and fresh PDFs have been rebuilt and visually inspected. Passing tests alone cannot satisfy this rule.
+
+
+## 9. Superseding post-merge update — 10 December 2026
+
+The PR #4 corrections are merged. The verified source revision for the post-merge CI/PDF runs is `be70b7767d842fee8f4dbccf34ff595cca92781d`. The latest status-board and publication-verification records supersede stale statements in this historical register that described the PR as draft/unmerged or the PDF rebuild as pending.
+
+- Post-merge regression run [48474138961](https://github.com/AssayFlux/Hypothesis/actions/runs/48474138961) passed: one core regression job plus eleven theorem-specific regression jobs. These do not prove the theorems.
+- Post-merge PDF run [48474139017](https://github.com/AssayFlux/Hypothesis/actions/runs/48474139017) passed and produced the 12-PDF artifact, 377 A4 pages total.
+- The archive was downloaded. All 12 PDFs received metadata and page-text extraction checks; no empty/header-only pages were detected. Master page 16 was rendered and visually inspected; F-09 is closed for this artifact.
+- Current repository inventory is 162 blobs, including the post-merge verification record and current status updates. The prior 160-file inventory is historical only.
+- Theorem I's general support-minimum scaling issue is tracked separately as F-11. The audit register's historical F-04/F-11 numbering is retained; do not infer that the numbering order is severity order.
+
+### Open gates that cannot be self-certified by repository automation
+
+A source audit and internal derivation can identify defects and strengthen arguments, but cannot substitute for an independent specialist's review, exhaustive scholarly priority search, or physical measurements. Those gates remain open until qualified external review/data exist. No approval, calibration, experiment, peer review, or novelty certification is claimed.
