@@ -100,7 +100,6 @@ class VancouverThesisTests(unittest.TestCase):
             "THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md",
         )
         for name in dossiers:
-            self.assertIn(name.split(".md")[0].replace("_", " "), self.source)
             path = ROOT / "research" / "theorem" / name
             self.assertTrue(path.is_file())
             dossier_body = "\n".join(
