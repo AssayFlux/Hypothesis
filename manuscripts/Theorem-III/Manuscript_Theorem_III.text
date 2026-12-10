@@ -134,11 +134,11 @@ The angular velocity is omega_k=2 pi k n. Direct substitution into the point no-
 =(\pi k\cos(2\pi kt),\,\pi k\sin(2\pi kt),\,0)
 =\dot p_k.
 \]
-Thus each g_k=(R_k,p_k) is a globally C1 strict point-mode loop. Both have complete endpoints
+Thus each g_k=(R_k,p_k) is a globally C1 strict point-mode loop. Both have complete unit-radius endpoints
 \[
 g_k(0)=g_k(1)=(S,n).
 \]
-The orientation fibre over q=e1 winds k times around SO(2), so these are the specified fibre-winding-1 and fibre-winding-3 loops.
+These formulas are for radius one. For arbitrary radius r>0, Theorem X supplies the homeomorphism (R,p)\\mapsto(R,rp), so the corresponding endpoints are (S,rn); the unit-radius path formula is not asserted unchanged for general r.\n\nThe orientation fibre over q=e1 winds k times around SO(2), so these are the specified fibre-winding-1 and fibre-winding-3 loops.
 
 5. THEOREM III — RESTRICTED ENDPOINT-PRESERVING HOMOTOPY
 
