@@ -371,7 +371,7 @@ def markdownize_headings(body: str) -> str:
     return "\n".join(output)
 
 
-def make_markdown(source: str) -> str:
+def make_markdown(source: str, include_lists: bool = False) -> str:
     lines = source.splitlines()
     if len(lines) < 2:
         raise ValueError("Manuscript must contain a title and subtitle line")
@@ -396,6 +396,7 @@ def make_markdown(source: str) -> str:
     date = date.replace('"', '\\"')
     body = typeset_legacy_ascii_math("\n".join(body_lines))
     body = markdownize_headings(body)
+    front_matter_lists = "toc-depth: 2\\nlof: true\\n" if include_lists else ""
     metadata = (
         "---\n"
         f'title: "{title}"\n'
@@ -408,6 +409,7 @@ def make_markdown(source: str) -> str:
         'geometry: margin=25mm\n'
         'fontsize: 11pt\n'
         'papersize: a4\n'
+        f'{front_matter_lists}'
         'mainfont: "lmroman10-regular"\n'
         'mainfontoptions:\n'
         '  - "Path=/usr/share/texmf/fonts/opentype/public/lm/"\n'
@@ -451,7 +453,10 @@ def main() -> None:
             raise FileNotFoundError(source)
         content = source.read_text(encoding="utf-8")
         with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False, dir=source.parent) as tmp:
-            tmp.write(make_markdown(re.sub(r"\.svg\)", ".pdf)", content)))
+            tmp.write(make_markdown(
+                re.sub(r"\.svg\)", ".pdf)", content),
+                include_lists=source_rel.startswith("Vancouver Style Thesis Paper/"),
+            ))
             temp_path = Path(tmp.name)
         try:
             command = [
