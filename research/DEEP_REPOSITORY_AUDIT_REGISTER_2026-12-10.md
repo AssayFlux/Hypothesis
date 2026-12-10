@@ -19,7 +19,7 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 2. Rewrote the Vancouver thesis dedication and the root `DEDICATION.md` in a more personal but restrained register.
 3. The three dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. They preserve the distinction between personal tribute and authorship/endorsement. The root dedication explicitly says SABNAM is carried alongside the formulae and proofs as a dedication, not as a mathematical variable. Mathematical responsibility remains with Md Safarujjaman.
 4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
-5. Added regression checks for the thesis dedication, master dedication, and bare display-math delimiters; strengthened bibliography integrity tests to reject duplicate BibTeX fields.
+5. Added regression checks for the root, thesis, and master dedications; the thesis bare display-math delimiters; and Theorem I's radius-scaled degenerate values. Strengthened bibliography integrity tests to reject duplicate BibTeX fields.
 6. Corrected the omitted radius factor in Theorem I's two zero-projection cases: `m_2(q)=-r|c|` and `m_1(q)=-r|a|`. The theorem source, six-theorem master, and ten-theorem thesis now carry the same corrected expressions. Added a cross-document regression assertion for these formulas.
 7. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
@@ -94,6 +94,12 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
 - `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`
 - `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
+- `manuscripts/Theorem-III/Manuscript_Theorem_III.text`
+- `manuscripts/Theorem-VI/Manuscript_Theorem_VI.text`
+- `manuscripts/Theorem-VII/Manuscript_Theorem_VII.text`
+- `manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.text`
+- `manuscripts/Theorem-IX/Manuscript_Theorem_IX.text`
+- `manuscripts/Theorem-X/Manuscript_Theorem_X.text`
 - `research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md`
 - `research/theorem/THEOREM_IV_GATES_5_4_5_6_AND_CLASSIFICATION_PROOF_2026-12-09.md`
 - `research/theorem/THEOREM_IV_GATES_5_2_5_3_RELATIVE_GENERICITY_2026-12-09.md`
@@ -103,6 +109,9 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/theorem/THEOREM_V_GATE_V4_TIE_INCLUSIVE_LOCAL_ENDPOINT_STEERING_PROOF_2026-12-09.md`
 - `research/theorem/THEOREM_V_GATE_V5_ENDPOINT_SERRE_FIBRATION_PROOF_2026-12-09.md`
 - `research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md`
+- `research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md`
+- `research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md`
+- `research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md`
 - `research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md`
 - `research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md`
 - `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md`
