@@ -16,9 +16,11 @@ The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis
 ## 2. Changes made on the working branch
 
 1. Added a dedicated, explicit dedication section to the six-theorem master manuscript and formatted it as a real heading.
-2. Rewrote the Vancouver thesis dedication in a more personal but restrained register.
-3. Both dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. Both explicitly state that the dedication does not confer authorship, mathematical contribution, review, sponsorship, institutional affiliation, or endorsement. Mathematical responsibility remains with Md Safarujjaman.
-4. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
+2. Rewrote the Vancouver thesis dedication and the root `DEDICATION.md` in a more personal but restrained register.
+3. The three dedications honour Sabnam Sultana's kindness, care, artistry, intelligence, simplicity, and nursing vocation. They preserve the distinction between personal tribute and authorship/endorsement. The root dedication explicitly says SABNAM is carried alongside the formulae and proofs as a dedication, not as a mathematical variable. Mathematical responsibility remains with Md Safarujjaman.
+4. Repaired two pairs of bare `[` / `]` display-math delimiters in the thesis common-framework section to `\\[` / `\\]`.
+5. Added regression checks for the thesis dedication, master dedication, and bare display-math delimiters; strengthened bibliography integrity tests to reject duplicate BibTeX fields.
+6. Removed the duplicate `url` field from the `Collins2005HybridTrajectorySpaces` BibTeX record. The retained URL is the CWI repository record, which identifies Pieter Collins, the 2005 report, title, and report number. This is a metadata/format correction, not a change to the cited mathematical claim.
 
 The two manuscript PDFs have not yet been rebuilt from these source edits. No PDF is represented as current or visually checked as a result of these changes.
 
@@ -52,7 +54,13 @@ The two manuscript PDFs have not yet been rebuilt from these source edits. No PD
 - `paper/references.bib`, entry `Collins2005HybridTrajectorySpaces`, previously had two `url` fields (former lines 33–34). The record is now reduced to one canonical CWI repository URL on the audit branch.
 - The CWI repository record confirms the author, title, year, report series, and report number. The full entry and all other bibliography records still require field-by-field source verification.
 
-### F-04 — mathematical proof review must remain separate from regression status
+### F-04 — thesis had malformed display-math delimiters (fixed on branch)
+
+**Severity:** Medium (typesetting/source correctness).
+
+The thesis common-framework section contained two display equations delimited by lines consisting only of bare `[` and `]` (original source lines 65–72). The typesetting adapter recognizes `\\[` and `\\]`, not bare square-bracket lines. Those four delimiters have been repaired in the thesis source. A regression test now rejects bare bracket-only lines. The PDF must still be rebuilt and visually checked to verify the rendered result.
+
+### F-05 — mathematical proof review must remain separate from regression status
 
 **Severity:** Critical publication-control rule.
 
@@ -64,7 +72,7 @@ The reviewed proof records explicitly limit their conclusions to the declared fi
 
 These are internal proof claims. Independent specialist review, exhaustive novelty/priority assessment, and specimen-specific physical calibration remain separate gates. This register does not certify the proof chain as independently verified.
 
-### F-05 — theorem IV genericity argument remains a priority adversarial-review target
+### F-06 — theorem IV genericity argument remains a priority adversarial-review target
 
 **Severity:** High (unresolved mathematical review item; no counterexample established here).
 
@@ -91,7 +99,7 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md`
 - `research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md`
 - `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md`
-- the two GitHub Actions workflows, the typesetting adapter, the four core theorem regression scripts, selected physical-model regression scripts, `paper/references.bib`, and `paper/theorem_bibliography_crosswalk.json`.
+- the two GitHub Actions workflows, the typesetting adapter, the theorem regression scripts, selected physical-model regression scripts, `tests/test_vancouver_thesis.py`, `tests/test_bibliography_integrity.py`, `paper/references.bib`, `paper/theorem_bibliography_crosswalk.json`, and root `DEDICATION.md`.
 
 This list records reviewed inputs, not completed review of all files in those directories.
 
