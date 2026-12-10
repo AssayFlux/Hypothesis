@@ -13,7 +13,7 @@ Let \(G=SE(3)\), let \(M=\{P_1,P_2,S\}\) carry the discrete metric, and let \(E=
 \[
 d_E((g,a),(\tilde g,b))=\max\{\min(1,d_0(g,\tilde g)),\mathbf1_{a\ne b}\},
 \]
-where \(d_0((R,p),(\tilde R,\tilde p))=\|R-\tilde R\|_F+\|p-\tilde p\|\). The state metric is bounded and separates states. A hybrid path is \(z=(g,m)\) with continuous \(g\) and finite-jump càdlàg \(m\). The synchronized J1 distance uses one \(\lambda\in\Lambda\) for the full state:
+where \(d_0((R,p),(\tilde R,\tilde p))=\|R-\tilde R\|_F+\|p-\tilde p\|\). The state metric is bounded and separates states. A hybrid path is \(z=(g,m)\) with continuous \(g\) and finite-jump càdlàg \(m\). For the theorem's itinerary statement, impose the terminal convention \(m(1)=m(1-)\), excluding a jump at \(t=1\); right-continuity fixes the initial mode at \(t=0\). The synchronized J1 distance uses one \(\lambda\in\Lambda\) for the full state:
 \[
 d_{\mathrm{hJ1}}(z,\tilde z)=
 \inf_{\lambda\in\Lambda}\left(
