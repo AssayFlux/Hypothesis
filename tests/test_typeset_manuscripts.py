@@ -27,6 +27,21 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         self.assertIn(r"\path{research/theorem/THEOREM_IV_GATE_5_1_BOUNDARY_TIE_STOPPING_LEMMA_2026-12-09.md}", result)
         self.assertNotIn("- research/theorem/", result)
 
+    def test_bare_urls_use_compact_clickable_labels_outside_code(self):
+        fence = chr(96) * 3
+        source = (
+            "DOI: https://doi.org/10.1000/example. "
+            "PDF: https://example.org/a-long-document.pdf."
+            + "\n\n" + fence + "text\nhttps://example.org/keep-literal\n" + fence
+            + "\n\n[existing](https://example.org/already-linked)"
+        )
+        result = MODULE.shorten_bare_urls(source)
+        self.assertIn("[DOI](https://doi.org/10.1000/example).", result)
+        self.assertIn("[PDF](https://example.org/a-long-document.pdf).", result)
+        self.assertIn(fence + "text\nhttps://example.org/keep-literal\n" + fence, result)
+        self.assertIn("[existing](https://example.org/already-linked)", result)
+        self.assertNotIn("[source]([existing]", result)
+
     def test_pdf_builder_wraps_code_and_uses_short_running_headers(self):
         markdown = MODULE.make_markdown("Title\nSubtitle\nREFERENCES")
         self.assertIn(r"\usepackage{listings}", markdown)
