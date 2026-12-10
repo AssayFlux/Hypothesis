@@ -304,3 +304,31 @@ At the time of the workflow lookup, the `Alpha` head after the documentation cor
 ## Scope boundary retained
 
 The 100-file Markdown sweep is a syntax/format integrity check, not a semantic line-by-line proof review of all Markdown. The theorem dossiers and code files reviewed in earlier tranches are not equivalent to an independent external referee. The 12 extracted text files received automated integrity checks, not a complete mathematical re-derivation. The 14 binary/vector/PDF objects still require separate inspection at their native resolution. The full repository line-by-line audit is **not yet complete**; no status label in this register should imply otherwise.
+
+
+## 13. Final live-branch reconciliation — 10 December 2026, 13:05 IST
+
+The live `Alpha` branch was re-fetched for the final reconciliation. Current HEAD is `67223b9ff18da698a21e9fefc77468a3616ff6c6`; the recursive tree remains 162 blobs (100 Markdown, 19 Python, 12 PDF, 12 extracted-text manuscript sources, 12 SVG, 2 BibTeX, 2 workflow YAML, 1 JSON, 1 gitignore and 1 licence).
+
+The four Markdown files named in the earlier malformed-display-math sweep were re-fetched from this exact HEAD and rechecked individually:
+- `research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md`: 138 lines; 3 opening and 3 closing display delimiters; no bare bracket-only lines; no code-fence imbalance.
+- `research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md`: 180 lines; 27 opening and 27 closing display delimiters; no bare bracket-only lines; no code-fence imbalance.
+- `research/theorem/THEOREM_IV_GATE_6_5_6_6_CLOSURE_AUDIT_2026-12-09.md`: 136 lines; 10 opening and 10 closing display delimiters; no bare bracket-only lines; no code-fence imbalance.
+- `research/theorem/THEOREM_IV_GATE_6_TOPOLOGY_AND_REGULARITY_EXTENSION_AUDIT_2026-12-09.md`: 198 lines; 10 opening and 10 closing display delimiters; no bare bracket-only lines; no code-fence imbalance.
+
+The repository-wide Markdown formatting sweep recorded above covered all 100 Markdown files. This final live check independently reconfirmed the four files that had been flagged in the earlier audit snapshot. It is still a syntax/format check, not a semantic proof review.
+
+The latest successful theorem-regression workflow found in Actions is run [48529051140](https://github.com/AssayFlux/Hypothesis/actions/runs/48529051140), conclusion success, at source SHA `f0aa717c843c8f03347ebe1c40cbb111a842df4d`. It must not be described as a run on the present HEAD. A comparison from the successful PDF source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` to the present HEAD shows that the intervening 23 commits changed only README/status/audit and research Markdown documentation; no manuscript `.text` source, SVG, typesetting adapter, test, or workflow file changed. Thus the 12-PDF artifact verified at `be70b77...` still corresponds to the current manuscript-source inputs, but it is not a rebuild from the current documentation HEAD.
+
+### Final disposition
+
+- Repository inventory and all-100-Markdown formatting sweep: completed at the recorded structural-check level.
+- Four previously flagged Markdown files: revalidated clean at current HEAD.
+- Current-head regression run: not observed; latest successful regression run is at `f0aa717...`.
+- Current manuscript source inputs versus verified PDF build: unchanged across the 23-commit range; the existing 12-PDF artifact remains applicable to those manuscript inputs.
+- Complete 162-file line-by-line review: **OPEN**.
+- Independent specialist proof verification: **OPEN**.
+- Exhaustive novelty/priority and complete primary-source citation verification: **OPEN**.
+- Specimen-specific experiments and coefficient calibration for VII–IX: **OPEN / requires external physical work**.
+- Full-resolution inspection of every PDF page and all SVG figures: **OPEN**.
+- No global “all clear” or publication-ready certification is issued.
