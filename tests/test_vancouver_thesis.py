@@ -218,6 +218,11 @@ class VancouverThesisTests(unittest.TestCase):
                 content,
                 str(path),
             )
+            self.assertIn(
+                "Delta(q)=(m_1(q)-m_2(q))/r=B-A-y.",
+                content,
+                str(path),
+            )
 
     def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
         paths = (
