@@ -141,3 +141,8 @@ This dated addendum supersedes earlier production bullets above where they descr
 **New bibliography finding:** the current crosswalk covers only I–VI. The canonical manuscripts VII–X currently have no chapter-local REFERENCES/Bibliography sections and no explicit DOI/arXiv entries. Do not treat the ten-theorem manuscript set as bibliography-complete. See `research/TEN_THEOREM_BIBLIOGRAPHY_GAP_AUDIT_2026-12-10.md`.
 
 The 162-file tracked inventory has been reconfirmed, but no claim is made that all 162 files have received semantic line-by-line review. No independent review, laboratory validation, exhaustive novelty clearance or publication-ready certification is implied by passing CI.
+
+
+### Current master PDF visual/structural check — 10 December 2026
+
+Artifact from build run [48577835580](https://github.com/AssayFlux/Hypothesis/actions/runs/48577835580): the all-ten master is 128 pages / 263,070 extracted characters. Automated page scan found no text-empty pages, Unicode replacement characters or text blocks outside page bounds. All 128 pages were viewed in four contact sheets; page sequence, overall layout, theorem chapters and figure placement appeared coherent at that scale. This is not full-resolution inspection of every equation/label or every raw SVG; those checks remain open.
