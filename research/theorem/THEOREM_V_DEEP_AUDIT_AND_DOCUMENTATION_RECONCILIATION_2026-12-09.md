@@ -11,10 +11,10 @@
 
 Theorem V has a substantial, connected internal proof dossier for the stated finite-schedule, globally (C^1), uniform-(C^0) hybrid support-contact path space. The chain is:
 
-[
+\[
 mathrm{V1}Rightarrowmathrm{V3}Rightarrowmathrm{V4}Rightarrow
 mathrm{V5}Rightarrowmathrm{V6},
-]
+\]
 with V2 (the exact strict-chart rectangle identity) proved inside the V3 record and V0 fixing the model.
 
 The internal re-read found **no fatal contradiction** in the current proof chain. That is a limited internal finding, not a certificate of correctness. No independent professor/referee has verified the proof. Accordingly, the controlling status is:
