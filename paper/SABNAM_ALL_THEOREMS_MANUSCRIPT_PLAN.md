@@ -34,8 +34,8 @@ manuscripts/
 │   ├── Manuscript_Theorem_VI.text
 │   └── Supporting/ — theorem-VI proof dossier
 └── MASTER-MANUSCRIPT/
-    ├── Master_Manuscript_All_Six_Theorems.text
-    └── Master_Manuscript_All_Six_Theorems.pdf
+    ├── Master_Manuscript_All_Ten_Theorems.text
+    └── Master_Manuscript_All_Ten_Theorems.pdf
 ```
 
 Each theorem folder owns its own manuscript and supporting documents. The master folder is output-only and contains exactly the integrated master text and PDF; no README or supporting material belongs there. Plain text is canonical; PDFs are derived and must be checked against their matching text.
@@ -91,13 +91,13 @@ Every individual manuscript must include its own title, author, abstract, keywor
 
 ## 4. Master manuscript specification
 
-**Current master:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Six_Theorems.text`. It integrates the six core theorem chapters I–VI with a dependency map and consolidated scope controls. The matching PDF is a derived reading copy; the folder contains only these two permitted files.
+**Current master:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text`. It integrates all ten complete theorem chapters I–X with a dependency map, theorem-specific proofs, figures, references and consolidated scope controls. The matching PDF is a derived reading copy; the folder contains only these two permitted files.
 
 Output directory: `manuscripts/MASTER-MANUSCRIPT/`
 
 Files only:
-- `Master_Manuscript_All_Six_Theorems.text`
-- `Master_Manuscript_All_Six_Theorems.pdf`
+- `Master_Manuscript_All_Ten_Theorems.text`
+- `Master_Manuscript_All_Ten_Theorems.pdf`
 
 The master integrates all six theorem manuscripts, retaining original numbering and complete proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
 
@@ -138,7 +138,7 @@ No external submission, Zenodo upload, DOI reservation, GitHub release, or tag i
 
 ## 9 December 2026 — Theorem VI and seven-PDF production update
 
-Theorem VI is added as a separate theorem-specific source in the manuscripts/Theorem-VI directory. It formalizes synchronized mode-labelled J1 convergence, exact itinerary matching, homotopy invariance of the reduced mode word, and a dwell-time compactness criterion. It is not a full component classification inside an itinerary stratum, and it does not resolve Zeno schedules. The master manuscript is extended to Theorems I–VI and renamed Master_Manuscript_All_Six_Theorems.text.
+Theorem VI is included as a separate theorem-specific source in the manuscripts/Theorem-VI directory. The current master manuscript consolidates all ten theorem sources (I–X), including VII–IX's separate physical-model closures and X's scale/frame covariance result. The master file is now Master_Manuscript_All_Ten_Theorems.text; the former six-theorem master has been retired.
 
 The typesetting pipeline was subsequently expanded to 12 PDFs: ten theorem-specific manuscripts, the I–VI master, and the I–X Vancouver thesis. The successful 12-PDF artifact is recorded in the 10 December post-merge publication verification. This 9 December seven-PDF note is historical; the current full-resolution visual gate remains open.
 
