@@ -127,7 +127,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
 - [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-ten-theorem master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
+The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-ten-theorem master manuscript has been assembled in `manuscripts/Vancouver Style Thesis Paper/`.
 
 ## Whole-series audit — core Theorems I–VI and extensions VII–X
 
@@ -147,7 +147,7 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 - [Verification protocol and test directory](manuscripts/Mathematical-Verification/README.md) — scope, reproducibility and limitations.
 - [Python test code](manuscripts/Mathematical-Verification/test_sabnam_formulas.py) — independent numerical regression checks for selected explicit identities.
 - [Recorded results](manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md) — successful expanded run 48293406033 (run 8; seven check groups) and the corrected diagnostic history.
-- [All-ten-theorem master manuscript](manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text) — code listing and numerical results.
+- [All-ten-theorem master manuscript](manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.text) — code listing and numerical results.
 
 
 ## 4. Theorem VI — synchronized hybrid J1

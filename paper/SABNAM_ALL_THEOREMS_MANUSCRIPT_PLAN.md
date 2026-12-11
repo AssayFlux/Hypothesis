@@ -33,7 +33,7 @@ manuscripts/
 ├── Theorem-VI/
 │   ├── Manuscript_Theorem_VI.text
 │   └── Supporting/ — theorem-VI proof dossier
-└── MASTER-MANUSCRIPT/
+└── Vancouver Style Thesis Paper/
     ├── Master_Manuscript_All_Ten_Theorems.text
     └── Master_Manuscript_All_Ten_Theorems.pdf
 ```
@@ -91,9 +91,9 @@ Every individual manuscript must include its own title, author, abstract, keywor
 
 ## 4. Master manuscript specification
 
-**Current master:** `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text`. It integrates all ten complete theorem chapters I–X with a dependency map, theorem-specific proofs, figures, references and consolidated scope controls. The matching PDF is a derived reading copy; the folder contains only these two permitted files.
+**Current master:** `manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.text`. It integrates all ten complete theorem chapters I–X with a dependency map, theorem-specific proofs, figures, references and consolidated scope controls. The matching PDF is a derived reading copy; the folder contains only these two permitted files.
 
-Output directory: `manuscripts/MASTER-MANUSCRIPT/`
+Output directory: `manuscripts/Vancouver Style Thesis Paper/`
 
 Files only:
 - `Master_Manuscript_All_Ten_Theorems.text`

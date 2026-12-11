@@ -32,8 +32,8 @@ JOBS = [
     ("Theorem-VIII/Manuscript_Theorem_VIII.text", "Theorem-VIII/Manuscript_Theorem_VIII.pdf"),
     ("Theorem-IX/Manuscript_Theorem_IX.text", "Theorem-IX/Manuscript_Theorem_IX.pdf"),
     ("Theorem-X/Manuscript_Theorem_X.text", "Theorem-X/Manuscript_Theorem_X.pdf"),
-    ("MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text",
-     "MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf"),
+    ("Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.text",
+     "Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf"),
     ("Vancouver Style Thesis Paper/Thesis_Paper.text",
      "Vancouver Style Thesis Paper/Thesis_Paper.pdf"),
 ]

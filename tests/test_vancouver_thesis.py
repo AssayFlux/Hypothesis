@@ -214,7 +214,7 @@ class VancouverThesisTests(unittest.TestCase):
     def test_theorem_iv_correction_family_has_a_constant_zero_target_limit(self):
         theorem_iv = theorem_source("IV")
         master = (
-            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text"
         ).read_text(encoding="utf-8")
         proof = (
@@ -244,7 +244,7 @@ class VancouverThesisTests(unittest.TestCase):
     def test_theorem_i_general_support_minima_keep_the_radius_factor(self):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
-            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text",
             SOURCE,
         )
@@ -269,7 +269,7 @@ class VancouverThesisTests(unittest.TestCase):
     def test_theorem_i_degenerate_support_values_keep_the_radius_factor(self):
         paths = (
             ROOT / "manuscripts" / "Theorem-I" / "Manuscript_Theorem_I.text",
-            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text",
             SOURCE,
         )
@@ -280,7 +280,7 @@ class VancouverThesisTests(unittest.TestCase):
 
     def test_master_manuscript_has_matching_dedication(self):
         master = (
-            ROOT / "manuscripts" / "MASTER-MANUSCRIPT" /
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text"
         ).read_text(encoding="utf-8")
         self.assertIn("# DEDICATION", master)

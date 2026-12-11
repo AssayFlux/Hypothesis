@@ -7,7 +7,7 @@ on:
     paths:
       - "manuscripts/Mathematical-Verification/**"
       - "manuscripts/Theorem-*/**"
-      - "manuscripts/MASTER-MANUSCRIPT/**"
+      - "manuscripts/Vancouver Style Thesis Paper/**"
       - "manuscripts/Vancouver Style Thesis Paper/**"
       - "DEDICATION.md"
       - "mathematics/**"
@@ -22,7 +22,7 @@ on:
     paths:
       - "manuscripts/Mathematical-Verification/**"
       - "manuscripts/Theorem-*/**"
-      - "manuscripts/MASTER-MANUSCRIPT/**"
+      - "manuscripts/Vancouver Style Thesis Paper/**"
       - "manuscripts/Vancouver Style Thesis Paper/**"
       - "DEDICATION.md"
       - "mathematics/**"

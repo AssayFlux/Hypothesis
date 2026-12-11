@@ -62,7 +62,7 @@ jobs:
             manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf
             manuscripts/Theorem-IX/Manuscript_Theorem_IX.pdf
             manuscripts/Theorem-X/Manuscript_Theorem_X.pdf
-            manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf
+            manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf
             manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf
             manuscripts/Vancouver Style Thesis Paper/Theorem Papers/*.pdf
           if-no-files-found: error
@@ -107,7 +107,7 @@ jobs:
             manuscripts/Theorem-VIII/*.pdf \
             manuscripts/Theorem-IX/*.pdf \
             manuscripts/Theorem-X/*.pdf \
-            manuscripts/MASTER-MANUSCRIPT/*.pdf \
+            manuscripts/Vancouver Style Thesis Paper/*.pdf \
             'manuscripts/Vancouver Style Thesis Paper/'*.pdf \
             'manuscripts/Vancouver Style Thesis Paper/Theorem Papers/'*.pdf
           if git diff --cached --quiet; then
