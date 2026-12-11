@@ -34,6 +34,17 @@ def theorem_body(source):
     return "\n".join(body[:end]).strip()
 
 
+def normalize_relative_markdown_link_targets(text):
+    """Ignore directory-dependent relative link paths, but preserve link labels and external URLs."""
+    def replace(match):
+        target = match.group(1)
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            return match.group(0)
+        return "](<RELATIVE-LINK>)"
+
+    return re.sub(r"\]\(([^)]+)\)", replace, text)
+
+
 class VancouverThesisTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -110,11 +121,14 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
 
     def test_complete_theorem_manuscript_bodies_are_integrated(self):
+        thesis = normalize_relative_markdown_link_targets(self.source)
         for roman in ROMANS:
-            body = theorem_body(theorem_source(roman))
+            body = normalize_relative_markdown_link_targets(
+                theorem_body(theorem_source(roman))
+            )
             self.assertIn(
                 body,
-                self.source,
+                thesis,
                 f"Theorem {roman} body is not fully reproduced in the thesis",
             )
 
