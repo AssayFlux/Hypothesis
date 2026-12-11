@@ -6,7 +6,7 @@
 **Research version:** `v0.1.0`  
 **Document purpose:** navigation, authority order, status control and publication workflow.
 
-**Document status note (10 December 2026):** PR #4 has been merged into the canonical `Alpha` branch. The latest recorded all-ten typesetting and publication-sync run is 48577835580 (source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`); its build and sync jobs passed. The all-ten master PDF has 128 pages and received a complete contact-sheet survey plus automated text/page-boundary checks. The 12-PDF artifact contains 399 pages in total. Full-resolution inspection of every page, equation, glyph and raw SVG remains open. Later documentation-only commits are not covered by that source-matched build; do not treat the older run as CI validation of the current branch head.
+**Document status note (11 December 2026):** The canonical `Alpha` branch contains ten individual theorem manuscripts, the integrated all-ten master and the ten-theorem Vancouver thesis. Latest theorem verification run [48701008753](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008753) passed all 12 jobs; the core suite reported 75 tests. Latest source-matched typesetting and PDF-publication run [48701008650](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008650) passed both build and sync. Its 12-PDF artifact contains 411 pages: 134-page all-ten master, 145-page thesis and ten individual theorem PDFs. All 12 committed PDF blobs match the artifact byte-for-byte. Contact sheets cover all 134 master and 145 thesis pages; full-resolution inspection of every equation, glyph and raw SVG remains open.
 
 ## 1. Start here
 0. [Final remaining-gates and prior-art audit (10 December 2026)](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) — theorem-specific status, targeted literature comparison, and external proof/physical-validation gates.
@@ -64,7 +64,7 @@ Theorem V's V0–V6 proof dossier is internally complete at the declared scope, 
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull (one active point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model.
 
-**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The latest recorded all-ten 12-PDF build is run 48577835580 at source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`. Its 399-page artifact contains ten individual theorem PDFs, the 128-page all-ten master and the 143-page Vancouver thesis. All 128 master pages were reviewed in contact sheets and passed automated text/page-boundary checks; full-resolution inspection of every page, equation, glyph and raw SVG remains open. The latest build predates subsequent documentation-only audit commits. Author approval remains required before release or submission.
+**Remaining work:** independent specialist review of all ten theorem proofs; full primary-source metadata and claim-to-citation verification; exhaustive novelty/priority assessment; specimen-specific physical calibration/experiments for VII–IX; full-resolution inspection of every equation, glyph and raw SVG; and completion of the semantic line-by-line review of all tracked repository files. The bibliography chapter-reference apparatus is now structurally complete for I–X. The current PDF artifact is source-matched and byte-identical to all 12 committed PDF blobs. Author approval remains required before release or submission.
 
 ## 4. Independent derivations and audits
 
@@ -108,7 +108,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - independent human specialist review of all ten theorem statements and their critical analytic, topological and model-specific steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
-- the latest recorded 12-PDF typesetting build is run 48577835580 at source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`; the latest documentation-only commits are not covered by that run. Full-resolution inspection of every page and figure, independent mathematical review, bibliography reconciliation and venue checks remain open;
+- the latest source-matched 12-PDF typesetting and publication-sync build is run 48701008650 at source revision `570ba95eb1c9bb42cbfdcca8b6125eaedea7ffd2`; all 12 committed PDF blobs match the artifact. Full-resolution inspection of every equation/glyph/raw SVG, independent mathematical review, citation-to-claim verification and venue checks remain open;
 - explicit author approval before any release, tag, DOI action or submission.
 
 ## 8. Repository organization policy
