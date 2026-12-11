@@ -525,7 +525,7 @@ The theorem-series update triggered verification workflow [48697799973](https://
 
 ### 17.7 Master/source synchronization spot check
 
-The current master contains chapter material for all ten theorems. A direct exact-text comparison confirms that the theorem VII–X source files are embedded verbatim; Theorems I–VI are integrated with editorial/header and formatting differences, so whole-file byte equality is not the appropriate invariant. This spot check does **not** yet certify semantic identity of every proposition, hypothesis, proof step, equation or reference across the I–VI source/master pairs. A dedicated content-level crosswalk for those six pairs remains open.
+The current master contains chapter material for all ten theorems. A later source comparison found that Theorem VI had only a summary in the master, despite its full source existing separately. This was corrected on 11 December by inserting the complete canonical Theorem VI source verbatim. Theorems VII–X are also embedded verbatim. For I–V, all numbered section headings and numbered bibliography entries are present in the master, but editorial/header/formatting differences mean paragraph- and equation-level semantic identity still requires a dedicated crosswalk.
 
 No new claim of complete repository line-by-line verification is made.
 
@@ -550,3 +550,22 @@ The first integration runs exposed three real issues and they were not waived:
 Verification workflow [48698752556](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752556), at source commit `650e79e840541d923a17f3360b4fad76f328c1b7`, completed **12/12 jobs successfully**. The core job ran 75 tests; all eleven theorem-specific regression jobs passed. This verifies the encoded structural and numerical regression checks only; it is not independent proof review or empirical validation.
 
 The matching typesetting workflow [48698752547](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752547) was still in progress at the time this note was written. Its artifact and PDF visual inspection must be checked before treating the refreshed 12-PDF output as complete. The latest audit-register-only changes are not manuscript-source changes and do not invalidate the source SHA used by those workflows.
+
+
+### 17.10 Theorem VI master-integration defect found and corrected
+
+A direct source-to-master comparison found that the all-ten master did not contain the complete Theorem VI manuscript: it contained a concise summary section only. The canonical Theorem VI source is 244 lines and includes the formal statement, proof, references and repository proof records. The complete source was inserted into the master verbatim, replacing the summary-only block. The all-ten master now contains the full Theorem VI proof and its five chapter references.
+
+A new regression test, `test_master_contains_all_ten_chapter_reference_entries`, checks that every numbered reference line from each of the ten canonical theorem sources is present in the master and that the complete Theorem VI source is embedded. A manual structural comparison also confirmed that all **114 numbered section headings** from the ten canonical sources appear in the master. The crosswalk now covers **58 numbered chapter-reference entries** across I–X. For I–V, this is structural coverage only; full paragraph-by-paragraph and equation-by-equation semantic identity remains open.
+
+The all-ten master title block was also corrected: the redundant body line that had been stranded on its own page was moved into the title metadata. The updated master begins its body with the dedication rather than an orphaned title line.
+
+### 17.11 Final source-matched production build and artifact inspection
+
+Theorem verification workflow [48701008753](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008753) passed **12/12 jobs** at source commit `570ba95eb1c9bb42cbfdcca8b6125eaedea7ffd2`; the core suite reported 75 tests and all eleven theorem-specific suites passed. The source-matched typesetting and PDF-publication workflow [48701008650](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008650) passed both build and synchronization jobs at the same source commit.
+
+Artifact `16481302998` contains 12 PDFs and **411 total pages**: ten individual theorem PDFs (13, 13, 13, 23, 33, 9, 7, 7, 7 and 6 pages), the 134-page all-ten master, and the 145-page integrated thesis. Git blob SHA-1 was recomputed for every downloaded artifact PDF; all **12/12** matched the corresponding PDF blob in the current Alpha tree byte-for-byte.
+
+Automated PyMuPDF checks over all 411 pages found no near-empty pages, Unicode replacement characters or text blocks outside page bounds. Contact sheets visually covered all 134 master pages and all 145 thesis pages. The contact-sheet review found the overall page sequence, chapter transitions, equations at overview scale, figures and reference sections coherent. The final 134-page master and 145-page thesis were also compared with the previously inspected artifacts at text and rendered-pixel level; their page text and rendered pixels are identical. This does not equal full-resolution inspection of every equation/glyph or every raw SVG.
+
+The live recursive Alpha tree still contains **163 tracked blob entries**. This pass materially improved manuscript integration, bibliography structure, regression coverage and PDF synchronization, but it does **not** close the semantic line-by-line review of all 163 blobs or the external proof, novelty, source-to-claim and experimental gates.
