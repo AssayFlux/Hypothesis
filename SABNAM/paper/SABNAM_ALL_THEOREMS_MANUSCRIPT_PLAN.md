@@ -6,6 +6,12 @@
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved  
 **Current status (11 December 2026):** Ten theorem-specific source manuscripts (I–X), the all-ten master and the integrated Vancouver-style ten-theorem thesis source are present. The all-ten master now embeds the complete Theorem VI source, and all ten chapter reference lists are mapped in the crosswalk. Verification run 48701008753 passed all 12 jobs; source-matched PDF build and publication sync run 48701008650 passed. The 12-PDF artifact contains 411 pages. Contact-sheet review covers all master and thesis pages; full-resolution every-equation/glyph and raw-SVG review remains open. Do not confuse historical production records below with the current 12-PDF build.
 
+## Programme identity and the meaning of SABNAM
+
+**SABNAM** expands to **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. “Spatial Algebra” identifies the programme’s use of spatial configurations, rigid-body transformations, rotations, convex support geometry and contact constraints. “Bidirectional” describes its two-way analysis: geometric and kinematic structures yield admissible motions and mechanical consequences, while constraints, endpoint data and invariants support the construction and classification of admissible paths and configurations. “Nonlinear Analytical Mechanics” describes exact analysis of constrained motion and of separately bounded mechanical models. This is an umbrella programme title; it does not imply that every individual theorem treats every topic in the expansion.
+
+The name also carries a personal dedication to Sabnam Sultana, as an expression of respect and gratitude only. She is not an author, mathematical contributor, reviewer, funder, institutional affiliate or endorser. Md Safarujjaman is the sole author and bears responsibility for the research and mathematical claims.
+
 ## 1. Mandatory repository architecture
 
 ```text

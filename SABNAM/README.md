@@ -4,6 +4,19 @@
 **Canonical branch:** Alpha  
 **Rights:** AssayFlux Licencing Terms — All Rights Reserved
 
+## Programme identity and the meaning of SABNAM
+
+**SABNAM** is the name of the research programme and expands to **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. The expansion is a programme-level description, not a claim that every theorem individually covers every subject named in it.
+
+- **Spatial Algebra** points to the mathematical language of spatial configurations and rigid-body transformations, including rotations, pose composition, convex support geometry, and contact constraints expressed through structures such as SO(3) and SE(3).
+- **Bidirectional** describes the programme’s two-way analytical method: derive admissible motion and mechanical consequences from geometric and kinematic structure, and use constraints, endpoint data, and invariants in the reverse direction to construct and classify admissible paths and configurations.
+- **Nonlinear Analytical Mechanics** identifies the use of exact mathematical analysis for constrained motion and for separately stated mechanical models, including impact, dissipation/thermal behaviour, and density-dependent inertia and rotational stability.
+
+The programme’s scope is deliberately layered. The first results establish support geometry and prescribed hybrid kinematics/topology; later results introduce distinct, explicitly bounded physical models. The expansion is an organizing name for that connected programme, not a statement that all results share one physical law or one set of assumptions.
+
+The name **SABNAM** also carries a personal dedication to **Sabnam Sultana**. This is an expression of respect and gratitude only. She is not an author, mathematical contributor, reviewer, funder, institutional affiliate, or endorser. All research responsibility belongs to the sole author, Md Safarujjaman.
+
+
 ## Central question
 
 Determine the topology of the finite-schedule, globally C1 hybrid point/segment no-slip path space of the specified convex support body, with complete SE(3) endpoints and the uniform C0 topology.

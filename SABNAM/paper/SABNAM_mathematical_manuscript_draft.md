@@ -7,6 +7,12 @@
 **Document role:** Core mathematical manuscript  
 **Document status:** archival/narrow Theorem III manuscript framework. The restricted winding-1/winding-3 result below is a specified-pair theorem. Theorem IV has since been proved separately at its declared finite-schedule, globally C1, uniform C0 scope; this draft intentionally does not contain that full classification proof. See the [integrated article draft](SABNAM_holonomy_homotopy_article_draft.md) and [research index](../RESEARCH_INDEX.md).
 
+## Programme identity and the meaning of SABNAM
+
+**SABNAM** expands to **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. “Spatial Algebra” identifies the programme’s use of spatial configurations, rigid-body transformations, rotations, convex support geometry and contact constraints. “Bidirectional” describes its two-way analysis: geometric and kinematic structures yield admissible motions and mechanical consequences, while constraints, endpoint data and invariants support the construction and classification of admissible paths and configurations. “Nonlinear Analytical Mechanics” describes exact analysis of constrained motion and of separately bounded mechanical models. This is an umbrella programme title; it does not imply that every individual theorem treats every topic in the expansion.
+
+The name also carries a personal dedication to Sabnam Sultana, as an expression of respect and gratitude only. She is not an author, mathematical contributor, reviewer, funder, institutional affiliate or endorser. Md Safarujjaman is the sole author and bears responsibility for the research and mathematical claims.
+
 ## Series title
 
 **SABNAM theorem series**

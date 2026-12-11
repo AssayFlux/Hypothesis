@@ -2,10 +2,17 @@ SABNAM — THEOREM IV MANUSCRIPT
 Full Fixed-Endpoint Path-Component Classification for the Hybrid Support-Contact Oloid Model
 
 Author: Md Safarujjaman
-Research programme: SABNAM
+Research programme: SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics
 Repository: AssayFlux/Hypothesis
 Manuscript status: First theorem-specific draft assembled from the frozen path-space specification and Gates 0–5.6 proof records. Internal proof dossier complete at stated scope; independent specialist review remains open.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+PROGRAMME IDENTITY AND NAME
+
+This manuscript forms part of **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**, the research programme led and authored by Md Safarujjaman. “Spatial Algebra” refers to the programme’s mathematical treatment of spatial configurations, rigid-body transformations and rotations, convex support geometry, and contact constraints, using structures such as SO(3) and SE(3). “Bidirectional” describes the two-way analytical relationship pursued across the programme: geometric and kinematic structures are used to derive admissible motions and mechanical consequences, while constraints, endpoints, and invariants are used to construct and classify admissible paths and configurations. “Nonlinear Analytical Mechanics” identifies the programme’s use of exact mathematical analysis for constrained motion and for separately specified mechanical models. The name describes the programme as a whole; it does not imply that every theorem addresses every one of these topics.
+
+The programme name SABNAM also carries a personal dedication to Sabnam Sultana. That dedication is an expression of respect and gratitude only. Sabnam Sultana is not an author, mathematical contributor, reviewer, funder, institutional affiliate, or endorser of this work. All research and mathematical responsibility rests with the sole author, Md Safarujjaman.
+
 
 ABSTRACT
 
@@ -757,6 +764,39 @@ The cited theories have different smoothness, closure, control, and topology hyp
 9. VERIFICATION STATUS
 
 The internal proof dossier for Gates 0–5.6 is complete at the stated scope. The theorem is internally proved conditional on nonemptiness; Theorem V internally supplies nonemptiness for every endpoint pair. Independent specialist verification has not been obtained. The result is not peer-reviewed and not submission-ready. The mathematical proof status must not be confused with independent validation or publication acceptance.
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+
+
 
 10. REFERENCES
 

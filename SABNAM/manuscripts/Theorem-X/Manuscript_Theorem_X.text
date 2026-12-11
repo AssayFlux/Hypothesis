@@ -3,8 +3,16 @@ SABNAM — THEOREM X MANUSCRIPT
 Scale and Frame Covariance of the Hybrid Support-Contact Path Space
 
 Author: Md Safarujjaman
+Research programme: SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics
 Status: INTERNALLY PROVED at the declared kinematic model scope; independent specialist review pending.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+PROGRAMME IDENTITY AND NAME
+
+This manuscript forms part of **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**, the research programme led and authored by Md Safarujjaman. “Spatial Algebra” refers to the programme’s mathematical treatment of spatial configurations, rigid-body transformations and rotations, convex support geometry, and contact constraints, using structures such as SO(3) and SE(3). “Bidirectional” describes the two-way analytical relationship pursued across the programme: geometric and kinematic structures are used to derive admissible motions and mechanical consequences, while constraints, endpoints, and invariants are used to construct and classify admissible paths and configurations. “Nonlinear Analytical Mechanics” identifies the programme’s use of exact mathematical analysis for constrained motion and for separately specified mechanical models. The name describes the programme as a whole; it does not imply that every theorem addresses every one of these topics.
+
+The programme name SABNAM also carries a personal dedication to Sabnam Sultana. That dedication is an expression of respect and gratitude only. Sabnam Sultana is not an author, mathematical contributor, reviewer, funder, institutional affiliate, or endorser of this work. All research and mathematical responsibility rests with the sole author, Md Safarujjaman.
+
 
 ABSTRACT
 
@@ -130,6 +138,39 @@ Positive radius dilation and proper rigid world-frame changes induce homeomorphi
 The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.
 
 The oloid support geometry and classical rolling context are established in the literature. The positive-scale dilation and proper-world-frame homeomorphisms proved here are specific to the declared hybrid support-contact path spaces; no general covariance priority claim is made [1–3].
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+
+
 
 REFERENCES
 

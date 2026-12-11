@@ -2,11 +2,18 @@ SABNAM — THEOREM VI MANUSCRIPT
 Mode-Itinerary Rigidity and Compactness in the Synchronized Hybrid Skorokhod J1 Topology
 
 Author: Md Safarujjaman
-Research programme: SABNAM
+Research programme: SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics
 Repository: AssayFlux/Hypothesis
 Canonical branch: Alpha
 Manuscript status: New theorem; internal proof dossier included. This is a model-specific application of established Skorokhod J1 theory, not a novelty claim for J1 itself.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+PROGRAMME IDENTITY AND NAME
+
+This manuscript forms part of **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**, the research programme led and authored by Md Safarujjaman. “Spatial Algebra” refers to the programme’s mathematical treatment of spatial configurations, rigid-body transformations and rotations, convex support geometry, and contact constraints, using structures such as SO(3) and SE(3). “Bidirectional” describes the two-way analytical relationship pursued across the programme: geometric and kinematic structures are used to derive admissible motions and mechanical consequences, while constraints, endpoints, and invariants are used to construct and classify admissible paths and configurations. “Nonlinear Analytical Mechanics” identifies the programme’s use of exact mathematical analysis for constrained motion and for separately specified mechanical models. The name describes the programme as a whole; it does not imply that every theorem addresses every one of these topics.
+
+The programme name SABNAM also carries a personal dedication to Sabnam Sultana. That dedication is an expression of respect and gratitude only. Sabnam Sultana is not an author, mathematical contributor, reviewer, funder, institutional affiliate, or endorser of this work. All research and mathematical responsibility rests with the sole author, Md Safarujjaman.
+
 
 ABSTRACT
 
@@ -222,6 +229,39 @@ Collins develops the compact-open hybrid Skorokhod topology and proves broader c
 Kern gives a modern exposition of the ordinary J1 metric and its behaviour on continuous limits. Freeman and Swart develop Skorohod path-space topologies over general metrisable state spaces. The synchronized product-state metric used here is the standard J1 construction on the single state space SE(3)×M; it is not a new topology and is not the weaker construction obtained by independently time-changing the pose and mode coordinates.
 
 The SABNAM-specific value of Theorem VI is the explicit translation of this established mechanism to the finite mode alphabet {P_1,P_2,S} and the precise application to the fold-created mode intervals in the Gate 5.3–5.4 orientation-family construction. This gives a rigorous obstruction to transferring Theorem IV's equal-parity connectivity proof to synchronized hybrid J1 without changing that proof. It does not classify components within a fixed parity–itinerary stratum. No originality or priority claim is made for the general invariant or compactness mechanism; the model-specific corollary still requires specialist review and a broader comparison with hybrid-trajectory literature.
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+
+
 
 7. REFERENCES
 

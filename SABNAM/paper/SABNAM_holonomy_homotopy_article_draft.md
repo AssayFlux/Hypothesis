@@ -6,6 +6,13 @@
 *Dedicated to Sabnam Sultana (SABNAM)*  
 **SABNAM research manuscript draft — 8 December 2026**
 
+## Programme identity and the meaning of SABNAM
+
+**SABNAM** expands to **Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**. “Spatial Algebra” identifies the programme’s use of spatial configurations, rigid-body transformations, rotations, convex support geometry and contact constraints. “Bidirectional” describes its two-way analysis: geometric and kinematic structures yield admissible motions and mechanical consequences, while constraints, endpoint data and invariants support the construction and classification of admissible paths and configurations. “Nonlinear Analytical Mechanics” describes exact analysis of constrained motion and of separately bounded mechanical models. This is an umbrella programme title; it does not imply that every individual theorem treats every topic in the expansion.
+
+The name also carries a personal dedication to Sabnam Sultana, as an expression of respect and gratitude only. She is not an author, mathematical contributor, reviewer, funder, institutional affiliate or endorser. Md Safarujjaman is the sole author and bears responsibility for the research and mathematical claims.
+
+
 ## Abstract
 
 We study the convex hull of two perpendicular unit circles in contact with a plane. We classify its support faces and derive the constrained motion on the segment-contact stratum. The tie curve is a single closed orbit with an elliptic period. One prescribed segment-contact cycle returns the orientation to its initial value, has a continuous \\(SU(2)\\) lift that changes sign over one cycle. We also prove that two specified strict point-contact loops with fibre winding numbers \(1\) and \(3\) are homotopic through globally \(C^1\), finite-schedule no-slip contact paths with the complete \(SE(3)\) endpoints fixed. This is a restricted pairwise result. The separate full path-space classification is now established as Theorem IV at the exact finite-schedule, globally C1, uniform C0 scope stated in §6.

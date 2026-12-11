@@ -1,7 +1,15 @@
 THEOREM VIII — LONG-TIME ENTROPY CRITERION FOR DISSIPATIVE ROLLING
 Author: Md Safarujjaman
+Research programme: SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics
 Status: ANALYTIC ROLLING-RESISTANCE AND LUMPED-THERMAL THEOREMS PROVED UNDER THE DECLARED CONSTITUTIVE MODEL; MATERIAL CALIBRATION OPEN.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
+
+PROGRAMME IDENTITY AND NAME
+
+This manuscript forms part of **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**, the research programme led and authored by Md Safarujjaman. “Spatial Algebra” refers to the programme’s mathematical treatment of spatial configurations, rigid-body transformations and rotations, convex support geometry, and contact constraints, using structures such as SO(3) and SE(3). “Bidirectional” describes the two-way analytical relationship pursued across the programme: geometric and kinematic structures are used to derive admissible motions and mechanical consequences, while constraints, endpoints, and invariants are used to construct and classify admissible paths and configurations. “Nonlinear Analytical Mechanics” identifies the programme’s use of exact mathematical analysis for constrained motion and for separately specified mechanical models. The name describes the programme as a whole; it does not imply that every theorem addresses every one of these topics.
+
+The programme name SABNAM also carries a personal dedication to Sabnam Sultana. That dedication is an expression of respect and gratitude only. Sabnam Sultana is not an author, mathematical contributor, reviewer, funder, institutional affiliate, or endorser of this work. All research and mathematical responsibility rests with the sole author, Md Safarujjaman.
+
 
 ABSTRACT
 Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove the bounded-temperature equivalence between cumulative entropy production and cumulative dissipated power, then close a one-coordinate rolling-resistance and lumped-thermal model. With conservative potential bounded below, unforced coast-down has finite total entropy, whereas indefinitely driven nonzero speed has a positive asymptotic entropy-production rate and divergent cumulative entropy. The resistance and thermal coefficients require material calibration.
@@ -119,6 +127,39 @@ Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite durati
 The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
 
 Rolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+
+
 
 REFERENCES
 
