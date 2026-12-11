@@ -8,6 +8,19 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PANDOC_FROM = "markdown+raw_tex+tex_math_dollars+tex_math_single_backslash"
+VANCOUVER_PAPERS = [
+    ("Theorem-I/Manuscript_Theorem_I.text", "Theorem_I_Vancouver_Paper.pdf"),
+    ("Theorem-II/Manuscript_Theorem_II.text", "Theorem_II_Vancouver_Paper.pdf"),
+    ("Theorem-III/Manuscript_Theorem_III.text", "Theorem_III_Vancouver_Paper.pdf"),
+    ("Theorem-IV/Manuscript_Theorem_IV.text", "Theorem_IV_Vancouver_Paper.pdf"),
+    ("Theorem-V/Manuscript_Theorem_V.text", "Theorem_V_Vancouver_Paper.pdf"),
+    ("Theorem-VI/Manuscript_Theorem_VI.text", "Theorem_VI_Vancouver_Paper.pdf"),
+    ("Theorem-VII/Manuscript_Theorem_VII.text", "Theorem_VII_Vancouver_Paper.pdf"),
+    ("Theorem-VIII/Manuscript_Theorem_VIII.text", "Theorem_VIII_Vancouver_Paper.pdf"),
+    ("Theorem-IX/Manuscript_Theorem_IX.text", "Theorem_IX_Vancouver_Paper.pdf"),
+    ("Theorem-X/Manuscript_Theorem_X.text", "Theorem_X_Vancouver_Paper.pdf"),
+]
+
 JOBS = [
     ("Theorem-I/Manuscript_Theorem_I.text", "Theorem-I/Manuscript_Theorem_I.pdf"),
     ("Theorem-II/Manuscript_Theorem_II.text", "Theorem-II/Manuscript_Theorem_II.pdf"),
@@ -529,6 +542,14 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     return metadata + body + "\n"
 
 
+def make_vancouver_paper_markdown(source: str) -> str:
+    """Render one theorem as a standalone A4 Vancouver-numbered research paper."""
+    rendered = make_markdown(source, include_lists=False)
+    rendered = rendered.replace('documentclass: book', 'documentclass: article', 1)
+    rendered = rendered.replace('classoption: [oneside, openany]\n', '', 1)
+    return rendered
+
+
 def prepare_figure_pdfs() -> None:
     """Convert canonical SVG figures to vector PDFs before Pandoc includes them."""
     figure_dir = ROOT / "manuscripts" / "figures"
@@ -571,6 +592,35 @@ def main() -> None:
         if not output.is_file() or output.stat().st_size < 5000:
             raise RuntimeError(f"PDF build failed or output is unexpectedly small: {output}")
         print(f"Typeset {source_rel} -> {output_rel} ({output.stat().st_size:,} bytes)")
+
+    # Produce a second, separately filed Vancouver-numbered article edition for
+    # each theorem. The canonical theorem source remains the single source of truth.
+    paper_dir = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Theorem Papers"
+    paper_dir.mkdir(parents=True, exist_ok=True)
+    for source_rel, filename in VANCOUVER_PAPERS:
+        source = ROOT / "manuscripts" / source_rel
+        output = paper_dir / filename
+        content = source.read_text(encoding="utf-8")
+        rendered = make_vancouver_paper_markdown(
+            re.sub(r"\.svg\)", ".pdf)", content)
+        )
+        with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8",
+                                         delete=False, dir=paper_dir) as tmp:
+            tmp.write(rendered)
+            temp_path = Path(tmp.name)
+        try:
+            command = [
+                "pandoc", str(temp_path),
+                f"--from={PANDOC_FROM}",
+                "--pdf-engine=xelatex", "--listings",
+                "--standalone", "--output", str(output),
+            ]
+            subprocess.run(command, check=True, cwd=paper_dir)
+        finally:
+            temp_path.unlink(missing_ok=True)
+        if not output.is_file() or output.stat().st_size < 5000:
+            raise RuntimeError(f"Vancouver paper build failed: {output}")
+        print(f"Typeset standalone Vancouver paper -> {output} ({output.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
