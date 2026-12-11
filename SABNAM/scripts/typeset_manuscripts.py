@@ -857,6 +857,20 @@ def prepare_figure_pdfs() -> None:
             raise RuntimeError(f"SVG conversion failed: {svg}")
 
 
+def build_docx(markdown: str, output: Path, cwd: Path) -> None:
+    """Build an editable Microsoft Word edition from the canonical manuscript source."""
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8", delete=False, dir=cwd) as tmp:
+        tmp.write(markdown)
+        temp_path = Path(tmp.name)
+    try:
+        subprocess.run(["pandoc", str(temp_path), f"--from={PANDOC_FROM}", "--standalone", "--output", str(output)], check=True, cwd=cwd)
+    finally:
+        temp_path.unlink(missing_ok=True)
+    if not output.is_file() or output.stat().st_size < 5000:
+        raise RuntimeError(f"Word document build failed: {output}")
+    print(f"Built editable Word document -> {output} ({output.stat().st_size:,} bytes)")
+
 def main() -> None:
     if shutil.which("rsvg-convert") is None:
         raise RuntimeError("rsvg-convert is required (install librsvg2-bin)")
@@ -886,6 +900,7 @@ def main() -> None:
         if not output.is_file() or output.stat().st_size < 5000:
             raise RuntimeError(f"PDF build failed or output is unexpectedly small: {output}")
         print(f"Typeset {source_rel} -> {output_rel} ({output.stat().st_size:,} bytes)")
+        build_docx(make_markdown(content, include_lists=source_rel.startswith("Vancouver Style Thesis Paper/")), output.with_suffix(".docx"), source.parent)
 
     # Produce a second, separately filed Vancouver-numbered article edition for
     # each theorem. The canonical theorem source remains the single source of truth.
@@ -914,6 +929,7 @@ def main() -> None:
         if not output.is_file() or output.stat().st_size < 5000:
             raise RuntimeError(f"Vancouver paper build failed: {output}")
         print(f"Typeset standalone Vancouver paper -> {output} ({output.stat().st_size:,} bytes)")
+        build_docx(make_vancouver_paper_markdown(content), output.with_suffix(".docx"), output.parent)
 
 
 if __name__ == "__main__":

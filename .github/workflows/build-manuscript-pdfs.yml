@@ -42,10 +42,10 @@ jobs:
       - name: Build ten individual manuscripts, the all-ten-theorem master, and the integrated thesis
         run: cd SABNAM && python3 scripts/typeset_manuscripts.py
 
-      - name: Upload generated PDFs for visual review
+      - name: Upload generated PDFs and editable Word files for review
         uses: actions/upload-artifact@v4
         with:
-          name: sabnam-typeset-pdfs
+          name: sabnam-typeset-documents
           path: |
             SABNAM/manuscripts/Theorem-I/Manuscript_Theorem_I.pdf
             SABNAM/manuscripts/Theorem-II/Manuscript_Theorem_II.pdf
@@ -69,6 +69,7 @@ jobs:
             SABNAM/manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf
             SABNAM/manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf
             SABNAM/manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/**/*.docx
           if-no-files-found: error
           retention-days: 14
 
@@ -85,13 +86,13 @@ jobs:
           ref: Alpha
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Download the verified manuscript PDFs
+      - name: Download the verified manuscript PDFs and editable Word files
         uses: actions/download-artifact@v4
         with:
-          name: sabnam-typeset-pdfs
+          name: sabnam-typeset-documents
           path: SABNAM/manuscripts
 
-      - name: Publish PDFs only if the branch still matches the built source
+      - name: Publish generated PDFs and Word files only if the branch still matches the built source
         run: |
           set -euo pipefail
           if [ "$(git rev-parse HEAD)" != "${GITHUB_SHA}" ]; then
@@ -123,9 +124,10 @@ jobs:
             SABNAM/manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf \
             'SABNAM/manuscripts/Vancouver Style Thesis Paper/'*.pdf \
             'SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf'
+          find SABNAM/manuscripts -type f -name '*.docx' -print0 | xargs -0 -r git add --
           if git diff --cached --quiet; then
             echo 'Checked-in PDFs already match the verified build.'
             exit 0
           fi
-          git commit -m 'Synchronize publication PDFs with verified manuscript sources'
+          git commit -m 'Synchronize publication PDFs and Word files with verified manuscript sources'
           git push origin HEAD:refs/heads/Alpha

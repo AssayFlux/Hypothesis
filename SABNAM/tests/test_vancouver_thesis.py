@@ -120,6 +120,23 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertNotIn("REPOSITORY RECORDS", rendered)
             self.assertNotIn("REPOSITORY PROOF RECORDS", rendered)
 
+    def test_programme_name_expansion_and_rationale_are_present_in_every_manuscript(self):
+        expected = (
+            "Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics",
+            "**S**patial + **A**lgebra + **B**idirectional + **N**onlinear + **A**nalytical + **M**echanics = **SABNAM**",
+            "The name also has a personal meaning",
+            "not a claim that every individual theorem treats every listed subject",
+        )
+        sources = [theorem_source(roman) for roman in ROMANS]
+        sources.extend((self.source, MASTER_SOURCE.read_text(encoding="utf-8")))
+        for source in sources:
+            for phrase in expected:
+                self.assertIn(phrase, source)
+        for roman in ROMANS:
+            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            for phrase in expected:
+                self.assertIn(phrase, rendered)
+
     def test_generated_references_use_vancouver_author_order_and_journal_format(self):
         paper_i = make_vancouver_paper_markdown(theorem_source("I"))
         self.assertIn("Dirnböck H, Stachel H.", paper_i)
