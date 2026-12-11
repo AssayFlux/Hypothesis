@@ -445,7 +445,7 @@ Accordingly, the six-theorem crosswalk is not a complete ten-theorem bibliograph
 
 ### 16.2 Status of this pass
 
-- Confirmed the current Alpha branch and tracked-file count (162 blobs) from the repository tree.
+- At the 10 December snapshot, recorded 162 blobs; the fresh 11 December recursive tree read in §17.1 reports 163 blob entries.
 - Re-fetched all ten canonical theorem manuscript text files and checked for bibliography headings and explicit DOI/arXiv citations.
 - Re-fetched the audit register, remaining-gates audit, status board, bibliography file and existing crosswalk.
 - Confirmed that the status board's older workflow run identifiers and its description of the six-result core master are historical and must not be read as the latest ten-theorem production status.
@@ -503,3 +503,27 @@ This is a substantive first-pass review of those areas, **not yet a complete lin
 - Independent external proof review, exhaustive novelty/priority review, full primary-source claim-to-citation verification, and specimen-specific physical calibration/experiments remain separate external gates.
 
 No full-repository all-clear is issued at this stage.
+
+
+### 17.5 Additional cross-document findings and corrections
+
+The continuation search found multiple stale active-state descriptions beyond the initial typesetting-standard and results-register defects. The following have now been corrected on Alpha:
+
+- `mathematics/TEN_THEOREM_RESEARCH_ARCHITECTURE.md`: the final proof-gate instruction no longer says the six-result master is still the active core deliverable or that the ten-result master must not yet exist. It now distinguishes the assembled all-ten integration artifact from proof/publication validation.
+- `mathematics/PROVEN_RESULTS_CATALOG.md`: now identifies the all-ten master while preserving the distinct I–VI, VII–IX and X model classes.
+- `research/CLAIM_AND_PROOF_REGISTER.md`: now accurately describes its uneven claim coverage rather than claiming it supports only six numbered theorems.
+- `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`: active manuscript policy now identifies both all-ten integrated documents; the old six-result production note is explicitly marked historical.
+- `paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md`: the master specification, ten-source inventory, build outputs and current production record now match the all-ten master.
+- `mathematics/THEOREM_SERIES.md`: now identifies the canonical I–X programme and distinguishes the first six core/topology results, VII–IX physical models and X covariance.
+- `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md` and `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md`: historical six-result references are labelled as historical/superseded.
+- `RESEARCH_INDEX.md`: now points to the all-ten master and current recorded production artifact, and its theorem review gate covers I–X.
+
+### 17.6 Regression workflow result for the theorem-series correction
+
+The theorem-series update triggered verification workflow [48697799973](https://github.com/AssayFlux/Hypothesis/actions/runs/48697799973) at source commit `14e9bd6f8b81c0aaabd0221609d6baf89e8a5d5e`. All 12 jobs completed successfully: the core theorem/thesis/bibliography regression job and all 11 theorem-specific regression jobs. This is regression evidence only, not proof certification. Later documentation-only commits through the current Alpha head are not covered by that run. The typesetting workflow did not trigger for these documentation-only changes because its path filters require manuscript sources, figures, adapter or tests.
+
+### 17.7 Master/source synchronization spot check
+
+The current master contains chapter material for all ten theorems. A direct exact-text comparison confirms that the theorem VII–X source files are embedded verbatim; Theorems I–VI are integrated with editorial/header and formatting differences, so whole-file byte equality is not the appropriate invariant. This spot check does **not** yet certify semantic identity of every proposition, hypothesis, proof step, equation or reference across the I–VI source/master pairs. A dedicated content-level crosswalk for those six pairs remains open.
+
+No new claim of complete repository line-by-line verification is made.
