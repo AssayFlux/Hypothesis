@@ -143,6 +143,25 @@ class VancouverThesisTests(unittest.TestCase):
                 f"Theorem {roman} references must be numbered once, consecutively, in list order",
             )
 
+    def test_all_ten_papers_use_the_actual_theorem_title_and_consistent_theorem_subtitle(self):
+        expected = {
+            "I": "Point-or-Segment Support-Face Classification for the Oloid Convex Hull",
+            "II": "Segment-Stratum Flow, Elliptic Period, and One-Cycle Holonomy of the Oloid Support Model",
+            "III": "A Restricted Endpoint-Preserving Homotopy Between Two Hybrid No-Slip Contact Paths",
+            "IV": "Full Fixed-Endpoint Path-Component Classification for the Hybrid Support-Contact Oloid Model",
+            "V": "Weak Homotopy Type of the Hybrid Support-Contact Path Space of the Oloid",
+            "VI": "Mode-Itinerary Rigidity and Compactness in the Synchronized Hybrid Skorokhod J1 Topology",
+            "VII": "Simultaneous Multi-Contact Impact and Energy Inequality",
+            "VIII": "Long-Time Entropy Criterion for Dissipative Rolling",
+            "IX": "Density-Dependent Inertia, Rotational Speed and Intermediate-Axis Stability",
+            "X": "Scale and Frame Covariance of the Hybrid Support-Contact Path Space",
+        }
+        for roman, title in expected.items():
+            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            self.assertIn(f'title: "{title}"', rendered)
+            self.assertIn(f'subtitle: "Theorem {roman}"', rendered)
+            self.assertNotIn(f"SABNAM — THEOREM {roman} MANUSCRIPT", rendered)
+
     def test_titles_and_subtitles_do_not_accidentally_capture_abstract_text(self):
         for roman in ("VII", "VIII", "IX"):
             rendered = make_vancouver_paper_markdown(theorem_source(roman))
