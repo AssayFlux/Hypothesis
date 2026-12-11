@@ -9,7 +9,7 @@
 
 The initial recursive Git tree contained 160 files. The current recursive Git tree on `Alpha` (HEAD `f24f4d6be6866f1122ffe29a37a03b3038e0842a`) contains **162 blobs**, not truncated: 100 Markdown, 19 Python, 12 PDF, 12 text manuscript, 12 SVG, 2 BibTeX, 2 YAML workflow, 1 JSON, 1 gitignore, and 1 licence file.
 
-This register is an interim control document. It does **not** certify that all 162 current files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
+This register is an interim control document. It does **not** certify that all 163 current files or every line have been reviewed. Binary PDFs and vector figures require separate rendered/visual inspection; source text review alone is not PDF verification.
 
 The master manuscript intentionally covers Theorems I–VI. The Vancouver thesis intentionally covers Theorems I–X. Their scopes are distinct and must remain distinct while shared definitions, theorem statements, notation, dependencies, references, and proof-status language are synchronized.
 
@@ -346,7 +346,7 @@ The following additional semantic source-review tranche was performed against th
 - Theorem VI synchronized hybrid-J1 proof dossier and Theorems VII–IX physical-model closure dossiers were reviewed for the exact hypotheses and non-claims. Theorem X's scale/frame proof summary was also checked.
 - Core regression scripts, the manuscript synchronization tests, the typesetting adapter and current workflow outcomes were rechecked. Theorem VII–IX regressions remain model checks, not specimen experiments.
 
-This is a targeted semantic review tranche. It does not certify that every line of all 162 files has been reviewed.
+This is a targeted semantic review tranche. It does not certify that every line of all 163 files has been reviewed.
 
 ### 14.2 F-12 — Gate 5.1 boundary tie-stopping map did not fix tie times (corrected)
 
@@ -375,7 +375,7 @@ The previous 12-PDF artifact at `be70b7767d842fee8f4dbccf34ff595cca92781d` is st
 - Gate 5.1's time-change defect: **corrected and regression-tested**.
 - Current code/manuscript-source verification: **passed at 80bde8c**; subsequent changes to HEAD are documentation-only.
 - Fresh 12-PDF build for the corrected manuscript sources: **queued / pending**.
-- Full semantic line-by-line review of all 162 files: **OPEN**.
+- Full semantic line-by-line review of all 163 files: **OPEN**.
 - Independent specialist proof verification: **OPEN**.
 - Exhaustive novelty/priority and primary-source bibliography verification: **OPEN**.
 - Specimen-specific experiments and calibration for Theorems VII–IX: **OPEN / requires external physical work**.
@@ -426,7 +426,7 @@ These targeted checks improve the prior-art comparison but are not exhaustive Ma
 - F-13 inline-code path clipping: corrected; no page-boundary overflow detected in the 378-page rebuild.
 - F-14 stale checked-in PDFs: corrected; publication copies now match the source-matched artifact.
 - All-page contact-sheet review and targeted high-resolution inspection: completed as described above. Full-resolution inspection of every page, equation and raw SVG remains open.
-- Complete semantic line-by-line review of all 162 repository blobs: OPEN.
+- Complete semantic line-by-line review of all 163 repository blobs: OPEN.
 - Independent external specialist proof verification: OPEN.
 - Exhaustive novelty/priority and full primary-source bibliography verification: OPEN.
 - Specimen-specific calibration and physical experiments for Theorems VII–IX: OPEN / external physical work required.
@@ -449,7 +449,7 @@ Accordingly, the six-theorem crosswalk is not a complete ten-theorem bibliograph
 - Re-fetched all ten canonical theorem manuscript text files and checked for bibliography headings and explicit DOI/arXiv citations.
 - Re-fetched the audit register, remaining-gates audit, status board, bibliography file and existing crosswalk.
 - Confirmed that the status board's older workflow run identifiers and its description of the six-result core master are historical and must not be read as the latest ten-theorem production status.
-- This pass did not semantically inspect every line of all 162 tracked blobs. The full line-by-line audit remains open; the inventory count is not a completion certificate.
+- This pass did not semantically inspect every line of all 163 tracked blobs. The full line-by-line audit remains open; the inventory count is not a completion certificate.
 - No independent external specialist review, physical experiment, exhaustive novelty search, or full primary-source citation audit was performed in this pass.
 
 ### 16.3 Updated disposition
@@ -457,7 +457,7 @@ Accordingly, the six-theorem crosswalk is not a complete ten-theorem bibliograph
 - Ten-theorem master source/PDF and source-matched publication workflow: **built and published; latest recorded run green**.
 - Theorem/core regression workflow: **latest recorded run green (12/12 jobs; 75 core tests)**.
 - Ten-theorem bibliography completeness: **OPEN; VII–X currently have no chapter-local reference lists**.
-- Semantic line-by-line review of all 162 tracked blobs: **OPEN**.
+- Semantic line-by-line review of all 163 tracked blobs: **OPEN**.
 - Independent proof verification: **OPEN; external specialist participation required**.
 - Exhaustive novelty/priority review: **OPEN**.
 - Primary-source bibliographic verification and claim-support review: **OPEN**.
@@ -472,3 +472,34 @@ No global all-clear, independent proof sign-off, novelty clearance, experimental
 The successful 12-PDF artifact from run 48577835580 was unpacked and the current all-ten master PDF was checked with PyMuPDF. The master contains 128 pages and 263,070 extracted characters. Every page has extractable text; no blank/near-empty pages were detected by the text threshold, no Unicode replacement characters were found, and no extracted text block extends outside the page rectangle. A four-sheet contact-sheet pass visually covered all 128 master pages, including the contents, dedication, theorem I–X chapters, embedded figures and appendices. The overall page sequence, typography, figure placement and section transitions appear coherent at contact-sheet scale.
 
 This is **not** a claim of high-resolution inspection of every equation, glyph, figure label or raw SVG. Selected-page high-resolution inspection and source-SVG inspection remain open. The PDF structural check is specific to the artifact from run 48577835580; it does not certify every PDF in every repository revision.
+
+
+## 17. Live line-by-line audit continuation — 11 December 2026
+
+### 17.1 Inventory reconciliation
+
+A fresh recursive Git tree read of the current Alpha tree reports **163 blob entries**, not 162. This includes source documents, code, SVG figures and committed PDFs. Earlier 162-file inventory statements are superseded by this count. The inventory is not itself a semantic-review completion certificate.
+
+### 17.2 Confirmed documentation defects corrected
+
+The following inconsistencies were found during direct source review and corrected on Alpha:
+
+- `MATHEMATICAL_TYPESETTING_STANDARD.md` described a six-result core master even though the typesetting script builds `Master_Manuscript_All_Ten_Theorems`; it now correctly identifies the all-ten master.
+- `mathematics/RESULTS_AND_OPEN_QUESTIONS.md` repeated the obsolete six-result-master description; it now identifies the all-ten master and integrated ten-result thesis.
+- `RESEARCH_INDEX.md` cited an older production run and 377-page set; it now records the latest all-ten production run (48577835580), 128-page master and 399-page total across the 12-PDF artifact, while retaining the full-resolution review caveat.
+- `STATUS_BOARD.md` contained the stale 162-file inventory count; references to the current inventory were corrected to 163.
+
+### 17.3 Files and areas examined in this continuation
+
+Direct source review covered the two GitHub Actions workflows; root governance, contribution, citation, dedication, licensing and typesetting-standard files; README, research index and status board; theorem I–VI manuscript sources and supporting material; theorem VII–X source material and README files; the all-ten master source; the foundations, theorem series, results/open-questions and selected mathematics notes; the typesetting adapter and its tests; theorem regression scripts; bibliography source/crosswalk and bibliography integrity tests; and selected controlling proof dossiers for Theorems IV–IX.
+
+This is a substantive first-pass review of those areas, **not yet a complete line-by-line semantic verification of all 163 blobs**. Some large source files and proof dossiers still require systematic section-by-section review; the remaining repository inventory must receive an explicit file-level disposition. No mathematical proof is upgraded to externally verified by this pass.
+
+### 17.4 Current open audit obligations
+
+- Complete semantic line-by-line review and disposition for every remaining tracked source file, plus binary/PDF and raw-SVG review at the appropriate level.
+- Resolve any further cross-document status, notation, proof-dependency, bibliography and typesetting inconsistencies discovered during that review.
+- Run fresh CI against a source revision that includes the relevant manuscript/test/workflow changes; the latest successful recorded workflows predate the current documentation corrections.
+- Independent external proof review, exhaustive novelty/priority review, full primary-source claim-to-citation verification, and specimen-specific physical calibration/experiments remain separate external gates.
+
+No full-repository all-clear is issued at this stage.
