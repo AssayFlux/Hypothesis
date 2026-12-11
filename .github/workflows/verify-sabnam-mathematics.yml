@@ -22,7 +22,6 @@ on:
       - "SABNAM/manuscripts/Mathematical-Verification/**"
       - "SABNAM/manuscripts/Theorem-*/**"
       - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
-      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
       - "SABNAM/DEDICATION.md"
       - "SABNAM/mathematics/**"
       - "SABNAM/research/theorem/**"
