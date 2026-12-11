@@ -67,7 +67,7 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("## Conflicts of interest", rendered)
             self.assertIn("## Data and code availability", rendered)
             self.assertIn("REFERENCES", rendered)
-            self.assertRegex(rendered, r"(?m)^\\[1\\]")
+            self.assertRegex(rendered, r"(?m)^\[1\]")
             self.assertIn("Md Safarujjaman", rendered)
             self.assertIn("PROOF", rendered.upper())
             self.assertNotIn("END OF THEOREM", rendered)
