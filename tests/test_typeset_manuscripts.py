@@ -552,6 +552,25 @@ class PublicationFigureQualityTests(unittest.TestCase):
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
 
 
+    def test_master_contains_all_ten_chapter_reference_entries(self):
+        master_path = ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Ten_Theorems.text"
+        master = master_path.read_text(encoding="utf-8")
+        for roman in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):
+            source_path = ROOT / "manuscripts" / f"Theorem-{roman}" / f"Manuscript_Theorem_{roman}.text"
+            source = source_path.read_text(encoding="utf-8")
+            entries = re.findall(r"(?m)^\\[\\d+\\].+$", source)
+            self.assertTrue(entries, f"Theorem {roman} has no numbered chapter references")
+            missing = [entry for entry in entries if entry not in master]
+            self.assertEqual(missing, [], f"Theorem {roman} references are missing from the all-ten master")
+        theorem_vi = (
+            ROOT / "manuscripts" / "Theorem-VI" / "Manuscript_Theorem_VI.text"
+        ).read_text(encoding="utf-8").strip()
+        self.assertIn(
+            theorem_vi,
+            master,
+            "Theorem VI's complete canonical source, not only its summary, must be integrated",
+        )
+
     def test_master_manuscript_contains_all_ten_complete_theorem_chapters(self):
         master_path = ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Ten_Theorems.text"
         master = master_path.read_text(encoding="utf-8")
