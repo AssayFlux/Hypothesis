@@ -603,7 +603,7 @@ def main() -> None:
         content = source.read_text(encoding="utf-8")
         rendered = make_vancouver_paper_markdown(
             re.sub(r"\.svg\)", ".pdf)", content)
-        )
+        ).replace("../figures/", "../../figures/")
         with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8",
                                          delete=False, dir=paper_dir) as tmp:
             tmp.write(rendered)
