@@ -633,11 +633,13 @@ def make_markdown(
         raise ValueError("Manuscript source is empty")
     title_index, source_title_raw = nonempty[0]
     author = "Md Safarujjaman"
+    affiliation = "Independent Researcher, AssayFlux (research brand; not an academic institution or employer)"
+    email = "assayflux@gmail.com"
     date = "11 December 2026"
     orcid = "https://orcid.org/0009-0003-0132-332X"
     source_subtitle_raw = ""
     metadata_prefixes = (
-        "Author:", "ORCID:", "Date:", "Status:", "Rights:",
+        "Author:", "ORCID:", "Affiliation:", "Email:", "Date:", "Status:", "Rights:",
         "Research programme:", "Repository:", "Canonical branch:",
         "Manuscript status:",
     )
@@ -675,6 +677,10 @@ def make_markdown(
             continue
         if stripped.startswith("Author:"):
             author = stripped.split(":", 1)[1].strip()
+        elif stripped.startswith("Affiliation:"):
+            affiliation = stripped.split(":", 1)[1].strip()
+        elif stripped.startswith("Email:"):
+            email = stripped.split(":", 1)[1].strip()
         elif stripped.startswith("ORCID:"):
             orcid = stripped.split(":", 1)[1].strip().rstrip("/")
         elif stripped.startswith("Date:"):
@@ -782,6 +788,8 @@ def make_markdown(
         f'title: "{title}"\n'
         f'subtitle: "{subtitle}"\n'
         f'author: "{author}"\n'
+        f'affiliation: "{affiliation}"\n'
+        f'email: "{email}"\n'
         f'date: "{date}"\n'
         'lang: en\n'
         'documentclass: book\n'
