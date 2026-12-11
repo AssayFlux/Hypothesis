@@ -419,9 +419,10 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("SABNAM/manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf", workflow)
         self.assertNotIn("path: SABNAM/manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
-        self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 13)
+        self.assertEqual(len(re.findall(r"SABNAM/manuscripts/.*\.pdf", artifact_paths)), 22)
         self.assertIn("SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf", artifact_paths)
-        for theorem in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):\n            self.assertIn(f"manuscripts/Theorem-{theorem}/Vancouver_Style_Thesis_Paper.pdf", artifact_paths)
+        for theorem in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):
+            self.assertIn(f"SABNAM/manuscripts/Theorem-{theorem}/Vancouver_Style_Thesis_Paper.pdf", artifact_paths)
 
 
 class GateFiveOneTests(unittest.TestCase):
