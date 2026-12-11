@@ -688,6 +688,12 @@ def make_markdown(
     body = re.sub(r"(?m)^END OF THEOREM[^\n]*\n?", "", body).strip()
     if include_publication_declarations:
         body = strip_internal_sections_for_publication(body)
+    # Normalize legacy inline keyword labels to the same standalone heading.
+    body = re.sub(
+        r"(?im)^\s*Keywords:\s*(.+?)\s*$",
+        r"## KEYWORDS\n\n\1",
+        body,
+    )
     # Standalone front matter: dedication, existing abstract and keywords.
     if not re.search(r"(?im)^#*\s*DEDICATION\s*$", body):
         body = "# Dedication\n\n## To Sabnam Sultana\n\n" + DEDICATION_TEXT + "\n\n" + body
