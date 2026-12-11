@@ -514,6 +514,7 @@ The continuation search found multiple stale active-state descriptions beyond th
 - `research/CLAIM_AND_PROOF_REGISTER.md`: now accurately describes its uneven claim coverage rather than claiming it supports only six numbered theorems.
 - `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`: active manuscript policy now identifies both all-ten integrated documents; the old six-result production note is explicitly marked historical.
 - `paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md`: the master specification, ten-source inventory, build outputs and current production record now match the all-ten master.
+- Theorems VII–X now have chapter-local numbered reference lists; the crosswalk maps all ten theorem bibliographies. This closes the structural reference-presence gap only; primary-source and claim-support verification remain open.
 - `mathematics/THEOREM_SERIES.md`: now identifies the canonical I–X programme and distinguishes the first six core/topology results, VII–IX physical models and X covariance.
 - `research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md` and `manuscripts/Mathematical-Verification/NUMERICAL_VERIFICATION_RESULTS.md`: historical six-result references are labelled as historical/superseded.
 - `RESEARCH_INDEX.md`: now points to the all-ten master and current recorded production artifact, and its theorem review gate covers I–X.
@@ -527,3 +528,12 @@ The theorem-series update triggered verification workflow [48697799973](https://
 The current master contains chapter material for all ten theorems. A direct exact-text comparison confirms that the theorem VII–X source files are embedded verbatim; Theorems I–VI are integrated with editorial/header and formatting differences, so whole-file byte equality is not the appropriate invariant. This spot check does **not** yet certify semantic identity of every proposition, hypothesis, proof step, equation or reference across the I–VI source/master pairs. A dedicated content-level crosswalk for those six pairs remains open.
 
 No new claim of complete repository line-by-line verification is made.
+
+
+### 17.8 Theorem VII–X chapter-reference completion and regression
+
+The 10 December bibliography gap audit is retained as a dated historical finding and now has an 11 December closure addendum. Four chapter-local numbered reference lists were added to VII–X, using verified publisher/institutional metadata for impact, rolling-resistance/thermodynamics and intermediate-axis literature, plus the existing arXiv oloid-inertia record. The all-ten master was synchronized with the exact updated VII–X chapter source texts.
+
+The central BibTeX pool now contains 50 unique keys. The crosswalk maps all ten theorem chapters; no chapter is structurally unmapped. The bibliography regression was strengthened to check the all-ten coverage partition, numbered reference lists, sequential numbering, key uniqueness, duplicate fields, required metadata and stable locators. The new reference entries were checked against primary publisher/institutional records for their DOI metadata. The source-to-claim match and full bibliography proof audit remain open.
+
+A formatting defect was caught and corrected during this work: the first insertion pass encoded intended line breaks as literal backslash-n sequences in the new VII–X reference suffixes. The affected four source files and all-ten master were repaired; a direct re-fetch then confirmed proper REFERENCES headings, numbered entries, and verbatim VII–X source/master synchronization. This is recorded to make the correction auditable rather than concealing the intermediate defect.
