@@ -425,6 +425,16 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
             self.assertIn(f"SABNAM/manuscripts/Theorem-{theorem}/Vancouver_Style_Thesis_Paper.pdf", artifact_paths)
 
 
+    def test_nested_thesis_local_links_resolve_after_directory_move(self):
+        source = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Thesis" / "Thesis_Paper.text"
+        body = source.read_text(encoding="utf-8")
+        for target in re.findall(r"\]\(([^)]+)\)", body):
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            local_target = target.split("#", 1)[0]
+            if local_target:
+                self.assertTrue((source.parent / local_target).is_file(), f"Broken thesis link: {target}")
+
 class GateFiveOneTests(unittest.TestCase):
     def test_boundary_tie_time_change_fixes_actual_preimages(self):
         paths = (
