@@ -635,6 +635,12 @@ def make_markdown(
         subtitle_display = f"Theorem {roman}"
     elif roman and re.match(r"^THEOREM\s+[IVX]+\s*[—–-]", source_title_raw):
         title_display = re.sub(r"^THEOREM\s+[IVX]+\s*[—–-]\s*", "", source_title_raw).title()
+        minor_words = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
+        title_words = title_display.split()
+        for index in range(1, len(title_words)):
+            if title_words[index].lower() in minor_words:
+                title_words[index] = title_words[index].lower()
+        title_display = " ".join(title_words)
         subtitle_display = f"Theorem {roman}"
     title = title_display.replace('"', '\\"')
 
