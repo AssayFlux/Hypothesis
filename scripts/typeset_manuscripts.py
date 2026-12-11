@@ -559,7 +559,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
             "## Data and code availability\n\n"
             "The analytical arguments and theorem-specific references are reproduced in this paper. Reproducible numerical verification sources are maintained in the AssayFlux/Hypothesis repository; numerical tests are not substitutes for proof or physical validation.\n"
         )
-        ref_match = re.search(r"(?im)^#*\s*REFERENCES\s*$", body)
+        ref_match = re.search(r"(?im)^\s*(?:\d+\.\s*)?#*\s*REFERENCES\s*$", body)
         if ref_match:
             body = body[:ref_match.start()] + declarations + "\n" + body[ref_match.start():]
         else:
