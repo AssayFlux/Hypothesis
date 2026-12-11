@@ -5,10 +5,10 @@ on:
   pull_request:
     branches: [Alpha]
     paths:
-      - "SABNAM/manuSABNAM/scripts/Mathematical-Verification/**"
-      - "SABNAM/manuSABNAM/scripts/Theorem-*/**"
-      - "SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/**"
-      - "SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/**"
+      - "SABNAM/manuscripts/Mathematical-Verification/**"
+      - "SABNAM/manuscripts/Theorem-*/**"
+      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
+      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
       - "SABNAM/DEDICATION.md"
       - "SABNAM/mathematics/**"
       - "SABNAM/research/theorem/**"
@@ -20,10 +20,10 @@ on:
   push:
     branches: [Alpha]
     paths:
-      - "SABNAM/manuSABNAM/scripts/Mathematical-Verification/**"
-      - "SABNAM/manuSABNAM/scripts/Theorem-*/**"
-      - "SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/**"
-      - "SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/**"
+      - "SABNAM/manuscripts/Mathematical-Verification/**"
+      - "SABNAM/manuscripts/Theorem-*/**"
+      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
+      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
       - "SABNAM/DEDICATION.md"
       - "SABNAM/mathematics/**"
       - "SABNAM/research/theorem/**"
@@ -54,12 +54,12 @@ jobs:
         run: |
           set -euo pipefail
           python3 --version
-          python3 "SABNAM/manuSABNAM/scripts/Mathematical-Verification/${{ matrix.script }}" | tee "result-${{ matrix.script }}.json"
+          python3 "SABNAM/manuscripts/Mathematical-Verification/${{ matrix.script }}" | tee "result-${{ matrix.script }}.json"
       - uses: actions/upload-artifact@v4
         with:
           name: theorem-formula-${{ matrix.script }}
           path: |
-            SABNAM/manuSABNAM/scripts/Mathematical-Verification/${{ matrix.script }}
+            SABNAM/manuscripts/Mathematical-Verification/${{ matrix.script }}
             result-${{ matrix.script }}.json
           if-no-files-found: error
           retention-days: 90
@@ -72,9 +72,9 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - run: |
           set -euo pipefail
-          python3 SABNAM/manuSABNAM/scripts/Mathematical-Verification/test_sabnam_formulas.py | tee base-formulas.json
-          python3 SABNAM/manuSABNAM/scripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee theorem-i.json
-          python3 SABNAM/manuSABNAM/scripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee theorem-ii.json
+          python3 SABNAM/manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee base-formulas.json
+          python3 SABNAM/manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee theorem-i.json
+          python3 SABNAM/manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee theorem-ii.json
           python3 -m unittest discover -s tests -v
       - uses: actions/upload-artifact@v4
         with:
@@ -98,8 +98,8 @@ jobs:
         with:
           name: sabnam-python-physics-mathematics-source
           path: |
-            SABNAM/manuSABNAM/scripts/Mathematical-Verification/*.py
-            SABNAM/manuSABNAM/scripts/Mathematical-Verification/*.md
+            SABNAM/manuscripts/Mathematical-Verification/*.py
+            SABNAM/manuscripts/Mathematical-Verification/*.md
             SABNAM/mathematics/*.md
             SABNAM/mathematics/SUPPLEMENTARY_MODELS/*.md
             SABNAM/research/theorem/*.md
