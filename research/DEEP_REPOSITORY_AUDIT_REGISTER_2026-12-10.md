@@ -537,3 +537,16 @@ The 10 December bibliography gap audit is retained as a dated historical finding
 The central BibTeX pool now contains 50 unique keys. The crosswalk maps all ten theorem chapters; no chapter is structurally unmapped. The bibliography regression was strengthened to check the all-ten coverage partition, numbered reference lists, sequential numbering, key uniqueness, duplicate fields, required metadata and stable locators. The new reference entries were checked against primary publisher/institutional records for their DOI metadata. The source-to-claim match and full bibliography proof audit remain open.
 
 A formatting defect was caught and corrected during this work: the first insertion pass encoded intended line breaks as literal backslash-n sequences in the new VII–X reference suffixes. The affected four source files and all-ten master were repaired; a direct re-fetch then confirmed proper REFERENCES headings, numbered entries, and verbatim VII–X source/master synchronization. This is recorded to make the correction auditable rather than concealing the intermediate defect.
+
+
+### 17.9 Regression result after bibliography/source synchronization
+
+The first integration runs exposed three real issues and they were not waived:
+
+1. The new chapter-reference suffixes initially contained literal newline escape text; the canonical theorem sources and all-ten master were corrected, and the raw-TeX integrity check now passes.
+2. The integrated Vancouver thesis still contained the pre-reference versions of VII–X; the four updated chapter bodies were synchronized into the thesis source, and the full-body integration check now passes.
+3. The bibliography coverage test compared Roman theorem identifiers using lexical sorting; it now compares set equality and duplicate-free coverage instead.
+
+Verification workflow [48698752556](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752556), at source commit `650e79e840541d923a17f3360b4fad76f328c1b7`, completed **12/12 jobs successfully**. The core job ran 75 tests; all eleven theorem-specific regression jobs passed. This verifies the encoded structural and numerical regression checks only; it is not independent proof review or empirical validation.
+
+The matching typesetting workflow [48698752547](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752547) was still in progress at the time this note was written. Its artifact and PDF visual inspection must be checked before treating the refreshed 12-PDF output as complete. The latest audit-register-only changes are not manuscript-source changes and do not invalidate the source SHA used by those workflows.
