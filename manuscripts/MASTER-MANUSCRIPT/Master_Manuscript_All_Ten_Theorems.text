@@ -4055,8 +4055,7 @@ It is the KKT system of a strictly convex coercive quadratic, so the endpoint mo
 &=\frac{1-e}{2}p^Tg^-\le0.
 \end{aligned}
 \]
-This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
-
+This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).\n\nThe complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].\n\nREFERENCES\n\n[1] M. Anitescu and F. A. Potra, “Formulating dynamic multi-rigid-body contact problems with friction as solvable linear complementarity problems,” *Nonlinear Dynamics* 14(3) (1997), 231–247. DOI: 10.1023/A:1008292328909.\n\n[2] D. E. Stewart and J. C. Trinkle, “An implicit time-stepping scheme for rigid body dynamics with inelastic collisions and Coulomb friction,” *International Journal for Numerical Methods in Engineering* 39(15) (1996), 2673–2691. DOI: 10.1002/(SICI)1097-0207(19960815)39:15<2673::AID-NME972>3.0.CO;2-I.\n\n[3] C. L. Rao, V. Narayanamurthy and K. R. Y. Simha, “Rigid Body Impact Mechanics,” in *Applied Impact Mechanics*, Wiley (2016). DOI: 10.1002/9781119241829.ch2.\n\n[4] W. J. Stronge, *Impact Mechanics*, 2nd ed., Cambridge University Press (2018). DOI: 10.1017/9781139050227.\n
 
 THEOREM VIII — LONG-TIME ENTROPY CRITERION FOR DISSIPATIVE ROLLING
 Author: Md Safarujjaman
@@ -4176,8 +4175,7 @@ Then \(D_*=c_r\omega_*^2>0\), \(T(t)\to T_*=T_a+D_*/h\), and
 \]
 Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite duration alone is not decisive: finite-energy coast-down has finite entropy, while maintained nonzero speed with positive resistance has infinite total entropy.
 
-The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
-
+The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.\n\nRolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].\n\nREFERENCES\n\n[1] B. N. J. Persson, “Rolling friction for hard cylinder and sphere on viscoelastic solid,” *The European Physical Journal E* 33(4) (2010), 327–333. DOI: 10.1140/epje/i2010-10678-y.\n\n[2] L. G. Andersen, J. K. Larsen, E. S. Fraser, B. Schmidt and J. C. Dyre, “Rolling Resistance Measurement and Model Development,” *Journal of Transportation Engineering* 141(2) (2015), 04014075. DOI: 10.1061/(ASCE)TE.1943-5436.0000673.\n\n[3] J. Hyttinen, R. Österlöf, J. Jerrelind and L. Drugge, “A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity,” *Mechanics of Time-Dependent Materials* 28 (2024), 895–916. DOI: 10.1007/s11043-023-09650-8.\n\n[4] M. Nosonovsky, “Entropy in Tribology: in the Search for Applications,” *Entropy* 12(6) (2010), 1345–1390. DOI: 10.3390/e12061345.\n
 
 THEOREM IX — DENSITY-DEPENDENT INERTIA, ROTATIONAL SPEED AND INTERMEDIATE-AXIS STABILITY
 Author: Md Safarujjaman
@@ -4336,8 +4334,7 @@ For a symmetric density mode with zero first moment and \(\Delta I\) diagonal in
 \]
 when the denominators are nonzero and the candidate lies in the admissible interval \(\rho_\epsilon\ge0\).
 
-This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
-
+This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).\n\nThe inertia tensor as a density integral and the intermediate-axis instability are standard rigid-body mechanics. The oloid-specific inertia source below provides a comparison for the homogeneous body; the frozen-density perturbation, sensitivity and gap bounds stated here are derived for the present model [1–3].\n\nREFERENCES\n\n[1] H. Goldstein, C. Poole and J. Safko, *Classical Mechanics*, 3rd ed., Addison-Wesley (2002), ISBN 9780201657029.\n\n[2] A. Izosimov, “Stability of relative equilibria of multidimensional rigid body,” *Nonlinearity* 27(6) (2014), 1419–1443. DOI: 10.1088/0951-7715/27/6/1419.\n\n[3] S. G. Huisman, “The moment of inertia tensor of an oloid,” arXiv:2603.15145 (2026).\n
 
 SABNAM — THEOREM X MANUSCRIPT
 
@@ -4468,7 +4465,6 @@ Positive radius dilation and proper rigid world-frame changes induce homeomorphi
 
 6. SCOPE AND NON-CLAIMS
 
-The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.
-
+The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.\n\nThe oloid support geometry and classical rolling context are established in the literature. The positive-scale dilation and proper-world-frame homeomorphisms proved here are specific to the declared hybrid support-contact path spaces; no general covariance priority claim is made [1–3].\n\nREFERENCES\n\n[1] F. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1 (1997), 105–118.\n\n[2] D. Kuleshov, J. Hubbard, E. Peterson and M. Gede, “The Geometry of the Oloid,” *Mathematics Magazine* 84(5) (2011), 338–351.\n\n[3] J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed., Graduate Texts in Mathematics 218, Springer (2012).\n
 
 END OF MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)
