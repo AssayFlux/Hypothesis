@@ -750,13 +750,13 @@ def make_markdown(
     if include_publication_declarations:
         acknowledgement = re.search(r"(?im)^##\s+Acknowledgements\s*$", body)
         references = re.search(
-            r"(?im)^\s*(?:\d+\\.\s*)?#*\s*REFERENCES\s*$", body
+            r"(?im)^\s*(?:\d+\.\s*)?#*\s*REFERENCES\s*$", body
         )
         if acknowledgement and references and acknowledgement.start() > references.start():
             declaration_block = body[acknowledgement.start():].strip()
             body = body[:acknowledgement.start()].rstrip()
             references = re.search(
-                r"(?im)^\s*(?:\d+\\.\s*)?#*\s*REFERENCES\s*$", body
+                r"(?im)^\s*(?:\d+\.\s*)?#*\s*REFERENCES\s*$", body
             )
             body = (
                 body[:references.start()].rstrip()
