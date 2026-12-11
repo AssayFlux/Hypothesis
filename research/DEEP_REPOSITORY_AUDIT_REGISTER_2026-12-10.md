@@ -114,7 +114,7 @@ The initial deep pass has examined the full source text or substantial line-rang
 - `research/CLAIM_AND_PROOF_REGISTER.md`
 - `research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md`
 - `manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.text`
-- `manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.text`
+- `manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.text`
 - `manuscripts/Theorem-II/Manuscript_Theorem_II.text`
 - `manuscripts/Theorem-III/Manuscript_Theorem_III.text`
 - `manuscripts/Theorem-VI/Manuscript_Theorem_VI.text`

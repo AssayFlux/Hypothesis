@@ -356,7 +356,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             "Theorem-III/Manuscript_Theorem_III.text",
             "Theorem-IV/Manuscript_Theorem_IV.text",
             "Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.text",
-            "Vancouver Style Thesis Paper/Thesis_Paper.text",
+            "Vancouver Style Thesis Paper/Thesis/Thesis_Paper.text",
         )
         for relative in sources:
             content = (ROOT / "manuscripts" / relative).read_text(encoding="utf-8")
@@ -420,7 +420,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
         self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 13)
-        self.assertIn("manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf", artifact_paths)
+        self.assertIn("manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf", artifact_paths)
         self.assertIn("manuscripts/Vancouver Style Thesis Paper/Theorem Papers/*.pdf", artifact_paths)
 
 
