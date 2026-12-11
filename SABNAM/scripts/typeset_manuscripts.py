@@ -548,6 +548,9 @@ def normalize_vancouver_reference_lines(body: str) -> str:
         ("Journal of Transportation Engineering", "J Transp Eng"),
         ("Mechanics of Time-Dependent Materials", "Mech Time-Depend Mater"),
         ("Mathematics Magazine", "Math Mag"),
+        ("Nonlinear Dynamics", "Nonlinear Dyn"),
+        ("Nonlinear Analysis: Hybrid Systems", "Nonlinear Anal Hybrid Syst"),
+        ("Mathematische Semesterberichte", "Math Semesterber"),
         ("Regular and Chaotic Dynamics", "Regul Chaotic Dyn"),
     )
 
@@ -567,6 +570,7 @@ def normalize_vancouver_reference_lines(body: str) -> str:
             entry = entry.replace("*" + full_name + "*", abbreviation)
             entry = entry.replace(full_name, abbreviation)
         entry = entry.replace("DOI: ", "doi: ")
+        entry = entry.replace("doi: https://doi.org/", "doi: ")
         entry = re.sub(
             r",\s*vol\.\s*(\d+),\s*no\.\s*(\d+),\s*(\d{4}),\s*pp\.\s*([\d–-]+)\.",
             lambda m: f". {m.group(3)};{m.group(1)}({m.group(2)}):{m.group(4)}.",
