@@ -441,7 +441,7 @@ is invariant under every fixed-endpoint homotopy in the declared path space. Ind
 
 [2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
 
-[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, 2017, pp. 269–301.
+[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, no. 2, 2017, pp. 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
 [4] U. Bäsel and H. Dirnböck, “The extended oloid and its inscribed quadrics,” arXiv:1503.07399.
 
@@ -451,11 +451,11 @@ is invariant under every fixed-endpoint homotopy in the declared path space. Ind
 
 [7] D. Qian, Y. Jung, and L. Mahadevan, “Phase transitions in the rolling of irregular cylinders and spheres,” Proceedings of the National Academy of Sciences, vol. 122, no. 10, 2025, e2417161122. DOI: 10.1073/pnas.2417161122.
 
-[8] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
+[8] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, no. 3, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
 
-[9] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414.
+[9] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414. DOI: 10.1109/9.911414.
 
-[10] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, 2005. https://ir.cwi.nl/pub/10945/.
+[10] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, May 2005. https://ir.cwi.nl/pub/10945/.
 
 [11] J. M. Davoren and I. Epstein, “Topologies and convergence in general hybrid path spaces,” MTNS 2008. [archived PDF](https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf).
 
