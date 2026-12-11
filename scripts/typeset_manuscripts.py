@@ -534,6 +534,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
 
     roman = _theorem_roman(title)
     body = "\n".join(body_lines).strip()
+    body = re.sub(r"(?m)^END OF THEOREM[^\n]*\n?", "", body).strip()
     # Standalone front matter: dedication, existing abstract and keywords.
     if not re.search(r"(?im)^#*\s*DEDICATION\s*$", body):
         body = "# Dedication\n\n## To Sabnam Sultana\n\n" + DEDICATION_TEXT + "\n\n" + body
