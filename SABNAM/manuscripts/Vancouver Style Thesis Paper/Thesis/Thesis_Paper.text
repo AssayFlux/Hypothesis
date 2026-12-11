@@ -1685,7 +1685,7 @@ is invariant. This is a necessary invariant only; it does not establish equal-pa
 
 ### Gate 0 — path-space definition (complete)
 
-The exact finite-schedule, globally \(C^1\) path space, point/segment kinematics, instantaneous tie rule, complete \(SE(3)\) endpoints and uniform \(C^0\) topology are fixed in this document and consistency-audited in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md). Gate 0 is a definition gate, not a proof of classification.
+The exact finite-schedule, globally \(C^1\) path space, point/segment kinematics, instantaneous tie rule, complete \(SE(3)\) endpoints and uniform \(C^0\) topology are fixed in this document and consistency-audited in [THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md](../../../research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md). Gate 0 is a definition gate, not a proof of classification.
 
 ### Gate 2 — removal of positive-duration segment intervals (proved)
 
@@ -3008,7 +3008,7 @@ The same argument, or ordinary path connectedness of \(SO(3)\), gives nonempty o
 
 The stronger Hurewicz assertion remains unclaimed. This does not weaken the intended weak-homotopy-equivalence conclusion, because the Serre-fibration long exact sequence is sufficient.
 
-Gate V6 is completed in [THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md](THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md), using naturality of the long exact homotopy sequences. \(M\to SO(3)\) is a homotopy equivalence, so naturality of the long exact sequences gives the fibre weak homotopy equivalence at every basepoint.
+Gate V6 is completed in [THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md](../../../research/theorem/THEOREM_V_GATE_V6_WEAK_HOMOTOPY_EQUIVALENCE_PROOF_2026-12-09.md), using naturality of the long exact homotopy sequences. \(M\to SO(3)\) is a homotopy equivalence, so naturality of the long exact sequences gives the fibre weak homotopy equivalence at every basepoint.
 
 
 
@@ -3631,7 +3631,7 @@ The SABNAM-specific value of Theorem VI is the explicit translation of this esta
 
 8. REPOSITORY PROOF RECORDS
 
-The canonical proof dossier is [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](../../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). The source-level regression checks are in [test_theorem_vi_j1.py](../../tests/test_theorem_vi_j1.py). The SVG figure is [figure_VI_mode_itinerary.svg](../../figures/figure_VI_mode_itinerary.svg).
+The canonical proof dossier is [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](../../../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). The source-level regression checks are in [test_theorem_vi_j1.py](../../../tests/test_theorem_vi_j1.py). The SVG figure is [figure_VI_mode_itinerary.svg](../../figures/figure_VI_mode_itinerary.svg).
 
 
 # Chapter 7 — Theorem VII: Simultaneous Multi-Contact Impact and Energy Inequality
@@ -3674,7 +3674,7 @@ Delta T = (1-e)/2 p^Tg^-.
 By the componentwise closing-contact hypothesis, g^-<=0. Since p>=0, p^Tg^-<=0 and therefore Delta T<=0. This completes the proof.
 
 5. OLOID POINT/SEGMENT APPLICATION
-For a strict point-support event, k=1 and A is the normal contact row. At a tie event, the support face is the non-degenerate segment from Theorem I. The two endpoint normal rows are independent: their difference has zero translational block and rotational block d_w×n, which is nonzero because d_w is nonzero and perpendicular to n. The two-row Delassus matrix is therefore positive definite for every positive-definite rigid-body mass matrix. Moreover, normal velocity is affine along the segment. Every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. The continuum frictionless normal impact law therefore reduces exactly to the two-endpoint complementarity system at the rigid-body impulse level. Full proof: [physical segment-impact closure](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
+For a strict point-support event, k=1 and A is the normal contact row. At a tie event, the support face is the non-degenerate segment from Theorem I. The two endpoint normal rows are independent: their difference has zero translational block and rotational block d_w×n, which is nonzero because d_w is nonzero and perpendicular to n. The two-row Delassus matrix is therefore positive definite for every positive-definite rigid-body mass matrix. Moreover, normal velocity is affine along the segment. Every nonnegative line-pressure impulse has exactly the same rigid-body generalized impulse as its two endpoint barycentric moments. The continuum frictionless normal impact law therefore reduces exactly to the two-endpoint complementarity system at the rigid-body impulse level. Full proof: [physical segment-impact closure](../../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
 6. CONSERVATION AND LIMITS
 The impulse update changes generalized momentum by A^T p. Tangential momentum components are unaffected only under the stated frictionless fixed-obstacle model. e=1 yields zero kinetic-energy jump under this simultaneous law; e=0 gives the maximal loss permitted by this law. This theorem does not model heat partition, frictional torque, impact duration, elastic waves, wear, or post-impact mode selection.
@@ -3692,7 +3692,7 @@ The dedicated Python suite checks SPD Delassus matrices, complementarity solutio
 
 9. PHYSICAL CLOSURE — OLOID TIE-SEGMENT IMPACT
 
-The contact-rank and exact line-pressure reduction arguments are now established in [THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md). This closes the earlier geometric/rank gate for the frictionless rigid-body line-contact model. The remaining uncertainty is material-model selection and validation, not the endpoint rank calculation. The new independent physical regression is `test_theorem_vii_segment_physical.py`.
+The contact-rank and exact line-pressure reduction arguments are now established in [THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md](../../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md). This closes the earlier geometric/rank gate for the frictionless rigid-body line-contact model. The remaining uncertainty is material-model selection and validation, not the endpoint rank calculation. The new independent physical regression is `test_theorem_vii_segment_physical.py`.
 
 
 
@@ -3745,7 +3745,7 @@ It is the KKT system of a strictly convex coercive quadratic, so the endpoint mo
 &=\frac{1-e}{2}p^Tg^-\le0.
 \end{aligned}
 \]
-This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
+This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
 
 The complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].
 
@@ -3818,7 +3818,7 @@ The dedicated suite tests the integral comparison, power-law convergence thresho
 
 9. PHYSICAL CLOSURE — COAST-DOWN AND INDEFINITELY DRIVEN ROLLING
 
-The new [rolling-resistance and thermal closure](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) specifies the effective inertia J(theta), dissipative generalized torque -c_r theta_dot, dissipated power D=c_r theta_dot^2, and lumped heat equation C T_dot=D-h(T-T_a). It proves finite total entropy for unforced coast-down and linearly divergent entropy for indefinitely driven nonzero rolling speed. Thus the infinite-duration question now has two distinct physically interpretable answers under a calibrated constitutive model. The new independent physical regression is `test_theorem_viii_rolling_thermal_physical.py`.
+The new [rolling-resistance and thermal closure](../../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) specifies the effective inertia J(theta), dissipative generalized torque -c_r theta_dot, dissipated power D=c_r theta_dot^2, and lumped heat equation C T_dot=D-h(T-T_a). It proves finite total entropy for unforced coast-down and linearly divergent entropy for indefinitely driven nonzero rolling speed. Thus the infinite-duration question now has two distinct physically interpretable answers under a calibrated constitutive model. The new independent physical regression is `test_theorem_viii_rolling_thermal_physical.py`.
 
 
 
@@ -3880,7 +3880,7 @@ Then \(D_*=c_r\omega_*^2>0\), \(T(t)\to T_*=T_a+D_*/h\), and
 \]
 Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite duration alone is not decisive: finite-energy coast-down has finite entropy, while maintained nonzero speed with positive resistance has infinite total entropy.
 
-The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
+The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
 
 Rolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].
 
@@ -3945,7 +3945,7 @@ V_dot=x^T(A^T P+PA)x
 The stated bound makes the bracket strictly positive, so V_dot<0 for x!=0. The linear system is exponentially asymptotically stable.
 
 5. INTERPRETATION: HOW MUCH DENSITY CHANGE CHANGES ROTATIONAL STABILITY?
-For the explicit torque-free flight model, stability is controlled by the ordering of the three principal moments, not by total mass alone. The density mode eta determines Delta I through a spatially weighted integral. The exact central-inertia expansion and sufficient no-crossing inequality are proved in [the density/inertia/intermediate-axis closure](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md). If either adjacent principal-moment gap closes, the intermediate-axis classification changes and the repeated-eigenvalue case must be analysed separately. A scalar percentage change in total mass is insufficient.
+For the explicit torque-free flight model, stability is controlled by the ordering of the three principal moments, not by total mass alone. The density mode eta determines Delta I through a spatially weighted integral. The exact central-inertia expansion and sufficient no-crossing inequality are proved in [the density/inertia/intermediate-axis closure](../../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md). If either adjacent principal-moment gap closes, the intermediate-axis classification changes and the repeated-eigenvalue case must be analysed separately. A scalar percentage change in total mass is insufficient.
 
 6. LIMITATIONS
 The new rotational-stability theorem applies to a frozen density profile during a torque-free detached flight interval. It does not model the transient internal flow while density is being redistributed, mass entering or leaving the body, or continuous support-constrained rolling. Open-system mass exchange requires momentum-flux terms and a transport theorem. Continuous rolling stability requires a separate contact-constrained Euler/Lagrange linearization.
@@ -3963,7 +3963,7 @@ The dedicated suite checks density-variation identities on discrete quadrature, 
 
 9. PHYSICAL CLOSURE — DENSITY-DEPENDENT INERTIA AND INTERMEDIATE-AXIS STABILITY
 
-The new [density/inertia/intermediate-axis closure](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) derives an exact central-inertia expansion for a prescribed density mode, a rigorous principal-gap preservation margin, fixed-angular-momentum spin sensitivity, and the intermediate-axis growth exponent. This closes the frozen-parameter torque-free rotational stability question. It does not claim a mass-induced instability theorem for the oloid's continuous rolling phase. The new independent physical regression is `test_theorem_ix_density_spin_physical.py`.
+The new [density/inertia/intermediate-axis closure](../../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md) derives an exact central-inertia expansion for a prescribed density mode, a rigorous principal-gap preservation margin, fixed-angular-momentum spin sensitivity, and the intermediate-axis growth exponent. This closes the frozen-parameter torque-free rotational stability question. It does not claim a mass-induced instability theorem for the oloid's continuous rolling phase. The new independent physical regression is `test_theorem_ix_density_spin_physical.py`.
 
 
 10. EXPLICIT GROWTH-RATE SENSITIVITY AND EXACT SYMMETRIC-MODE THRESHOLD
@@ -4054,7 +4054,7 @@ For a symmetric density mode with zero first moment and \(\Delta I\) diagonal in
 \]
 when the denominators are nonzero and the candidate lies in the admissible interval \(\rho_\epsilon\ge0\).
 
-This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
+This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
 
 The inertia tensor as a density integral and the intermediate-axis instability are standard rigid-body mechanics. The oloid-specific inertia source below provides a comparison for the homogeneous body; the frozen-density perturbation, sensitivity and gap bounds stated here are derived for the present model [1–3].
 
