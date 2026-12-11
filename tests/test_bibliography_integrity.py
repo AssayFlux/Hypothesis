@@ -12,7 +12,7 @@ class BibliographyIntegrityTests(unittest.TestCase):
         keys = re.findall(r"@\w+\s*\{\s*([^,\s]+)", bib)
         self.assertEqual(len(keys), len(set(keys)), "Duplicate BibTeX keys")
         entries = [entry for entry in re.split(r"(?=@\w+\s*\{)", bib) if entry.strip()]
-        self.assertEqual(len(entries), 40, "Expected 40 bibliography entries")
+        self.assertEqual(len(entries), 50, "Expected 50 bibliography entries")
         for entry in entries:
             match = re.match(r"@(\w+)\s*\{\s*([^,\s]+)", entry)
             self.assertIsNotNone(match, entry[:80])
@@ -41,11 +41,9 @@ class BibliographyIntegrityTests(unittest.TestCase):
             sorted(mapping["theorems"]),
             "Crosswalk coverage metadata must match the actual theorem mapping",
         )
-        expected_unmapped = [
-            "Theorem-VII", "Theorem-VIII", "Theorem-IX", "Theorem-X"
-        ]
+        expected_unmapped = []
         self.assertEqual(coverage["unmapped_theorems"], expected_unmapped)
-        self.assertIn("chapter-level citations", coverage["unmapped_reason"])
+        self.assertIn("All ten canonical theorem manuscripts", coverage["unmapped_reason"])
         self.assertEqual(coverage["audit_date"], "2026-12-11")
 
         canonical_theorems = [
