@@ -423,6 +423,7 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
         self.assertIn("SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf", artifact_paths)
         for theorem in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):
             self.assertIn(f"SABNAM/manuscripts/Theorem-{theorem}/Vancouver_Style_Thesis_Paper.pdf", artifact_paths)
+        self.assertIn("'SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf'", workflow)
 
 
     def test_nested_thesis_local_links_resolve_after_directory_move(self):
