@@ -9,6 +9,7 @@ from scripts.typeset_manuscripts import make_markdown, make_vancouver_paper_mark
 
 THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Thesis"
 SOURCE = THESIS_DIR / "Thesis_Paper.text"
+MASTER_SOURCE = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Master_Manuscript_All_Ten_Theorems.text"
 ROMANS = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
 
 
@@ -172,6 +173,24 @@ class VancouverThesisTests(unittest.TestCase):
                 thesis,
                 f"Theorem {roman} body is not fully reproduced in the thesis",
             )
+
+    def test_master_and_integrated_thesis_have_shared_publication_declarations(self):
+        required = (
+            "# Research and publication declarations",
+            "## Acknowledgements",
+            "## Funding",
+            "## Author contributions",
+            "## Ethics approval and consent to participate",
+            "## Consent for publication",
+            "## Competing interests",
+            "## Data and code availability",
+            "## Author affiliation and corresponding author",
+            "To Sabnam Sultana",
+        )
+        for path in (MASTER_SOURCE, SOURCE):
+            content = path.read_text(encoding="utf-8")
+            for item in required:
+                self.assertIn(item, content, f"{path.name} is missing {item}")
 
     def test_ten_canonical_vector_figures_are_embedded(self):
         names = (
