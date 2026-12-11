@@ -1031,40 +1031,6 @@ Internal proof-gate status:
 - V6: weak homotopy equivalence proved using naturality of long exact sequences and a separate pi_0 argument.
 
 Independent specialist verification has not been obtained. The literature search is targeted, not exhaustive. The manuscript is not peer-reviewed and is not submission-ready.
-## Acknowledgements
-
-The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
-
-## Funding
-
-No external funding was received. The research was conducted using the author's personal funds.
-
-## Author contributions
-
-Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
-
-## Ethics approval and consent to participate
-
-Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
-
-## Consent for publication
-
-Not applicable; no participant-level identifiable information is reported.
-
-## Competing interests
-
-The author declares no competing interests.
-
-## Data and code availability
-
-The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
-
-## Corresponding author
-
-Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
-
-
-
 9. REFERENCES
 
 [1] S. Smale, “Regular Curves on Riemannian Manifolds,” Transactions of the American Mathematical Society, vol. 87, 1958, pp. 492–512. DOI: 10.2307/1993113.
@@ -1098,3 +1064,36 @@ Bibliographic verification note: the expanded prior-art register is maintained i
 - research/THEOREM_V_PRIOR_ART_AND_LITERATURE_AUDIT_2026-12-09.md
 
 END OF THEOREM V MANUSCRIPT
+
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+

@@ -536,6 +536,29 @@ Remaining checks:
 - No production segment-orbit integrator is established by this manuscript.
 
 This draft is an internal mathematical presentation, not a peer-review certificate and not submission-ready.
+12. REFERENCES
+
+[1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
+
+[2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
+
+[3] M. Levi, “Geometric phases in the motion of rigid bodies,” Archive for Rational Mechanics and Analysis, vol. 122, no. 3, 1993, pp. 213–229. DOI: 10.1007/BF00380255.
+
+13. REPOSITORY PROOF RECORDS
+
+- mathematics/FOUNDATIONS_AND_CONVENTIONS.md
+- mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md, especially E01–E28
+- mathematics/THEOREM_SERIES.md, Theorem II
+- mathematics/PROVEN_RESULTS_CATALOG.md
+- research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md
+- research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md
+- research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md
+- research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md
+- manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
+- research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md
+
+END OF THEOREM II MANUSCRIPT
+
 ## Acknowledgements
 
 The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
@@ -568,27 +591,3 @@ The manuscript sources, theorem-specific figures and deterministic verification 
 
 Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
 
-
-
-12. REFERENCES
-
-[1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
-
-[2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
-
-[3] M. Levi, “Geometric phases in the motion of rigid bodies,” Archive for Rational Mechanics and Analysis, vol. 122, no. 3, 1993, pp. 213–229. DOI: 10.1007/BF00380255.
-
-13. REPOSITORY PROOF RECORDS
-
-- mathematics/FOUNDATIONS_AND_CONVENTIONS.md
-- mathematics/EQUATION_BY_EQUATION_PROOF_LEDGER.md, especially E01–E28
-- mathematics/THEOREM_SERIES.md, Theorem II
-- mathematics/PROVEN_RESULTS_CATALOG.md
-- research/theorem/INDEPENDENT_SEGMENT_STRATUM_DERIVATION_2026-12-08.md
-- research/theorem/INDEPENDENT_CYCLE_HOLONOMY_PROOF_AUDIT_2026-12-08.md
-- research/theorem/PRIOR_WORK_COMPARISON_THEOREM_II_2026-12-08.md
-- research/theorem/KINEMATICS_AND_FRAME_COVARIANCE_AUDIT_F2_2026-12-08.md
-- manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py
-- research/theorem/CONVENTION_AUDIT_F0_2026-12-08.md
-
-END OF THEOREM II MANUSCRIPT

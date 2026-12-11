@@ -133,6 +133,18 @@ Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite durati
 The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
 
 Rolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].
+REFERENCES
+
+[1] B. N. J. Persson, “Rolling friction for hard cylinder and sphere on viscoelastic solid,” *The European Physical Journal E* 33(4) (2010), 327–333. DOI: 10.1140/epje/i2010-10678-y.
+
+[2] L. G. Andersen, J. K. Larsen, E. S. Fraser, B. Schmidt and J. C. Dyre, “Rolling Resistance Measurement and Model Development,” *Journal of Transportation Engineering* 141(2) (2015), 04014075. DOI: 10.1061/(ASCE)TE.1943-5436.0000673.
+
+[3] J. Hyttinen, R. Österlöf, J. Jerrelind and L. Drugge, “A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity,” *Mechanics of Time-Dependent Materials* 28 (2024), 895–916. DOI: 10.1007/s11043-023-09650-8.
+
+[4] M. Nosonovsky, “Entropy in Tribology: in the Search for Applications,” *Entropy* 12(6) (2010), 1345–1390. DOI: 10.3390/e12061345.
+
+END OF THEOREM
+
 ## Acknowledgements
 
 The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
@@ -166,13 +178,3 @@ The manuscript sources, theorem-specific figures and deterministic verification 
 Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
 
 
-
-REFERENCES
-
-[1] B. N. J. Persson, “Rolling friction for hard cylinder and sphere on viscoelastic solid,” *The European Physical Journal E* 33(4) (2010), 327–333. DOI: 10.1140/epje/i2010-10678-y.
-
-[2] L. G. Andersen, J. K. Larsen, E. S. Fraser, B. Schmidt and J. C. Dyre, “Rolling Resistance Measurement and Model Development,” *Journal of Transportation Engineering* 141(2) (2015), 04014075. DOI: 10.1061/(ASCE)TE.1943-5436.0000673.
-
-[3] J. Hyttinen, R. Österlöf, J. Jerrelind and L. Drugge, “A semi-physical thermodynamic transient rolling resistance model with nonlinear viscoelasticity,” *Mechanics of Time-Dependent Materials* 28 (2024), 895–916. DOI: 10.1007/s11043-023-09650-8.
-
-[4] M. Nosonovsky, “Entropy in Tribology: in the Search for Applications,” *Entropy* 12(6) (2010), 1345–1390. DOI: 10.3390/e12061345.

@@ -440,41 +440,6 @@ For fixed endpoints \(R_0,R_1\), choose a reference path \(\bar R\). The class o
 \pi_1(SO(3))\cong\mathbb Z_2
 \]
 is invariant under every fixed-endpoint homotopy in the declared path space. Indeed, a homotopy \(R_s(t)\) with fixed endpoints gives a based homotopy of the loops \(R_s*\bar R^{-1}\). This is a necessary invariant, not yet a complete classification invariant.
-## Acknowledgements
-
-The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
-
-## Funding
-
-No external funding was received. The research was conducted using the author's personal funds.
-
-## Author contributions
-
-Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
-
-## Ethics approval and consent to participate
-
-Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
-
-## Consent for publication
-
-Not applicable; no participant-level identifiable information is reported.
-
-## Competing interests
-
-The author declares no competing interests.
-
-## Data and code availability
-
-The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
-
-## Corresponding author
-
-Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
-
-
-
-
 10. REFERENCES
 
 [1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
@@ -517,3 +482,36 @@ Bibliographic verification note: details were checked against the existing resea
 - research/theorem/THEOREM_IV_PATH_SPACE_SPECIFICATION_AUDIT_2026-12-09.md
 
 END OF THEOREM III MANUSCRIPT
+
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+

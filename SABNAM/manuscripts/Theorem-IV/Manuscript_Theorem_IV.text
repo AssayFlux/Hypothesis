@@ -764,40 +764,6 @@ The cited theories have different smoothness, closure, control, and topology hyp
 9. VERIFICATION STATUS
 
 The internal proof dossier for Gates 0–5.6 is complete at the stated scope. The theorem is internally proved conditional on nonemptiness; Theorem V internally supplies nonemptiness for every endpoint pair. Independent specialist verification has not been obtained. The result is not peer-reviewed and not submission-ready. The mathematical proof status must not be confused with independent validation or publication acceptance.
-## Acknowledgements
-
-The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
-
-## Funding
-
-No external funding was received. The research was conducted using the author's personal funds.
-
-## Author contributions
-
-Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
-
-## Ethics approval and consent to participate
-
-Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
-
-## Consent for publication
-
-Not applicable; no participant-level identifiable information is reported.
-
-## Competing interests
-
-The author declares no competing interests.
-
-## Data and code availability
-
-The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
-
-## Corresponding author
-
-Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
-
-
-
 10. REFERENCES
 
 [1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
@@ -836,3 +802,36 @@ Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research 
 - mathematics/PROVEN_RESULTS_CATALOG.md
 
 END OF THEOREM IV MANUSCRIPT
+
+## Acknowledgements
+
+The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results.
+
+## Funding
+
+No external funding was received. The research was conducted using the author's personal funds.
+
+## Author contributions
+
+Md Safarujjaman is the sole author and is responsible for all aspects of the research and manuscript.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the AssayFlux/Hypothesis repository under SABNAM. The exact submitted version should be identified by an immutable commit or archived release. Automated tests are not substitutes for proof or physical validation.
+
+## Corresponding author
+
+Md Safarujjaman, Independent Researcher, AssayFlux (a researcher-owned research brand, not an academic institution or employer). Email: assayflux@gmail.com.
+
