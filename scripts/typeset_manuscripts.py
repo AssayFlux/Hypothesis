@@ -508,7 +508,9 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
         "Manuscript status:",
     )
     for _, candidate in nonempty[1:]:
-        if candidate.startswith(metadata_prefixes) or candidate == "ABSTRACT":
+        if candidate == "ABSTRACT":
+            break
+        if candidate.startswith(metadata_prefixes):
             continue
         subtitle_raw = candidate
         break
@@ -517,7 +519,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
     body_lines = []
     for i, line in enumerate(lines):
         stripped = line.strip()
-        if i == title_index or stripped == subtitle_raw:
+        if i == title_index or (subtitle_raw and stripped == subtitle_raw):
             continue
         if stripped.startswith("Author:"):
             author = stripped.split(":", 1)[1].strip()
