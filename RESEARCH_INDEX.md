@@ -132,7 +132,7 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 ## Whole-series audit — core Theorems I–VI and extensions VII–X
 
 - [Whole-series deep audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) — canonical cross-theorem inventory, dependencies, review obligations and publication gates.
-- [Active integrated manuscript plan for Theorems I–VI](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — production roadmap for the six-theorem core master; the separate Vancouver thesis covers I–X.
+- [Active all-ten-theorem manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md) — integration roadmap for the current all-ten master and ten-theorem Vancouver thesis; integration does not certify proof, novelty or bibliography completion.
 - Theorem III-focused historical manuscript plan and Theorem V proof-module plan are subordinate source documents, not the master publication roadmap.
 
 ## 9. Manuscript deliverables
