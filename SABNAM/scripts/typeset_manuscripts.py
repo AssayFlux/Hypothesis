@@ -605,6 +605,23 @@ def normalize_vancouver_reference_lines(body: str) -> str:
     return "\n".join(output)
 
 
+def strip_internal_sections_for_publication(body: str) -> str:
+    """Keep internal workflow/provenance logs out of the standalone journal article."""
+    pattern = re.compile(
+        r"(?ims)^\\s*(?:\\d+\\.\\s*)?"
+        r"(?:VERIFICATION STATUS AND OPEN CHECKS|REPOSITORY RECORDS|"
+        r"REPOSITORY PROOF RECORDS|CONTROLLING PROOF RECORDS)\\s*\\n"
+        r".*?(?=^\\s*(?:\\d+\\.\\s*)?REFERENCES\\s*$|^\\s*END OF THEOREM\\b|\\Z)"
+    )
+    body = pattern.sub("", body)
+    body = re.sub(
+        r"(?im)^Bibliographic verification note:.*(?:\\n(?!\\s*\\n).*)*",
+        "",
+        body,
+    )
+    return re.sub(r"\\n{3,}", "\\n\\n", body).strip()
+
+
 def make_markdown(
     source: str,
     include_lists: bool = False,
@@ -669,6 +686,8 @@ def make_markdown(
 
     body = "\n".join(body_lines).strip()
     body = re.sub(r"(?m)^END OF THEOREM[^\n]*\n?", "", body).strip()
+    if include_publication_declarations:
+        body = strip_internal_sections_for_publication(body)
     # Standalone front matter: dedication, existing abstract and keywords.
     if not re.search(r"(?im)^#*\s*DEDICATION\s*$", body):
         body = "# Dedication\n\n## To Sabnam Sultana\n\n" + DEDICATION_TEXT + "\n\n" + body
