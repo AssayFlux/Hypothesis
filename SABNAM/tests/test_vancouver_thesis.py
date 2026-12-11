@@ -115,6 +115,20 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("PROOF", rendered.upper())
             self.assertNotIn("END OF THEOREM", rendered)
 
+    def test_generated_references_use_vancouver_author_order_and_journal_format(self):
+        paper_i = make_vancouver_paper_markdown(theorem_source("I"))
+        self.assertIn("Dirnböck H, Stachel H.", paper_i)
+        self.assertIn("J Geom Graph. 1997;1(2):105-118.", paper_i)
+        self.assertIn("Kuleshov AS, Hubbard M, Peterson DL, Gede G.", paper_i)
+        self.assertIn("Russ J Nonlinear Dyn. 2011;7(4):825-835.", paper_i)
+        paper_iii = make_vancouver_paper_markdown(theorem_source("III"))
+        self.assertIn("Commun Anal Geom. 2017;25(2):269-301.", paper_iii)
+        self.assertIn("doi: 10.4310/CAG.2017.v25.n2.a1", paper_iii)
+        paper_x = make_vancouver_paper_markdown(theorem_source("X"))
+        self.assertIn("Motion of the oloid on the horizontal plane", paper_x)
+        self.assertNotIn("The Geometry of the Oloid", paper_x)
+        self.assertIn("Lee JM.", paper_x)
+
     def test_each_theorem_reference_list_is_sequential_and_duplicate_free(self):
         for roman in ROMANS:
             numbers = vancouver_reference_numbers(theorem_source(roman))
