@@ -744,6 +744,28 @@ def make_markdown(
             else:
                 body += block
 
+    # Source manuscripts keep publication declarations after END OF THEOREM so
+    # theorem-body integration checks remain exact. For standalone journal papers,
+    # move those declarations ahead of the reference list, as required by the layout.
+    if include_publication_declarations:
+        acknowledgement = re.search(r"(?im)^##\\s+Acknowledgements\\s*$", body)
+        references = re.search(
+            r"(?im)^\\s*(?:\\d+\\.\\s*)?#*\\s*REFERENCES\\s*$", body
+        )
+        if acknowledgement and references and acknowledgement.start() > references.start():
+            declaration_block = body[acknowledgement.start():].strip()
+            body = body[:acknowledgement.start()].rstrip()
+            references = re.search(
+                r"(?im)^\\s*(?:\\d+\\.\\s*)?#*\\s*REFERENCES\\s*$", body
+            )
+            body = (
+                body[:references.start()].rstrip()
+                + "\\n\\n"
+                + declaration_block
+                + "\\n\\n"
+                + body[references.start():]
+            )
+
     body = typeset_legacy_ascii_math(body)
     body = normalize_vancouver_reference_lines(body)
     body = markdownize_headings(body, chapter_document=include_lists)
