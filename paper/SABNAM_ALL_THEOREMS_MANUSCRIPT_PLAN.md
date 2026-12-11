@@ -117,9 +117,9 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Internal V0–V6 dossier reconciled; draft 1 created; external review open |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Ten individual text manuscripts (I–X) | Each self-contained, proof and references reconciled | All ten source files exist; full line-by-line audit continues; bibliography apparatus for VII–X remains incomplete |
+| I | Ten individual text manuscripts (I–X) | Each self-contained, proof and references reconciled | All ten source files exist and now have chapter-local references; structural crosswalk regression added; source-to-claim verification and full line-by-line audit continue |
 | J | Ten individual theorem PDFs (I–X) | Each built from its matching text; TOC, equations, typography and page breaks visually checked | Existing Alpha PDFs are prior builds for some sources; fresh PR build and visual inspection pending |
-| K | Six-theorem master and ten-theorem Vancouver thesis | Preserve distinct scopes; reconcile definitions, references and outputs | Both canonical source texts exist; current PR rebuild and visual inspection pending |
+| K | All-ten-theorem master and ten-theorem Vancouver thesis | Preserve distinct scopes; reconcile definitions, references and outputs | Both canonical source texts exist; latest build must be refreshed after 11 December source changes and visually inspected |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
 | M | Zenodo metadata and author approval | Author approves metadata, rights, version and files | Not started |
 | N | Deposit/submission | Only after explicit author instruction | Not authorized |
@@ -130,7 +130,7 @@ The workflow `.github/workflows/build-manuscript-pdfs.yml` targets ten individua
 
 ## 8. Production sequence
 
-**Cross-document consistency pass:** an internal structural pass over all six theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
+**Cross-document consistency pass:** an internal structural pass over the theorem text drafts and master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
 The ten theorem sources, all-ten master and I–X thesis are present. The successful 12-PDF build run 48577835580 is the latest recorded production build, tied to source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`. Its artifact contains 12 PDFs and 399 total pages; the all-ten master has 128 pages and all 128 were reviewed in contact sheets with automated text/page-boundary checks. Later documentation/audit commits are not covered by that build. Full-resolution inspection of every page, equation, glyph and raw SVG remains open. The complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
 
