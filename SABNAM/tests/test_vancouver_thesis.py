@@ -74,10 +74,28 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("not represented as an author", rendered)
             self.assertIn("ABSTRACT", rendered)
             self.assertTrue("Keywords:" in rendered or "KEYWORDS" in rendered)
+            self.assertIn("## Acknowledgements", rendered)
             self.assertIn("## Funding", rendered)
-            self.assertIn("## Conflicts of interest", rendered)
+            self.assertIn("## Author contributions", rendered)
+            self.assertIn("## Ethics approval and consent to participate", rendered)
+            self.assertIn("## Consent for publication", rendered)
+            self.assertIn("## Competing interests", rendered)
             self.assertIn("## Data and code availability", rendered)
+            self.assertIn("## Corresponding author", rendered)
             self.assertIn("REFERENCES", rendered)
+            for heading in (
+                "Acknowledgements", "Funding", "Author contributions",
+                "Ethics approval and consent to participate",
+                "Consent for publication", "Competing interests",
+                "Data and code availability", "Corresponding author",
+            ):
+                self.assertEqual(
+                    len(re.findall(rf"(?m)^## {re.escape(heading)}$", rendered)),
+                    1,
+                    f"Theorem {roman} must contain exactly one {heading} declaration",
+                )
+            self.assertLess(rendered.index("# Dedication"), rendered.index("ABSTRACT"))
+            self.assertLess(rendered.index("Data and code availability"), rendered.index("REFERENCES"))
             self.assertRegex(rendered, r"(?m)^\[1\]")
             self.assertIn("Md Safarujjaman", rendered)
             self.assertIn("PROOF", rendered.upper())
