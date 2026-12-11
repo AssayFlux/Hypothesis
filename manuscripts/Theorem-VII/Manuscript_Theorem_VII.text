@@ -113,7 +113,7 @@ REFERENCES
 
 [1] M. Anitescu and F. A. Potra, “Formulating dynamic multi-rigid-body contact problems with friction as solvable linear complementarity problems,” *Nonlinear Dynamics* 14(3) (1997), 231–247. DOI: 10.1023/A:1008292328909.
 
-[2] D. E. Stewart and J. C. Trinkle, “An implicit time-stepping scheme for rigid body dynamics with inelastic collisions and Coulomb friction,” *International Journal for Numerical Methods in Engineering* 39(15) (1996), 2673–2691. DOI: 10.1002/(SICI)1097-0207(19960815)39:15<2673::AID-NME972>3.0.CO;2-I.
+[2] D. E. Stewart and J. C. Trinkle, “An implicit time-stepping scheme for rigid body dynamics with inelastic collisions and Coulomb friction,” *International Journal for Numerical Methods in Engineering* 39(15) (1996), 2673–2691. DOI: 10.1002/(SICI)1097-0207(19960815)39:15%3C2673::AID-NME972%3E3.0.CO;2-I.
 
 [3] C. L. Rao, V. Narayanamurthy and K. R. Y. Simha, “Rigid Body Impact Mechanics,” in *Applied Impact Mechanics*, Wiley (2016). DOI: 10.1002/9781119241829.ch2.
 
