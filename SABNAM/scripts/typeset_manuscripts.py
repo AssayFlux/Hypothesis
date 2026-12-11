@@ -609,12 +609,11 @@ def make_markdown(
     nonempty = [(i, line.strip()) for i, line in enumerate(lines) if line.strip()]
     if not nonempty:
         raise ValueError("Manuscript source is empty")
-    title_index, title_raw = nonempty[0]
-    title = title_raw.replace('"', '\\"')
+    title_index, source_title_raw = nonempty[0]
     author = "Md Safarujjaman"
     date = "11 December 2026"
     orcid = "https://orcid.org/0009-0003-0132-332X"
-    subtitle_raw = ""
+    source_subtitle_raw = ""
     metadata_prefixes = (
         "Author:", "ORCID:", "Date:", "Status:", "Rights:",
         "Research programme:", "Repository:", "Canonical branch:",
@@ -625,14 +624,26 @@ def make_markdown(
             break
         if candidate.startswith(metadata_prefixes):
             continue
-        subtitle_raw = candidate
+        source_subtitle_raw = candidate
         break
-    # Metadata and title/subtitle lines are removed from the body; the complete
-    # theorem statement, derivations, proofs, figures and reference list remain.
+
+    roman = _theorem_roman(source_title_raw)
+    title_display = source_title_raw
+    subtitle_display = source_subtitle_raw
+    if roman and source_title_raw.startswith("SABNAM — THEOREM") and source_subtitle_raw:
+        title_display = source_subtitle_raw
+        subtitle_display = f"Theorem {roman}"
+    elif roman and re.match(r"^THEOREM\s+[IVX]+\s*[—–-]", source_title_raw):
+        title_display = re.sub(r"^THEOREM\s+[IVX]+\s*[—–-]\s*", "", source_title_raw).title()
+        subtitle_display = f"Theorem {roman}"
+    title = title_display.replace('"', '\\"')
+
+    # Remove the original title and subtitle lines from the body while retaining
+    # the complete theorem statement, derivations, proofs, figures and references.
     body_lines = []
     for i, line in enumerate(lines):
         stripped = line.strip()
-        if i == title_index or (subtitle_raw and stripped == subtitle_raw):
+        if i == title_index or (source_subtitle_raw and stripped == source_subtitle_raw):
             continue
         if stripped.startswith("Author:"):
             author = stripped.split(":", 1)[1].strip()
@@ -645,7 +656,6 @@ def make_markdown(
         else:
             body_lines.append(line)
 
-    roman = _theorem_roman(title)
     body = "\n".join(body_lines).strip()
     body = re.sub(r"(?m)^END OF THEOREM[^\n]*\n?", "", body).strip()
     # Standalone front matter: dedication, existing abstract and keywords.
@@ -707,7 +717,7 @@ def make_markdown(
         author = f"{author} (ORCID: {orcid.rsplit('/', 1)[-1]})"
     author = author.replace('"', '\\"')
     date = date.replace('"', '\\"')
-    subtitle = subtitle_raw.replace('"', '\\"')
+    subtitle = subtitle_display.replace('"', '\\"')
     front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
