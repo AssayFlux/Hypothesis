@@ -233,7 +233,7 @@ The density mode gives the fixed-angular-momentum spin and growth-rate sensitivi
 
 ## Whole-series audit and manuscript control
 
-The canonical programme contains Theorems I–X. I–VI are the geometric/topological core, VII–IX are separate model-specific physical extensions, and X is the scale/frame covariance theorem. The six-result core master remains separate from the individually typeset VII–IX manuscripts. Independent specialist review and claim-specific novelty/priority assessment remain open.
+The canonical programme contains Theorems I–X. I–VI are the geometric/topological core, VII–IX are separate model-specific physical extensions, and X is the scale/frame covariance theorem. The current integrated master contains all ten theorem texts (I–X). This editorial integration does not merge their distinct mathematical models: I–VI are the geometric/topological programme, VII–IX are conditional physical-model extensions, and X is the scale/frame covariance result. Independent specialist review and claim-specific novelty/priority assessment remain open.
 
 
 ## L. Theorem X — scale and frame covariance
