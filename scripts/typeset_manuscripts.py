@@ -465,33 +465,112 @@ def shorten_bare_urls(body: str) -> str:
     return "\n".join(output)
 
 
+DEDICATION_TEXT = """This work is dedicated with affection and gratitude to Sabnam Sultana. It honours her kind heart, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. May her name accompany these pages as a personal expression of respect and appreciation.
+
+This dedication is personal only. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser. The sole named author, and the person responsible for the mathematical statements and claims in this paper, is Md Safarujjaman."""
+
+THEOREM_KEYWORDS = {
+    "I": "Oloid; convex hull; support function; exposed face; support minimizer; tie set; convex geometry.",
+    "II": "Oloid; segment contact; no-slip kinematics; tie stratum; elliptic integral; geometric phase; holonomy; SU(2).",
+    "III": "Hybrid rolling; no-slip contact; endpoint-preserving homotopy; path space; tie-stopping; relative transversality; oloid.",
+    "IV": "Hybrid path space; oloid; no-slip contact; path components; relative orientation parity; tie-stopping; uniform topology.",
+    "V": "Oloid; hybrid support-contact; weak homotopy equivalence; endpoint fibration; path space; SO(3); loop space.",
+    "VI": "Hybrid systems; Skorokhod J1 topology; mode itinerary; path-space convergence; dwell time; compactness; oloid.",
+    "VII": "Rigid-body impact; complementarity; Delassus matrix; Newton restitution; line contact; impulse reduction; energy inequality.",
+    "VIII": "Rolling resistance; entropy production; dissipative dynamics; thermal model; coast-down; long-time asymptotics.",
+    "IX": "Density distribution; inertia tensor; rigid-body dynamics; Euler top; intermediate-axis instability; Lyapunov stability.",
+    "X": "Oloid; hybrid support-contact; scale covariance; frame equivariance; path space; SO(3); SE(3).",
+}
+
+
+def _theorem_roman(title: str) -> str:
+    match = re.search(r"THEOREM\s+(I|II|III|IV|V|VI|VII|VIII|IX|X)\b", title, re.IGNORECASE)
+    if match:
+        return match.group(1).upper()
+    match = re.search(r"THEOREM[_ -](I|II|III|IV|V|VI|VII|VIII|IX|X)\b", title, re.IGNORECASE)
+    return match.group(1).upper() if match else "I"
+
+
 def make_markdown(source: str, include_lists: bool = False) -> str:
     lines = source.splitlines()
-    if len(lines) < 2:
-        raise ValueError("Manuscript must contain a title and subtitle line")
-    title = lines[0].replace('"', '\\"')
-    subtitle = lines[1].replace('"', '\\"')
+    nonempty = [(i, line.strip()) for i, line in enumerate(lines) if line.strip()]
+    if not nonempty:
+        raise ValueError("Manuscript source is empty")
+    title_index, title_raw = nonempty[0]
+    title = title_raw.replace('"', '\\"')
     author = "Md Safarujjaman"
-    date = "9 December 2026"
-    orcid = ""
+    date = "11 December 2026"
+    orcid = "https://orcid.org/0009-0003-0132-332X"
+    subtitle_raw = ""
+    metadata_prefixes = (
+        "Author:", "ORCID:", "Date:", "Status:", "Rights:",
+        "Research programme:", "Repository:", "Canonical branch:",
+        "Manuscript status:",
+    )
+    for _, candidate in nonempty[1:]:
+        if candidate.startswith(metadata_prefixes) or candidate == "ABSTRACT":
+            continue
+        subtitle_raw = candidate
+        break
+    # Metadata and title/subtitle lines are removed from the body; the complete
+    # theorem statement, derivations, proofs, figures and reference list remain.
     body_lines = []
-    for line in lines[2:]:
-        if line.startswith("Author:"):
-            author = line.split(":", 1)[1].strip()
-        elif line.startswith("ORCID:"):
-            orcid = line.split(":", 1)[1].strip().rstrip("/")
-        elif line.startswith("Date:"):
-            date = line.split(":", 1)[1].strip()
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        if i == title_index or stripped == subtitle_raw:
+            continue
+        if stripped.startswith("Author:"):
+            author = stripped.split(":", 1)[1].strip()
+        elif stripped.startswith("ORCID:"):
+            orcid = stripped.split(":", 1)[1].strip().rstrip("/")
+        elif stripped.startswith("Date:"):
+            date = stripped.split(":", 1)[1].strip()
+        elif stripped.startswith(metadata_prefixes):
+            continue
         else:
             body_lines.append(line)
+
+    roman = _theorem_roman(title)
+    body = "\n".join(body_lines).strip()
+    # Standalone front matter: dedication, existing abstract and keywords.
+    if not re.search(r"(?im)^#*\s*DEDICATION\s*$", body):
+        body = "# Dedication\n\n## To Sabnam Sultana\n\n" + DEDICATION_TEXT + "\n\n" + body
+    if not re.search(r"(?im)^#*\s*KEYWORDS\s*$|^\*\*Keywords:\*\*", body):
+        abstract_match = re.search(r"(?im)^#*\s*ABSTRACT\s*$", body)
+        if abstract_match:
+            after = body[abstract_match.end():]
+            para = re.search(r"\n\s*\n", after)
+            if para:
+                pos = abstract_match.end() + para.start()
+                keywords = "\n\n**Keywords:** " + THEOREM_KEYWORDS[roman] + "\n"
+                body = body[:pos] + keywords + body[pos:]
+            else:
+                body += "\n\n**Keywords:** " + THEOREM_KEYWORDS[roman]
+    # Journal-style declarations appear before the Vancouver reference list.
+    if not re.search(r"(?im)^#*\s*FUNDING\s*$", body):
+        declarations = (
+            "\n\n## Funding\n\n"
+            "No funding statement was supplied in the source manuscript; author confirmation is required before journal submission.\n\n"
+            "## Conflicts of interest\n\n"
+            "No conflict-of-interest statement was supplied in the source manuscript; author confirmation is required before journal submission.\n\n"
+            "## Data and code availability\n\n"
+            "The analytical arguments and theorem-specific references are reproduced in this paper. Reproducible numerical verification sources are maintained in the AssayFlux/Hypothesis repository; numerical tests are not substitutes for proof or physical validation.\n"
+        )
+        ref_match = re.search(r"(?im)^#*\s*REFERENCES\s*$", body)
+        if ref_match:
+            body = body[:ref_match.start()] + declarations + "\n" + body[ref_match.start():]
+        else:
+            body += declarations
+
+    body = typeset_legacy_ascii_math(body)
+    body = markdownize_headings(body, chapter_document=include_lists)
+    body = wrap_repository_path_bullets(body)
+    body = shorten_bare_urls(body)
     if orcid:
         author = f"{author} (ORCID: {orcid.rsplit('/', 1)[-1]})"
     author = author.replace('"', '\\"')
     date = date.replace('"', '\\"')
-    body = typeset_legacy_ascii_math("\n".join(body_lines))
-    body = markdownize_headings(body, chapter_document=include_lists)
-    body = wrap_repository_path_bullets(body)
-    body = shorten_bare_urls(body)
+    subtitle = subtitle_raw.replace('"', '\\"')
     front_matter_lists = "toc: true\ntoc-depth: 2\nlof: true\n" if include_lists else ""
     metadata = (
         "---\n"
@@ -543,7 +622,7 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
 
 
 def make_vancouver_paper_markdown(source: str) -> str:
-    """Render one theorem as a standalone A4 Vancouver-numbered research paper."""
+    """Render one complete theorem source as a standalone A4 journal-style article."""
     rendered = make_markdown(source, include_lists=False)
     rendered = rendered.replace('documentclass: book', 'documentclass: article', 1)
     rendered = rendered.replace('classoption: [oneside, openany]\n', '', 1)
