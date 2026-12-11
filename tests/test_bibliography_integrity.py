@@ -35,6 +35,37 @@ class BibliographyIntegrityTests(unittest.TestCase):
             self.assertTrue({"doi", "url", "eprint", "isbn"} & fields, f"{key}: no stable locator")
             self.assertTrue({"journal", "booktitle", "publisher", "institution", "howpublished", "archiveprefix", "note"} & fields, f"{key}: no venue/publishing route")
         mapping = json.loads((ROOT / "paper" / "theorem_bibliography_crosswalk.json").read_text(encoding="utf-8"))
+        coverage = mapping["coverage"]
+        self.assertEqual(
+            coverage["mapped_theorems"],
+            sorted(mapping["theorems"]),
+            "Crosswalk coverage metadata must match the actual theorem mapping",
+        )
+        expected_unmapped = [
+            "Theorem-VII", "Theorem-VIII", "Theorem-IX", "Theorem-X"
+        ]
+        self.assertEqual(coverage["unmapped_theorems"], expected_unmapped)
+        self.assertIn("chapter-level citations", coverage["unmapped_reason"])
+        self.assertEqual(coverage["audit_date"], "2026-12-10")
+
+        canonical_theorems = [
+            f"Theorem-{roman}"
+            for roman in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+        ]
+        self.assertEqual(
+            set(mapping["theorems"]) | set(coverage["unmapped_theorems"]),
+            set(canonical_theorems),
+            "Every canonical theorem must be mapped or explicitly recorded as a bibliography gap",
+        )
+        for theorem in expected_unmapped:
+            source = ROOT / "manuscripts" / theorem / f"Manuscript_{theorem.replace('-', '_')}.text"
+            self.assertTrue(source.is_file(), f"Missing canonical source: {theorem}")
+            source_text = source.read_text(encoding="utf-8")
+            self.assertIsNone(
+                re.search(r"(?m)^(?:\d+\.\s+)?(?:REFERENCES|BIBLIOGRAPHY)\s*$", source_text, re.I),
+                f"{theorem} has gained a bibliography section; update the crosswalk and coverage audit",
+            )
+
         for theorem, expected_keys in mapping["theorems"].items():
             source = ROOT / "manuscripts" / theorem / f"Manuscript_{theorem.replace('-', '_')}.text"
             text = source.read_text(encoding="utf-8")
