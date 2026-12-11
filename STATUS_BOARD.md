@@ -138,7 +138,7 @@ This dated addendum supersedes earlier production bullets above where they descr
 
 **Open gates remain:** semantic review of every tracked file/line; independent external proof review; exhaustive novelty/priority research; primary-source verification of every bibliography record and citation-to-claim support; physical experiments and calibration for the bounded models in VII–IX; and full-resolution inspection of every page, equation and raw SVG in the current publication set.
 
-**New bibliography finding:** the current crosswalk covers only I–VI. The canonical manuscripts VII–X currently have no chapter-local REFERENCES/Bibliography sections and no explicit DOI/arXiv entries. Do not treat the ten-theorem manuscript set as bibliography-complete. See `research/TEN_THEOREM_BIBLIOGRAPHY_GAP_AUDIT_2026-12-10.md`.
+**Bibliography status correction — 11 December 2026:** the crosswalk now maps all ten theorem chapters I–X. Chapter-local references were added to VII–X, mapped to ten BibTeX keys and checked structurally by the bibliography regression. This closes the earlier *missing chapter-reference apparatus* finding, but does not close primary-source metadata verification, claim-to-citation support, exhaustive literature review or novelty/priority assessment. See the 11 December addendum in `research/TEN_THEOREM_BIBLIOGRAPHY_GAP_AUDIT_2026-12-10.md`.
 
 The 163-file tracked inventory has been reconfirmed, but no claim is made that all 163 files have received semantic line-by-line review. No independent review, laboratory validation, exhaustive novelty clearance or publication-ready certification is implied by passing CI.
 
