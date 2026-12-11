@@ -726,7 +726,7 @@ def make_markdown(
              "The author declares no competing interests."),
             ("Data and code availability",
              "No new empirical dataset is reported. The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the public AssayFlux/Hypothesis repository under SABNAM. For reproducibility, cite an immutable commit or archived release corresponding to the submitted version. Automated tests are not substitutes for proof or physical validation."),
-            ("Author affiliation and corresponding author",
+            ("Corresponding author",
              "Md Safarujjaman is an independent researcher. Affiliation: Independent Researcher, AssayFlux (a researcher-owned research brand/trademark, not an academic institution or employer). Correspondence: assayflux@gmail.com."),
         )
         present = {name.lower() for name in re.findall(
