@@ -163,13 +163,11 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertNotIn(f"SABNAM — THEOREM {roman} MANUSCRIPT", rendered)
 
     def test_titles_and_subtitles_do_not_accidentally_capture_abstract_text(self):
-        for roman in ("VII", "VIII", "IX"):
+        for roman in ROMANS:
             rendered = make_vancouver_paper_markdown(theorem_source(roman))
-            self.assertIn('subtitle: ""', rendered)
+            self.assertIn(f'subtitle: "Theorem {roman}"', rendered)
             self.assertNotIn("Infinite rolling duration alone", rendered.split("---", 1)[0])
-        for roman in ("I", "II", "III", "IV", "V", "VI", "X"):
-            rendered = make_vancouver_paper_markdown(theorem_source(roman))
-            self.assertRegex(rendered, r'(?m)^subtitle: ".+"$')
+            self.assertNotIn("ABSTRACT", rendered.split("---", 1)[0])
 
     def test_sabnam_full_form_is_in_title_and_author_dedication_is_correct(self):
         lines = self.source.splitlines()
