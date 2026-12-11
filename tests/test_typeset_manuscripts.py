@@ -558,7 +558,7 @@ class PublicationFigureQualityTests(unittest.TestCase):
         for roman in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):
             source_path = ROOT / "manuscripts" / f"Theorem-{roman}" / f"Manuscript_Theorem_{roman}.text"
             source = source_path.read_text(encoding="utf-8")
-            entries = re.findall(r"(?m)^\\[\\d+\\].+$", source)
+            entries = re.findall(r"(?m)^\[\d+\].+$", source)
             self.assertTrue(entries, f"Theorem {roman} has no numbered chapter references")
             missing = [entry for entry in entries if entry not in master]
             self.assertEqual(missing, [], f"Theorem {roman} references are missing from the all-ten master")
