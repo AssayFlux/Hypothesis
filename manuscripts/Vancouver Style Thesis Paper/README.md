@@ -16,3 +16,12 @@
 The integrated source reproduces the full theorem manuscript bodies rather than short summaries. It also includes a common mathematical framework, dependency map, theorem-status register, reproducibility statement and explicit external-validation gates.
 
 The thesis does not claim independent peer review, publication acceptance, exhaustive novelty, or physical validation. Automated test and PDF-build success are not substitutes for specialist proof review or specimen-specific calibration.
+
+## Separate theorem papers
+
+The build workflow additionally creates ten standalone A4 article-edition PDFs in
+`Theorem Papers/`, one for each theorem I–X. Each paper is rendered directly
+from its canonical theorem manuscript source, retains its theorem-specific
+numbered Vancouver reference list and original theorem figure, and uses an
+article-class layout. These are separate publication-ready paper editions;
+they do not replace the canonical theorem manuscripts or the integrated thesis.
