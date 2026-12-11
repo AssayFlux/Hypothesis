@@ -114,6 +114,9 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("Md Safarujjaman", rendered)
             self.assertIn("PROOF", rendered.upper())
             self.assertNotIn("END OF THEOREM", rendered)
+            self.assertNotIn("VERIFICATION STATUS AND OPEN CHECKS", rendered)
+            self.assertNotIn("REPOSITORY RECORDS", rendered)
+            self.assertNotIn("REPOSITORY PROOF RECORDS", rendered)
 
     def test_generated_references_use_vancouver_author_order_and_journal_format(self):
         paper_i = make_vancouver_paper_markdown(theorem_source("I"))
