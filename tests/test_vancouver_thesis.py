@@ -54,7 +54,7 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("documentclass: article", rendered)
             self.assertNotIn("documentclass: book", rendered)
             self.assertIn("REFERENCES", rendered)
-            self.assertRegex(rendered, r"(?m)^\\[1\\]")
+            self.assertRegex(rendered, r"(?m)^\[1\]")
             self.assertIn("Md Safarujjaman", rendered)
 
     def test_sabnam_full_form_is_in_title_and_author_dedication_is_correct(self):
