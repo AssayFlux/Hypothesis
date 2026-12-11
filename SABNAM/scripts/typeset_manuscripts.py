@@ -498,6 +498,7 @@ def normalize_vancouver_reference_lines(body: str) -> str:
         ("A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede,", "Kuleshov AS, Hubbard M, Peterson DL, Gede G."),
         ("F. Boarotto and A. Lerario,", "Boarotto F, Lerario A."),
         ("U. Bäsel and H. Dirnböck,", "Bäsel U, Dirnböck H."),
+        ("U. Bäsel,", "Bäsel U."),
         ("M. Levi,", "Levi M."),
         ("S. Reza Moghadasi,", "Moghadasi SR."),
         ("D. Qian, Y. Jung, and L. Mahadevan,", "Qian D, Jung Y, Mahadevan L."),
@@ -564,7 +565,7 @@ def normalize_vancouver_reference_lines(body: str) -> str:
         prefix, entry = match.groups()
         for old, new in author_prefixes:
             if entry.startswith(old):
-                entry = new + " " + entry[len(old):]
+                entry = new + " " + entry[len(old):].lstrip()
                 break
         entry = re.sub(r"“([^”]+)”[,]?", r"\1.", entry)
         for full_name, abbreviation in journal_names:
@@ -697,8 +698,8 @@ def make_markdown(
             else:
                 body += block
 
-    body = normalize_vancouver_reference_lines(body)
     body = typeset_legacy_ascii_math(body)
+    body = normalize_vancouver_reference_lines(body)
     body = markdownize_headings(body, chapter_document=include_lists)
     body = wrap_repository_path_bullets(body)
     body = shorten_bare_urls(body)
