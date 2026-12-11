@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.typeset_manuscripts import make_markdown, make_vancouver_paper_markdown, VANCOUVER_PAPERS
+from scripts.typeset_manuscripts import make_markdown, make_vancouver_paper_markdown, VANCOUVER_PAPERS, DEDICATION_TEXT
 
 THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper"
 SOURCE = THESIS_DIR / "Thesis_Paper.text"
@@ -48,14 +48,38 @@ class VancouverThesisTests(unittest.TestCase):
             for roman in ROMANS
         })
 
-    def test_each_standalone_paper_uses_article_layout_and_keeps_numeric_references(self):
+    def test_each_standalone_paper_is_complete_and_independently_identified(self):
         for roman in ROMANS:
-            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            source = theorem_source(roman)
+            rendered = make_vancouver_paper_markdown(source)
             self.assertIn("documentclass: article", rendered)
             self.assertNotIn("documentclass: book", rendered)
+            self.assertIn("title:", rendered)
+            self.assertIn('author: "Md Safarujjaman', rendered)
+            self.assertIn("ORCID: 0009-0003-0132-332X", rendered)
+            self.assertIn("# Dedication", rendered)
+            self.assertIn("To Sabnam Sultana", rendered)
+            self.assertIn("kind heart", rendered)
+            self.assertIn("not represented as an author", rendered)
+            self.assertIn("ABSTRACT", rendered)
+            self.assertIn("Keywords:", rendered)
+            self.assertIn("## Funding", rendered)
+            self.assertIn("## Conflicts of interest", rendered)
+            self.assertIn("## Data and code availability", rendered)
             self.assertIn("REFERENCES", rendered)
-            self.assertRegex(rendered, r"(?m)^\[1\]")
+            self.assertRegex(rendered, r"(?m)^\\[1\\]")
             self.assertIn("Md Safarujjaman", rendered)
+            self.assertIn("PROOF", rendered.upper())
+            self.assertNotIn("END OF THEOREM", rendered)
+
+    def test_titles_and_subtitles_do_not_accidentally_capture_abstract_text(self):
+        for roman in ("VII", "VIII", "IX"):
+            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            self.assertIn('subtitle: ""', rendered)
+            self.assertNotIn("Infinite rolling duration alone", rendered.split("---", 1)[0])
+        for roman in ("I", "II", "III", "IV", "V", "VI", "X"):
+            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            self.assertRegex(rendered, r'(?m)^subtitle: ".+"$')
 
     def test_sabnam_full_form_is_in_title_and_author_dedication_is_correct(self):
         lines = self.source.splitlines()
