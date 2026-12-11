@@ -19,9 +19,11 @@ The thesis does not claim independent peer review, publication acceptance, exhau
 
 ## Separate theorem papers
 
-The build workflow additionally creates ten standalone A4 article-edition PDFs in
-`Theorem Papers/`, one for each theorem I–X. Each paper is rendered directly
-from its canonical theorem manuscript source, retains its theorem-specific
-numbered Vancouver reference list and original theorem figure, and uses an
-article-class layout. These are separate publication-ready paper editions;
-they do not replace the canonical theorem manuscripts or the integrated thesis.
+The build workflow additionally creates one standalone A4 article-edition PDF
+inside each corresponding `manuscripts/Theorem-I/` through
+`manuscripts/Theorem-X/` directory, named `Vancouver_Style_Thesis_Paper.pdf`.
+Each is rendered directly from its canonical theorem manuscript source, retains
+its theorem-specific numbered Vancouver reference list and original theorem
+figure, and uses an article-class layout. The ten papers are physically
+separated by theorem; they do not replace the canonical theorem manuscripts or
+the integrated thesis.
