@@ -64,6 +64,7 @@ jobs:
             manuscripts/Theorem-X/Manuscript_Theorem_X.pdf
             manuscripts/MASTER-MANUSCRIPT/Master_Manuscript_All_Ten_Theorems.pdf
             manuscripts/Vancouver Style Thesis Paper/Thesis_Paper.pdf
+            manuscripts/Vancouver Style Thesis Paper/Theorem Papers/*.pdf
           if-no-files-found: error
           retention-days: 14
 
@@ -107,7 +108,8 @@ jobs:
             manuscripts/Theorem-IX/*.pdf \
             manuscripts/Theorem-X/*.pdf \
             manuscripts/MASTER-MANUSCRIPT/*.pdf \
-            'manuscripts/Vancouver Style Thesis Paper/'*.pdf
+            'manuscripts/Vancouver Style Thesis Paper/'*.pdf \
+            'manuscripts/Vancouver Style Thesis Paper/Theorem Papers/'*.pdf
           if git diff --cached --quiet; then
             echo 'Checked-in PDFs already match the verified build.'
             exit 0
