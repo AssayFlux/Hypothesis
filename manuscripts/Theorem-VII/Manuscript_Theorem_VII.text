@@ -107,7 +107,9 @@ It is the KKT system of a strictly convex coercive quadratic, so the endpoint mo
 &=\frac{1-e}{2}p^Tg^-\le0.
 \end{aligned}
 \]
-This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).\n\nThe complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].
+This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
+
+The complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].
 
 REFERENCES
 
