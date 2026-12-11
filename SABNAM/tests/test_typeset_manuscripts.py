@@ -594,7 +594,9 @@ class PublicationFigureQualityTests(unittest.TestCase):
         master_jobs = [job for job in MODULE.JOBS if "Vancouver Style Thesis Paper" in job[0]]
         self.assertEqual(master_jobs, [
             ("Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.text",
-             "Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf")
+             "Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf"),
+            ("Vancouver Style Thesis Paper/Thesis/Thesis_Paper.text",
+             "Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf"),
         ])
 
 if __name__ == "__main__":
