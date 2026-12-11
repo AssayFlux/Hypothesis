@@ -36,3 +36,17 @@ This audit does not establish novelty, priority, or correctness of any theorem. 
 ## Disposition
 
 **OPEN.** The current bibliography infrastructure is structurally incomplete for the ten-theorem series. Do not describe the bibliography as complete or publication-cleared until the above work is done.
+
+
+## 11 December 2026 — structural gap closure addendum
+
+The 10 December finding above is historical and is superseded for chapter-reference presence and crosswalk coverage. Chapter-local numbered references have now been added to Theorems VII–X, and the canonical all-ten master has been synchronized with those four chapter additions.
+
+- **VII:** four references covering multi-rigid-body complementarity, rigid-body impact/restitution, and impact mechanics.
+- **VIII:** four references covering viscoelastic rolling friction, rolling-resistance measurement/modeling, thermodynamic transient rolling resistance, and entropy in tribology.
+- **IX:** three references covering the inertia tensor, intermediate-axis stability, and the oloid inertia tensor.
+- **X:** three references covering classical oloid geometry/rolling and smooth-manifold background for the covariance construction.
+
+The JSON crosswalk now maps all ten theorem bibliographies and records no structurally unmapped chapters. The BibTeX pool contains 50 unique keys. `tests/test_bibliography_integrity.py` now checks the ten-chapter coverage partition, bibliography section presence, sequential numbering, unique keys/fields, core metadata and stable locators. The update was based on publisher/institutional records for the new DOI-bearing sources and the arXiv record already present in the bibliography pool.
+
+**Disposition:** the missing chapter-reference apparatus is **CLOSED structurally**. The following remain **OPEN**: independent verification of every bibliographic field and version, exact claim-to-source support in each theorem, checking the sources cited in theorem proof dossiers against the chapter lists, exhaustive prior-art/priority review, and venue-specific reference formatting. Do not describe the bibliography as peer-reviewed or publication-cleared.
