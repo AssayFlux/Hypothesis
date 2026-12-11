@@ -413,14 +413,14 @@ class ManuscriptFigureWorkflowTests(unittest.TestCase):
 
     def test_svg_changes_trigger_build_and_artifact_contains_ten_individual_pdfs_plus_core_master(self):
         root = Path(__file__).resolve().parents[1]
-        workflow = (root / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
-        self.assertIn('"manuscripts/figures/*.svg"', workflow)
-        self.assertIn("manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
-        self.assertIn("manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf", workflow)
-        self.assertNotIn("path: manuscripts/**/*.pdf", workflow)
+        workflow = (root.parent / ".github" / "workflows" / "build-manuscript-pdfs.yml").read_text(encoding="utf-8")
+        self.assertIn('"SABNAM/manuscripts/figures/*.svg"', workflow)
+        self.assertIn("SABNAM/manuscripts/Theorem-I/Manuscript_Theorem_I.pdf", workflow)
+        self.assertIn("SABNAM/manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf", workflow)
+        self.assertNotIn("path: SABNAM/manuscripts/**/*.pdf", workflow)
         artifact_paths = workflow.split("          path: |", 1)[1].split("          if-no-files-found:", 1)[0]
         self.assertEqual(len(re.findall(r"manuscripts/.*\.pdf", artifact_paths)), 13)
-        self.assertIn("manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf", artifact_paths)
+        self.assertIn("SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf", artifact_paths)
         for theorem in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"):\n            self.assertIn(f"manuscripts/Theorem-{theorem}/Vancouver_Style_Thesis_Paper.pdf", artifact_paths)
 
 
