@@ -491,7 +491,11 @@ def _theorem_roman(title: str) -> str:
     return match.group(1).upper() if match else "I"
 
 
-def make_markdown(source: str, include_lists: bool = False) -> str:
+def make_markdown(
+    source: str,
+    include_lists: bool = False,
+    include_publication_declarations: bool = False,
+) -> str:
     lines = source.splitlines()
     nonempty = [(i, line.strip()) for i, line in enumerate(lines) if line.strip()]
     if not nonempty:
@@ -549,21 +553,41 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
                 body = body[:pos] + keywords + body[pos:]
             else:
                 body += "\n\n**Keywords:** " + THEOREM_KEYWORDS[roman]
-    # Journal-style declarations appear before the Vancouver reference list.
-    if not re.search(r"(?im)^#*\s*FUNDING\s*$", body):
-        declarations = (
-            "\n\n## Funding\n\n"
-            "No funding statement was supplied in the source manuscript; author confirmation is required before journal submission.\n\n"
-            "## Conflicts of interest\n\n"
-            "No conflict-of-interest statement was supplied in the source manuscript; author confirmation is required before journal submission.\n\n"
-            "## Data and code availability\n\n"
-            "The analytical arguments and theorem-specific references are reproduced in this paper. Reproducible numerical verification sources are maintained in the AssayFlux/Hypothesis repository; numerical tests are not substitutes for proof or physical validation.\n"
+    # Standalone journal-article declarations are added independently so that
+    # an existing Funding heading cannot accidentally suppress the other statements.
+    if include_publication_declarations:
+        declaration_sections = (
+            ("Acknowledgements",
+             "No acknowledgements were supplied in the source manuscript. Author confirmation is required before submission."),
+            ("Funding",
+             "Funding information was not supplied in the source manuscript. The author must confirm whether this work received financial support before submission."),
+            ("Author contributions",
+             "Md Safarujjaman is the sole named author. The author must confirm the applicable CRediT contribution roles before submission."),
+            ("Ethics approval and consent to participate",
+             "Not applicable. This theoretical mathematical work reports no research involving human participants or animals."),
+            ("Consent for publication",
+             "Not applicable; no participant-level identifiable information is reported."),
+            ("Competing interests",
+             "The author must provide an explicit competing-interests declaration before submission; no declaration was supplied in the source manuscript."),
+            ("Data and code availability",
+             "No new empirical dataset is reported. The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the public AssayFlux/Hypothesis repository under SABNAM. For reproducibility, cite an immutable commit or archived release corresponding to the submitted version. Automated tests are not substitutes for proof or physical validation."),
+            ("Corresponding author",
+             "Md Safarujjaman. A current correspondence email and any required institutional affiliation must be supplied by the author before submission."),
         )
-        ref_match = re.search(r"(?im)^\s*(?:\d+\.\s*)?#*\s*REFERENCES\s*$", body)
-        if ref_match:
-            body = body[:ref_match.start()] + declarations + "\n" + body[ref_match.start():]
-        else:
-            body += declarations
+        present = {name.lower() for name in re.findall(
+            r"(?im)^\s{0,3}#{1,4}\s+([^\n]+?)\s*$", body
+        )}
+        declarations = []
+        for heading, statement in declaration_sections:
+            if heading.lower() not in present:
+                declarations.append(f"## {heading}\n\n{statement}")
+        if declarations:
+            block = "\n\n" + "\n\n".join(declarations) + "\n"
+            ref_match = re.search(r"(?im)^\s*(?:\d+\.\s*)?#*\s*REFERENCES\s*$", body)
+            if ref_match:
+                body = body[:ref_match.start()] + block + "\n" + body[ref_match.start():]
+            else:
+                body += block
 
     body = typeset_legacy_ascii_math(body)
     body = markdownize_headings(body, chapter_document=include_lists)
@@ -626,7 +650,9 @@ def make_markdown(source: str, include_lists: bool = False) -> str:
 
 def make_vancouver_paper_markdown(source: str) -> str:
     """Render one complete theorem source as a standalone A4 journal-style article."""
-    rendered = make_markdown(source, include_lists=False)
+    rendered = make_markdown(
+        source, include_lists=False, include_publication_declarations=True
+    )
     rendered = rendered.replace('documentclass: book', 'documentclass: article', 1)
     rendered = rendered.replace('classoption: [oneside, openany]\n', '', 1)
     return rendered
