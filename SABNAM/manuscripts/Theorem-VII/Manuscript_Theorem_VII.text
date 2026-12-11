@@ -14,6 +14,12 @@ The programme name SABNAM also carries a personal dedication to Sabnam Sultana. 
 ABSTRACT
 We extend the prescribed kinematic model by a separate rigid-body impact reset. At an oloid tie direction, the exposed support face is a non-degenerate segment whose endpoint normal rows are independent; affine normal velocity makes the continuum frictionless line-pressure impulse exactly reducible to two endpoint barycentric moments. Under the declared common-Newton-restitution law with both endpoints closing and e in [0,1], those moments and the rigid-body velocity jump are unique and kinetic energy cannot increase. The pressure measure itself need not be unique. This is a model-specific rigid-body result, not a universal law for all real impacts.
 
+
+KEYWORDS
+
+Simultaneous impact; rigid-body dynamics; oloid; line contact; normal impulse; complementarity; Newton restitution; kinetic-energy inequality.
+
+
 ![Figure VII. Oloid tie-segment impact and endpoint impulse reduction.](../figures/figure_VII_segment_impact.svg)
 
 1. STATE AND CONTACT GEOMETRY

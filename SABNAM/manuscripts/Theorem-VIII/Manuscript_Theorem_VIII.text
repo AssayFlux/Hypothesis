@@ -14,6 +14,12 @@ The programme name SABNAM also carries a personal dedication to Sabnam Sultana. 
 ABSTRACT
 Infinite rolling duration alone does not determine whether entropy production is finite or divergent. We prove the bounded-temperature equivalence between cumulative entropy production and cumulative dissipated power, then close a one-coordinate rolling-resistance and lumped-thermal model. With conservative potential bounded below, unforced coast-down has finite total entropy, whereas indefinitely driven nonzero speed has a positive asymptotic entropy-production rate and divergent cumulative entropy. The resistance and thermal coefficients require material calibration.
 
+
+KEYWORDS
+
+Rolling resistance; dissipative mechanics; entropy production; coast-down; driven rolling; lumped thermal model; cumulative dissipation.
+
+
 ![Figure VIII. Rolling-resistance power and lumped thermal entropy balance.](../figures/figure_VIII_rolling_thermal.svg)
 
 1. SYSTEM BOUNDARY AND SIGN CONVENTIONS

@@ -14,6 +14,12 @@ The programme name SABNAM also carries a personal dedication to Sabnam Sultana. 
 ABSTRACT
 We separate frozen density-profile redistribution from mass exchange and derive the exact central-inertia perturbation, principal-moment and fixed-angular-momentum spin sensitivities. For a torque-free detached rigid-body interval, we derive the intermediate-axis instability exponent and a rigorous density-mode bound preserving the principal-moment ordering. The earlier Lyapunov matrix-perturbation estimate is retained as a general auxiliary stability tool, but the physical closure here is the explicit Euler-top flight model. The result replaces a universal total-mass destabilization ratio with a computable, density-mode-dependent inertia-gap criterion.
 
+
+KEYWORDS
+
+Density perturbation; inertia tensor; principal moments; Euler top; intermediate-axis instability; torque-free flight; rotational stability.
+
+
 ![Figure IX. Density perturbations, principal inertia gaps and intermediate-axis growth.](../figures/figure_IX_density_stability.svg)
 
 1. CONTINUUM MASS PROPERTIES
