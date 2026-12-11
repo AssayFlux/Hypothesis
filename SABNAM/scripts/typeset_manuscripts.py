@@ -713,21 +713,21 @@ def make_markdown(
     if include_publication_declarations:
         declaration_sections = (
             ("Acknowledgements",
-             "No acknowledgements were supplied in the source manuscript. Author confirmation is required before submission."),
+             "The author gratefully acknowledges his family and close persons for their care, encouragement and support, which helped him develop the capacity and circumstances to undertake this study. This acknowledgement recognises personal support and does not attribute authorship or responsibility for the mathematical results."),
             ("Funding",
-             "Funding information was not supplied in the source manuscript. The author must confirm whether this work received financial support before submission."),
+             "No external funding was received. The research was conducted using the author's personal funds."),
             ("Author contributions",
-             "Md Safarujjaman is the sole named author. The author must confirm the applicable CRediT contribution roles before submission."),
+             "Md Safarujjaman is the sole author and was responsible for conceptualization, methodology, formal analysis, investigation, writing—original draft, writing—review and editing, visualization and project administration. The author reviewed and approved the final manuscript."),
             ("Ethics approval and consent to participate",
              "Not applicable. This theoretical mathematical work reports no research involving human participants or animals."),
             ("Consent for publication",
              "Not applicable; no participant-level identifiable information is reported."),
             ("Competing interests",
-             "The author must provide an explicit competing-interests declaration before submission; no declaration was supplied in the source manuscript."),
+             "The author declares no competing interests."),
             ("Data and code availability",
              "No new empirical dataset is reported. The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the public AssayFlux/Hypothesis repository under SABNAM. For reproducibility, cite an immutable commit or archived release corresponding to the submitted version. Automated tests are not substitutes for proof or physical validation."),
-            ("Corresponding author",
-             "Md Safarujjaman. A current correspondence email and any required institutional affiliation must be supplied by the author before submission."),
+            ("Author affiliation and corresponding author",
+             "Md Safarujjaman is an independent researcher. Affiliation: Independent Researcher, AssayFlux (a researcher-owned research brand/trademark, not an academic institution or employer). Correspondence: assayflux@gmail.com."),
         )
         present = {name.lower() for name in re.findall(
             r"(?im)^\s{0,3}#{1,4}\s+([^\n]+?)\s*$", body
