@@ -126,7 +126,6 @@ jobs:
             SABNAM/manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf \
             SABNAM/manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf \
             SABNAM/manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuscripts/Vancouver Style Thesis Paper/*.pdf \
             'SABNAM/manuscripts/Vancouver Style Thesis Paper/'*.pdf \
           if git diff --cached --quiet; then
             echo 'Checked-in PDFs already match the verified build.'
