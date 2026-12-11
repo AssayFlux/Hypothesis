@@ -175,8 +175,17 @@ These targeted checks improve the prior-art comparison but are not exhaustive Ma
 - F-13 inline-code path clipping: corrected; no page-boundary overflow detected in the 378-page rebuild.
 - F-14 stale checked-in PDFs: corrected; publication copies now match the source-matched artifact.
 - All-page contact-sheet review and targeted high-resolution inspection: completed as described above. Full-resolution inspection of every page, equation and raw SVG remains open.
-- Complete semantic line-by-line review of all 162 repository blobs: OPEN.
+- Complete semantic line-by-line review of all 163 current repository blobs: OPEN.
 - Independent external specialist proof verification: OPEN.
 - Exhaustive novelty/priority and full primary-source bibliography verification: OPEN.
 - Specimen-specific calibration and physical experiments for Theorems VII–IX: OPEN / external physical work required.
 - No global “all clear”, independent peer-review sign-off, exhaustive novelty finding, or physical-validation claim is issued.
+
+
+## 16. 11 December 2026 — current integration and production update
+
+This addendum supersedes the older 378-page/162-blob production snapshot above. The canonical all-ten master now embeds the complete Theorem VI source (the earlier master contained only a summary); all ten theorem sources' 114 numbered section headings and 58 numbered reference entries are present in the master. The bibliography crosswalk maps I–X, with 50 unique BibTeX entries. Structural reference presence is closed; full primary-source metadata and claim-to-citation verification remain open.
+
+Theorem verification run [48701008753](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008753) passed all 12 jobs (75 core tests plus eleven theorem-specific suites). Source-matched typesetting and PDF synchronization run [48701008650](https://github.com/AssayFlux/Hypothesis/actions/runs/48701008650) passed both jobs. Its 12-PDF artifact (ID 16481302998) contains 411 pages: ten individual theorem PDFs, the 134-page all-ten master and 145-page thesis. All 12 committed PDF blobs match the artifact byte-for-byte. Automated checks found no near-empty pages, Unicode replacement characters or text blocks outside page bounds; contact sheets cover all master and thesis pages. Full-resolution every-equation/glyph/raw-SVG inspection remains open.
+
+The live Alpha tree contains 163 tracked blobs. The semantic line-by-line review of every tracked source file is still not complete. Independent specialist proof review, exhaustive novelty/priority work, complete source-to-claim citation review, and physical calibration/experiments for VII–IX remain external gates. No publication-readiness or mathematical certification is implied.
