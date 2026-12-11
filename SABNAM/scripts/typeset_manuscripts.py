@@ -690,7 +690,7 @@ def make_markdown(
         body = strip_internal_sections_for_publication(body)
     # Normalize legacy inline keyword labels to the same standalone heading.
     body = re.sub(
-        r"(?im)^\s*Keywords:\s*(.+?)\s*$",
+        r"(?im)^\s*(?:\*\*)?Keywords:(?:\*\*)?\s*(.+?)\s*$",
         r"## KEYWORDS\n\n\1",
         body,
     )
