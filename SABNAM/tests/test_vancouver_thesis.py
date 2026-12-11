@@ -45,6 +45,19 @@ def normalize_relative_markdown_link_targets(text):
     return re.sub(r"\]\(([^)]+)\)", replace, text)
 
 
+def vancouver_reference_numbers(source):
+    match = re.search(r"(?im)^\s*(?:\d+\.\s*)?REFERENCES\s*$", source)
+    if not match:
+        return []
+    tail = source[match.end():]
+    tail = re.split(
+        r"(?im)^\s*(?:\d+\.\s*)?(?:REPOSITORY RECORDS|CONTROLLING PROOF RECORDS)\s*$|^\s*END OF THEOREM",
+        tail,
+        maxsplit=1,
+    )[0]
+    return [int(number) for number in re.findall(r"(?m)^\s*\[(\d+)\]", tail)]
+
+
 class VancouverThesisTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -100,6 +113,16 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("Md Safarujjaman", rendered)
             self.assertIn("PROOF", rendered.upper())
             self.assertNotIn("END OF THEOREM", rendered)
+
+    def test_each_theorem_reference_list_is_sequential_and_duplicate_free(self):
+        for roman in ROMANS:
+            numbers = vancouver_reference_numbers(theorem_source(roman))
+            self.assertTrue(numbers, f"Theorem {roman} has no numbered reference list")
+            self.assertEqual(
+                numbers,
+                list(range(1, len(numbers) + 1)),
+                f"Theorem {roman} references must be numbered once, consecutively, in list order",
+            )
 
     def test_titles_and_subtitles_do_not_accidentally_capture_abstract_text(self):
         for roman in ("VII", "VIII", "IX"):
