@@ -6,7 +6,7 @@
 **Research version:** `v0.1.0`  
 **Document purpose:** navigation, authority order, status control and publication workflow.
 
-**Document status note (10 December 2026):** PR #4 has been merged into the canonical `Alpha` branch. The latest verified 12-PDF typesetting run is 48474139017 at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d`. Later commits through the current branch head changed documentation/audit records but not manuscript `.text` sources, SVG figures, tests, or the typesetting adapter. The 377-page PDF set has received text-extraction checks and a contact-sheet survey, plus a close inspection of master page 16; full-resolution inspection of every page and figure remains open. Do not treat older production runs as validation of later source revisions.
+**Document status note (10 December 2026):** PR #4 has been merged into the canonical `Alpha` branch. The latest recorded all-ten typesetting and publication-sync run is 48577835580 (source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`); its build and sync jobs passed. The all-ten master PDF has 128 pages and received a complete contact-sheet survey plus automated text/page-boundary checks. The 12-PDF artifact contains 399 pages in total. Full-resolution inspection of every page, equation, glyph and raw SVG remains open. Later documentation-only commits are not covered by that source-matched build; do not treat the older run as CI validation of the current branch head.
 
 ## 1. Start here
 0. [Final remaining-gates and prior-art audit (10 December 2026)](research/FINAL_REMAINING_GATES_AUDIT_2026-12-10.md) — theorem-specific status, targeted literature comparison, and external proof/physical-validation gates.
