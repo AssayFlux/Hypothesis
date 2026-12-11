@@ -574,7 +574,7 @@ class PublicationFigureQualityTests(unittest.TestCase):
     def test_master_manuscript_contains_all_ten_complete_theorem_chapters(self):
         master_path = ROOT / "manuscripts" / "MASTER-MANUSCRIPT" / "Master_Manuscript_All_Ten_Theorems.text"
         master = master_path.read_text(encoding="utf-8")
-        self.assertIn("MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)", master)
+        self.assertIn("SABNAM — MASTER MANUSCRIPT (THEOREMS I–X)", master)
         self.assertIn("END OF MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)", master)
         for numeral, title in [
             ("I", "POINT-OR-SEGMENT SUPPORT-FACE CLASSIFICATION"),
