@@ -1546,7 +1546,7 @@ is invariant under every fixed-endpoint homotopy in the declared path space. Ind
 
 [2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
 
-[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, 2017, pp. 269–301.
+[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, no. 2, 2017, pp. 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
 [4] U. Bäsel and H. Dirnböck, “The extended oloid and its inscribed quadrics,” arXiv:1503.07399.
 
@@ -1556,11 +1556,11 @@ is invariant under every fixed-endpoint homotopy in the declared path space. Ind
 
 [7] D. Qian, Y. Jung, and L. Mahadevan, “Phase transitions in the rolling of irregular cylinders and spheres,” Proceedings of the National Academy of Sciences, vol. 122, no. 10, 2025, e2417161122. DOI: 10.1073/pnas.2417161122.
 
-[8] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
+[8] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, no. 3, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
 
-[9] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414.
+[9] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414. DOI: 10.1109/9.911414.
 
-[10] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, 2005. https://ir.cwi.nl/pub/10945/.
+[10] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, May 2005. https://ir.cwi.nl/pub/10945/.
 
 [11] J. M. Davoren and I. Epstein, “Topologies and convergence in general hybrid path spaces,” MTNS 2008. [archived PDF](https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf).
 
@@ -2351,17 +2351,17 @@ The internal proof dossier for Gates 0–5.6 is complete at the stated scope. Th
 
 [2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” Russian Journal of Nonlinear Dynamics, vol. 7, no. 4, 2011, pp. 825–835. DOI: 10.20537/nd1104006.
 
-[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, 2017, pp. 269–301.
+[3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, no. 2, 2017, pp. 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
 [4] M. Levi, “Geometric phases in the motion of rigid bodies,” Archive for Rational Mechanics and Analysis, vol. 122, no. 3, 1993, pp. 213–229. DOI: 10.1007/BF00380255.
 
 [5] S. Reza Moghadasi, “Rolling of a body on a plane or a sphere: a geometric point of view,” Bulletin of the Australian Mathematical Society, vol. 70, 2004, pp. 245–256. DOI: 10.1017/S0004972700034468.
 
-[6] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
+[6] J. Lawson and E. Kizil, “Homotopy Path Spaces for Families of Admissible Paths,” Journal of Dynamical and Control Systems, vol. 23, no. 3, 2017, pp. 635–654. DOI: 10.1007/s10883-016-9346-3.
 
-[7] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414.
+[7] B. Goodwine and J. W. Burdick, “Controllability of Kinematic Control Systems on Stratified Configuration Spaces,” IEEE Transactions on Automatic Control, vol. 46, no. 3, 2001, pp. 358–368. DOI: 10.1109/9.911414. DOI: 10.1109/9.911414.
 
-[8] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, 2005. https://ir.cwi.nl/pub/10945/.
+[8] P. J. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, May 2005. https://ir.cwi.nl/pub/10945/.
 
 [9] J. M. Davoren and I. Epstein, “Topologies and convergence in general hybrid path spaces,” MTNS 2008. [archived PDF](https://mathweb.ucsd.edu/~helton/MTNSHISTORY/CONTENTS/2008BLACKSBURG/DIGITALARCHIVE/Papers/126.pdf).
 
@@ -3417,7 +3417,7 @@ Independent specialist verification has not been obtained. The literature search
 
 [1] S. Smale, “Regular Curves on Riemannian Manifolds,” Transactions of the American Mathematical Society, vol. 87, 1958, pp. 492–512. DOI: 10.2307/1993113.
 
-[2] A. V. Sarychev, “On homotopy properties of the space of trajectories of a completely nonholonomic differential system,” Doklady Mathematics, vol. 42, no. 2, 1991, pp. 674–678 (Russian original: Doklady Akademii Nauk SSSR, vol. 314, no. 6, 1990, pp. 1336–1340).
+[2] A. V. Sarychev, “On homotopy properties of the space of trajectories of a completely nonholonomic differential system,” Soviet Mathematics Doklady, vol. 42, 1991, pp. 674–678. Russian original: Doklady Akademii Nauk SSSR, vol. 314, no. 6, 1990, pp. 1336–1340.
 
 [3] F. Boarotto and A. Lerario, “Homotopy properties of horizontal path spaces and a theorem of Serre in subriemannian geometry,” Communications in Analysis and Geometry, vol. 25, no. 2, 2017, pp. 269–301. DOI: 10.4310/CAG.2017.v25.n2.a1.
 
@@ -3429,7 +3429,7 @@ Independent specialist verification has not been obtained. The literature search
 
 [7] M. Costa-Villegas and L. C. García-Naranjo, “Affine Generalizations of the Nonholonomic Problem of a Convex Body Rolling without Slipping on the Plane,” Regular and Chaotic Dynamics, vol. 30, no. 3, 2025, pp. 354–381. DOI: 10.1134/S1560354725510021.
 
-[8] A. V. Borisov, I. S. Mamaev, and I. A. Bizyaev, “The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere,” Russian Journal of Nonlinear Dynamics, vol. 9, no. 2, 2013, pp. 141–202.
+[8] A. V. Borisov, I. S. Mamaev, and I. A. Bizyaev, “The hierarchy of dynamics of a rigid body rolling without slipping and spinning on a plane and a sphere,” Russian Journal of Nonlinear Dynamics, vol. 9, no. 2, 2013, pp. 141–202. DOI: 10.20537/nd1302001.
 
 [9] A. Hatcher, Algebraic Topology, Cambridge University Press, 2002.
 
@@ -4737,9 +4737,9 @@ The oloid support geometry and classical rolling context are established in the 
 
 REFERENCES
 
-[1] F. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1 (1997), 105–118.
+[1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” *Journal for Geometry and Graphics* 1, no. 2 (1997), 105–118.
 
-[2] D. Kuleshov, J. Hubbard, E. Peterson and M. Gede, “The Geometry of the Oloid,” *Mathematics Magazine* 84(5) (2011), 338–351.
+[2] A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede, “Motion of the oloid on the horizontal plane,” *Russian Journal of Nonlinear Dynamics* 7(4) (2011), 825–835. DOI: 10.20537/nd1104006.
 
 [3] J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed., Graduate Texts in Mathematics 218, Springer (2012).
 
