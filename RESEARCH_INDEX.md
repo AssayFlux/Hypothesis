@@ -64,7 +64,7 @@ Theorem V's V0–V6 proof dossier is internally complete at the declared scope, 
 
 **Model boundary:** this is the hybrid support-contact model of the oloid convex hull (one active point off the tie surface, segment support face on the tie surface), not the classical simultaneous two-contact one-degree-of-freedom rolling model.
 
-**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The 12-PDF build succeeded at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` (run 48474139017). Text extraction and a contact-sheet survey cover all 377 pages, but full-resolution inspection of every page and figure remains open. Author approval remains required before release or submission.
+**Remaining work:** V7 independent specialist review, exhaustive novelty/priority assessment, bibliography reconciliation and target-venue checks. The latest recorded all-ten 12-PDF build is run 48577835580 at source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`. Its 399-page artifact contains ten individual theorem PDFs, the 128-page all-ten master and the 143-page Vancouver thesis. All 128 master pages were reviewed in contact sheets and passed automated text/page-boundary checks; full-resolution inspection of every page, equation, glyph and raw SVG remains open. The latest build predates subsequent documentation-only audit commits. Author approval remains required before release or submission.
 
 ## 4. Independent derivations and audits
 
@@ -89,7 +89,7 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 - [Claim-to-prior-art matrix](research/CLAIM_TO_PRIOR_ART_MATRIX_2026-12-08.md).
 - [Formal path-space applicability audit](research/FORMAL_PATH_SPACE_APPLICABILITY_AUDIT_2026-12-09.md).
 - [Adversarial review and manuscript hardening](research/ADVERSARIAL_REVIEW_AND_MANUSCRIPT_HARDENING_2026-12-08.md).
-- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the six-theorem core master is the consolidated core deliverable; the separate ten-theorem Vancouver thesis integrates I–X.
+- [Integrated article draft](paper/SABNAM_holonomy_homotopy_article_draft.md) — earlier Theorems I–IV source module; the all-ten-theorem master is the consolidated theorem-text deliverable; the ten-theorem Vancouver thesis provides the integrated thesis presentation.
 - [Theorem III-only manuscript framework](paper/SABNAM_mathematical_manuscript_draft.md) — archival/narrower draft; not the integrated full-classification manuscript.
 - [Historical manuscript plan](paper/MANUSCRIPT_PLAN.md) — planning snapshot, superseded by the integrated draft for current Theorem IV coverage.
 - [References bibliography source](paper/references.bib) — BibTeX source pool; reconcile it with the integrated manuscript's manually numbered references before submission and venue-specific styling.
@@ -105,10 +105,10 @@ These records are specialized audits and may preserve historical checkpoints. Wh
 ## 7. Current publication blockers
 
 The internal proof record does not equal peer review. Still outstanding:
-- independent human specialist review of Theorems I–VI and the critical analytic/topological steps;
+- independent human specialist review of all ten theorem statements and their critical analytic, topological and model-specific steps;
 - exhaustive novelty/priority assessment (the current literature review is targeted, not exhaustive);
 - bibliography reconciliation, source verification and target-venue citation/style/policy checks;
-- the 12-PDF typesetting build succeeded at source revision `be70b7767d842fee8f4dbccf34ff595cca92781d` (run 48474139017); full-resolution inspection of every page and figure, independent mathematical review, bibliography reconciliation and venue checks remain open;
+- the latest recorded 12-PDF typesetting build is run 48577835580 at source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`; the latest documentation-only commits are not covered by that run. Full-resolution inspection of every page and figure, independent mathematical review, bibliography reconciliation and venue checks remain open;
 - explicit author approval before any release, tag, DOI action or submission.
 
 ## 8. Repository organization policy
@@ -127,7 +127,7 @@ The internal proof record does not equal peer review. Still outstanding:
 - [Deep audit and documentation reconciliation](research/theorem/THEOREM_V_DEEP_AUDIT_AND_DOCUMENTATION_RECONCILIATION_2026-12-09.md) — controlling cross-file audit, proof-review targets, source corrections, and publication gates.
 - [Theorem V proof-module plan](paper/THEOREM_V_MANUSCRIPT_PLAN.md) — V-specific appendix and proof checklist; the active master plan is the all-theorems plan below.
 
-The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active six-theorem core master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
+The initial adversarial audit is historical. The integrated Theorems I–IV article remains a source module; the active all-ten-theorem master manuscript has been assembled in `manuscripts/MASTER-MANUSCRIPT/`.
 
 ## Whole-series audit — core Theorems I–VI and extensions VII–X
 
@@ -137,8 +137,8 @@ The initial adversarial audit is historical. The integrated Theorems I–IV arti
 
 ## 9. Manuscript deliverables
 
-- [Manuscripts directory](manuscripts/README.md) — ten individual theorem sources, the I–VI master, and the I–X Vancouver thesis; source files are canonical and PDFs are derived outputs.
-- [Master manuscript plan for Theorems I–VI](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
+- [Manuscripts directory](manuscripts/README.md) — ten individual theorem sources, the all-ten-theorem master, and the I–X Vancouver thesis; source files are canonical and PDFs are derived outputs.
+- [All-ten-theorem master manuscript plan](paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 - [Whole-series audit and publication control](research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md).
 
 
