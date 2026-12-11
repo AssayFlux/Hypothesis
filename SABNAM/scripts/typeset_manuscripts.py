@@ -491,6 +491,109 @@ def _theorem_roman(title: str) -> str:
     return match.group(1).upper() if match else "I"
 
 
+def normalize_vancouver_reference_lines(body: str) -> str:
+    """Normalize numbered bibliography entries to Vancouver author and journal conventions."""
+    author_prefixes = (
+        ("H. Dirnböck and H. Stachel,", "Dirnböck H, Stachel H."),
+        ("A. S. Kuleshov, M. Hubbard, D. L. Peterson, and G. Gede,", "Kuleshov AS, Hubbard M, Peterson DL, Gede G."),
+        ("F. Boarotto and A. Lerario,", "Boarotto F, Lerario A."),
+        ("U. Bäsel and H. Dirnböck,", "Bäsel U, Dirnböck H."),
+        ("M. Levi,", "Levi M."),
+        ("S. Reza Moghadasi,", "Moghadasi SR."),
+        ("D. Qian, Y. Jung, and L. Mahadevan,", "Qian D, Jung Y, Mahadevan L."),
+        ("J. Lawson and E. Kizil,", "Lawson J, Kizil E."),
+        ("B. Goodwine and J. W. Burdick,", "Goodwine B, Burdick JW."),
+        ("P. J. Collins,", "Collins PJ."),
+        ("J. M. Davoren and I. Epstein,", "Davoren JM, Epstein I."),
+        ("M. Barbero Liñán, J. Cortés, D. Martín de Diego, S. Martínez, and M. C. Muñoz Lecanda,", "Barbero Liñán M, Cortés J, Martín de Diego D, Martínez S, Muñoz Lecanda MC."),
+        ("M. Costa-Villegas and L. C. García-Naranjo,", "Costa-Villegas M, García-Naranjo LC."),
+        ("S. Smale,", "Smale S."),
+        ("A. V. Sarychev,", "Sarychev AV."),
+        ("E. Caponio, A. Masiello, and S. Suhr,", "Caponio E, Masiello A, Suhr S."),
+        ("A. V. Borisov, I. S. Mamaev, and I. A. Bizyaev,", "Borisov AV, Mamaev IS, Bizyaev IA."),
+        ("A. Hatcher,", "Hatcher A."),
+        ("M. E. Broucke and A. Arapostathis,", "Broucke ME, Arapostathis A."),
+        ("J. M. Davoren,", "Davoren JM."),
+        ("J. Kern,", "Kern J."),
+        ("N. Freeman and J. M. Swart,", "Freeman N, Swart JM."),
+        ("M. Anitescu and F. A. Potra,", "Anitescu M, Potra FA."),
+        ("D. E. Stewart and J. C. Trinkle,", "Stewart DE, Trinkle JC."),
+        ("C. L. Rao, V. Narayanamurthy and K. R. Y. Simha,", "Rao CL, Narayanamurthy V, Simha KRY."),
+        ("W. J. Stronge,", "Stronge WJ."),
+        ("B. N. J. Persson,", "Persson BNJ."),
+        ("L. G. Andersen, J. K. Larsen, E. S. Fraser, B. Schmidt and J. C. Dyre,", "Andersen LG, Larsen JK, Fraser ES, Schmidt B, Dyre JC."),
+        ("J. Hyttinen, R. Österlöf, J. Jerrelind and L. Drugge,", "Hyttinen J, Österlöf R, Jerrelind J, Drugge L."),
+        ("M. Nosonovsky,", "Nosonovsky M."),
+        ("H. Goldstein, C. Poole and J. Safko,", "Goldstein H, Poole C, Safko J."),
+        ("A. Izosimov,", "Izosimov A."),
+        ("S. G. Huisman,", "Huisman SG."),
+        ("J. M. Lee,", "Lee JM."),
+    )
+    journal_names = (
+        ("Journal for Geometry and Graphics", "J Geom Graph"),
+        ("Russian Journal of Nonlinear Dynamics", "Russ J Nonlinear Dyn"),
+        ("Communications in Analysis and Geometry", "Commun Anal Geom"),
+        ("Archive for Rational Mechanics and Analysis", "Arch Ration Mech Anal"),
+        ("Bulletin of the Australian Mathematical Society", "Bull Aust Math Soc"),
+        ("Proceedings of the National Academy of Sciences", "Proc Natl Acad Sci U S A"),
+        ("Journal of Dynamical and Control Systems", "J Dyn Control Syst"),
+        ("IEEE Transactions on Automatic Control", "IEEE Trans Automat Control"),
+        ("Transactions of the American Mathematical Society", "Trans Amer Math Soc"),
+        ("Soviet Mathematics Doklady", "Sov Math Dokl"),
+        ("Doklady Mathematics", "Dokl Math"),
+        ("ESAIM: Control, Optimisation and Calculus of Variations", "ESAIM Control Optim Calc Var"),
+        ("Systems & Control Letters", "Syst Control Lett"),
+        ("The European Physical Journal E", "Eur Phys J E"),
+        ("International Journal for Numerical Methods in Engineering", "Int J Numer Methods Eng"),
+        ("Journal of Transportation Engineering", "J Transp Eng"),
+        ("Mechanics of Time-Dependent Materials", "Mech Time-Depend Mater"),
+        ("Mathematics Magazine", "Math Mag"),
+        ("Regular and Chaotic Dynamics", "Regul Chaotic Dyn"),
+    )
+
+    output = []
+    for line in body.splitlines():
+        match = re.match(r"^(\s*\[\d+\]\s+)(.*)$", line)
+        if not match:
+            output.append(line)
+            continue
+        prefix, entry = match.groups()
+        for old, new in author_prefixes:
+            if entry.startswith(old):
+                entry = new + " " + entry[len(old):]
+                break
+        entry = re.sub(r"“([^”]+)”[,]?", r"\1.", entry)
+        for full_name, abbreviation in journal_names:
+            entry = entry.replace("*" + full_name + "*", abbreviation)
+            entry = entry.replace(full_name, abbreviation)
+        entry = entry.replace("DOI: ", "doi: ")
+        entry = re.sub(
+            r",\s*vol\.\s*(\d+),\s*no\.\s*(\d+),\s*(\d{4}),\s*pp\.\s*([\d–-]+)\.",
+            lambda m: f". {m.group(3)};{m.group(1)}({m.group(2)}):{m.group(4)}.",
+            entry,
+        )
+        entry = re.sub(
+            r",\s*vol\.\s*(\d+),\s*(\d{4}),\s*pp\.\s*([\d–-]+)\.",
+            lambda m: f". {m.group(2)};{m.group(1)}:{m.group(3)}.",
+            entry,
+        )
+        entry = re.sub(
+            r",\s*vol\.\s*(\d+),\s*(\d{4}),\s*article\s*(\d+)\.",
+            lambda m: f". {m.group(2)};{m.group(1)}:{m.group(3)}.",
+            entry,
+        )
+        entry = re.sub(
+            r"((?:J Geom Graph|Russ J Nonlinear Dyn|Commun Anal Geom|Arch Ration Mech Anal|Bull Aust Math Soc|Proc Natl Acad Sci U S A|J Dyn Control Syst|IEEE Trans Automat Control|Trans Amer Math Soc|Sov Math Dokl|Dokl Math|ESAIM Control Optim Calc Var|Syst Control Lett|Eur Phys J E|Int J Numer Methods Eng|J Transp Eng|Mech Time-Depend Mater|Math Mag|Regul Chaotic Dyn))\s+(\d+)(?:\((\d+)\))?\s+\((\d{4})\),\s*([\d–-]+)\.",
+            lambda m: f"{m.group(1)}. {m.group(4)};{m.group(2)}{f'({m.group(3)})' if m.group(3) else ''}:{m.group(5)}.",
+            entry,
+        )
+        entry = re.sub(r"(\d+)–(\d+)", r"\1-\2", entry)
+        entry = re.sub(r"\s+doi:\s*", " doi: ", entry)
+        entry = re.sub(r",\s*\.", ".", entry)
+        output.append(prefix + entry)
+    return "\n".join(output)
+
+
 def make_markdown(
     source: str,
     include_lists: bool = False,
@@ -589,6 +692,7 @@ def make_markdown(
             else:
                 body += block
 
+    body = normalize_vancouver_reference_lines(body)
     body = typeset_legacy_ascii_math(body)
     body = markdownize_headings(body, chapter_document=include_lists)
     body = wrap_repository_path_bullets(body)
