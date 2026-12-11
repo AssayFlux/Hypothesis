@@ -9,6 +9,14 @@ Repository: AssayFlux/Hypothesis
 Manuscript status: First theorem-specific draft assembled from the V0–V6 proof dossier. Internal proof dossier complete at stated scope; independent specialist review remains open.
 Rights: AssayFlux Licencing Terms — All Rights Reserved
 
+# Dedication
+
+## To Sabnam Sultana
+
+This thesis bears the name SABNAM in grateful dedication to **Sabnam Sultana**. It honours her kind heart, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. Her vocation as a nurse gives particular meaning to that care: a daily commitment to the well-being and dignity of others. Because SABNAM is also the research programme's name, it will accompany the formulae and proofs in the lasting record of this work—not as a mathematical variable, but as its enduring dedication. May the name remain beside the work as an expression of affection, respect, and gratitude.
+
+This is a personal dedication, not a love letter or a claim of shared authorship. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser. The sole named author, and the person responsible for every mathematical statement, derivation, and claim in this thesis, is Md Safarujjaman.
+
 PROGRAMME IDENTITY AND NAME
 
 This manuscript forms part of **SABNAM — Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics**, the research programme conceived, led, and authored by Md Safarujjaman. The six initials are intentional: **S**patial + **A**lgebra + **B**idirectional + **N**onlinear + **A**nalytical + **M**echanics = **SABNAM**. “Spatial Algebra” describes the mathematical language used for spatial configurations, rigid-body transformations and rotations, convex support geometry, and contact constraints, including structures such as SO(3) and SE(3). “Bidirectional” describes the programme’s two-way method: geometric and kinematic structure is used to derive admissible motions and mechanical consequences, while constraints, endpoint data, and invariants are used in reverse to construct and classify admissible paths and configurations. “Nonlinear Analytical Mechanics” identifies the exact mathematical analysis of constrained motion and of separately specified mechanical models, including their assumptions, constitutive laws, and limits. Together, these terms describe the programme’s connected mathematical scope and its method; they are not a claim that every individual theorem treats every listed subject or that all chapters share one physical model.

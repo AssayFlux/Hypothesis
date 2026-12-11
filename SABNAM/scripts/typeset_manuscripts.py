@@ -465,9 +465,9 @@ def shorten_bare_urls(body: str) -> str:
     return "\n".join(output)
 
 
-DEDICATION_TEXT = """This work is dedicated with affection and gratitude to Sabnam Sultana. It honours her kind heart, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. May her name accompany these pages as a personal expression of respect and appreciation.
+DEDICATION_TEXT = """This thesis bears the name SABNAM in grateful dedication to **Sabnam Sultana**. It honours her kind heart, the care she gives so generously, the quiet intelligence and simplicity with which she meets the world, and the artist's sensibility she brings to what she creates. Her vocation as a nurse gives particular meaning to that care: a daily commitment to the well-being and dignity of others. Because SABNAM is also the research programme's name, it will accompany the formulae and proofs in the lasting record of this work—not as a mathematical variable, but as its enduring dedication. May the name remain beside the work as an expression of affection, respect, and gratitude.
 
-This dedication is personal only. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser. The sole named author, and the person responsible for the mathematical statements and claims in this paper, is Md Safarujjaman."""
+This is a personal dedication, not a love letter or a claim of shared authorship. Sabnam Sultana is not represented as an author, mathematical contributor, reviewer, sponsor, institutional affiliate, or endorser. The sole named author, and the person responsible for every mathematical statement, derivation, and claim in this thesis, is Md Safarujjaman."""
 
 THEOREM_KEYWORDS = {
     "I": "Oloid; convex hull; support function; exposed face; support minimizer; tie set; convex geometry.",
