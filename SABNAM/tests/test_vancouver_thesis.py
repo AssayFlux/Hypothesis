@@ -124,7 +124,7 @@ class VancouverThesisTests(unittest.TestCase):
         expected = (
             "Spatial Algebra and Bidirectional Nonlinear Analytical Mechanics",
             "**S**patial + **A**lgebra + **B**idirectional + **N**onlinear + **A**nalytical + **M**echanics = **SABNAM**",
-            "The name also has a personal meaning",
+            "The name’s two meanings are intentionally distinct",
             "not a claim that every individual theorem treats every listed subject",
         )
         sources = [theorem_source(roman) for roman in ROMANS]
