@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.typeset_manuscripts import make_markdown
+from scripts.typeset_manuscripts import make_markdown, make_vancouver_paper_markdown, VANCOUVER_PAPERS
 
 THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper"
 SOURCE = THESIS_DIR / "Thesis_Paper.text"
@@ -38,6 +38,24 @@ class VancouverThesisTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.source = SOURCE.read_text(encoding="utf-8")
+
+
+    def test_ten_standalone_vancouver_paper_outputs_are_configured(self):
+        self.assertEqual(len(VANCOUVER_PAPERS), 10)
+        self.assertEqual(len({filename for _, filename in VANCOUVER_PAPERS}), 10)
+        self.assertEqual({source for source, _ in VANCOUVER_PAPERS}, {
+            f"Theorem-{roman}/Manuscript_Theorem_{roman}.text"
+            for roman in ROMANS
+        })
+
+    def test_each_standalone_paper_uses_article_layout_and_keeps_numeric_references(self):
+        for roman in ROMANS:
+            rendered = make_vancouver_paper_markdown(theorem_source(roman))
+            self.assertIn("documentclass: article", rendered)
+            self.assertNotIn("documentclass: book", rendered)
+            self.assertIn("REFERENCES", rendered)
+            self.assertRegex(rendered, r"(?m)^\\[1\\]")
+            self.assertIn("Md Safarujjaman", rendered)
 
     def test_sabnam_full_form_is_in_title_and_author_dedication_is_correct(self):
         lines = self.source.splitlines()
