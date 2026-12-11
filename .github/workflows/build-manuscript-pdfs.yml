@@ -64,7 +64,16 @@ jobs:
             manuscripts/Theorem-X/Manuscript_Theorem_X.pdf
             manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf
             manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf
-            manuscripts/Vancouver Style Thesis Paper/Theorem Papers/*.pdf
+            manuscripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf
+            manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf
           if-no-files-found: error
           retention-days: 14
 
@@ -107,9 +116,18 @@ jobs:
             manuscripts/Theorem-VIII/*.pdf \
             manuscripts/Theorem-IX/*.pdf \
             manuscripts/Theorem-X/*.pdf \
+            manuscripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf \
+            manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf \
             manuscripts/Vancouver Style Thesis Paper/*.pdf \
             'manuscripts/Vancouver Style Thesis Paper/'*.pdf \
-            'manuscripts/Vancouver Style Thesis Paper/Theorem Papers/'*.pdf
           if git diff --cached --quiet; then
             echo 'Checked-in PDFs already match the verified build.'
             exit 0
