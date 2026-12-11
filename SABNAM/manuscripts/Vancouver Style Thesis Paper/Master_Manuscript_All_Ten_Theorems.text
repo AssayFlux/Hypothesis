@@ -4745,3 +4745,38 @@ REFERENCES
 
 
 END OF MASTER MANUSCRIPT — ALL TEN THEOREMS (I–X)
+
+# Research and publication declarations
+
+## Acknowledgements
+
+No acknowledgements were supplied in the source materials. The author must confirm whether any individuals or organizations should be acknowledged before submission.
+
+## Funding
+
+Funding information was not supplied in the source materials. The author must confirm whether this work received financial support before submission.
+
+## Author contributions
+
+Md Safarujjaman is the sole named author. The precise CRediT contribution roles must be confirmed by the author before submission.
+
+## Ethics approval and consent to participate
+
+Not applicable. This theoretical mathematical work reports no research involving human participants or animals.
+
+## Consent for publication
+
+Not applicable; no participant-level identifiable information is reported.
+
+## Competing interests
+
+An explicit competing-interests declaration must be supplied by the author before submission.
+
+## Data and code availability
+
+No new empirical dataset is reported. The manuscript sources, theorem-specific figures and deterministic verification tests are maintained in the public AssayFlux/Hypothesis repository under SABNAM. Cite an immutable commit or archived release corresponding to the submitted version. Automated tests are not substitutes for proof or physical validation.
+
+## Author affiliation and corresponding author
+
+No institutional affiliation or correspondence address is specified in the source materials. The author must supply the appropriate affiliation, current correspondence email and any journal-required author details before submission.
+
