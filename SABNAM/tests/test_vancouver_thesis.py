@@ -128,6 +128,10 @@ class VancouverThesisTests(unittest.TestCase):
         self.assertIn("Motion of the oloid on the horizontal plane", paper_x)
         self.assertNotIn("The Geometry of the Oloid", paper_x)
         self.assertIn("Lee JM.", paper_x)
+        paper_vi = make_vancouver_paper_markdown(theorem_source("VI"))
+        self.assertIn("Collins P. Hybrid Trajectory Spaces.", paper_vi)
+        paper_vii = make_vancouver_paper_markdown(theorem_source("VII"))
+        self.assertIn("Int J Numer Methods Eng. 1996;39(15):2673-2691.", paper_vii)
 
     def test_each_theorem_reference_list_is_sequential_and_duplicate_free(self):
         for roman in ROMANS:
