@@ -2,20 +2,6 @@ name: SABNAM theorem-by-theorem verification
 # Physical closure suites for VII-IX are intentionally separate jobs in the script matrix.
 # The IX physical suite also checks density-mode growth-rate sensitivity and exact crossing thresholds.
 on:
-  pull_request:
-    branches: [Alpha]
-    paths:
-      - "SABNAM/manuscripts/Mathematical-Verification/**"
-      - "SABNAM/manuscripts/Theorem-*/**"
-      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
-      - "SABNAM/DEDICATION.md"
-      - "SABNAM/mathematics/**"
-      - "SABNAM/research/theorem/**"
-      - "SABNAM/research/CLAIM_AND_PROOF_REGISTER.md"
-      - "SABNAM/paper/references.bib"
-      - "SABNAM/paper/theorem_bibliography_crosswalk.json"
-      - "SABNAM/tests/**"
-      - ".github/workflows/verify-sabnam-mathematics.yml"
   push:
     branches: [Alpha]
     paths:
@@ -29,6 +15,9 @@ on:
       - "SABNAM/paper/references.bib"
       - "SABNAM/paper/theorem_bibliography_crosswalk.json"
       - "SABNAM/tests/**"
+      - "SABNAM/scripts/typeset_manuscripts.py"
+      - "AGENTS.md"
+      - ".github/REPOSITORY_RULES.md"
       - ".github/workflows/verify-sabnam-mathematics.yml"
   workflow_dispatch:
 permissions:
@@ -38,6 +27,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   theorem-formulas:
+    if: github.ref == 'refs/heads/Alpha'
     name: Theorem-specific regression suites (not proofs)
     runs-on: ubuntu-latest
     strategy:
@@ -62,6 +52,7 @@ jobs:
           if-no-files-found: error
           retention-days: 90
   core-regressions:
+    if: github.ref == 'refs/heads/Alpha'
     name: Core theorem I-II, thesis and bibliography regressions
     runs-on: ubuntu-latest
     steps:
@@ -85,6 +76,7 @@ jobs:
           retention-days: 90
 
   downloadable-source-package:
+    if: github.ref == 'refs/heads/Alpha'
     name: Downloadable Python physics and mathematics sources
     runs-on: ubuntu-latest
     steps:
