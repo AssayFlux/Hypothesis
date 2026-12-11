@@ -1,14 +1,6 @@
 name: Build SABNAM typeset manuscripts
 
 on:
-  pull_request:
-    branches: [Alpha]
-    paths:
-      - "SABNAM/manuscripts/**/*.text"
-      - "SABNAM/manuscripts/figures/*.svg"
-      - "SABNAM/scripts/typeset_manuscripts.py"
-      - "SABNAM/tests/**/*.py"
-      - ".github/workflows/build-manuscript-pdfs.yml"
   push:
     branches: [Alpha]
     paths:
@@ -17,6 +9,8 @@ on:
       - "SABNAM/scripts/typeset_manuscripts.py"
       - "SABNAM/tests/**/*.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
+      - "AGENTS.md"
+      - ".github/REPOSITORY_RULES.md"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +22,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/Alpha'
     runs-on: ubuntu-24.04
     steps:
       - name: Check out source revision
