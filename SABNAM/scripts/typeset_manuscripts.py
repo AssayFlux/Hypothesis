@@ -54,7 +54,7 @@ def legacy_formula_to_tex(line: str) -> str:
         return line
     equation_start = re.match(
         r"^(?:[A-Za-z\\][A-Za-z0-9_{}\\]*(?:\([^)]*\))?|\|\|[^|]+\|\|)"
-        r"\s*(?:=|>=|<=|!=|\bneq\b|\bin\b|\bsubset\b|\bcong\b|\\in|\\subset|\\cong)", s
+        r"\s*(?:=|>=|<=|!=|\bneq\b|\bin\b|\bsubset\b|\bcong\b|\\in|\subset|\\cong)", s
     )
     coordinate_equation = re.match(
         r"^(?:[A-Za-z](?:_[A-Za-z0-9]+|\^[A-Za-z0-9]+)?|[A-Za-z]+_[A-Za-z0-9]+)"
@@ -748,21 +748,21 @@ def make_markdown(
     # theorem-body integration checks remain exact. For standalone journal papers,
     # move those declarations ahead of the reference list, as required by the layout.
     if include_publication_declarations:
-        acknowledgement = re.search(r"(?im)^##\\s+Acknowledgements\\s*$", body)
+        acknowledgement = re.search(r"(?im)^##\s+Acknowledgements\s*$", body)
         references = re.search(
-            r"(?im)^\\s*(?:\\d+\\.\\s*)?#*\\s*REFERENCES\\s*$", body
+            r"(?im)^\s*(?:\d+\\.\s*)?#*\s*REFERENCES\s*$", body
         )
         if acknowledgement and references and acknowledgement.start() > references.start():
             declaration_block = body[acknowledgement.start():].strip()
             body = body[:acknowledgement.start()].rstrip()
             references = re.search(
-                r"(?im)^\\s*(?:\\d+\\.\\s*)?#*\\s*REFERENCES\\s*$", body
+                r"(?im)^\s*(?:\d+\\.\s*)?#*\s*REFERENCES\s*$", body
             )
             body = (
                 body[:references.start()].rstrip()
-                + "\\n\\n"
+                + "\n\n"
                 + declaration_block
-                + "\\n\\n"
+                + "\n\n"
                 + body[references.start():]
             )
 
@@ -793,7 +793,7 @@ def make_markdown(
         "  - '\\usepackage{needspace}'\n"
         "  - '\\usepackage{xurl}'\n"
         "  - '\\usepackage{listings}'\n"
-        "  - '\\lstset{breaklines=true,breakatwhitespace=false,columns=fullflexible,basicstyle=\\ttfamily\\small}'\n"
+        "  - '\\lstset{breaklines=true,breakatwhitespace=false,columns=fullflexible,basicstyle=\\ttfamily\small}'\n"
         "  - '\\usepackage{fancyhdr}'\n"
         "  - '\\pagestyle{fancy}'\n"
         "  - '\\fancyhf{}'\n"
@@ -803,9 +803,9 @@ def make_markdown(
         "  - '\\fancypagestyle{plain}{\\fancyhf{}\\fancyhead[L]{\\footnotesize SABNAM}\\fancyhead[R]{\\footnotesize\\thepage}}'\n"
         "  - '\\usepackage{etoolbox}'\n"
         "  - '\\pretocmd{\\chapter}{\\Needspace{8\\baselineskip}}{}{}'\n"
-        "  - '\\pretocmd{\\section}{\\Needspace{6\\baselineskip}}{}{}'\n"
-        "  - '\\pretocmd{\\subsection}{\\Needspace{4\\baselineskip}}{}{}'\n"
-        "  - '\\pretocmd{\\subsubsection}{\\Needspace{3\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\section}{\\Needspace{6\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\subsection}{\\Needspace{4\\baselineskip}}{}{}'\n"
+        "  - '\\pretocmd{\subsubsection}{\\Needspace{3\\baselineskip}}{}{}'\n"
         f'{front_matter_lists}'
         'mainfont: "lmroman10-regular"\n'
         'mainfontoptions:\n'
