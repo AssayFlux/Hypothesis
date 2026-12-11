@@ -8,7 +8,6 @@ on:
       - "SABNAM/manuscripts/Mathematical-Verification/**"
       - "SABNAM/manuscripts/Theorem-*/**"
       - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
-      - "SABNAM/manuscripts/Vancouver Style Thesis Paper/**"
       - "SABNAM/DEDICATION.md"
       - "SABNAM/mathematics/**"
       - "SABNAM/research/theorem/**"
@@ -75,7 +74,7 @@ jobs:
           python3 SABNAM/manuscripts/Mathematical-Verification/test_sabnam_formulas.py | tee base-formulas.json
           python3 SABNAM/manuscripts/Mathematical-Verification/test_theorem_i_near_tie.py | tee theorem-i.json
           python3 SABNAM/manuscripts/Mathematical-Verification/test_theorem_ii_su2_lift.py | tee theorem-ii.json
-          python3 -m unittest discover -s tests -v
+          python3 -m unittest discover -s SABNAM/tests -v
       - uses: actions/upload-artifact@v4
         with:
           name: sabnam-core-regressions
