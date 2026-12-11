@@ -99,7 +99,7 @@ Files only:
 - `Master_Manuscript_All_Ten_Theorems.text`
 - `Master_Manuscript_All_Ten_Theorems.pdf`
 
-The master integrates all six theorem manuscripts, retaining original numbering and complete proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
+The master integrates all ten theorem manuscripts I–X, retaining original numbering and theorem-specific scopes/proofs. It includes shared model and notation, theorem dependency map, combined prior-art review, limitations/open problems, and unified bibliography. It must not silently strengthen, merge, or reclassify any result.
 
 ## 5. Supporting results that must remain properly scoped
 
@@ -117,7 +117,7 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 | F | Theorem V proof audit | V1–V6 checked, including Serre lifting and pi_0 | Internal V0–V6 dossier reconciled; draft 1 created; external review open |
 | G | Supporting-result audit | Supporting calculations kept within scope | Pending |
 | H | Literature/bibliography audit | Citation chains, theses, non-English sources and DOI metadata reconciled | Targeted search only; exhaustive review open |
-| I | Six individual text manuscripts (I–VI) | Each self-contained, proof and references reconciled | All six source files exist; full line-by-line audit and citation reconciliation continue |
+| I | Ten individual text manuscripts (I–X) | Each self-contained, proof and references reconciled | All ten source files exist; full line-by-line audit continues; bibliography apparatus for VII–X remains incomplete |
 | J | Ten individual theorem PDFs (I–X) | Each built from its matching text; TOC, equations, typography and page breaks visually checked | Existing Alpha PDFs are prior builds for some sources; fresh PR build and visual inspection pending |
 | K | Six-theorem master and ten-theorem Vancouver thesis | Preserve distinct scopes; reconcile definitions, references and outputs | Both canonical source texts exist; current PR rebuild and visual inspection pending |
 | L | Professor review package | Dependency map, specific questions, review draft | Not started |
@@ -126,13 +126,13 @@ The point-mode local one-form, curvature and rectangle holonomy; Pauli-matrix/SU
 
 ## 7. PDF production workflow
 
-The workflow `.github/workflows/build-manuscript-pdfs.yml` targets ten individual theorem PDFs (I–X), the I–VI master PDF, and the I–X Vancouver thesis PDF. On pull requests it checks out the PR head, runs the typesetting tests, builds the PDFs and uploads them as artifacts; it does not push generated binaries to Alpha. Any publication of reviewed PDFs to Alpha must be a separate, explicitly reviewed commit. Historical six/seven-PDF run IDs below refer to earlier source revisions and do not validate the current audit-branch edits. The `.text` files remain canonical.
+The workflow `.github/workflows/build-manuscript-pdfs.yml` targets ten individual theorem PDFs (I–X), the all-ten-theorem master PDF (I–X), and the I–X Vancouver thesis PDF. On pull requests it checks out the PR head, runs the typesetting tests, builds the PDFs and uploads them as artifacts; it does not push generated binaries to Alpha. Any publication of reviewed PDFs to Alpha must be a separate, explicitly reviewed commit. Historical six/seven-PDF run IDs below refer to earlier source revisions and do not validate the current audit-branch edits. The `.text` files remain canonical.
 
 ## 8. Production sequence
 
 **Cross-document consistency pass:** an internal structural pass over all six theorem text drafts and the master text is recorded in [MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md](../research/MANUSCRIPT_CROSS_DOCUMENT_CONSISTENCY_AUDIT_2026-12-09.md). This is not independent mathematical review; equation-level adversarial review and bibliography verification remain open.
 
-The six core theorem sources and I–VI master, ten theorem sources and I–X thesis are present. PR #4 was merged into the canonical `Alpha` branch. The successful 12-PDF build (run 48474139017) is tied to source revision `be70b7767d842fee8f4dbccf34ff595cca92781d`; later source edits require a fresh rebuild. All 377 pages have text-extraction checks and a contact-sheet survey, with master page 16 also inspected at page level, but full-resolution inspection of every page and figure remains open. The complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
+The ten theorem sources, all-ten master and I–X thesis are present. The successful 12-PDF build run 48577835580 is the latest recorded production build, tied to source revision `e735f3aba11908c8d4db6d51995635b4f1cd219c`. Its artifact contains 12 PDFs and 399 total pages; the all-ten master has 128 pages and all 128 were reviewed in contact sheets with automated text/page-boundary checks. Later documentation/audit commits are not covered by that build. Full-resolution inspection of every page, equation, glyph and raw SVG remains open. The complete line-by-line audit, full notation/source-ledger reconciliation, primary-source bibliography verification, independent specialist review, and target-venue preparation remain outstanding. The manuscript set is not submission-ready.
 
 No external submission, Zenodo upload, DOI reservation, GitHub release, or tag is authorized by this plan.
 
@@ -140,7 +140,7 @@ No external submission, Zenodo upload, DOI reservation, GitHub release, or tag i
 
 Theorem VI is included as a separate theorem-specific source in the manuscripts/Theorem-VI directory. The current master manuscript consolidates all ten theorem sources (I–X), including VII–IX's separate physical-model closures and X's scale/frame covariance result. The master file is now Master_Manuscript_All_Ten_Theorems.text; the former six-theorem master has been retired.
 
-The typesetting pipeline was subsequently expanded to 12 PDFs: ten theorem-specific manuscripts, the I–VI master, and the I–X Vancouver thesis. The successful 12-PDF artifact is recorded in the 10 December post-merge publication verification. This 9 December seven-PDF note is historical; the current full-resolution visual gate remains open.
+The typesetting pipeline produces 12 PDFs: ten theorem-specific manuscripts, the all-ten master, and the I–X Vancouver thesis. The successful 12-PDF artifact is recorded in the 10 December post-merge publication verification. This 9 December seven-PDF note is historical; the current full-resolution visual gate remains open.
 
 
 ## Prior-art correction for Theorem VI — 9 December 2026
