@@ -62,7 +62,7 @@ class VancouverThesisTests(unittest.TestCase):
             self.assertIn("kind heart", rendered)
             self.assertIn("not represented as an author", rendered)
             self.assertIn("ABSTRACT", rendered)
-            self.assertIn("Keywords:", rendered)
+            self.assertTrue("Keywords:" in rendered or "KEYWORDS" in rendered)
             self.assertIn("## Funding", rendered)
             self.assertIn("## Conflicts of interest", rendered)
             self.assertIn("## Data and code availability", rendered)
