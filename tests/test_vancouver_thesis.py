@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.typeset_manuscripts import make_markdown, make_vancouver_paper_markdown, VANCOUVER_PAPERS, DEDICATION_TEXT
 
-THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper"
+THESIS_DIR = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Thesis"
 SOURCE = THESIS_DIR / "Thesis_Paper.text"
 ROMANS = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
 

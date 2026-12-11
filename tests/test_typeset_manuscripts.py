@@ -317,7 +317,7 @@ class ManuscriptFigureIntegrationTests(unittest.TestCase):
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
-            "Thesis_Paper.text",
+            "Thesis" / "Thesis_Paper.text",
         )
         for source in sources:
             body = source.read_text(encoding="utf-8")
@@ -433,7 +433,7 @@ class GateFiveOneTests(unittest.TestCase):
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
-            "Thesis_Paper.text",
+            "Thesis" / "Thesis_Paper.text",
         )
         for path in paths:
             content = path.read_text(encoding="utf-8")
@@ -469,7 +469,7 @@ class GateFiveOneTests(unittest.TestCase):
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
             "Master_Manuscript_All_Ten_Theorems.text",
             ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
-            "Thesis_Paper.text",
+            "Thesis" / "Thesis_Paper.text",
         )
         redundant_fields = (
             "Research programme:",
