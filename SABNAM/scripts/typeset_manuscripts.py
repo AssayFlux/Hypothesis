@@ -595,6 +595,11 @@ def normalize_vancouver_reference_lines(body: str) -> str:
         )
         entry = re.sub(r"(\d+)–(\d+)", r"\1-\2", entry)
         entry = re.sub(r"\s+doi:\s*", " doi: ", entry)
+        entry = re.sub(
+            r"(doi:\s*)(.*)$",
+            lambda m: m.group(1) + m.group(2).replace(r"\(", "").replace(r"\)", ""),
+            entry,
+        )
         entry = re.sub(r",\s*\.", ".", entry)
         output.append(prefix + entry)
     return "\n".join(output)
