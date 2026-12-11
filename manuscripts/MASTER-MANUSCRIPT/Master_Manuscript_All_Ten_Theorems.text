@@ -3934,18 +3934,248 @@ if __name__ == "__main__":
     print(json.dumps(integrate(), indent=2, sort_keys=True))
 ~~~
 
-THEOREM VI — MODE-ITINERARY RIGIDITY IN SYNCHRONIZED HYBRID J1
+SABNAM — THEOREM VI MANUSCRIPT
+Mode-Itinerary Rigidity and Compactness in the Synchronized Hybrid Skorokhod J1 Topology
 
-Theorem VI studies the finite-switch mode-labelled path space, not merely its continuous pose projection. Let the state be (g,m) in SE(3)×{P1,P2,S}, with one common increasing time change in the Skorokhod J1 metric. We prove that convergence forces eventual exact agreement of the reduced ordered mode itinerary after time change, with corresponding switch times converging. The itinerary is therefore locally constant and invariant under every continuous hybrid-J1 homotopy. A fold-created nonempty interval of a new mode cannot be born or annihilated continuously in this topology, even if the pose-only family remains uniformly continuous.
+Author: Md Safarujjaman
+Research programme: SABNAM
+Repository: AssayFlux/Hypothesis
+Canonical branch: Alpha
+Manuscript status: New theorem; internal proof dossier included. This is a model-specific application of established Skorokhod J1 theory, not a novelty claim for J1 itself.
+Rights: AssayFlux Licencing Terms — All Rights Reserved
 
-Theorem VI also proves relative compactness for families with uniformly bounded switch count, a uniform positive dwell-time lower bound, and relatively compact pose components. The shrinking-pulse counterexample shows that a switch-count bound alone is insufficient. The result is a finite-mode application of established hybrid Skorokhod theory. Broucke–Arapostathis (2002) already encode the discrete visited-location itinerary in their trajectory metric; Collins (2005) and Davoren (2009) give broader hybrid Skorokhod frameworks. No novelty claim is made for the itinerary invariant or the compactness mechanism. Theorem VI does not classify components inside a fixed parity–itinerary stratum.
+ABSTRACT
 
-The complete self-contained statement and proof are in [Theorem VI](../Theorem-VI/Manuscript_Theorem_VI.text). The separate proof dossier is [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](../../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md).
+We study the synchronized Skorokhod J1 topology on finite-schedule hybrid paths whose continuous pose component takes values in SE(3) and whose right-continuous mode component takes values in a finite discrete set, with no terminal mode jump. The same increasing time change is required to align both components. We prove an exact convergence criterion: a convergent sequence has, eventually, the same reduced ordered mode itinerary as its limit, with corresponding switch times matched by time changes, while the pose components converge uniformly after those same changes. Consequently, the reduced mode itinerary is locally constant and is invariant under every continuous homotopy in the hybrid J1 topology. A fold event that creates or annihilates a nonempty mode interval is therefore not continuous in this topology, even when the pose-only family remains uniformly continuous. We also prove a relative-compactness criterion under a uniform switch-count bound, a positive dwell-time bound, and relative compactness of the pose family. A shrinking-pulse example shows why the dwell-time hypothesis cannot simply be omitted. Combined with Theorem IV's relative orientation parity, the itinerary invariant gives a necessary parity–itinerary label on fixed-endpoint hybrid-J1 path components. This is not a complete classification and does not transfer Theorem IV's equal-parity connectivity theorem to mode-labelled J1.
 
-![Figure VI. A shrinking mode interval cannot disappear in synchronized hybrid J1.](../figures/figure_VI_mode_itinerary.svg)
+The theorem does not classify the connected components inside a fixed mode-itinerary stratum, does not settle infinite-switch/Zeno schedules, and does not claim that the synchronized J1 topology is a new general Skorokhod topology.
 
-Theorem VI is not a proof that Theorem IV's equal-parity classification transfers to hybrid J1. It gives a further necessary homotopy invariant: the reduced mode itinerary. Combined with Theorem IV's relative orientation parity, this defines a necessary parity–itinerary label on hybrid-J1 path components. A full classification within each parity–itinerary stratum and the infinite-switch/Zeno case remain open.
+KEYWORDS
 
+Hybrid path space; Skorokhod J1; discrete mode itinerary; switch-time convergence; fold bifurcation; dwell time; compactness; oloid support-contact model.
+
+![Figure VI. A mode interval born at a fold cannot disappear in synchronized hybrid J1.](../figures/figure_VI_mode_itinerary.svg)
+
+1. MODEL AND TOPOLOGICAL CONVENTIONS
+
+1.1 Pose and mode state
+
+Let G=SE(3), and let M={P_1,P_2,S} be the finite discrete mode set. The labels P_1 and P_2 denote the two strict point-support branches and S denotes positive-duration segment support. At an isolated tie time, the tie condition is imposed by the support discriminator and the instantaneous compatibility rule from the canonical SABNAM model; the mode signal is represented by its right-continuous convention. The mode label is not a substitute for the tie constraint.
+
+Choose the bounded pose metric
+\[
+d_G(g,\tilde g)=\min\{1,\|R-\tilde R\|_F+\|p-\tilde p\|\},
+\quad g=(R,p),\ \tilde g=(\tilde R,\tilde p).
+\]
+On \(E=G\times M\) use the synchronized product metric
+\[
+d_E((g,a),(\tilde g,b))
+=\max\{d_G(g,\tilde g),\mathbf 1_{\{a\ne b\}}\}.
+\]
+The discrete term is exactly zero for matching modes and exactly one for different modes.
+
+A hybrid path is a pair \(z=(g,m)\), where \(g:[0,1]\to G\) is continuous (and, for the SABNAM admissible subspace, globally C^1) and \(m:[0,1]\to M\) is right-continuous with left limits and has finitely many jumps. We impose the endpoint convention m(1)=m(1-), so a terminal jump is excluded; right-continuity fixes the initial mode at t=0. The admissible subset additionally obeys the prescribed point/segment no-slip laws, the support-face rule, instantaneous tie compatibility, and the endpoint conditions inherited from the selected theorem. The topology below is first defined on the ambient finite-switch path space and then restricted to any such admissible subset.
+
+1.2 Synchronized J1 metric
+
+Let \(\Lambda\) be the set of increasing homeomorphisms of [0,1]. Define
+\[
+d_{\mathrm{hJ1}}(z,\tilde z)
+=\inf_{\lambda\in\Lambda}
+\left(
+\|\lambda-\mathrm{id}\|_\infty
+\vee
+\sup_{t\in[0,1]}d_E(z(\lambda(t)),\tilde z(t))
+\right).
+\]
+The same time change \(\lambda\) acts on pose and mode. This is the strong, synchronized J1 topology on the product state space \(G\times M\). It is not the weaker topology obtained by allowing independent time changes for the pose and mode coordinates.
+
+For a finite-switch mode signal m, write its distinct jump times as \(0<\tau_1<\cdots<\tau_N<1\). Its reduced itinerary is
+\[
+\mathfrak I(m)=(m(0),m(\tau_1),\ldots,m(\tau_N)).
+\]
+Adjacent entries are distinct by definition. The switch-time vector is
+\[
+\boldsymbol\tau(m)=(\tau_1,\ldots,\tau_N).
+\]
+A switch at which the mode label does not change is not counted. The endpoint convention excludes a jump at t=1, which otherwise would not appear in the interior switch-time vector. A tie event with no change in the right-continuous mode label remains encoded by the pose/tie constraint, not by an artificial jump.
+
+2. THEOREM VI — MODE-ITINERARY RIGIDITY
+
+Theorem VI (synchronized hybrid J1 convergence and itinerary rigidity).
+Let z_n=(g_n,m_n) and z=(g,m) be finite-switch hybrid paths on [0,1], with continuous pose components and right-continuous finite-state mode components as above, each satisfying m(1)=m(1-). Then:
+
+(a) If \(z_n\to z\) in d_hJ1, then for all sufficiently large n the reduced itineraries agree:
+\[
+\mathfrak I(m_n)=\mathfrak I(m).
+\]
+In particular, the number of mode switches and the ordered list of visited modes are eventually identical. Their switch times can be labelled so that N_n=N and
+\[
+\tau_{n,j}\longrightarrow\tau_j\quad (j=1,\ldots,N).
+\]
+
+(b) More precisely, \(z_n\to z\) if and only if, for all sufficiently large n, the reduced itineraries agree and there are increasing homeomorphisms \(\lambda_n\) with
+\[
+\lambda_n(\tau_j)=\tau_{n,j},\quad
+\|\lambda_n-\mathrm{id}\|_\infty\to0,\quad
+\sup_t d_G(g_n(\lambda_n(t)),g(t))\to0.
+\]
+Here the \(\lambda_n\) may be chosen piecewise linear between the ordered switch times.
+
+(c) The map \(\mathfrak I\) from the finite-switch hybrid J1 path space to the set of finite mode words, equipped with the discrete topology, is locally constant. Consequently every continuous map \(H:[0,1]\to\mathcal H_{\mathrm{hJ1}}\) has constant reduced mode itinerary. In particular, no continuous hybrid-J1 homotopy can create or annihilate a nonempty mode interval.
+
+(d) The pose projection \(\pi_G(z)=g\) is continuous from synchronized hybrid J1 to pose-only J1. Since every pose component considered here is continuous, pose-only J1 convergence is equivalent to uniform convergence. The converse implication from pose-only convergence to synchronized hybrid J1 convergence is false.
+
+(e) Let \(\mathcal A\) be a family of such hybrid paths. If (i) the number of switches is uniformly bounded, (ii) every consecutive pair of switch times and the two endpoint gaps are bounded below by a common \(\delta>0\), and (iii) the pose family is relatively compact in the uniform topology, then \(\mathcal A\) is relatively compact in synchronized hybrid J1. The same conclusion holds for a subfamily that is closed in the ambient synchronized hybrid J1 space.
+
+(f) For the fixed-complete-endpoint admissible path space of Theorem IV, let \(\varepsilon(z)\in\mathbb Z_2\) be its relative orientation-parity invariant, and let \(\mathcal W(M)\) be the set of finite reduced words in the mode alphabet. Every hybrid-J1 path component has a well-defined parity–itinerary label
+\[
+\Phi:\pi_0(\mathcal P^{\mathrm{hJ1}}(g_0,g_1))\longrightarrow\mathbb Z_2\times\mathcal W(M),
+\qquad [z]\longmapsto(\varepsilon(z),\mathfrak I(m)).
+\]
+Here \(\mathcal P^{\mathrm{hJ1}}(g_0,g_1)\) denotes the Theorem IV finite-schedule globally-C1 admissible set with the same fixed complete endpoints, equipped with the hJ1 subspace topology. The map is well-defined but is not asserted to be injective or surjective; it is a necessary component invariant, not a classification.
+
+3. PROOF OF THEOREM VI
+
+3.1 Exact matching of discrete modes
+
+Suppose \(d_{\mathrm{hJ1}}(z_n,z)\to0\). Choose \(\lambda_n\in\Lambda\) so that
+\[
+\|\lambda_n-\mathrm{id}\|_\infty
+\vee\sup_t d_E(z_n(\lambda_n(t)),z(t))\to0.
+\]
+For sufficiently large n, the second term is strictly less than 1. By the definition of d_E, this forces
+\[
+m_n(\lambda_n(t))=m(t)\quad\text{for every }t\in[0,1].
+\]
+A strictly increasing homeomorphism preserves the order of jump times and maps each jump of m to exactly one jump of m_n. It cannot remove a nonempty interval on which the discrete label differs, nor can it split or merge jumps. Thus the number and ordered labels of the jumps agree for all sufficiently large n. Since \(\lambda_n\) maps the j-th jump time of m to the j-th jump time of m_n,
+\[
+\tau_{n,j}=\lambda_n(\tau_j),
+\]
+and hence
+\[
+|\tau_{n,j}-\tau_j|\le\|\lambda_n-\mathrm{id}\|_\infty\to0.
+\]
+This proves (a).
+
+3.2 Converse and switch-time characterization
+
+Assume the reduced itineraries agree for all sufficiently large n and \(\tau_{n,j}\to\tau_j\). Define \(\lambda_n\) to be the unique piecewise-linear increasing map taking
+\[
+0\mapsto0,\quad \tau_j\mapsto\tau_{n,j}\ (1\le j\le N),\quad 1\mapsto1.
+\]
+For large n the ordered knots remain strictly increasing. On each interval between consecutive knots, both mode signals are constant with the same label. Therefore
+\[
+m_n(\lambda_n(t))=m(t)\quad\text{for all }t.
+\]
+The finite piecewise-linear construction also gives
+\[
+\|\lambda_n-\mathrm{id}\|_\infty
+\le\max_j|\tau_{n,j}-\tau_j|\to0.
+\]
+If the pose convergence in (b) holds, then the supremum product-state discrepancy tends to zero, and the defining hJ1 distance tends to zero. The forward implication is (a) together with the definition of the metric. This proves (b).
+
+3.3 Itinerary is a homotopy invariant
+
+If \(d_{\mathrm{hJ1}}(z,\tilde z)<1\), there is a time change for which the product-state discrepancy is less than 1 (or, for a strict ball of radius 1/2, less than 1). The discrete mode discrepancy must then vanish identically after that time change. Hence \(\mathfrak I(\tilde m)=\mathfrak I(m)\). In particular, every sufficiently small hJ1 neighbourhood has a single reduced itinerary. Thus \(\mathfrak I\) is locally constant.
+
+For a continuous homotopy \(H:[0,1]\to\mathcal H_{\mathrm{hJ1}}\), the composite \(\mathfrak I\circ H\) is a continuous map from the connected interval [0,1] to a discrete space. It must be constant. This proves (c).
+
+3.4 Pose projection and the strict difference from pose-only J1
+
+For every common time change, d_G is bounded above by d_E. Taking infima gives
+\[
+d_{J1,G}(g,\tilde g)\le d_{\mathrm{hJ1}}((g,m),(\tilde g,\tilde m)).
+\]
+Thus the pose projection is continuous. On continuous pose paths, J1 and uniform convergence coincide: if \(g_n\to g\) in J1, choose \(\lambda_n\) with \(\|\lambda_n-\mathrm{id}\|_\infty\to0\) and \(\sup_t d_G(g_n(\lambda_n(t)),g(t))\to0\). Uniform continuity of g gives
+\[
+\sup_t d_G(g_n(t),g(t))
+\le
+\sup_t d_G(g_n(\lambda_n(t)),g(t))
++\sup_t d_G(g(t),g(\lambda_n(t)))\to0.
+\]
+The reverse follows by taking the identity time change.
+
+For the converse to fail, hold the pose fixed and let a mode signal make a nonempty excursion into a different mode on an interval whose length tends to zero. The pose distance is identically zero, but the discrete discrepancy remains one under every increasing homeomorphism. Hence the hybrid J1 distance from the excursion path to the no-excursion path is at least one. This proves (d).
+
+3.5 Compactness under a dwell-time bound
+
+Let \((z_n)\) be any sequence in \(\mathcal A\). The uniform switch-count bound and finiteness of M imply that only finitely many reduced itineraries are possible. Pass to a subsequence with a common itinerary. The positive dwell-time bound places the ordered switch-time vectors in a compact subset of the closed simplex
+\[
+\{(\tau_1,\ldots,\tau_N):\delta\le\tau_1,\ 
+\tau_{j+1}-\tau_j\ge\delta,\ 
+1-\tau_N\ge\delta\}.
+\]
+Pass to a further subsequence for which all switch times converge. By relative compactness of the pose family, pass again so that g_n converges uniformly to a continuous pose path g. Let \(\lambda_n\) be the piecewise-linear switch-matching homeomorphisms from 3.2. They converge uniformly to the identity. Uniform convergence \(g_n\to g\) and uniform continuity of g imply
+\[
+\sup_t d_G(g_n(\lambda_n(t)),g(t))\to0.
+\]
+Part (b) now gives hybrid J1 convergence. Every sequence therefore has a convergent subsequence in the ambient hybrid J1 space. A closed subfamily retains its limits. This proves (e). \(\square\)
+
+3.6 Parity–itinerary refinement for fixed endpoints
+
+Let H be a continuous hybrid-J1 homotopy in \(\mathcal P^{\mathrm{hJ1}}(g_0,g_1)\). By part (c), the reduced mode itinerary is constant along H. By part (d), the pose projection of H is continuous in the uniform topology on continuous pose paths. Theorem IV's relative orientation-parity invariant is therefore constant along that projected homotopy. Both entries of \(\Phi\) are constant, so \(\Phi\) is well-defined on hybrid-J1 path components. The theorem does not show that paths with the same parity and same itinerary are connected; additional component obstructions may exist.
+
+4. NECESSITY OF THE DWELL-TIME HYPOTHESIS
+
+Let A,B be distinct modes and let
+\[
+m_n(t)=
+\begin{cases}
+A,&t<1/2,\\
+B,&1/2\le t<1/2+1/n,\\
+A,&t\ge1/2+1/n.
+\end{cases}
+\]
+Every \(m_n\) has itinerary (A,B,A), but the two switch times coalesce as \(n\to\infty\). There is no convergent subsequence in finite-switch J1 path space. If a subsequence converged, Theorem VI(a) would force its limit to have the same two-jump itinerary, and Theorem VI(b) would force two distinct limiting switch times. Both switch times here converge to 1/2, a contradiction. Thus a uniform switch-count bound alone does not imply relative compactness. A positive dwell-time or an alternative compactification that explicitly records collapsed excursions is necessary for the stated criterion.
+
+5. CONSEQUENCES FOR THE SABNAM THEOREM SERIES
+
+5.1 Relation to Theorem IV
+
+Theorem IV classifies path components in the uniform pose topology. On continuous pose paths, pose-only J1 is the same topology, so that part of Gate 6 remains valid. Theorem VI concerns a different state space: the discrete mode signal is part of the state and must be matched by the same time change as the pose.
+
+The fold events used in the Gate 5.3–5.4 orientation-family construction create or annihilate a nonempty interval with a different strict mode label. By part (c), that family is not continuous in synchronized hybrid J1 at the fold parameter. Therefore the Gate 5 proof cannot be reused unchanged to prove equal-parity connectivity in hybrid J1.
+
+Theorem VI gives a necessary homotopy invariant, not a complete component classification. Paths with different reduced itineraries cannot be connected by a hybrid-J1 homotopy. Paths with the same itinerary may still belong to different components for other reasons. No assertion is made that itinerary is a sufficient invariant.
+
+5.2 Scope and exclusions
+
+The theorem applies to finite-switch right-continuous mode signals and continuous pose paths, restricted if desired to the SABNAM finite-schedule globally C1 admissible class. It does not classify:
+- infinite-switch or Zeno schedules;
+- trajectories with a different mode alphabet or a different event-record topology;
+- merely-W1p or impulsive trajectories;
+- force-driven, impact, compliant-contact, or no-slip-and-no-spin models;
+- the components within each fixed parity–itinerary admissible stratum;
+- the full mode-labelled J1 path space beyond the stated rigidity and compactness results.
+
+6. PRIOR WORK AND MATHEMATICAL BOUNDARY
+
+The central mode-itinerary mechanism in this theorem has direct prior art. Broucke and Arapostathis define a Skorokhod-based metric for hybrid-automaton trajectories and augment the continuous-state Skorokhod metric with a discrete metric on the sequence of locations visited. Thus, exact preservation of the ordered mode/location itinerary is already built into their trajectory metric; it is not a new consequence first discovered here. Their discussion of a zero-duration intermediate step also records that collapsing a nonempty location interval can prevent convergence in their stronger metric (2002, especially p. 153). Theorem VI(a)–(c) is therefore a transparent finite-mode specialization of an established hybrid-trajectory construction, not a novelty claim for the itinerary invariant.
+
+Collins develops the compact-open hybrid Skorokhod topology and proves broader compactness results for hybrid trajectory spaces under uniform equicontinuity hypotheses. Davoren develops generalized Skorokhod pseudo-metrics and epsilon-tube topologies for hybrid path spaces. The positive-dwell-time compactness criterion in Theorem VI(e) is a finite-schedule Arzelà–Ascoli specialization; it is not claimed as a new general compactness principle.
+
+Kern gives a modern exposition of the ordinary J1 metric and its behaviour on continuous limits. Freeman and Swart develop Skorohod path-space topologies over general metrisable state spaces. The synchronized product-state metric used here is the standard J1 construction on the single state space SE(3)×M; it is not a new topology and is not the weaker construction obtained by independently time-changing the pose and mode coordinates.
+
+The SABNAM-specific value of Theorem VI is the explicit translation of this established mechanism to the finite mode alphabet {P_1,P_2,S} and the precise application to the fold-created mode intervals in the Gate 5.3–5.4 orientation-family construction. This gives a rigorous obstruction to transferring Theorem IV's equal-parity connectivity proof to synchronized hybrid J1 without changing that proof. It does not classify components within a fixed parity–itinerary stratum. No originality or priority claim is made for the general invariant or compactness mechanism; the model-specific corollary still requires specialist review and a broader comparison with hybrid-trajectory literature.
+
+7. REFERENCES
+
+[1] M. E. Broucke and A. Arapostathis, “Continuous selections of trajectories of hybrid systems,” Systems & Control Letters 47(2) (2002), 149–157. DOI: 10.1016/S0167-6911(02)00185-8.
+
+[2] P. Collins, “Hybrid Trajectory Spaces,” CWI Report MAS-R0501, Centrum Wiskunde & Informatica, 2005.
+
+[3] J. M. Davoren, “Epsilon-Tubes and Generalized Skorokhod Metrics for Hybrid Paths Spaces,” in Hybrid Systems: Computation and Control, Lecture Notes in Computer Science 5469 (2009), 135–149. DOI: 10.1007/978-3-642-00602-9_10.
+
+[4] J. Kern, “Skorokhod topologies: What they are and why we should care,” Mathematische Semesterberichte 71 (2024), 1–18. DOI: 10.1007/s00591-023-00353-2.
+
+[5] N. Freeman and J. M. Swart, “Skorohod’s topologies on path space,” arXiv:2301.05637, version dated 22 March 2026.
+
+8. REPOSITORY PROOF RECORDS
+
+The canonical proof dossier is [THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md](../../research/theorem/THEOREM_VI_MODE_LABELLED_J1_RIGIDITY_PROOF_2026-12-09.md). The source-level regression checks are in [test_theorem_vi_j1.py](../../tests/test_theorem_vi_j1.py). The SVG figure is [figure_VI_mode_itinerary.svg](../figures/figure_VI_mode_itinerary.svg).
+
+END OF THEOREM VI MANUSCRIPT
 
 THEOREM VII — SIMULTANEOUS MULTI-CONTACT IMPACT AND ENERGY INEQUALITY
 Author: Md Safarujjaman
