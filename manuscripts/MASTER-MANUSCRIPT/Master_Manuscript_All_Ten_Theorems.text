@@ -4055,7 +4055,9 @@ It is the KKT system of a strictly convex coercive quadratic, so the endpoint mo
 &=\frac{1-e}{2}p^Tg^-\le0.
 \end{aligned}
 \]
-This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).\n\nThe complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].
+This proves the rigid-body frictionless tie-line specialization. It does not select a material restitution coefficient or a tangential friction law. The full model boundary and prior-art comparison are recorded in the [physical closure dossier](../../research/theorem/THEOREM_VII_OLOID_SEGMENT_IMPACT_CLOSURE_2026-12-09.md).
+
+The complementarity formulation and impulse-momentum framework have established antecedents in multi-rigid-body contact and impact mechanics. The two-endpoint reduction and the stated energy inequality above are derived here for the declared oloid tie-segment geometry and common-restitution law [1–4].
 
 REFERENCES
 
@@ -4186,7 +4188,9 @@ Then \(D_*=c_r\omega_*^2>0\), \(T(t)\to T_*=T_a+D_*/h\), and
 \]
 Thus \(\int_0^t\sigma(s)\,ds=\sigma_*t+O(1)\) diverges linearly. Infinite duration alone is not decisive: finite-energy coast-down has finite entropy, while maintained nonzero speed with positive resistance has infinite total entropy.
 
-The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.\n\nRolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].
+The coefficient \(c_r\) and thermal parameters \(C,h\) require experimental calibration for a real oloid/substrate pair. This theorem is not a claim that ideal rigid no-slip kinematics dissipates energy. See the [physical closure dossier](../../research/theorem/THEOREM_VIII_ROLLING_RESISTANCE_THERMAL_CLOSURE_2026-12-09.md) for assumptions and prior-art boundary.
+
+Rolling-resistance measurements and viscoelastic models show that real rolling losses depend on contact and material properties, including temperature. Entropy production is a standard way to describe irreversible frictional dissipation. The linear resistance law and lumped thermal reservoir used here are deliberately reduced constitutive assumptions, not universal rolling laws [1–4].
 
 REFERENCES
 
@@ -4356,7 +4360,9 @@ For a symmetric density mode with zero first moment and \(\Delta I\) diagonal in
 \]
 when the denominators are nonzero and the candidate lies in the admissible interval \(\rho_\epsilon\ge0\).
 
-This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).\n\nThe inertia tensor as a density integral and the intermediate-axis instability are standard rigid-body mechanics. The oloid-specific inertia source below provides a comparison for the homogeneous body; the frozen-density perturbation, sensitivity and gap bounds stated here are derived for the present model [1–3].
+This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
+
+The inertia tensor as a density integral and the intermediate-axis instability are standard rigid-body mechanics. The oloid-specific inertia source below provides a comparison for the homogeneous body; the frozen-density perturbation, sensitivity and gap bounds stated here are derived for the present model [1–3].
 
 REFERENCES
 
@@ -4496,7 +4502,9 @@ Positive radius dilation and proper rigid world-frame changes induce homeomorphi
 
 6. SCOPE AND NON-CLAIMS
 
-The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.\n\nThe oloid support geometry and classical rolling context are established in the literature. The positive-scale dilation and proper-world-frame homeomorphisms proved here are specific to the declared hybrid support-contact path spaces; no general covariance priority claim is made [1–3].
+The theorem concerns only the prescribed kinematic contact model. It does not add force laws, friction, impacts, variable mass, thermodynamics, quantum mechanics or general relativity. The covariance identities are model-specific applications of standard scaling and Euclidean equivariance; no priority claim is made.
+
+The oloid support geometry and classical rolling context are established in the literature. The positive-scale dilation and proper-world-frame homeomorphisms proved here are specific to the declared hybrid support-contact path spaces; no general covariance priority claim is made [1–3].
 
 REFERENCES
 
