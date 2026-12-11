@@ -608,18 +608,18 @@ def normalize_vancouver_reference_lines(body: str) -> str:
 def strip_internal_sections_for_publication(body: str) -> str:
     """Keep internal workflow/provenance logs out of the standalone journal article."""
     pattern = re.compile(
-        r"(?ims)^\\s*(?:\\d+\\.\\s*)?"
+        r"(?ims)^\s*(?:\d+\.\s*)?"
         r"(?:VERIFICATION STATUS AND OPEN CHECKS|REPOSITORY RECORDS|"
-        r"REPOSITORY PROOF RECORDS|CONTROLLING PROOF RECORDS)\\s*\\n"
-        r".*?(?=^\\s*(?:\\d+\\.\\s*)?REFERENCES\\s*$|^\\s*END OF THEOREM\\b|\\Z)"
+        r"REPOSITORY PROOF RECORDS|CONTROLLING PROOF RECORDS)\s*\n"
+        r".*?(?=^\s*(?:\d+\.\s*)?REFERENCES\s*$|^\s*END OF THEOREM\b|\Z)"
     )
     body = pattern.sub("", body)
     body = re.sub(
-        r"(?im)^Bibliographic verification note:.*(?:\\n(?!\\s*\\n).*)*",
+        r"(?im)^Bibliographic verification note:.*(?:\n(?!\s*\n).*)*",
         "",
         body,
     )
-    return re.sub(r"\\n{3,}", "\\n\\n", body).strip()
+    return re.sub(r"\n{3,}", "\n\n", body).strip()
 
 
 def make_markdown(
