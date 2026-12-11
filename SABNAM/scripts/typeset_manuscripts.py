@@ -504,6 +504,7 @@ def normalize_vancouver_reference_lines(body: str) -> str:
         ("J. Lawson and E. Kizil,", "Lawson J, Kizil E."),
         ("B. Goodwine and J. W. Burdick,", "Goodwine B, Burdick JW."),
         ("P. J. Collins,", "Collins PJ."),
+        ("P. Collins,", "Collins P."),
         ("J. M. Davoren and I. Epstein,", "Davoren JM, Epstein I."),
         ("M. Barbero Liñán, J. Cortés, D. Martín de Diego, S. Martínez, and M. C. Muñoz Lecanda,", "Barbero Liñán M, Cortés J, Martín de Diego D, Martínez S, Muñoz Lecanda MC."),
         ("M. Costa-Villegas and L. C. García-Naranjo,", "Costa-Villegas M, García-Naranjo LC."),
@@ -587,7 +588,7 @@ def normalize_vancouver_reference_lines(body: str) -> str:
             entry,
         )
         entry = re.sub(
-            r"((?:J Geom Graph|Russ J Nonlinear Dyn|Commun Anal Geom|Arch Ration Mech Anal|Bull Aust Math Soc|Proc Natl Acad Sci U S A|J Dyn Control Syst|IEEE Trans Automat Control|Trans Amer Math Soc|Sov Math Dokl|Dokl Math|ESAIM Control Optim Calc Var|Syst Control Lett|Eur Phys J E|Int J Numer Methods Eng|J Transp Eng|Mech Time-Depend Mater|Math Mag|Regul Chaotic Dyn))\s+(\d+)(?:\((\d+)\))?\s+\((\d{4})\),\s*([\d–-]+)\.",
+            r"((?:J Geom Graph|Russ J Nonlinear Dyn|Commun Anal Geom|Arch Ration Mech Anal|Bull Aust Math Soc|Proc Natl Acad Sci U S A|J Dyn Control Syst|IEEE Trans Automat Control|Trans Amer Math Soc|Sov Math Dokl|Dokl Math|ESAIM Control Optim Calc Var|Syst Control Lett|Eur Phys J E|Int J Numer Methods Eng|J Transp Eng|Mech Time-Depend Mater|Math Mag|Nonlinear Dyn|Nonlinear Anal Hybrid Syst|Math Semesterber|Regul Chaotic Dyn))\s+(\d+)(?:\((\d+)\))?\s+\((\d{4})\),\s*([\d–-]+)\.",
             lambda m: f"{m.group(1)}. {m.group(4)};{m.group(2)}{f'({m.group(3)})' if m.group(3) else ''}:{m.group(5)}.",
             entry,
         )
