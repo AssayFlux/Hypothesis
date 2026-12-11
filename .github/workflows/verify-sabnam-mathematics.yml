@@ -85,3 +85,26 @@ jobs:
             theorem-ii.json
           if-no-files-found: error
           retention-days: 90
+
+  downloadable-source-package:
+    name: Downloadable Python physics and mathematics sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Package Python verification and mathematical source
+        uses: actions/upload-artifact@v4
+        with:
+          name: sabnam-python-physics-mathematics-source
+          path: |
+            manuscripts/Mathematical-Verification/*.py
+            manuscripts/Mathematical-Verification/*.md
+            mathematics/*.md
+            mathematics/SUPPLEMENTARY_MODELS/*.md
+            research/theorem/*.md
+            tests/*.py
+            scripts/typeset_manuscripts.py
+            paper/references.bib
+          if-no-files-found: error
+          retention-days: 90
