@@ -46,7 +46,7 @@ class BibliographyIntegrityTests(unittest.TestCase):
         ]
         self.assertEqual(coverage["unmapped_theorems"], expected_unmapped)
         self.assertIn("chapter-level citations", coverage["unmapped_reason"])
-        self.assertEqual(coverage["audit_date"], "2026-12-10")
+        self.assertEqual(coverage["audit_date"], "2026-12-11")
 
         canonical_theorems = [
             f"Theorem-{roman}"
