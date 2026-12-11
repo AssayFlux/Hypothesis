@@ -146,3 +146,10 @@ The 163-file tracked inventory has been reconfirmed, but no claim is made that a
 ### Current master PDF visual/structural check — 10 December 2026
 
 Artifact from build run [48577835580](https://github.com/AssayFlux/Hypothesis/actions/runs/48577835580): the all-ten master is 128 pages / 263,070 extracted characters. Automated page scan found no text-empty pages, Unicode replacement characters or text blocks outside page bounds. All 128 pages were viewed in four contact sheets; page sequence, overall layout, theorem chapters and figure placement appeared coherent at that scale. This is not full-resolution inspection of every equation/label or every raw SVG; those checks remain open.
+
+
+## Bibliography/source integration update — 11 December 2026
+
+Theorems VII–X now have chapter-local reference lists; the central crosswalk maps all ten theorem chapters, and the BibTeX pool contains 50 unique entries. The all-ten master and Vancouver thesis sources were synchronized with the new VII–X reference sections. The structural bibliography regression now checks the ten-chapter coverage partition and numbered lists. Primary-source verification and claim-to-citation support remain open.
+
+Verification workflow [48698752556](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752556) passed all 12 jobs (75 core tests plus eleven theorem-specific suites) at source commit `650e79e840541d923a17f3360b4fad76f328c1b7`. The matching all-ten PDF build [48698752547](https://github.com/AssayFlux/Hypothesis/actions/runs/48698752547) was still running when this status update was written; inspect its final result and artifact before release.
