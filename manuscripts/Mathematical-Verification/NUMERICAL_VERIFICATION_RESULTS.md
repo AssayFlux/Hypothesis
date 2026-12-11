@@ -97,7 +97,7 @@ These are deterministic model-regression results. They do not measure (c_r,C,h),
 
 ## Expanded manuscript/figure integration verification — 9 December 2026
 
-**CI run:** [48334534977](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534977) — all 12 jobs succeeded. The core job passed all 43 repository unit tests. The typesetting tests now cover all nine theorem manuscripts, nine original SVG figures, the nine individual PDF build entries, and the retained six-theorem core master artifact. The separate physical VII–IX regression outputs are recorded above. The actual XeLaTeX PDF build for the expanded ten-file artifact set is tracked by the build workflow and is not inferred from these unit tests.
+**CI run:** [48334534977](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534977) — all 12 jobs succeeded. The core job passed all 43 repository unit tests. The typesetting tests now cover all nine theorem manuscripts, nine original SVG figures, the nine individual PDF build entries, and the then-current six-theorem core master artifact (historical; superseded by the all-ten master). The separate physical VII–IX regression outputs are recorded above. The actual XeLaTeX PDF build for the expanded ten-file artifact set is tracked by the build workflow and is not inferred from these unit tests.
 
 
 ## Final VII–IX physical closure and typesetting regression repeat — 9 December 2026
@@ -107,9 +107,9 @@ These are deterministic model-regression results. They do not measure (c_r,C,h),
 
 ## XeLaTeX manuscript build — 9 December 2026
 
-**Build run:** [48334534897](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534897) — success. Nine individual theorem PDFs (I–IX) and the existing six-theorem core master PDF were built, uploaded as the `sabnam-typeset-pdfs` artifact, and committed to Alpha. The three new physical-model manuscripts each have an original SVG diagram and a typeset PDF. The build is a typesetting/production check, not an independent proof review.
+**Build run:** [48334534897](https://github.com/AssayFlux/Hypothesis/actions/runs/48334534897) — success. Nine individual theorem PDFs (I–IX) and the then-existing six-theorem core master PDF were built, uploaded as the `sabnam-typeset-pdfs` artifact, and committed to Alpha. The three new physical-model manuscripts each have an original SVG diagram and a typeset PDF. The build is a typesetting/production check, not an independent proof review.
 
 
 ## Ten-manuscript and ten-figure integration — 9 December 2026
 
-**CI run:** [48337778152](https://github.com/AssayFlux/Hypothesis/actions/runs/48337778152) — all 12 jobs succeeded. The typesetting integration now checks all ten individual theorem manuscripts I–X, ten original SVG figures, and eleven PDF outputs (ten individual manuscripts plus the existing six-result core master). The core job again passed all 43 repository unit tests. The dedicated physical VII–IX suites passed in the same run.
+**CI run:** [48337778152](https://github.com/AssayFlux/Hypothesis/actions/runs/48337778152) — all 12 jobs succeeded. The typesetting integration now checks all ten individual theorem manuscripts I–X, ten original SVG figures, and eleven PDF outputs (ten individual manuscripts plus the then-existing six-result core master (historical; later superseded by the all-ten master). The core job again passed all 43 repository unit tests. The dedicated physical VII–IX suites passed in the same run.
