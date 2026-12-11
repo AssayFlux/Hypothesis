@@ -199,7 +199,7 @@ Cautions:
 
 ## 5. Cross-cutting mathematical consistency checks
 
-These checks apply to all six theorems:
+The shared geometric/kinematic checks apply to Theorems I–VI and X; Theorems VII–IX also require model-specific checks for impact complementarity, thermal/entropy balance and density/inertia perturbation. The following cross-cutting controls apply across the ten-result programme:
 - One canonical definition of the convex body, radius normalization, support normal, contact points and tie set.
 - One spatial/body-frame convention and one sign convention for \(\dot R\), \(\omega\), translation and cross products.
 - A complete symbol table; no symbol silently changes meaning between the theorem series, ledger and manuscripts.
@@ -211,9 +211,9 @@ These checks apply to all six theorems:
 - No numerical check or AI-generated derivation substitutes for a proof.
 - All claims about novelty are separate from mathematical validity.
 
-## 6. Active manuscript policy — all six theorems
+## 6. Active manuscript policy — ten-theorem programme
 
-The current publication architecture has two distinct integrated documents: the six-theorem core master (I–VI) and the ten-theorem Vancouver thesis (I–X). The thesis includes the separately modelled VII–IX physical closures and X covariance result without implying that all ten are one homogeneous theorem chain. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
+The current publication architecture has two integrated documents: the all-ten-theorem master manuscript (I–X) and the ten-theorem Vancouver thesis (I–X). Both integrate the separately modelled VII–IX physical closures and X covariance result without implying that all ten are one homogeneous theorem chain. Integration is an editorial/production fact, not certification that the proofs, references, novelty or empirical assumptions are complete. This does not guarantee that one journal article will ultimately be the best publication strategy; after specialist review the work may be split into related papers, with author approval.
 
 Proposed manuscript architecture:
 1. Abstract and precise contribution summary.
@@ -286,7 +286,7 @@ Theorem II is a separate segment-stratum dynamics/holonomy result; its full-cycl
 
 ## Current production addendum — 9 December 2026
 
-The all-six-theorem master text and its PDF are now present. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.
+The former six-theorem master described in this historical 9 December production note has been retired; the current all-ten master and its PDF are recorded in the 10 December production addendum and current Alpha audit register. The corrected Alpha-only workflow run 48273918125 passed 29 regression tests and generated all six PDFs (178 pages total). The final PDFs were committed in Alpha commit 713550d9510e47acad62fa0c4b67c2dd0c437e75; artifact 16267883550. The production and visual-inspection gate is complete. This does not close P1–P8: notation reconciliation, fresh adversarial proof review, external specialist review, exhaustive prior-art/citation-chain search, and bibliography reconciliation remain open. P10 professor review package remains not started; P11 metadata/author approval and P12 deposit/release/submission remain unauthorized without explicit author approval.
 
 
 ## Theorem VI addition — 9 December 2026
