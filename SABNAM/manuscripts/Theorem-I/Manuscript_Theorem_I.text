@@ -453,6 +453,7 @@ Review status:
 - No exhaustive novelty or priority review has been completed.
 - The global near-tie support-margin bound is proved in §6.3; deterministic numerical regression checks are recorded in the verification directory.
 - This draft is not peer-reviewed and is not submission-ready.
+
 9. REFERENCES
 
 [1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.

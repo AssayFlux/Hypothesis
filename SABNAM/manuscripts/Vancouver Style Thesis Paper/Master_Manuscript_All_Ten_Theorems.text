@@ -4168,6 +4168,7 @@ Collins develops the compact-open hybrid Skorokhod topology and proves broader c
 Kern gives a modern exposition of the ordinary J1 metric and its behaviour on continuous limits. Freeman and Swart develop Skorohod path-space topologies over general metrisable state spaces. The synchronized product-state metric used here is the standard J1 construction on the single state space SE(3)×M; it is not a new topology and is not the weaker construction obtained by independently time-changing the pose and mode coordinates.
 
 The SABNAM-specific value of Theorem VI is the explicit translation of this established mechanism to the finite mode alphabet {P_1,P_2,S} and the precise application to the fold-created mode intervals in the Gate 5.3–5.4 orientation-family construction. This gives a rigorous obstruction to transferring Theorem IV's equal-parity connectivity proof to synchronized hybrid J1 without changing that proof. It does not classify components within a fixed parity–itinerary stratum. No originality or priority claim is made for the general invariant or compactness mechanism; the model-specific corollary still requires specialist review and a broader comparison with hybrid-trajectory literature.
+
 7. REFERENCES
 
 [1] M. E. Broucke and A. Arapostathis, “Continuous selections of trajectories of hybrid systems,” Systems & Control Letters 47(2) (2002), 149–157. DOI: 10.1016/S0167-6911(02)00185-8.

@@ -764,6 +764,7 @@ The cited theories have different smoothness, closure, control, and topology hyp
 9. VERIFICATION STATUS
 
 The internal proof dossier for Gates 0–5.6 is complete at the stated scope. The theorem is internally proved conditional on nonemptiness; Theorem V internally supplies nonemptiness for every endpoint pair. Independent specialist verification has not been obtained. The result is not peer-reviewed and not submission-ready. The mathematical proof status must not be confused with independent validation or publication acceptance.
+
 10. REFERENCES
 
 [1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.

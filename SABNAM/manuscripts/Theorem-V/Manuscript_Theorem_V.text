@@ -1031,6 +1031,7 @@ Internal proof-gate status:
 - V6: weak homotopy equivalence proved using naturality of long exact sequences and a separate pi_0 argument.
 
 Independent specialist verification has not been obtained. The literature search is targeted, not exhaustive. The manuscript is not peer-reviewed and is not submission-ready.
+
 9. REFERENCES
 
 [1] S. Smale, “Regular Curves on Riemannian Manifolds,” Transactions of the American Mathematical Society, vol. 87, 1958, pp. 492–512. DOI: 10.2307/1993113.

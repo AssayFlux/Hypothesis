@@ -172,6 +172,7 @@ when the denominators are nonzero and the candidate lies in the admissible inter
 This theorem concerns a frozen family of density profiles and a torque-free detached-flight interval. It does not derive transient internal mass flow, angular-momentum flux during mass exchange, or continuous-contact rolling stability. See the [physical closure dossier](../../research/theorem/THEOREM_IX_DENSITY_INERTIA_INTERMEDIATE_AXIS_CLOSURE_2026-12-09.md).
 
 The inertia tensor as a density integral and the intermediate-axis instability are standard rigid-body mechanics. The oloid-specific inertia source below provides a comparison for the homogeneous body; the frozen-density perturbation, sensitivity and gap bounds stated here are derived for the present model [1–3].
+
 REFERENCES
 
 [1] H. Goldstein, C. Poole and J. Safko, *Classical Mechanics*, 3rd ed., Addison-Wesley (2002), ISBN 9780201657029.
