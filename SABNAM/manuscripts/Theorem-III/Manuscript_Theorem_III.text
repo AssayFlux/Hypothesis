@@ -441,6 +441,7 @@ For fixed endpoints \(R_0,R_1\), choose a reference path \(\bar R\). The class o
 \]
 is invariant under every fixed-endpoint homotopy in the declared path space. Indeed, a homotopy \(R_s(t)\) with fixed endpoints gives a based homotopy of the loops \(R_s*\bar R^{-1}\). This is a necessary invariant, not yet a complete classification invariant.
 
+
 10. REFERENCES
 
 [1] H. Dirnböck and H. Stachel, “The Development of the Oloid,” Journal for Geometry and Graphics, vol. 1, no. 2, 1997, pp. 105–118.
