@@ -37,9 +37,14 @@ class BibliographyIntegrityTests(unittest.TestCase):
         mapping = json.loads((ROOT / "paper" / "theorem_bibliography_crosswalk.json").read_text(encoding="utf-8"))
         coverage = mapping["coverage"]
         self.assertEqual(
-            coverage["mapped_theorems"],
-            sorted(mapping["theorems"]),
+            set(coverage["mapped_theorems"]),
+            set(mapping["theorems"]),
             "Crosswalk coverage metadata must match the actual theorem mapping",
+        )
+        self.assertEqual(
+            len(coverage["mapped_theorems"]),
+            len(set(coverage["mapped_theorems"])),
+            "Duplicate theorem in mapped coverage metadata",
         )
         expected_unmapped = []
         self.assertEqual(coverage["unmapped_theorems"], expected_unmapped)
