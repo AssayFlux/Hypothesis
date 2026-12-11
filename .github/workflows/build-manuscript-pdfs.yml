@@ -4,16 +4,16 @@ on:
   pull_request:
     branches: [Alpha]
     paths:
-      - "SABNAM/manuSABNAM/scripts/**/*.text"
-      - "SABNAM/manuSABNAM/scripts/figures/*.svg"
+      - "SABNAM/manuscripts/**/*.text"
+      - "SABNAM/manuscripts/figures/*.svg"
       - "SABNAM/scripts/typeset_manuscripts.py"
       - "SABNAM/tests/**/*.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
   push:
     branches: [Alpha]
     paths:
-      - "SABNAM/manuSABNAM/scripts/**/*.text"
-      - "SABNAM/manuSABNAM/scripts/figures/*.svg"
+      - "SABNAM/manuscripts/**/*.text"
+      - "SABNAM/manuscripts/figures/*.svg"
       - "SABNAM/scripts/typeset_manuscripts.py"
       - "SABNAM/tests/**/*.py"
       - ".github/workflows/build-manuscript-pdfs.yml"
@@ -42,7 +42,7 @@ jobs:
           sudo apt-get install -y pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended librsvg2-bin
 
       - name: Test mathematical typesetting adapter
-        run: python3 -m unittest discover -s tests -v
+        run: cd SABNAM && python3 -m unittest discover -s tests -v
 
       - name: Build ten individual manuscripts, the all-ten-theorem master, and the integrated thesis
         run: cd SABNAM && python3 scripts/typeset_manuscripts.py
@@ -52,28 +52,28 @@ jobs:
         with:
           name: sabnam-typeset-pdfs
           path: |
-            SABNAM/manuSABNAM/scripts/Theorem-I/Manuscript_Theorem_I.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-II/Manuscript_Theorem_II.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-III/Manuscript_Theorem_III.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-IV/Manuscript_Theorem_IV.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-V/Manuscript_Theorem_V.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VI/Manuscript_Theorem_VI.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VII/Manuscript_Theorem_VII.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-IX/Manuscript_Theorem_IX.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-X/Manuscript_Theorem_X.pdf
-            SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf
-            SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf
-            SABNAM/manuSABNAM/scripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-I/Manuscript_Theorem_I.pdf
+            SABNAM/manuscripts/Theorem-II/Manuscript_Theorem_II.pdf
+            SABNAM/manuscripts/Theorem-III/Manuscript_Theorem_III.pdf
+            SABNAM/manuscripts/Theorem-IV/Manuscript_Theorem_IV.pdf
+            SABNAM/manuscripts/Theorem-V/Manuscript_Theorem_V.pdf
+            SABNAM/manuscripts/Theorem-VI/Manuscript_Theorem_VI.pdf
+            SABNAM/manuscripts/Theorem-VII/Manuscript_Theorem_VII.pdf
+            SABNAM/manuscripts/Theorem-VIII/Manuscript_Theorem_VIII.pdf
+            SABNAM/manuscripts/Theorem-IX/Manuscript_Theorem_IX.pdf
+            SABNAM/manuscripts/Theorem-X/Manuscript_Theorem_X.pdf
+            SABNAM/manuscripts/Vancouver Style Thesis Paper/Master_Manuscript_All_Ten_Theorems.pdf
+            SABNAM/manuscripts/Vancouver Style Thesis Paper/Thesis/Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf
+            SABNAM/manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf
           if-no-files-found: error
           retention-days: 14
 
@@ -94,7 +94,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: sabnam-typeset-pdfs
-          path: manuscripts
+          path: SABNAM/manuscripts
 
       - name: Publish PDFs only if the branch still matches the built source
         run: |
@@ -106,28 +106,28 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add \
-            SABNAM/manuSABNAM/scripts/Theorem-I/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-II/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-III/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-IV/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-V/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VI/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VII/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VIII/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-IX/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-X/*.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf \
-            SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/*.pdf \
-            'SABNAM/manuSABNAM/scripts/Vancouver Style Thesis Paper/'*.pdf \
+            SABNAM/manuscripts/Theorem-I/*.pdf \
+            SABNAM/manuscripts/Theorem-II/*.pdf \
+            SABNAM/manuscripts/Theorem-III/*.pdf \
+            SABNAM/manuscripts/Theorem-IV/*.pdf \
+            SABNAM/manuscripts/Theorem-V/*.pdf \
+            SABNAM/manuscripts/Theorem-VI/*.pdf \
+            SABNAM/manuscripts/Theorem-VII/*.pdf \
+            SABNAM/manuscripts/Theorem-VIII/*.pdf \
+            SABNAM/manuscripts/Theorem-IX/*.pdf \
+            SABNAM/manuscripts/Theorem-X/*.pdf \
+            SABNAM/manuscripts/Theorem-I/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-II/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-III/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-IV/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-V/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-VI/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-VII/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-VIII/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-IX/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Theorem-X/Vancouver_Style_Thesis_Paper.pdf \
+            SABNAM/manuscripts/Vancouver Style Thesis Paper/*.pdf \
+            'SABNAM/manuscripts/Vancouver Style Thesis Paper/'*.pdf \
           if git diff --cached --quiet; then
             echo 'Checked-in PDFs already match the verified build.'
             exit 0
