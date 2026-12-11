@@ -88,7 +88,7 @@ Independent specialist review, exhaustive novelty/priority assessment and public
 
 ## Whole-series audit control
 
-The canonical programme has ten numbered theorems, I–X. I–VI form the core geometric/topological programme; VII–IX are separately modelled physical extensions; X is the scale/frame covariance result. The current typeset master remains the six-result core manuscript, while VII–IX each have their own manuscript and PDF. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
+The canonical programme has ten numbered theorems, I–X. I–VI form the core geometric/topological programme; VII–IX are separately modelled physical extensions; X is the scale/frame covariance result. The current typeset master is the complete all-ten-theorem manuscript (I–X); the integrated Vancouver thesis also contains all ten theorem bodies. The individual theorem manuscripts and PDFs remain separately maintained. Supporting local-connection, algebraic-transport, conditional-connection and reduced-Lagrangian results remain separate.
 
 See the [whole-series audit](../research/WHOLE_SERIES_DEEP_AUDIT_AND_PUBLICATION_CONTROL_2026-12-09.md) and [active all-theorems manuscript plan](../paper/SABNAM_ALL_THEOREMS_MANUSCRIPT_PLAN.md).
 
