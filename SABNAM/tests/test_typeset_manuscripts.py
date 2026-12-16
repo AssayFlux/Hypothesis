@@ -109,6 +109,13 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         group = MODULE.legacy_inline_math("The rotation group is SO(3).")
         self.assertIn(slash + "mathrm{SO}(3)", group)
 
+    def test_inline_math_does_not_convert_slash_containing_affiliation_prose(self):
+        source = (
+            "Independent Researcher, AssayFlux "
+            "(a researcher-owned research brand/trademark, not an academic institution or employer)."
+        )
+        self.assertEqual(MODULE.legacy_inline_math(source), source)
+
     def test_inline_math_preserves_code_and_existing_tex(self):
         code = "Use `B_r` literally; the active face is C_1."
         result = MODULE.legacy_inline_math(code)

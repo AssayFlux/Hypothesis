@@ -218,6 +218,17 @@ def legacy_inline_math(line: str) -> str:
         candidates = []
         for match in tuple_atom.finditer(part):
             expression = match.group(0)
+            words = re.findall(r"[A-Za-z]+", expression)
+            allowed_math_words = {
+                "SO", "SE", "sqrt", "conv", "min", "rho", "theta", "omega",
+                "alpha", "beta", "gamma", "lambda", "epsilon", "pi", "Delta",
+                "Sigma", "sum",
+            }
+            # A slash in ordinary prose such as "brand/trademark" is not a
+            # mathematical fraction. Reject natural-language parentheticals
+            # before applying the legacy tuple/fraction conversion.
+            if any(len(word) > 1 and word not in allowed_math_words for word in words):
+                continue
             if re.search(r"(?:pi|sqrt|_[A-Za-z0-9]+|\^[A-Za-z0-9]+|[=+*/])", expression):
                 candidates.append((
                     match.start(), match.end(),
