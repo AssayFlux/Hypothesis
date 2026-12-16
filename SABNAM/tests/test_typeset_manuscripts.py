@@ -565,6 +565,25 @@ class PublicationFigureQualityTests(unittest.TestCase):
                     self.assertIn(token, text_content, f"missing theorem-specific label: {token}")
 
 
+    def test_reference_entries_do_not_repeat_the_same_doi(self):
+        sources = [
+            ROOT / "manuscripts" / f"Theorem-{roman}" / f"Manuscript_Theorem_{roman}.text"
+            for roman in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+        ]
+        sources.extend((
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Master_Manuscript_All_Ten_Theorems.text",
+            ROOT / "manuscripts" / "Vancouver Style Thesis Paper" /
+            "Thesis" / "Thesis_Paper.text",
+        ))
+        for source in sources:
+            for line_number, line in enumerate(source.read_text(encoding="utf-8").splitlines(), 1):
+                dois = re.findall(r"\\bDOI:\\s*(10\\.\\S+)", line)
+                self.assertEqual(
+                    len(dois), len(set(dois)),
+                    f"{source}:{line_number} repeats a DOI in one reference entry",
+                )
+
     def test_master_contains_all_ten_chapter_reference_entries(self):
         master_path = ROOT / "manuscripts" / "Vancouver Style Thesis Paper" / "Master_Manuscript_All_Ten_Theorems.text"
         master = master_path.read_text(encoding="utf-8")
