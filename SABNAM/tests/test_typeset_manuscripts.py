@@ -116,6 +116,19 @@ class LegacyMathTypesettingTests(unittest.TestCase):
         )
         self.assertEqual(MODULE.legacy_inline_math(source), source)
 
+    def test_theorem_vii_and_viii_dedications_are_not_duplicated(self):
+        for roman in ("VII", "VIII"):
+            source = (
+                ROOT / "manuscripts" / f"Theorem-{roman}" /
+                f"Manuscript_Theorem_{roman}.text"
+            ).read_text(encoding="utf-8")
+            rendered = MODULE.make_vancouver_paper_markdown(source)
+            self.assertEqual(
+                rendered.count("This thesis bears the name SABNAM in grateful dedication"),
+                1,
+                f"Theorem {roman} dedication was duplicated during typesetting",
+            )
+
     def test_inline_math_preserves_code_and_existing_tex(self):
         code = "Use `B_r` literally; the active face is C_1."
         result = MODULE.legacy_inline_math(code)

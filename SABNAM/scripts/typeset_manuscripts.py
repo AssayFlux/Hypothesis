@@ -655,11 +655,12 @@ def make_markdown(
         "Manuscript status:",
     )
     for _, candidate in nonempty[1:]:
-        if candidate == "ABSTRACT":
+        if candidate == "ABSTRACT" or candidate.startswith("#"):
             break
         if candidate.startswith(metadata_prefixes):
             continue
         source_subtitle_raw = candidate
+        break
         break
 
     roman = _theorem_roman(source_title_raw)
