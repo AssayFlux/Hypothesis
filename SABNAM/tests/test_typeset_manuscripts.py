@@ -578,7 +578,7 @@ class PublicationFigureQualityTests(unittest.TestCase):
         ))
         for source in sources:
             for line_number, line in enumerate(source.read_text(encoding="utf-8").splitlines(), 1):
-                dois = re.findall(r"\\bDOI:\\s*(10\\.\\S+)", line)
+                dois = re.findall(r"\bDOI:\s*(10\.\S+)", line)
                 self.assertEqual(
                     len(dois), len(set(dois)),
                     f"{source}:{line_number} repeats a DOI in one reference entry",
