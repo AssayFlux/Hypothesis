@@ -577,11 +577,17 @@ class PublicationFigureQualityTests(unittest.TestCase):
             self.assertEqual(missing, [], f"Theorem {roman} references are missing from the all-ten master")
         theorem_vi = (
             ROOT / "manuscripts" / "Theorem-VI" / "Manuscript_Theorem_VI.text"
-        ).read_text(encoding="utf-8").strip()
+        ).read_text(encoding="utf-8")
+        # The integrated master has one shared dedication and programme front matter.
+        # Require the complete canonical theorem body (from ABSTRACT through END),
+        # not a byte-for-byte copy of the standalone paper's repeated front matter.
+        body_start = theorem_vi.index("ABSTRACT")
+        body_end = theorem_vi.index("END OF THEOREM VI MANUSCRIPT")
+        theorem_vi_body = theorem_vi[body_start:body_end].strip()
         self.assertIn(
-            theorem_vi,
+            theorem_vi_body,
             master,
-            "Theorem VI's complete canonical source, not only its summary, must be integrated",
+            "Theorem VI's complete canonical theorem body, not only its summary, must be integrated",
         )
 
     def test_master_manuscript_contains_all_ten_complete_theorem_chapters(self):
